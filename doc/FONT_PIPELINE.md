@@ -1,6 +1,6 @@
 # FONT_PIPELINE — FFThaiTranslation2
 
-**สถานะ:** DRAFT — รอ review/approve
+**สถานะ:** APPROVED (2026-09-19)
 **หลักการ:** สร้าง pipeline ใหม่ทั้งหมด (โค้ด/โปรไฟล์/ชุดทดสอบ) แต่ใช้ *ความรู้* ที่พิสูจน์แล้วจาก mod #1 เป็นสมมติฐานตั้งต้น — ทุกค่าปรับต้องมีหลักฐานระดับพิกเซล ห้ามเดา
 
 ---
@@ -73,5 +73,5 @@
 
 - Strip `GSUB/GPOS/GDEF/...` ทุกตัว — TMP เรนเดอร์ระดับ codepoint ไม่มี shaping
 - ห้ามใช้ asset/โลโก้/ฟอนต์ของเกม; เฉพาะ OFL (Sarabun) หรือฟอนต์ที่แจกฟรีและแนบ license ได้
-- ชื่อไฟล์/โฟลเดอร์: ฟอนต์ที่ build ออกเป็น generated artifact (ไม่ commit ถ้าไม่จำเป็น — แต่ **commit เพื่อให้ build reproducible ได้ทันที**; ตัดสินตอน Phase 1 ว่า commit binary หรือ build-from-source ใน CI)
+- **ตัดสินแล้ว: commit binary `assets/thai_font.ttf`** เมื่อสร้างครั้งแรก (precedent: mod #1 commit ฟอนต์ไว้) — G1 ต้องเขียวจาก clean checkout โดยไม่ต้องมี fontTools; `build_pua_font.py` รันเฉพาะเมื่อแก้ profile แล้ว commit ทับ (profile ยังเป็น source of truth สำหรับ regenerate)
 - ขนาดฟอนต์ต้องไม่ทำให้ DLL บวมเกินจำเป็น (~หลักร้อย KB ยอมรับได้)

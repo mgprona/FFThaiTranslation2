@@ -1,6 +1,6 @@
 # QA_GATES — FFThaiTranslation2
 
-**สถานะ:** DRAFT — รอ review/approve
+**สถานะ:** APPROVED (2026-09-19)
 **หลักการ:** gate ต้องรันด้วยคำสั่งเดียวและตัดสินแบบ deterministic; คนตรวจเฉพาะ visual (ระบุชัด); **gate แดง = หยุด** — ห้าม commit/release จนกว่าจะเขียว; หลักฐานทุกครั้งถูกเก็บ
 
 ---
@@ -38,7 +38,7 @@
 - `[PREF] Applied saved language` (เมื่อมีค่า saved) หรือ `[PREF] Last language: (none)`
 
 **ต้องไม่มี (forbidden):**
-- `Exception`, `[ERROR]`, stack trace จากม็อด
+- `Exception`/`[ERROR]`/stack trace — **นับเฉพาะบรรทัดของม็อด** (ขึ้นต้นด้วย prefix `[I2] [PREF] [LANG] [FONT] [DUMP] [EN?]`) และ stack trace ที่ระบุ `FFThaiTranslation2`; log ของเกม/MelonLoader ไม่นับ
 - `LOCALIZATION TAG NOT FOUND`
 - `not ready after 30s`
 - `[I2] Required types not found`, `[I2] No source available`
@@ -53,10 +53,10 @@
 1. **ติดตั้ง:** ถอน mod #1 ออกจาก `Mods\` ก่อน (hard rule) → วาง DLL v2 → เข้าเกมผ่าน Steam
 2. **Language UI:** Settings → Language → เห็น "ไทย"; คลิกแล้วติ๊กถูกย้ายมา; native toggle ถูกปิดติ๊ก
 3. **Start screen:** สลับภาษาจาก dropdown ได้; ค่า persist หลัง restart
-4. **Typography:** ไล่ดูคำเสี่ยง: น้ำ/น้ำ, ป้ำ/ป่ำ, ญุ/ฐุ, คำยาว, tooltip สร้างเมือง, ชื่อไอเทม (non-I2)
+4. **Typography:** ไล่ดูคำเสี่ยง (ระบุ codepoint กันสับสน): `น้ำ` (U+0E33 ก่อน U+0E49) / `น้ำ` (U+0E49 ก่อน U+0E33), `ป้ำ`, `ป่ำ`, `ญุ`, `ฐุ`, คำยาว, tooltip สร้างเมือง, ชื่อไอเทม (non-I2)
 5. **เนื้อหา:** สุ่ม 5-10 หน้าจอ (เมนู, ตั้งค่า, สร้างเมือง, บทเรียน) — ไม่มีข้อความอังกฤษหลุดในจุดที่แปลแล้ว, ไม่มีช่องว่าง/แท็กแสดงเป็นข้อความ
 6. **Log:** G5 assertions ผ่านทั้งหมด
-7. **บันทึกหลักฐาน:** ภาพหน้าจอ + log excerpt → `doc/releases/<version>-smoke.md` (หรือ dump/gates — เก็บถาวรเฉพาะ release)
+7. **บันทึกหลักฐาน:** ภาพหน้าจอ + log excerpt → `doc/releases/vX.Y.Z.md` (release, committed) และ `dump/gates/<timestamp>/` (หลักฐานดิบ, gitignored)
 
 ## 5. หลักฐาน (evidence)
 

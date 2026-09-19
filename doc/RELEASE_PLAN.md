@@ -1,6 +1,6 @@
 # RELEASE_PLAN — FFThaiTranslation2
 
-**สถานะ:** DRAFT — รอ review/approve
+**สถานะ:** APPROVED (2026-09-19)
 **ขอบเขต:** การปล่อย v2 (Workshop item ใหม่), การดูแลหลังปล่อย, และแผน retire mod #1
 
 ---
@@ -24,11 +24,11 @@
 
 ## 2. Versioning
 
-- **v0.x** = ภายใน (milestones M1–M5) — ไม่เผยแพร่
+- **v0.x** = ภายใน (Phase 1–6) — ไม่เผยแพร่
 - **v1.0.0** = เปิดสาธารณะครั้งแรก: parity ครบ + gates ทั้งหมดเขียว + smoke ผ่าน
 - SemVer: `feat`/เนื้อหาใหม่ = minor, แก้บั๊ก = patch
 - Version string 3 จุด (csproj / MelonInfo / log) ต้องตรงกัน — G6 ตรวจ
-- Git tag `vX.Y.Z` + GitHub release (notes จาก `_changelog.md`)
+- Git tag `vX.Y.Z` + GitHub release (notes จาก `translations/_changelog.md` — generated โดย tool จาก batch changelogs; สร้าง tool ตอน Phase 2; ห้ามแก้มือ)
 
 ## 3. Release checklist (ก่อนอัปโหลด)
 
@@ -58,7 +58,7 @@
 ```
 
 - เนื้อหาใหม่เข้า protocol §4 ของ TRANSLATION_SYSTEM โดยอัตโนมัติ (มติล็อกแล้ว)
-- รายงาน `_changelog.md` + coverage จาก tool → ใช้ทั้ง GitHub release notes และ Workshop description
+- รายงาน `translations/_changelog.md` + coverage จาก tool → ใช้ทั้ง GitHub release notes และ Workshop description
 
 ## 6. สิ่งที่ห้าม
 

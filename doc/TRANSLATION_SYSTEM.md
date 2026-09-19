@@ -1,6 +1,6 @@
 # TRANSLATION_SYSTEM — FFThaiTranslation2
 
-**สถานะ:** DRAFT — รอ review/approve
+**สถานะ:** APPROVED (2026-09-19)
 **หลักการ:** glossary-first → แปลใหม่แบบ blind → multi-agent review → QA gate ทุก batch → diff กับ mod #1 เป็นสัญญาณตรวจหลังล็อก (ห้ามใช้เป็น input)
 
 ---
@@ -38,7 +38,7 @@ translations/
 }
 ```
 
-- สร้างจากศูนย์: รวบรวมศัพท์Genre city-builder จาก EN → ร่างคำไทย → **คุณ review/อนุมัติคำหลัก** (โดยเฉพาะชื่อระบบเกม: เมือง/ที่ทำการเมือง/สถานีการค้า ฯลฯ)
+- สร้างจากศูนย์: รวบรวมศัพท์ genre city-builder จาก EN → ร่างคำไทย → **คุณ review/อนุมัติคำหลัก** (โดยเฉพาะชื่อระบบเกม: เมือง/ที่ทำการเมือง/สถานีการค้า ฯลฯ)
 - ล็อกเวอร์ชันก่อนแปล batch แรก; แก้ glossary ภายหลังได้ แต่ต้องมี `version` bump + re-check ทุก batch ที่ได้รับผล
 - `fixes` ที่ `auto:true` เท่านั้นที่รันอัตโนมัติ; กฎที่มี substring อันตราย (เช่นคำที่ไปโดนคำประสม) ต้อง `auto:false` + flag ให้ reviewer (บทเรียน mod #1: `ถิ่นฐาน→เมือง` ทำ `ผู้ตั้งถิ่นฐาน` พัง)
 - Proper nouns: คง EN / ทับศัพท์ / แปล — ตัดสินเป็นรายคำใน glossary ห้ามตัดสินหน้างาน
@@ -62,7 +62,7 @@ translations/
 5) Commit batch + อัปเดต manifest
 ```
 
-- รอบแก้สูงสุด 2 รอบ/агент; ถ้ายังมี blocker → escalate ให้คุณตัดสิน
+- รอบแก้สูงสุด 2 รอบ/agent; ถ้ายังมี blocker → escalate ให้คุณตัดสิน
 - Reviewer ต้องเป็นคนละ session/บริบทจาก translator (independence)
 - ทุก batch มี acceptance: `check_translations.py` blockers = 0 + glossary flags triage แล้ว
 - **Post-hoc diff (หลังอนุมัติ batch):** `tools/diff_vs_mod1.py` เทียบ TH ใหม่กับ TH ของ mod #1 → รายงานเฉพาะจุดที่ "ต่างอย่างมีความหมาย" (ความหมายผิด, คำหลุด, คำศัพท์ไม่ตรง glossary) ให้คุณดูเป็นรอบ — เป็น signal ไม่ใช่คำตอบ และห้ามนำไปใช้ก่อนล็อก batch
@@ -93,11 +93,11 @@ translations/
 
 ## 7. Milestones
 
-1. **M1 Glossary v1 ล็อก** (คุณอนุมัติคำหลัก ~50-80 คำ + style)
-2. **M2 Batch pilot** 2-3 batches → วัดคุณภาพ protocol → ปรับก่อนลุย
-3. **M3 Coverage 25% → 50% → 75%** (แต่ละขั้น: blockers=0 + review ครบ)
-4. **M4 Coverage 100%** + diff-vs-mod1 รอบแรก → triage
-5. **M5 Final QA** (gates ทั้งหมด + non-I2 dict) → freeze คำแปล v1
+1. **T-M1 Glossary v1 ล็อก** (คุณอนุมัติคำหลัก ~50-80 คำ + style)
+2. **T-M2 Batch pilot** 2-3 batches → วัดคุณภาพ protocol → ปรับก่อนลุย
+3. **T-M3 Coverage 25% → 50% → 75%** (แต่ละขั้น: blockers=0 + review ครบ)
+4. **T-M4 Coverage 100%** + diff-vs-mod1 รอบแรก → triage
+5. **T-M5 Final QA** (gates ทั้งหมด + non-I2 dict) → freeze คำแปล v1
 
 ## 8. Decisions (ล็อกแล้ว 2026-09-19)
 

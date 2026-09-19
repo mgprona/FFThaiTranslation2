@@ -14,7 +14,7 @@ Greenfield rewrite (mod #2) of the Thai translation mod for Farthest Frontier. *
 2. **No copying from mod #1.** Code: write fresh (old code is reference-only for behavior archaeology). Translations: **blind** — translate from the EN source without reading mod #1's Thai; old translations may only be used as a *post-hoc diff signal* after a batch is reviewed and locked, never as input.
 3. **One canonical truth per topic.** Never edit generated files by hand (`translations_by_key.json`-equivalents). Glossary is the terminology truth; changes go through it.
 4. **QA gates before every commit** that touches runtime, translations, or font. A red gate blocks the commit. Gates are defined in `doc/QA_GATES.md`.
-5. **Identity:** assembly/MelonInfo `FFThaiTranslation2` — do not reuse mod #1's assembly name or Workshop item. New Workshop item is created only at release time (Phase 6).
+5. **Identity:** assembly `FFThaiTranslation2` (MelonInfo display name: `FF Thai Translation 2`) — do not reuse mod #1's assembly name or Workshop item. New Workshop item is created only at release time (Phase 6).
 6. **Runtime constraints (parity with mod #1):** `net472`, MelonLoader 0.7.0 (Unity 2022.3 Mono), single-file DLL distribution, all resources embedded (font + translation data). No new runtime dependencies.
 7. **Commits:** concise conventional style (`feat:`, `fix:`, `docs:`, `chore:`, `test:`), Thai/EN mix ok. No empty commits.
 8. **Never commit secrets.** Steam credentials etc. stay out of the repo.

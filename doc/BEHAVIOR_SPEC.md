@@ -1,6 +1,6 @@
 # BEHAVIOR_SPEC — FFThaiTranslation2
 
-**สถานะ:** DRAFT — รอ review/approve (Phase 0 ลำดับแรก; เอกสารอื่นทั้งหมดอิงจากไฟล์นี้)
+**สถานะ:** APPROVED (2026-09-19)
 **ขอบเขต:** feature parity กับ mod #1 — ไม่มีฟีเจอร์ใหม่ใน v1
 **แหล่งที่มา:** requirements archaeology จาก `C:\Users\MennzKTR\repo\FFThaiTranslation` (src/Main.cs + doc/KNOWLEDGE.md + doc/THAI_MOD_PLAYBOOK.md + doc/AUDIT_2026-08-29.md + git history) — ไม่คัดลอกโค้ด, เป็นข้อกำหนดพฤติกรรมเท่านั้น
 **วิธีใช้:** ทุกข้อมีรหัส `B-xx` ใช้อ้างอิงใน ARCHITECTURE / QA_GATES / tests ได้โดยตรง
@@ -67,7 +67,7 @@
 
 ## 3. ฟอนต์และ TMP fallback
 
-- **B-51** แตกฟอนต์จาก embedded resource ทุก launch ไปที่ `Mods/_FFThaiCache/thai_font.ttf` (อิง `Assembly.Location`) — เขียนทับเสมอ
+- **B-51** แตกฟอนต์จาก embedded resource ทุก launch ไปที่ `Mods/_FFThai2Cache/thai_font.ttf` (อิง `Assembly.Location`) — เขียนทับเสมอ; *(mod #1 ใช้ `_FFThaiCache` — v2 ต้องแยกเพื่อ coexistence)*
 - **B-52** resource หาย/แตกพลาด = log + ไม่ fatal
 - **B-53** cache อยู่กับ DLL (ไม่ใช่ UserData) เพื่อกันผู้ใช้แก้และให้ Workshop update มีผลทันที
 - **B-54** coroutine ฟอนต์เริ่มครั้งเดียวต่อ session (guard ก่อน spawn) รอ 2s แล้วสแกน; **ช่องโหว่ที่ v2 ต้องแก้: ฟอนต์ที่ถูกสร้างหลังรอบสแกนไม่ได้รับ fallback** (audit §5.1)
@@ -107,7 +107,7 @@
 - **B-79** หลัง inject ทุกครั้ง: วนทุก source, เฉพาะ `TermType==0`, key ไม่ว่าง, ไม่อยู่ใน by-key
 - **B-80** ตัด keys ที่ขึ้นต้น `VillagerNames`, `SettlementNames`, `MilitaryCompanyNames` (ห้ามตั้ง filter ตาม prefix อื่น — เคยทำแล้วตัด event จริงหาย)
 - **B-81** value = `langs[0]` หรือ `""`; sorted, indented JSON; เขียนทับทุกครั้ง
-- **B-82** path `{BaseDirectory}/UserData/ffthai_missing_terms.json` (v2 ใช้ชื่อไฟล์ของตัวเอง) + log จำนวน
+- **B-82** path `{BaseDirectory}/UserData/ffthai2_missing_terms.json` + log จำนวน; *(mod #1 ใช้ `ffthai_missing_terms.json` — v2 ต้องแยกไฟล์)*
 
 ## 7. Distribution / packaging
 

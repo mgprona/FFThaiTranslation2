@@ -1,6 +1,6 @@
 # ARCHITECTURE — FFThaiTranslation2
 
-**สถานะ:** DRAFT — รอ review/approve
+**สถานะ:** APPROVED (2026-09-19)
 **อ้างอิง:** `BEHAVIOR_SPEC.md` (B-01..B-104, G-01..G-06)
 **หลักการ:** modules ชัดเจน + เจ้าของ state คนเดียว + reflection จำกัดจุด + QA รวมในโครงสร้าง — **ไม่มี DI container / interface เพื่อความสวย** (interface ใช้เฉพาะรอยต่อที่พิสูจน์ได้ว่าจำเป็น)
 
@@ -50,7 +50,7 @@ src/
 
 ```text
 Plugin ──> Localization, Ui, Typography, Core, Patches
-Patches ──> Typography, Core, Localization(TranslationStore เท่านั้น)
+Patches ──> Typography, Core (รวม TranslationStore), Ui (LanguageToggle เท่านั้น)
 Ui ──> Core
 Localization ──> Core
 Typography/FontService ──> Core (ModLog) + Unity
@@ -85,7 +85,7 @@ ThaiTextShaper ──> System.Text เท่านั้น (portable — ใช
 
 ## 6. Harmony patch policy
 
-- **Manual registration เท่านั้น** (ไม่มี `[HarmonyPatch]` attribute, ไม่เรียก `PatchAll`) — เพราะ MelonLoader 0.7.0 auto-patch ทุก attribute ใน assembly; การติดตั้งแบบ manual ทำให้ resolve target ทีละตัวและข้ามตัวที่หาไม่เจอได้ (degrade ไม่ crash)
+- **Manual registration เท่านั้น** (ไม่มี `[HarmonyPatch]` attribute, ไม่เรียก `PatchAll`) — เพราะ MelonLoader 0.7.0 auto-patch ทุก attribute ใน assembly; การติดตั้งแบบ manual ทำให้ resolve target ทีละตัวและข้ามตัวที่หาไม่เจอได้ (degrade ไม่ crash) — **assembly ต้องมี `[HarmonyPatch]` 0 ตัว** เพื่อให้ auto-PatchAll เป็น no-op
 - `PatchRegistrar.ApplyAll()` เรียกจาก `Plugin.OnInitializeMelon` หลัง resources/prefs โหลดสำเร็จ (ยกเว้น preference setup ที่ต้อง try/catch เสมอ)
 - patch method ทุกตัวต้อง wrap `try/catch` และ log ครั้งเดียวต่อชนิด error (กัน log flood จาก hot path)
 - Harmony ID: `com.mennz.ffthai2`
@@ -94,7 +94,7 @@ ThaiTextShaper ──> System.Text เท่านั้น (portable — ใช
 
 ```text
 OnInitializeMelon:
-  ModLog.Init → FontService.ExtractBundledFont → TranslationStore.Load
+  ModLog.Init → FontService.ExtractBundledFont → log version → TranslationStore.Load (ว่าง → bail ก่อน prefs/patches — B-01/B-84/B-103)
   → PreferencesStore.Setup (try/catch) → PatchRegistrar.ApplyAll
 
 OnSceneWasLoaded:
@@ -120,7 +120,7 @@ TMP text set (patch postfix):
 
 | Gate | ที่อยู่ | บังคับใช้ |
 |---|---|---|
-| Shaper parity (C#↔Python) | `tools/parity_check` + `tools/check_shaper_parity.py` (compile `ThaiTextShaper.cs` เข้า net10) | ทุก commit ที่แตะ shaper/font |
+| Shaper parity (C#↔Python) | `tools/parity_check/` (C# harness — compile `ThaiTextShaper.cs` เข้า net10) + `tools/shaper_ref.py` (Python ref) + `tools/check_shaper_parity.py` (gate) | ทุก commit ที่แตะ shaper/font |
 | Build completeness (G-03) | csproj target ตรวจว่า `translations_by_key.json` + non-I2 + font มีจริง/ไม่ว่าง ก่อน embed | ทุก build |
 | Translation QA | `tools/check_translations.py` (blockers=0) + coverage tool | ทุก batch แปล / ก่อน commit translations |
 | Font pixel collision | `tools/check_font_collisions.py` (all-clean) | ทุกครั้งที่แก้ฟอนต์/profile |
