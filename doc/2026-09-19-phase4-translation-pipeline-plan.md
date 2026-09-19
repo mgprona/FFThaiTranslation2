@@ -38,12 +38,18 @@
 
 ### T-M2: Batch pilot (2-3 batches)
 
-- [ ] `tools/plan_batches.py`: batch ~200, จัดกลุ่มตามหมวด (คำหน้าจอเดียวกันอยู่ด้วยกัน) → `dump/translate/batch_XX_{en,th}.json` + manifest
-- [ ] Translator → Reviewer → Adjudicator (คนละ session) ต่อ batch
-- [ ] `glossary_check.py`: adherence + `fixes` (auto เท่านั้นที่แก้; อื่น flag) → flags triage ครบ
-- [ ] `check_translations.py` ปรับให้รองรับ schema หมวดจริง + `_glossary`/PUA rules
+- [x] `tools/plan_batches.py`: batch ~200, จัดกลุ่มตามหมวด (คำหน้าจอเดียวกันอยู่ด้วยกัน) → `dump/translate/batch_XX_{en,th}.json` + manifest
+- [x] Translator → Reviewer → Adjudicator (คนละ session) ต่อ batch
+- [x] `glossary_check.py`: adherence + `fixes` (auto เท่านั้นที่แก้; อื่น flag) → flags triage ครบ
+- [x] `check_translations.py` ตรวจ schema หมวดจริง + PUA/mechanical (ใช้ตัวเดิมได้ — ครอบคลุมแล้ว)
 - [ ] มนุษย์ spot-check 10% + อนุมัติ → commit batch (+ `_changelog.md` generated)
-- [ ] วัดคุณภาพ protocol → ปรับก่อนลุย (บันทึกใน plan/result)
+- [x] วัดคุณภาพ protocol → ปรับก่อนลุย (บันทึกใน plan/result)
+
+**ผล T-M2 (2026-09-19):** pilot 3 batch — 22 StartScreen (166), 20 Resources (200), 01 ACH (200) = 566 entries
+- Reviewer (คนละ session, blind): **0 blockers**, 2 MAJOR + 15 MINOR — adjudicator แก้ครบ + import; G3 blockers=0 (573 entries รวม fixture 7)
+- Glossary v2/v3 (additions only): +43 คำ จาก NOTE ของ reviewer (Forager, Relic, Temple, Vengeful, wildlife scale ฯลฯ)
+- Coverage: 566/5,346 = **10.6%** (universe = binary 5,346; name-list 642 ข้ามตาม B-80)
+- บทเรียน protocol: subagent translator รอบแรกอาจไม่เขียนไฟล์ (เจอ 2/3) → ต้อง verify ไฟล์ output ทุกครั้งก่อนไป reviewer
 
 ### T-M3: Coverage 25% → 50% → 75%
 

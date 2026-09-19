@@ -1,147 +1,783 @@
 {
-  "version": 1,
+  "version": 3,
   "status": "locked",
-  "comment": "T-M1 ล็อก 2026-09-19 (หลังรีวิว 3 รายงาน) จาก EN corpus dump/i2_terms.json (5,346 terms = 5,988 runtime − 642 name-list). defer: Gold→ทอง, Work Camp→ค่ายงาน (batch เสนอเพิ่มพร้อม version bump ได้)",
+  "comment": "v3 2026-09-19: เพิ่มคำจากรีวิว pilot batch_01/20 (additions only); v2 เพิ่มจาก batch_22; v1 ล็อก 2026-09-19 จาก EN corpus dump/i2_terms.json (5,346 terms = 5,988 runtime − 642 name-list). defer: Gold→ทอง, Work Camp→ค่ายงาน, Barn (watch: โรงนาคือ granary — Buildings batch ตัดสิน)",
   "vocabulary": [
-    {"en": "Town Center", "th": "ที่ทำการเมือง", "note": "อาคารกลางเมือง (spec อนุมัติตัวอย่างนี้)"},
-    {"en": "Settlement", "th": "ถิ่นฐาน", "note": "New Settlement = ตั้งถิ่นฐานใหม่; คน = Settler ผู้ตั้งถิ่นฐาน — ห้าม auto-fix ถิ่นฐาน→เมือง (forbidden_fixes)"},
-    {"en": "Settler", "th": "ผู้ตั้งถิ่นฐาน"},
-    {"en": "Town", "th": "เมือง", "note": "ใช้กับคำประสมได้ เช่น คลังเมือง, ที่ทำการเมือง"},
-    {"en": "Village", "th": "หมู่บ้าน"},
-    {"en": "Villager", "th": "ชาวบ้าน", "note": "พหูพจน์ใช้คำเดิม (ไทยไม่ผันพหูพจน์)"},
-    {"en": "Shelter", "th": "ที่พัก", "note": "อาคารที่อยู่อาศัยขั้นต้น; Residences = ที่อยู่อาศัย"},
-    {"en": "Residence", "th": "ที่อยู่อาศัย"},
-    {"en": "Housing", "th": "ที่อยู่อาศัย"},
-    {"en": "House", "th": "บ้าน"},
-    {"en": "Home", "th": "บ้าน", "note": "ไทยใช้คำเดียวกับ House"},
-    {"en": "Desirability", "th": "ความน่าอยู่", "note": "คะแนนระบบ desirability ของพื้นที่"},
-    {"en": "Happiness", "th": "ความสุข", "note": "Villager Happiness = ความสุขของชาวบ้าน"},
-    {"en": "Health", "th": "สุขภาพ"},
-    {"en": "Food", "th": "อาหาร"},
-    {"en": "Food Stores", "th": "คลังอาหาร"},
-    {"en": "Storage", "th": "คลังเก็บของ", "note": "Town/Public Storage = คลังเมือง/คลังสาธารณะ"},
-    {"en": "Stockpile", "th": "คลังสำรอง", "note": "คำกริยา stockpile = กักตุน"},
-    {"en": "Resource", "th": "ทรัพยากร"},
-    {"en": "Production", "th": "การผลิต"},
-    {"en": "Bonus", "th": "โบนัส", "note": "ทับศัพท์ตามธรรมเนียมเกม"},
-    {"en": "Work Rate", "th": "อัตราการทำงาน"},
-    {"en": "Worker", "th": "แรงงาน"},
-    {"en": "Laborer", "th": "กรรมกร"},
-    {"en": "Job", "th": "อาชีพ"},
-    {"en": "Building", "th": "สิ่งก่อสร้าง", "note": "BuildersData_DisplayName ใช้ชื่ออาคารตรงๆ"},
-    {"en": "Build Site", "th": "พื้นที่ก่อสร้าง"},
-    {"en": "Upgrade", "th": "อัปเกรด", "note": "ทับศัพท์ตามธรรมเนียมเกม; ใช้คู่ Tier = ระดับ (Upgrade to Tier 2 → อัปเกรดเป็นระดับ 2)"},
-    {"en": "Tier", "th": "ระดับ", "note": "Tier 2 = ระดับ 2"},
-    {"en": "Crop", "th": "พืชผล"},
-    {"en": "Crop Field", "th": "แปลงเพาะปลูก"},
-    {"en": "Field", "th": "แปลง"},
-    {"en": "Fertility", "th": "ความอุดมสมบูรณ์"},
-    {"en": "Harvest", "th": "เก็บเกี่ยว"},
-    {"en": "Gather", "th": "เก็บรวบรวม", "note": "อาชีพ Gathering = เก็บของป่า"},
-    {"en": "Weeds", "th": "วัชพืช"},
-    {"en": "Firewood", "th": "ฟืน"},
-    {"en": "Logs", "th": "ท่อนไม้"},
-    {"en": "Wood Planks", "th": "แผ่นไม้"},
-    {"en": "Stone", "th": "หิน"},
-    {"en": "Clay", "th": "ดินเหนียว"},
-    {"en": "Sand", "th": "ทราย"},
-    {"en": "Iron Ore", "th": "แร่เหล็ก"},
-    {"en": "Gold Ore", "th": "แร่ทอง"},
-    {"en": "Gold Ingot", "th": "ทองแท่ง", "note": "สกุลเงินในเกม; Gold เฉยๆ = ทอง"},
-    {"en": "Coal", "th": "ถ่านหิน"},
-    {"en": "Tools", "th": "เครื่องมือ"},
-    {"en": "Heavy Tools", "th": "เครื่องมือหนัก"},
-    {"en": "Weapons", "th": "อาวุธ"},
-    {"en": "Trade", "th": "การค้า"},
-    {"en": "Trading Post", "th": "สถานีการค้า"},
-    {"en": "Merchant", "th": "พ่อค้า", "note": "EN ใช้ Merchant/Trader/Traveling Merchant สลับกันถึงคาราวานเดียวกัน — คง Merchant = พ่อค้า"},
-    {"en": "Trader", "th": "พ่อค้าเร่", "note": "บริบทคาราวาน/พ่อค้าเดินทาง = พ่อค้าเร่; VillagerOccupation_Trader (ชาวบ้านทำงานสถานีการค้า) = เจ้าหน้าที่การค้า"},
-    {"en": "Traveling Merchant", "th": "พ่อค้าเร่", "note": "EN สลับกับ Trader — ใช้คำเดียวกัน"},
-    {"en": "Raider", "th": "โจร", "note": "ในประโยคบรรยายใช้ โจรปล้นสะดม ได้; ห้ามใช้ ผู้รุกราน (สงวนให้ Invader/Invading Army)"},
-    {"en": "Invader", "th": "ผู้รุกราน", "note": "ชื่อ unit: Invader Footman = ทหารราบผู้รุกราน ฯลฯ"},
-    {"en": "Invading Army", "th": "กองทัพรุกราน", "note": "แยกจาก Raider = โจร"},
-    {"en": "Raid", "th": "การปล้น", "note": "คำนาม (Raid Size = ขนาดการปล้น); raids = การปล้นหลายครั้ง"},
-    {"en": "Soldier", "th": "ทหาร"},
-    {"en": "Combat", "th": "การต่อสู้"},
-    {"en": "Watch Tower", "th": "หอคอยเฝ้าระวัง"},
-    {"en": "Disease", "th": "โรค"},
-    {"en": "Healer", "th": "หมอ"},
-    {"en": "Healer's House", "th": "บ้านหมอ"},
-    {"en": "Entertainment", "th": "ความบันเทิง"},
-    {"en": "Exposure", "th": "ภาวะหนาวเกิน", "note": "death from exposure = เสียชีวิตจากความหนาว"},
-    {"en": "Heat Stress", "th": "ภาวะร้อนเกิน"},
-    {"en": "Winter", "th": "ฤดูหนาว"},
-    {"en": "Season", "th": "ฤดู"},
-    {"en": "Technology", "th": "เทคโนโลยี", "note": "Technology Tree = ผังเทคโนโลยี"},
-    {"en": "Knowledge Points", "th": "แต้มความรู้"},
-    {"en": "Policy", "th": "นโยบาย"},
-    {"en": "Monument", "th": "อนุสาวรีย์", "note": "Civic/Economic/Military Monument = อนุสาวรีย์พลเรือน/เศรษฐกิจ/การทหาร"},
-    {"en": "Plaza", "th": "ลานกว้าง"},
-    {"en": "Garden", "th": "สวน"},
-    {"en": "Decoration", "th": "ของตกแต่ง"},
-    {"en": "Kennel", "th": "คอกสุนัข"},
-    {"en": "Livestock", "th": "ปศุสัตว์"},
-    {"en": "Stockyard", "th": "ลานเก็บของ", "note": "เก็บวัตถุดิบดิบจำนวนมาก (raw materials) — ไม่ใช่คอกสัตว์"},
-    {"en": "Compost", "th": "ปุ๋ยหมัก"},
-    {"en": "Compost Yard", "th": "ลานปุ๋ยหมัก"},
-    {"en": "Map", "th": "แผนที่"},
-    {"en": "Camera", "th": "กล้อง"},
-    {"en": "Settings", "th": "ตั้งค่า"},
-    {"en": "Language", "th": "ภาษา"},
-    {"en": "Difficulty", "th": "ความยาก", "note": "Pioneer=ผู้บุกเบิก, Trailblazer=ผู้เบิกทาง, Vanquisher=ผู้พิชิต"},
-    {"en": "Pacifist", "th": "สันติภาพ", "note": "Pacifist Mode = โหมดสันติภาพ; non-pacifist difficulty = ระดับความยากแบบเปิดการต่อสู้ (ห้ามใช้ สายสันติ — ขัด S-01)"},
-    {"en": "Save", "th": "บันทึก"},
-    {"en": "Load", "th": "โหลด"},
-    {"en": "Continue", "th": "เล่นต่อ"},
-    {"en": "Exit", "th": "ออกเกม"},
-    {"en": "Tutorial", "th": "บทแนะนำ"},
-    {"en": "Objectives", "th": "เป้าหมาย"},
-    {"en": "Report", "th": "รายงาน"},
-    {"en": "Rat Catcher", "th": "คนดักหนู"},
-    {"en": "Old Age", "th": "วัยชรา", "note": "สาเหตุการเสียชีวิต"},
-    {"en": "Luxury", "th": "ของหรูหรา", "note": "Luxury Items = ของหรูหรา"},
-    {"en": "Preserved Vegetables", "th": "ผักดอง"},
-    {"en": "Smoked Fish", "th": "ปลารมควัน"},
-    {"en": "Smoked Meat", "th": "เนื้อรมควัน"},
-    {"en": "Root Vegetable", "th": "พืชหัว"},
-    {"en": "Medicinal Roots", "th": "รากสมุนไพร"},
-    {"en": "Flax", "th": "แฟลกซ์"},
-    {"en": "Flax Fiber", "th": "เส้นใยแฟลกซ์"},
-    {"en": "Linen Clothes", "th": "เสื้อผ้าลินิน"},
-    {"en": "Hide Coats", "th": "เสื้อหนังสัตว์"},
-    {"en": "Farmer", "th": "เกษตรกร"},
-    {"en": "Hunter", "th": "นายพราน"},
-    {"en": "Fisherman", "th": "ชาวประมง"},
-    {"en": "Blacksmith", "th": "ช่างตีเหล็ก"},
-    {"en": "Carpenter", "th": "ช่างไม้"}
+    {
+      "en": "Town Center",
+      "th": "ที่ทำการเมือง",
+      "note": "อาคารกลางเมือง (spec อนุมัติตัวอย่างนี้)"
+    },
+    {
+      "en": "Settlement",
+      "th": "ถิ่นฐาน",
+      "note": "New Settlement = ตั้งถิ่นฐานใหม่; คน = Settler ผู้ตั้งถิ่นฐาน — ห้าม auto-fix ถิ่นฐาน→เมือง (forbidden_fixes)"
+    },
+    {
+      "en": "Settler",
+      "th": "ผู้ตั้งถิ่นฐาน"
+    },
+    {
+      "en": "Town",
+      "th": "เมือง",
+      "note": "ใช้กับคำประสมได้ เช่น คลังเมือง, ที่ทำการเมือง"
+    },
+    {
+      "en": "Village",
+      "th": "หมู่บ้าน"
+    },
+    {
+      "en": "Villager",
+      "th": "ชาวบ้าน",
+      "note": "พหูพจน์ใช้คำเดิม (ไทยไม่ผันพหูพจน์)"
+    },
+    {
+      "en": "Shelter",
+      "th": "ที่พัก",
+      "note": "อาคารที่อยู่อาศัยขั้นต้น; Residences = ที่อยู่อาศัย"
+    },
+    {
+      "en": "Residence",
+      "th": "ที่อยู่อาศัย"
+    },
+    {
+      "en": "Housing",
+      "th": "ที่อยู่อาศัย"
+    },
+    {
+      "en": "House",
+      "th": "บ้าน"
+    },
+    {
+      "en": "Home",
+      "th": "บ้าน",
+      "note": "ไทยใช้คำเดียวกับ House"
+    },
+    {
+      "en": "Desirability",
+      "th": "ความน่าอยู่",
+      "note": "คะแนนระบบ desirability ของพื้นที่"
+    },
+    {
+      "en": "Happiness",
+      "th": "ความสุข",
+      "note": "Villager Happiness = ความสุขของชาวบ้าน"
+    },
+    {
+      "en": "Health",
+      "th": "สุขภาพ"
+    },
+    {
+      "en": "Food",
+      "th": "อาหาร"
+    },
+    {
+      "en": "Food Stores",
+      "th": "คลังอาหาร"
+    },
+    {
+      "en": "Storage",
+      "th": "คลังเก็บของ",
+      "note": "Town/Public Storage = คลังเมือง/คลังสาธารณะ"
+    },
+    {
+      "en": "Stockpile",
+      "th": "คลังสำรอง",
+      "note": "คำกริยา stockpile = กักตุน"
+    },
+    {
+      "en": "Resource",
+      "th": "ทรัพยากร"
+    },
+    {
+      "en": "Production",
+      "th": "การผลิต"
+    },
+    {
+      "en": "Bonus",
+      "th": "โบนัส",
+      "note": "ทับศัพท์ตามธรรมเนียมเกม"
+    },
+    {
+      "en": "Work Rate",
+      "th": "อัตราการทำงาน"
+    },
+    {
+      "en": "Worker",
+      "th": "แรงงาน"
+    },
+    {
+      "en": "Laborer",
+      "th": "กรรมกร"
+    },
+    {
+      "en": "Job",
+      "th": "อาชีพ"
+    },
+    {
+      "en": "Building",
+      "th": "สิ่งก่อสร้าง",
+      "note": "BuildersData_DisplayName ใช้ชื่ออาคารตรงๆ | ชื่ออาคารเฉพาะใช้ อาคาร (เช่น อาคารผู้ดูแลไม้ผล); สิ่งก่อสร้าง = generic"
+    },
+    {
+      "en": "Build Site",
+      "th": "พื้นที่ก่อสร้าง"
+    },
+    {
+      "en": "Upgrade",
+      "th": "อัปเกรด",
+      "note": "ทับศัพท์ตามธรรมเนียมเกม; ใช้คู่ Tier = ระดับ (Upgrade to Tier 2 → อัปเกรดเป็นระดับ 2)"
+    },
+    {
+      "en": "Tier",
+      "th": "ระดับ",
+      "note": "Tier 2 = ระดับ 2"
+    },
+    {
+      "en": "Crop",
+      "th": "พืชผล",
+      "note": "คำประสมใช้ พืช ได้ (โรคพืช)"
+    },
+    {
+      "en": "Crop Field",
+      "th": "แปลงเพาะปลูก"
+    },
+    {
+      "en": "Field",
+      "th": "แปลง"
+    },
+    {
+      "en": "Fertility",
+      "th": "ความอุดมสมบูรณ์"
+    },
+    {
+      "en": "Harvest",
+      "th": "เก็บเกี่ยว",
+      "note": "ปุ่ม UI ใช้ เก็บ ได้เพื่อความสั้น (เช่น เก็บท่อนไม้)"
+    },
+    {
+      "en": "Gather",
+      "th": "เก็บรวบรวม",
+      "note": "อาชีพ Gathering = เก็บของป่า"
+    },
+    {
+      "en": "Weeds",
+      "th": "วัชพืช"
+    },
+    {
+      "en": "Multiplier",
+      "th": "ตัวคูณ"
+    },
+    {
+      "en": "Deposit",
+      "th": "แหล่ง",
+      "note": "Deep Clay Deposit = แหล่งดินเหนียวลึก; ใช้กับแหล่งแร่/ทรัพยากร"
+    },
+    {
+      "en": "Relic",
+      "th": "วัตถุโบราณ",
+      "note": "Spirituality mechanic"
+    },
+    {
+      "en": "Spirituality",
+      "th": "จิตวิญญาณ"
+    },
+    {
+      "en": "Maladies",
+      "th": "โรคภัย",
+      "note": "หมวดโรคใน start screen"
+    },
+    {
+      "en": "Excavation Site",
+      "th": "แหล่งขุดค้น"
+    },
+    {
+      "en": "Hostile Forces",
+      "th": "กองกำลังศัตรู"
+    },
+    {
+      "en": "Healthcare Adversity",
+      "th": "อุปสรรคด้านสุขภาพ"
+    },
+    {
+      "en": "Map Seed",
+      "th": "ซีดแผนที่"
+    },
+    {
+      "en": "Terrain",
+      "th": "ภูมิประเทศ"
+    },
+    {
+      "en": "Raider Camp",
+      "th": "ค่ายโจร"
+    },
+    {
+      "en": "Spotters Tech",
+      "th": "เทคโนโลยีพลสังเกตการณ์",
+      "note": "TechTree"
+    },
+    {
+      "en": "Widget",
+      "th": "วิดเจ็ต"
+    },
+    {
+      "en": "Free Build",
+      "th": "โหมดสร้างฟรี"
+    },
+    {
+      "en": "Free Build Mode",
+      "th": "โหมดสร้างฟรี"
+    },
+    {
+      "en": "Achievement",
+      "th": "ความสำเร็จ"
+    },
+    {
+      "en": "mod",
+      "th": "ม็อด",
+      "note": "ทับศัพท์ (ไม่ใช่ มอด)"
+    },
+    {
+      "en": "Forageables",
+      "th": "ทรัพยากรของป่า"
+    },
+    {
+      "en": "Plentiful",
+      "th": "อุดมสมบูรณ์",
+      "note": "wildlife scale"
+    },
+    {
+      "en": "Average",
+      "th": "ปานกลาง",
+      "note": "wildlife scale"
+    },
+    {
+      "en": "Rare",
+      "th": "หายาก",
+      "note": "wildlife scale"
+    },
+    {
+      "en": "Extremely Rare",
+      "th": "หายากมาก",
+      "note": "wildlife scale"
+    },
+    {
+      "en": "Forager",
+      "th": "คนเก็บของป่า",
+      "note": "บุคคล (อาชีพ Gathering = เก็บของป่า)"
+    },
+    {
+      "en": "Root Cellar",
+      "th": "ห้องเก็บของใต้ดิน"
+    },
+    {
+      "en": "Storehouse",
+      "th": "โรงเก็บของ"
+    },
+    {
+      "en": "Quarry",
+      "th": "เหมืองหิน"
+    },
+    {
+      "en": "Barracks",
+      "th": "ค่ายทหาร"
+    },
+    {
+      "en": "Tallow",
+      "th": "ไขมันสัตว์"
+    },
+    {
+      "en": "Groundhog",
+      "th": "มาร์มอต"
+    },
+    {
+      "en": "Willow",
+      "th": "วิลโลว์"
+    },
+    {
+      "en": "Sumac",
+      "th": "ซูแมค"
+    },
+    {
+      "en": "Button Bush",
+      "th": "บัตตันบุช"
+    },
+    {
+      "en": "Preserves",
+      "th": "ผลไม้ถนอมอาหาร"
+    },
+    {
+      "en": "Temple",
+      "th": "วิหาร"
+    },
+    {
+      "en": "Theater",
+      "th": "โรงละคร"
+    },
+    {
+      "en": "Cavalry",
+      "th": "ทหารม้า"
+    },
+    {
+      "en": "Deep Mine",
+      "th": "เหมืองลึก"
+    },
+    {
+      "en": "Decorative Structure",
+      "th": "สิ่งก่อสร้างตกแต่ง"
+    },
+    {
+      "en": "Vengeful",
+      "th": "อาฆาต"
+    },
+    {
+      "en": "Gentrification",
+      "th": "การยกระดับย่าน"
+    },
+    {
+      "en": "Arborist",
+      "th": "ผู้ดูแลไม้ผล",
+      "note": "Arborist Building = อาคารผู้ดูแลไม้ผล"
+    },
+    {
+      "en": "Firewood",
+      "th": "ฟืน"
+    },
+    {
+      "en": "Logs",
+      "th": "ท่อนไม้"
+    },
+    {
+      "en": "Wood Planks",
+      "th": "แผ่นไม้"
+    },
+    {
+      "en": "Stone",
+      "th": "หิน"
+    },
+    {
+      "en": "Clay",
+      "th": "ดินเหนียว"
+    },
+    {
+      "en": "Sand",
+      "th": "ทราย"
+    },
+    {
+      "en": "Iron Ore",
+      "th": "แร่เหล็ก"
+    },
+    {
+      "en": "Gold Ore",
+      "th": "แร่ทอง"
+    },
+    {
+      "en": "Gold Ingot",
+      "th": "ทองแท่ง",
+      "note": "สกุลเงินในเกม; Gold เฉยๆ = ทอง"
+    },
+    {
+      "en": "Coal",
+      "th": "ถ่านหิน"
+    },
+    {
+      "en": "Tools",
+      "th": "เครื่องมือ"
+    },
+    {
+      "en": "Heavy Tools",
+      "th": "เครื่องมือหนัก"
+    },
+    {
+      "en": "Weapons",
+      "th": "อาวุธ"
+    },
+    {
+      "en": "Trade",
+      "th": "การค้า"
+    },
+    {
+      "en": "Trading Post",
+      "th": "สถานีการค้า"
+    },
+    {
+      "en": "Merchant",
+      "th": "พ่อค้า",
+      "note": "EN ใช้ Merchant/Trader/Traveling Merchant สลับกันถึงคาราวานเดียวกัน — คง Merchant = พ่อค้า"
+    },
+    {
+      "en": "Trader",
+      "th": "พ่อค้าเร่",
+      "note": "บริบทคาราวาน/พ่อค้าเดินทาง = พ่อค้าเร่; VillagerOccupation_Trader (ชาวบ้านทำงานสถานีการค้า) = เจ้าหน้าที่การค้า"
+    },
+    {
+      "en": "Traveling Merchant",
+      "th": "พ่อค้าเร่",
+      "note": "EN สลับกับ Trader — ใช้คำเดียวกัน"
+    },
+    {
+      "en": "Raider",
+      "th": "โจร",
+      "note": "ในประโยคบรรยายใช้ โจรปล้นสะดม ได้; ห้ามใช้ ผู้รุกราน (สงวนให้ Invader/Invading Army)"
+    },
+    {
+      "en": "Invader",
+      "th": "ผู้รุกราน",
+      "note": "ชื่อ unit: Invader Footman = ทหารราบผู้รุกราน ฯลฯ"
+    },
+    {
+      "en": "Invading Army",
+      "th": "กองทัพรุกราน",
+      "note": "แยกจาก Raider = โจร"
+    },
+    {
+      "en": "Raid",
+      "th": "การปล้น",
+      "note": "คำนาม (Raid Size = ขนาดการปล้น); raids = การปล้นหลายครั้ง"
+    },
+    {
+      "en": "Soldier",
+      "th": "ทหาร"
+    },
+    {
+      "en": "Combat",
+      "th": "การต่อสู้"
+    },
+    {
+      "en": "Watch Tower",
+      "th": "หอคอยเฝ้าระวัง"
+    },
+    {
+      "en": "Disease",
+      "th": "โรค"
+    },
+    {
+      "en": "Healer",
+      "th": "หมอ"
+    },
+    {
+      "en": "Healer's House",
+      "th": "บ้านหมอ"
+    },
+    {
+      "en": "Entertainment",
+      "th": "ความบันเทิง"
+    },
+    {
+      "en": "Exposure",
+      "th": "ภาวะหนาวเกิน",
+      "note": "death from exposure = เสียชีวิตจากความหนาว"
+    },
+    {
+      "en": "Heat Stress",
+      "th": "ภาวะร้อนเกิน"
+    },
+    {
+      "en": "Winter",
+      "th": "ฤดูหนาว"
+    },
+    {
+      "en": "Season",
+      "th": "ฤดู"
+    },
+    {
+      "en": "Technology",
+      "th": "เทคโนโลยี",
+      "note": "Technology Tree = ผังเทคโนโลยี"
+    },
+    {
+      "en": "Knowledge Points",
+      "th": "แต้มความรู้"
+    },
+    {
+      "en": "Policy",
+      "th": "นโยบาย"
+    },
+    {
+      "en": "Monument",
+      "th": "อนุสาวรีย์",
+      "note": "Civic/Economic/Military Monument = อนุสาวรีย์พลเรือน/เศรษฐกิจ/การทหาร"
+    },
+    {
+      "en": "Plaza",
+      "th": "ลานกว้าง"
+    },
+    {
+      "en": "Garden",
+      "th": "สวน"
+    },
+    {
+      "en": "Decoration",
+      "th": "ของตกแต่ง"
+    },
+    {
+      "en": "Kennel",
+      "th": "คอกสุนัข",
+      "note": "คอกสุนัข; บริบทแมวใช้ คอกแมว"
+    },
+    {
+      "en": "Livestock",
+      "th": "ปศุสัตว์"
+    },
+    {
+      "en": "Stockyard",
+      "th": "ลานเก็บของ",
+      "note": "เก็บวัตถุดิบดิบจำนวนมาก (raw materials) — ไม่ใช่คอกสัตว์"
+    },
+    {
+      "en": "Compost",
+      "th": "ปุ๋ยหมัก"
+    },
+    {
+      "en": "Compost Yard",
+      "th": "ลานปุ๋ยหมัก"
+    },
+    {
+      "en": "Map",
+      "th": "แผนที่"
+    },
+    {
+      "en": "Camera",
+      "th": "กล้อง"
+    },
+    {
+      "en": "Settings",
+      "th": "ตั้งค่า"
+    },
+    {
+      "en": "Language",
+      "th": "ภาษา"
+    },
+    {
+      "en": "Difficulty",
+      "th": "ความยาก",
+      "note": "Pioneer=ผู้บุกเบิก, Trailblazer=ผู้เบิกทาง, Vanquisher=ผู้พิชิต"
+    },
+    {
+      "en": "Pacifist",
+      "th": "สันติภาพ",
+      "note": "Pacifist Mode = โหมดสันติภาพ; non-pacifist difficulty = ระดับความยากแบบเปิดการต่อสู้ (ห้ามใช้ สายสันติ — ขัด S-01)"
+    },
+    {
+      "en": "Save",
+      "th": "บันทึก"
+    },
+    {
+      "en": "Load",
+      "th": "โหลด"
+    },
+    {
+      "en": "Continue",
+      "th": "เล่นต่อ"
+    },
+    {
+      "en": "Exit",
+      "th": "ออกเกม"
+    },
+    {
+      "en": "Tutorial",
+      "th": "บทแนะนำ"
+    },
+    {
+      "en": "Objectives",
+      "th": "เป้าหมาย"
+    },
+    {
+      "en": "Report",
+      "th": "รายงาน"
+    },
+    {
+      "en": "Rat Catcher",
+      "th": "คนดักหนู"
+    },
+    {
+      "en": "Old Age",
+      "th": "วัยชรา",
+      "note": "สาเหตุการเสียชีวิต"
+    },
+    {
+      "en": "Luxury",
+      "th": "ของหรูหรา",
+      "note": "Luxury Items = ของหรูหรา"
+    },
+    {
+      "en": "Preserved Vegetables",
+      "th": "ผักดอง"
+    },
+    {
+      "en": "Smoked Fish",
+      "th": "ปลารมควัน"
+    },
+    {
+      "en": "Smoked Meat",
+      "th": "เนื้อรมควัน"
+    },
+    {
+      "en": "Root Vegetable",
+      "th": "พืชหัว"
+    },
+    {
+      "en": "Medicinal Roots",
+      "th": "รากสมุนไพร"
+    },
+    {
+      "en": "Flax",
+      "th": "แฟลกซ์"
+    },
+    {
+      "en": "Flax Fiber",
+      "th": "เส้นใยแฟลกซ์"
+    },
+    {
+      "en": "Linen Clothes",
+      "th": "เสื้อผ้าลินิน"
+    },
+    {
+      "en": "Hide Coats",
+      "th": "เสื้อหนังสัตว์"
+    },
+    {
+      "en": "Farmer",
+      "th": "เกษตรกร"
+    },
+    {
+      "en": "Hunter",
+      "th": "นายพราน"
+    },
+    {
+      "en": "Fisherman",
+      "th": "ชาวประมง"
+    },
+    {
+      "en": "Blacksmith",
+      "th": "ช่างตีเหล็ก"
+    },
+    {
+      "en": "Carpenter",
+      "th": "ช่างไม้"
+    }
   ],
   "proper_nouns": [
-    {"en": "Farthest Frontier", "th": "Farthest Frontier", "note": "คงชื่อเกมตาม EN"},
-    {"en": "Crate Entertainment", "th": "Crate Entertainment", "note": "ชื่อบริษัท คง EN"},
-    {"en": "Arid Highlands", "th": "ที่ราบสูงแห้งแล้ง", "note": "ชื่อภูมิภาค — แปล"},
-    {"en": "Pioneer", "th": "ผู้บุกเบิก", "note": "ระดับความยาก"},
-    {"en": "Trailblazer", "th": "ผู้เบิกทาง", "note": "ระดับความยาก"},
-    {"en": "Vanquisher", "th": "ผู้พิชิต", "note": "ระดับความยาก"},
-    {"en": "Academy", "th": "สถาบัน", "note": "ชื่ออาคาร (ไม่มี The ในเกม); Tier 2 = Grand Academy → มหาสถาบัน"},
-    {"en": "Grand Academy", "th": "มหาสถาบัน"},
-    {"en": "Guild Hall", "th": "หอสมาคม", "note": "ชื่ออาคาร"}
+    {
+      "en": "Farthest Frontier",
+      "th": "Farthest Frontier",
+      "note": "คงชื่อเกมตาม EN"
+    },
+    {
+      "en": "Crate Entertainment",
+      "th": "Crate Entertainment",
+      "note": "ชื่อบริษัท คง EN"
+    },
+    {
+      "en": "Arid Highlands",
+      "th": "ที่ราบสูงแห้งแล้ง",
+      "note": "ชื่อภูมิภาค — แปล"
+    },
+    {
+      "en": "Pioneer",
+      "th": "ผู้บุกเบิก",
+      "note": "ระดับความยาก"
+    },
+    {
+      "en": "Trailblazer",
+      "th": "ผู้เบิกทาง",
+      "note": "ระดับความยาก"
+    },
+    {
+      "en": "Vanquisher",
+      "th": "ผู้พิชิต",
+      "note": "ระดับความยาก"
+    },
+    {
+      "en": "Academy",
+      "th": "สถาบัน",
+      "note": "ชื่ออาคาร (ไม่มี The ในเกม); Tier 2 = Grand Academy → มหาสถาบัน"
+    },
+    {
+      "en": "Grand Academy",
+      "th": "มหาสถาบัน"
+    },
+    {
+      "en": "Guild Hall",
+      "th": "หอสมาคม",
+      "note": "ชื่ออาคาร"
+    },
+    {
+      "en": "Ark of the Vengeful Dead",
+      "th": "หีบแห่งผู้ตายอาฆาต",
+      "note": "ชื่อ proper ใน Temple"
+    },
+    {
+      "en": "Scorv",
+      "th": "สกอร์ฟ",
+      "note": "ชื่อ NPC"
+    }
   ],
   "style": [
-    {"id": "S-01", "rule": "น้ำเสียงเป็นกลางแบบคู่มือเกม: ไม่ใช้สรรพนามบุรุษ, ไม่ใช้คำลงท้าย (ครับ/ค่ะ/นะ), ไม่ใช้สแลง", "enforce": "reviewer"},
-    {"id": "S-02", "rule": "Whitespace หัว-ท้าย mirror EN เป๊ะ (รวม \\n)", "enforce": "checker"},
-    {"id": "S-03", "rule": "Placeholder {0} {1:N0} ต้องเป็น subset ของ EN ห้ามเพิ่ม/สลับความหมาย", "enforce": "checker"},
-    {"id": "S-04", "rule": "Rich text tag ต้อง balance และคงเดิม (<b> </b> <color=...>)", "enforce": "checker"},
-    {"id": "S-05", "rule": "ห้าม PUA U+F700–F71A ในข้อมูลคำแปล (shaper ทำตอน runtime)", "enforce": "checker"},
-    {"id": "S-06", "rule": "ตัวเลข/หน่วย/%/ตัวคูณ คงรูป EN ตามเดิม (เช่น 10%, 1.5x, +5, Tier 2 → ระดับ 2 ใช้เลขอารบิก)", "enforce": "reviewer"},
-    {"id": "S-07", "rule": "คำศัพท์/ชื่อเฉพาะใช้ตาม _glossary.json เท่านั้น; คำใหม่ต้องเพิ่มเข้า glossary ก่อน", "enforce": "reviewer"},
-    {"id": "S-08", "rule": "ข้อความ UI ปุ่ม/แท็บ ให้สั้นกระชับ ไม่เกินความยาว EN มาก (~1.3x)", "enforce": "reviewer"},
-    {"id": "S-09", "rule": "ห้าม th ว่าง (blocker)", "enforce": "checker"},
-    {"id": "S-10", "rule": "th == en โดยไม่มีเหตุผล (proper noun ที่ล็อกแล้ว) → info triage", "enforce": "checker"}
+    {
+      "id": "S-01",
+      "rule": "น้ำเสียงเป็นกลางแบบคู่มือเกม: ไม่ใช้สรรพนามบุรุษ, ไม่ใช้คำลงท้าย (ครับ/ค่ะ/นะ), ไม่ใช้สแลง",
+      "enforce": "reviewer"
+    },
+    {
+      "id": "S-02",
+      "rule": "Whitespace หัว-ท้าย mirror EN เป๊ะ (รวม \\n)",
+      "enforce": "checker"
+    },
+    {
+      "id": "S-03",
+      "rule": "Placeholder {0} {1:N0} ต้องเป็น subset ของ EN ห้ามเพิ่ม/สลับความหมาย",
+      "enforce": "checker"
+    },
+    {
+      "id": "S-04",
+      "rule": "Rich text tag ต้อง balance และคงเดิม (<b> </b> <color=...>)",
+      "enforce": "checker"
+    },
+    {
+      "id": "S-05",
+      "rule": "ห้าม PUA U+F700–F71A ในข้อมูลคำแปล (shaper ทำตอน runtime)",
+      "enforce": "checker"
+    },
+    {
+      "id": "S-06",
+      "rule": "ตัวเลข/หน่วย/%/ตัวคูณ คงรูป EN ตามเดิม (เช่น 10%, 1.5x, +5, Tier 2 → ระดับ 2 ใช้เลขอารบิก)",
+      "enforce": "reviewer"
+    },
+    {
+      "id": "S-07",
+      "rule": "คำศัพท์/ชื่อเฉพาะใช้ตาม _glossary.json เท่านั้น; คำใหม่ต้องเพิ่มเข้า glossary ก่อน",
+      "enforce": "reviewer"
+    },
+    {
+      "id": "S-08",
+      "rule": "ข้อความ UI ปุ่ม/แท็บ ให้สั้นกระชับ ไม่เกินความยาว EN มาก (~1.3x)",
+      "enforce": "reviewer"
+    },
+    {
+      "id": "S-09",
+      "rule": "ห้าม th ว่าง (blocker)",
+      "enforce": "checker"
+    },
+    {
+      "id": "S-10",
+      "rule": "th == en โดยไม่มีเหตุผล (proper noun ที่ล็อกแล้ว) → info triage",
+      "enforce": "checker"
+    }
   ],
   "fixes": [
-    {"bad": "ศูนย์กลางเมือง", "good": "ที่ทำการเมือง", "auto": true, "note": "แทนคำชั่วคราวจาก dev fixture; ปลอดภัยเพราะไม่มีคำประสมที่มี substring นี้"}
+    {
+      "bad": "ศูนย์กลางเมือง",
+      "good": "ที่ทำการเมือง",
+      "auto": true,
+      "note": "แทนคำชั่วคราวจาก dev fixture; ปลอดภัยเพราะไม่มีคำประสมที่มี substring นี้"
+    }
   ],
   "forbidden_fixes": [
-    {"bad": "ถิ่นฐาน", "good": "เมือง", "reason": "บทเรียน mod #1: ทำ ผู้ตั้งถิ่นฐาน พัง — ห้าม auto-fix เด็ดขาด (QA_GATES §6 นิยามใหม่ของ v2)"}
+    {
+      "bad": "ถิ่นฐาน",
+      "good": "เมือง",
+      "reason": "บทเรียน mod #1: ทำ ผู้ตั้งถิ่นฐาน พัง — ห้าม auto-fix เด็ดขาด (QA_GATES §6 นิยามใหม่ของ v2)"
+    }
   ]
 }

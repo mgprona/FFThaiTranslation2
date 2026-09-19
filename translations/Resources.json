@@ -1,0 +1,802 @@
+{
+ "ResourceInfo_Button_CancelCullFruitTree": {
+  "en": "Cancel Culling",
+  "th": "ยกเลิกการตัดโค่น"
+ },
+ "ResourceInfo_Button_CullFruitTree": {
+  "en": "Cull For Wood",
+  "th": "ตัดโค่นเพื่อเอาไม้"
+ },
+ "ResourceInfo_Button_Delete": {
+  "en": "Delete",
+  "th": "ลบ"
+ },
+ "ResourceInfo_Button_DestroyAllFlags": {
+  "en": "Clear All Flags",
+  "th": "เอาธงออกทั้งหมด"
+ },
+ "ResourceInfo_Button_DestroyCombatFlag": {
+  "en": "Return to Barracks",
+  "th": "กลับค่ายทหาร"
+ },
+ "ResourceInfo_Button_DestroyExploreFlag": {
+  "en": "Remove Flag",
+  "th": "เอาธงออก"
+ },
+ "ResourceInfo_Button_DestroyFlag": {
+  "en": "Return to Barracks",
+  "th": "กลับค่ายทหาร"
+ },
+ "ResourceInfo_Button_DestroyWaypointFlag": {
+  "en": "Remove Flag",
+  "th": "เอาธงออก"
+ },
+ "ResourceInfo_Button_DisbandCompany": {
+  "en": "Disband Company",
+  "th": "ยุบกองร้อย"
+ },
+ "ResourceInfo_Button_Excavate": {
+  "en": "Excavate",
+  "th": "ขุดค้น"
+ },
+ "ResourceInfo_Button_HarvestLogs": {
+  "en": "Harvest Logs",
+  "th": "เก็บท่อนไม้"
+ },
+ "ResourceInfo_Button_HarvestResource": {
+  "en": "Harvest Resource",
+  "th": "เก็บทรัพยากร"
+ },
+ "ResourceInfo_Button_MoveFlag": {
+  "en": "Move Flag",
+  "th": "ย้ายธง"
+ },
+ "ResourceInfo_Button_RemoveAsTarget": {
+  "en": "Remove As Target",
+  "th": "ยกเลิกเป็นเป้าหมาย"
+ },
+ "ResourceInfo_Button_RetreatToBarracks": {
+  "en": "Retreat To Barracks",
+  "th": "ถอยกลับค่ายทหาร"
+ },
+ "ResourceInfo_Button_Salvage": {
+  "en": "Salvage",
+  "th": "กู้ซาก"
+ },
+ "ResourceInfo_Button_SelectUnits": {
+  "en": "Select Units",
+  "th": "เลือกหน่วย"
+ },
+ "ResourceInfo_Button_Undelete": {
+  "en": "Harvest Fruit",
+  "th": "เก็บผลไม้"
+ },
+ "ResourceInfo_Description_AnimalTrap": {
+  "en": "Animal Traps are set by a hunter and will occasionally capture small game, which provide minimal meat but are a plentiful source of hides.",
+  "th": "กับดักสัตว์ถูกวางโดยนายพรานและจะจับสัตว์เล็กได้เป็นครั้งคราว ซึ่งให้เนื้อสัตว์เพียงเล็กน้อยแต่เป็นแหล่งหนังสัตว์ที่อุดมสมบูรณ์"
+ },
+ "ResourceInfo_Description_Arrow": {
+  "en": "A stack of arrows.",
+  "th": "กองลูกธนู"
+ },
+ "ResourceInfo_Description_Barrel": {
+  "en": "Barrels are used to store perishables, increasing the longevity of stored food items in Root Cellars and Storehouses.",
+  "th": "ถังไม้ใช้เก็บของเน่าเสียง่าย ช่วยยืดอายุอาหารที่เก็บไว้ในห้องเก็บของใต้ดินและโรงเก็บของ"
+ },
+ "ResourceInfo_Description_Basket": {
+  "en": "A woven basket made from willow.",
+  "th": "ตะกร้าสานที่ทำจากวิลโลว์"
+ },
+ "ResourceInfo_Description_Beans": {
+  "en": "Beans are a summer food crop that does best with warm temperatures.",
+  "th": "ถั่วเป็นพืชอาหารฤดูร้อนที่เจริญเติบโตได้ดีในสภาพอากาศอบอุ่น"
+ },
+ "ResourceInfo_Description_Bear": {
+  "en": "Bears are aggressive animals that pose a significant danger to villagers and livestock. Bears are also very curious animals, and will rummage through stores of goods looking for food. Provides meat, hides, and tallow if butchered by a hunter.",
+  "th": "หมีเป็นสัตว์ก้าวร้าวที่เป็นอันตรายอย่างมากต่อชาวบ้านและปศุสัตว์ หมีเป็นสัตว์ที่อยากรู้อยากเห็นมากและจะคุ้ยเขี่ยคลังสินค้าเพื่อหาอาหาร ให้เนื้อสัตว์ หนังสัตว์ และไขมันสัตว์เมื่อนายพรานชำแหละ"
+ },
+ "ResourceInfo_Description_BeaverLodge": {
+  "en": "A beaver's home.",
+  "th": "รังของบีเวอร์"
+ },
+ "ResourceInfo_Description_Berries": {
+  "en": "A bag of collected berries.",
+  "th": "ถุงเบอร์รีที่เก็บรวบรวมมา"
+ },
+ "ResourceInfo_Description_BirchTree": {
+  "en": "Birch trees may be chopped down by villagers to produce logs.",
+  "th": "ต้นเบิร์ชอาจถูกตัดโค่นโดยชาวบ้านเพื่อผลิตท่อนไม้"
+ },
+ "ResourceInfo_Description_BirdsNest": {
+  "en": "Birds seasonally lay eggs that can be collected by a forager and used as food by villagers.",
+  "th": "นกจะวางไข่ตามฤดูกาล ซึ่งคนเก็บของป่าสามารถเก็บรวบรวมได้และใช้เป็นอาหารของชาวบ้าน"
+ },
+ "ResourceInfo_Description_BlueberryBush": {
+  "en": "Berries regrow seasonally, and can be harvested by laborers or foragers as food. It is often a good idea to relocate bushes near to a storage for ease of harvesting.",
+  "th": "เบอร์รีงอกใหม่ตามฤดูกาล และกรรมกรหรือคนเก็บของป่าสามารถเก็บเกี่ยวได้เพื่อใช้เป็นอาหาร ควรย้ายพุ่มไม้ไปไว้ใกล้คลังเก็บของเพื่อให้เก็บเกี่ยวได้สะดวก"
+ },
+ "ResourceInfo_Description_Boar": {
+  "en": "Boars are territorial animals that pose a danger to villagers that wander too close. Provides meat, hides, and tallow if butchered by a hunter.",
+  "th": "หมูป่าเป็นสัตว์หวงถิ่นที่เป็นอันตรายต่อชาวบ้านที่เข้าใกล้เกินไป ให้เนื้อสัตว์ หนังสัตว์ และไขมันสัตว์เมื่อนายพรานชำแหละ"
+ },
+ "ResourceInfo_Description_BoarCarcass": {
+  "en": "Carcass of a slain boar.",
+  "th": "ซากหมูป่าที่ถูกสังหาร"
+ },
+ "ResourceInfo_Description_Books": {
+  "en": "Books",
+  "th": "หนังสือ"
+ },
+ "ResourceInfo_Description_Bow": {
+  "en": "A bow used for hunting animals and defending the town.",
+  "th": "ธนูที่ใช้ล่าสัตว์และป้องกันเมือง"
+ },
+ "ResourceInfo_Description_Bread": {
+  "en": "A bag of fresh bread.",
+  "th": "ถุงขนมปังสด"
+ },
+ "ResourceInfo_Description_Brick": {
+  "en": "A pile of bricks.",
+  "th": "กองอิฐ"
+ },
+ "ResourceInfo_Description_Buttonbush": {
+  "en": "The peculiar spherical blossoms of the button bush are attractive to bees.",
+  "th": "ดอกไม้ทรงกลมที่แปลกตาของพุ่มบัตตันบุชเป็นที่ดึงดูดของผึ้ง"
+ },
+ "ResourceInfo_Description_Candle": {
+  "en": "A gathered supply of candles.",
+  "th": "เทียนที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_Carcass": {
+  "en": "Carcass of a hunted animal.",
+  "th": "ซากสัตว์ที่ถูกล่า"
+ },
+ "ResourceInfo_Description_Cat": {
+  "en": "Cats wander the settlement and keep rat populations under control. Cats are bred as pets in the Cat Kennel.",
+  "th": "แมวเดินเตร่ไปทั่วถิ่นฐานและช่วยควบคุมจำนวนหนู แมวถูกเพาะพันธุ์เป็นสัตว์เลี้ยงในคอกแมว"
+ },
+ "ResourceInfo_Description_CedarTree": {
+  "en": "Junipers may be chopped down by villagers to produce logs.",
+  "th": "ต้นจูนิเปอร์อาจถูกตัดโค่นโดยชาวบ้านเพื่อผลิตท่อนไม้"
+ },
+ "ResourceInfo_Description_Cheese": {
+  "en": "A gathered supply of cheese.",
+  "th": "ชีสที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_Chicken": {
+  "en": "Chickens are a reliable source of eggs and can be slaughtered for meat at the chicken coop.",
+  "th": "ไก่เป็นแหล่งไข่ที่เชื่อถือได้ และสามารถเชือดเอาเนื้อได้ที่เล้าไก่"
+ },
+ "ResourceInfo_Description_Clay": {
+  "en": "A gathered supply of clay.",
+  "th": "ดินเหนียวที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_Clover": {
+  "en": "A gathered supply of clover.",
+  "th": "โคลเวอร์ที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_Coal": {
+  "en": "A gathered supply of coal.",
+  "th": "ถ่านหินที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_CombatFlag": {
+  "en": "A meeting point for soldiers.",
+  "th": "จุดรวมพลของทหาร"
+ },
+ "ResourceInfo_Description_Compost": {
+  "en": "A pile of compost.",
+  "th": "กองปุ๋ยหมัก"
+ },
+ "ResourceInfo_Description_ConcentrationofEdibleRoots": {
+  "en": "A concentration of various roots used for medicinal purposes.",
+  "th": "แหล่งรวมรากไม้หลายชนิดที่ใช้ประโยชน์ทางยา"
+ },
+ "ResourceInfo_Description_Cow": {
+  "en": "Cows became domesticated as a reliable source of nutrient-rich milk and meat. Provides meat, hides, and tallow if slaughtered at the barn.",
+  "th": "วัวถูกนำมาเลี้ยงเป็นปศุสัตว์เพื่อเป็นแหล่งที่เชื่อถือได้ของน้ำนมและเนื้อสัตว์ที่อุดมด้วยสารอาหาร ให้เนื้อสัตว์ หนังสัตว์ และไขมันสัตว์เมื่อเชือดที่โรงนา"
+ },
+ "ResourceInfo_Description_Crossbow": {
+  "en": "A crossbow used for hunting animals and defending the town.",
+  "th": "หน้าไม้ที่ใช้ล่าสัตว์และป้องกันเมือง"
+ },
+ "ResourceInfo_Description_DeadMapleTree": {
+  "en": "Dead maple trees may be chopped down by villagers to produce logs.",
+  "th": "ต้นเมเปิลตายอาจถูกตัดโค่นโดยชาวบ้านเพื่อผลิตท่อนไม้"
+ },
+ "ResourceInfo_Description_DeadOakTree": {
+  "en": "Dead oak trees may be chopped down by villagers to produce logs.",
+  "th": "ต้นโอ๊กตายอาจถูกตัดโค่นโดยชาวบ้านเพื่อผลิตท่อนไม้"
+ },
+ "ResourceInfo_Description_DeadPineTree": {
+  "en": "Dead pine trees may be chopped down by villagers to produce logs.",
+  "th": "ต้นสนตายอาจถูกตัดโค่นโดยชาวบ้านเพื่อผลิตท่อนไม้"
+ },
+ "ResourceInfo_Description_DeepCoal": {
+  "en": "A bountiful deposit of coal. Can be extracted with a Deep Coal Mine to produce coal indefinitely, although at a slower rate than shallow mines.",
+  "th": "แหล่งถ่านหินที่อุดมสมบูรณ์ สามารถขุดได้ด้วยเหมืองถ่านหินลึกเพื่อผลิตถ่านหินอย่างไม่จำกัด แม้จะมีอัตราการผลิตต่ำกว่าเหมืองตื้น"
+ },
+ "ResourceInfo_Description_DeepGold": {
+  "en": "A bountiful deposit of gold. Can be extracted with a Deep Gold Mine to produce gold ore indefinitely, although at a slower rate than shallow mines.",
+  "th": "แหล่งแร่ทองที่อุดมสมบูรณ์ สามารถขุดได้ด้วยเหมืองทองลึกเพื่อผลิตแร่ทองอย่างไม่จำกัด แม้จะมีอัตราการผลิตต่ำกว่าเหมืองตื้น"
+ },
+ "ResourceInfo_Description_DeepIron": {
+  "en": "A bountiful deposit of iron. Can be extracted with a Deep Iron Mine to produce iron ore indefinitely, although at a slower rate than shallow mines.",
+  "th": "แหล่งแร่เหล็กที่อุดมสมบูรณ์ สามารถขุดได้ด้วยเหมืองเหล็กลึกเพื่อผลิตแร่เหล็กอย่างไม่จำกัด แม้จะมีอัตราการผลิตต่ำกว่าเหมืองตื้น"
+ },
+ "ResourceInfo_Description_DireWolf": {
+  "en": "Dire Wolves are aggressive animals that pose a moderate danger to villagers and livestock. Provides meat, hides, and tallow if butchered by a hunter.",
+  "th": "หมาป่าดุร้ายเป็นสัตว์ก้าวร้าวที่เป็นอันตรายระดับปานกลางต่อชาวบ้านและปศุสัตว์ ให้เนื้อสัตว์ หนังสัตว์ และไขมันสัตว์เมื่อนายพรานชำแหละ"
+ },
+ "ResourceInfo_Description_Dog": {
+  "en": "Dogs wander the settlement and scare away pests such as Deer, Foxes, and Groundhogs. They can accompany Hunters to protect them from wildlife and with Rat Catchers to increase their effectiveness. Dogs are bred as pets at the Dog Kennel.",
+  "th": "สุนัขเดินเตร่ไปทั่วถิ่นฐานและขับไล่สัตว์รบกวนอย่างกวาง สุนัขจิ้งจอก และมาร์มอต สุนัขสามารถติดตามนายพรานเพื่อช่วยปกป้องจากสัตว์ป่า และติดตามคนดักหนูเพื่อเพิ่มประสิทธิภาพ สุนัขถูกเพาะพันธุ์เป็นสัตว์เลี้ยงในคอกสุนัข"
+ },
+ "ResourceInfo_Description_EdiblePatchofGreens": {
+  "en": "A patch of wild, edible greens that can be harvested by foragers as a food source.",
+  "th": "แปลงผักป่าที่กินได้ซึ่งคนเก็บของป่าเก็บเกี่ยวได้เพื่อใช้เป็นแหล่งอาหาร"
+ },
+ "ResourceInfo_Description_Eggs": {
+  "en": "A gathered supply of eggs.",
+  "th": "ไข่ที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_Excavation": {
+  "en": "Ruins left behind by a forgotten people. Once a temple is constructed, it can be excavated to discover relics and wealth from the past.",
+  "th": "ซากปรักหักพังที่หลงเหลือจากอารยธรรมที่ถูกลืม เมื่อสร้างวิหารแล้ว สามารถขุดค้นเพื่อค้นพบวัตถุโบราณและทรัพย์สมบัติจากอดีต"
+ },
+ "ResourceInfo_Description_ExploreFlag": {
+  "en": "An exploration point for villagers.",
+  "th": "จุดสำรวจสำหรับชาวบ้าน"
+ },
+ "ResourceInfo_Description_FemaleDeer": {
+  "en": "Deer are an excellent source of meat, hides, and tallow, in addition to being no danger to hunters. They are also timid animals, and will move away from areas with a consistent human presence.",
+  "th": "กวางเป็นแหล่งเนื้อสัตว์ หนังสัตว์ และไขมันสัตว์ที่ยอดเยี่ยม อีกทั้งไม่เป็นอันตรายต่อนายพราน พวกมันยังเป็นสัตว์ขี้อายและจะย้ายออกจากพื้นที่ที่มีมนุษย์อยู่เป็นประจำ"
+ },
+ "ResourceInfo_Description_Firewood": {
+  "en": "A gathered supply of firewood.",
+  "th": "ฟืนที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_Fish": {
+  "en": "A gathered supply of fish.",
+  "th": "ปลาที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_FishSchool": {
+  "en": "A particularly large group of fish has gathered in this spot, and will provide a bonus to fish yield.",
+  "th": "ฝูงปลาขนาดใหญ่เป็นพิเศษรวมตัวกันที่จุดนี้ และจะให้โบนัสแก่ผลผลิตปลา"
+ },
+ "ResourceInfo_Description_Flax": {
+  "en": "A gathered supply of flax fiber.",
+  "th": "เส้นใยแฟลกซ์ที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_Flour": {
+  "en": "A gathered supply of flour.",
+  "th": "แป้งที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_Fox": {
+  "en": "Foxes are shrewd predators that pose no danger to humans, but can devastate chicken populations if left unchecked.",
+  "th": "สุนัขจิ้งจอกเป็นนักล่าที่ฉลาดแกมโกง ไม่เป็นอันตรายต่อมนุษย์ แต่สามารถทำให้จำนวนไก่ลดลงอย่างหนักหากปล่อยไว้โดยไม่ควบคุม"
+ },
+ "ResourceInfo_Description_Fruit": {
+  "en": "A gathered supply of fruits.",
+  "th": "ผลไม้ที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_FruitTreeApple": {
+  "en": "Apple trees are planted near an Arborist Building and are maintained and harvested by Arborists.",
+  "th": "ต้นแอปเปิลปลูกไว้ใกล้อาคารผู้ดูแลไม้ผล และได้รับการดูแลและเก็บเกี่ยวโดยผู้ดูแลไม้ผล"
+ },
+ "ResourceInfo_Description_FruitTreePeach": {
+  "en": "Peach trees are planted near an Arborist Building and are maintained and harvested by Arborists.",
+  "th": "ต้นท้อปลูกไว้ใกล้อาคารผู้ดูแลไม้ผล และได้รับการดูแลและเก็บเกี่ยวโดยผู้ดูแลไม้ผล"
+ },
+ "ResourceInfo_Description_FruitTreePear": {
+  "en": "Pear trees are planted near an Arborist Building and are maintained and harvested by Arborists.",
+  "th": "ต้นแพร์ปลูกไว้ใกล้อาคารผู้ดูแลไม้ผล และได้รับการดูแลและเก็บเกี่ยวโดยผู้ดูแลไม้ผล"
+ },
+ "ResourceInfo_Description_Furniture": {
+  "en": "An assortment of finely crafted furniture.",
+  "th": "เฟอร์นิเจอร์หลากหลายชนิดที่ประดิษฐ์อย่างประณีต"
+ },
+ "ResourceInfo_Description_Glass": {
+  "en": "A collection of glassware.",
+  "th": "ชุดเครื่องแก้ว"
+ },
+ "ResourceInfo_Description_Goat": {
+  "en": "Goats became domesticated as a hardy source of nutrient-rich milk and meat. Provides meat, hides, and tallow if slaughtered at the goat barn.",
+  "th": "แพะถูกนำมาเลี้ยงเป็นปศุสัตว์ที่ทนทานและเป็นแหล่งน้ำนมและเนื้อสัตว์ที่อุดมด้วยสารอาหาร ให้เนื้อสัตว์ หนังสัตว์ และไขมันสัตว์เมื่อเชือดที่โรงนาแพะ"
+ },
+ "ResourceInfo_Description_Gold": {
+  "en": "A gathered supply of gold ore.",
+  "th": "แร่ทองที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_GoldIngot": {
+  "en": "A stack of gold ingots.",
+  "th": "กองทองแท่ง"
+ },
+ "ResourceInfo_Description_GoldOre": {
+  "en": "A gathered supply of gold ore.",
+  "th": "แร่ทองที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_Grain": {
+  "en": "A gathered supply of grain.",
+  "th": "ธัญพืชที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_Greens": {
+  "en": "A gathered supply of greens.",
+  "th": "ผักที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_Groundhog": {
+  "en": "Groundhogs are pests that devastate crop fields if left unchecked.",
+  "th": "มาร์มอตเป็นสัตว์รบกวนที่ทำลายแปลงเพาะปลูกอย่างย่อยยับหากปล่อยไว้โดยไม่ควบคุม"
+ },
+ "ResourceInfo_Description_Hauberk": {
+  "en": "A finely crafted hauberk.",
+  "th": "เสื้อเกราะโซ่ที่ประดิษฐ์อย่างประณีต"
+ },
+ "ResourceInfo_Description_HawthornTree": {
+  "en": "Hawthorn are large thorny shrubs in the rose family that produce red berries, which ripen late in fall. In times of desperation, hawthorn berries are one of the last remaining food sources for settlers.",
+  "th": "ฮอว์ธอร์นเป็นไม้พุ่มมีหนามขนาดใหญ่ในวงศ์กุหลาบที่ออกผลเบอร์รีสีแดงซึ่งสุกในปลายฤดูใบไม้ร่วง ในยามคับขัน ผลเบอร์รีฮอว์ธอร์นเป็นหนึ่งในแหล่งอาหารสุดท้ายที่เหลืออยู่ของผู้ตั้งถิ่นฐาน"
+ },
+ "ResourceInfo_Description_Hay": {
+  "en": "Hay is grown solely as feed for animals, such as chickens, cows, goats, and horses.",
+  "th": "หญ้าแห้งปลูกขึ้นเพื่อใช้เป็นอาหารสัตว์เท่านั้น เช่น ไก่ วัว แพะ และม้า"
+ },
+ "ResourceInfo_Description_HazelnutBush": {
+  "en": "Hazel bushes produce nuts, which can be gathered by foragers.",
+  "th": "พุ่มเฮเซลออกถั่วเปลือกแข็งซึ่งคนเก็บของป่าเก็บรวบรวมได้"
+ },
+ "ResourceInfo_Description_HeavyTool": {
+  "en": "A set of heavy tools for heavy jobs.",
+  "th": "ชุดเครื่องมือหนักสำหรับงานหนัก"
+ },
+ "ResourceInfo_Description_HeavyWeapon": {
+  "en": "Finely forged heavy weapons.",
+  "th": "อาวุธหนักที่ตีขึ้นรูปอย่างประณีต"
+ },
+ "ResourceInfo_Description_Herbs": {
+  "en": "A gathered supply of herbs.",
+  "th": "สมุนไพรที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_Hide": {
+  "en": "A gathered supply of hides.",
+  "th": "หนังสัตว์ที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_HideCoat": {
+  "en": "Hide coats to withstand harsh weather conditions.",
+  "th": "เสื้อหนังสัตว์สำหรับทนต่อสภาพอากาศที่เลวร้าย"
+ },
+ "ResourceInfo_Description_Honey": {
+  "en": "A gathered supply of honey.",
+  "th": "น้ำผึ้งที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_Horse": {
+  "en": "Horses are bred to serve as cavalry in the defense of the settlement.",
+  "th": "ม้าถูกเพาะพันธุ์เพื่อใช้เป็นทหารม้าในการป้องกันถิ่นฐาน"
+ },
+ "ResourceInfo_Description_Human": {
+  "en": "Humans are aggressive and pose a significant danger to villagers and livestock. Humans are also very curious animals, and will rummage through stores of goods looking for food. Provides meat, hides, and tallow if butchered by a hunter.",
+  "th": "มนุษย์เป็นสัตว์ก้าวร้าวที่เป็นอันตรายอย่างมากต่อชาวบ้านและปศุสัตว์ มนุษย์เป็นสัตว์ที่อยากรู้อยากเห็นมากและจะคุ้ยเขี่ยคลังสินค้าเพื่อหาอาหาร ให้เนื้อสัตว์ หนังสัตว์ และไขมันสัตว์เมื่อนายพรานชำแหละ"
+ },
+ "ResourceInfo_Description_Iron": {
+  "en": "A gathered supply of iron.",
+  "th": "เหล็กที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_IronOre": {
+  "en": "A gathered supply of iron ore.",
+  "th": "แร่เหล็กที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_KnowledgeTome": {
+  "en": "Tome of Knowledge",
+  "th": "ตำราความรู้"
+ },
+ "ResourceInfo_Description_LargeClayPit": {
+  "en": "An area rich in clay that can be extracted using a Clay Pit. Clay can be used to create pottery, a luxury item that increases villager happiness.",
+  "th": "พื้นที่ที่อุดมด้วยดินเหนียวซึ่งขุดได้โดยใช้บ่อดินเหนียว ดินเหนียวใช้ทำเครื่องปั้นดินเผา ซึ่งเป็นของหรูหราที่เพิ่มความสุขของชาวบ้าน"
+ },
+ "ResourceInfo_Description_LargeDeepClayPit": {
+  "en": "A bountiful deposit of clay. Can be extracted with a Deep Clay Mine to produce clay indefinitely, although at a slower rate than shallow pits.",
+  "th": "แหล่งดินเหนียวที่อุดมสมบูรณ์ สามารถขุดได้ด้วยเหมืองดินเหนียวลึกเพื่อผลิตดินเหนียวอย่างไม่จำกัด แม้จะมีอัตราการผลิตต่ำกว่าบ่อตื้น"
+ },
+ "ResourceInfo_Description_LargeDeepSandPit": {
+  "en": "A bountiful deposit of sand. Can be extracted with a Deep Sand Mine to produce sand indefinitely, although at a slower rate than shallow pits.",
+  "th": "แหล่งทรายที่อุดมสมบูรณ์ สามารถขุดได้ด้วยเหมืองทรายลึกเพื่อผลิตทรายอย่างไม่จำกัด แม้จะมีอัตราการผลิตต่ำกว่าบ่อตื้น"
+ },
+ "ResourceInfo_Description_LargeDeepStonePit": {
+  "en": "A bountiful deposit of Stone. Can be extracted with a Quarry to produce stone indefinitely.",
+  "th": "แหล่งหินที่อุดมสมบูรณ์ สามารถขุดได้ด้วยเหมืองหินเพื่อผลิตหินอย่างไม่จำกัด"
+ },
+ "ResourceInfo_Description_LargeSandPit": {
+  "en": "An area rich in sand that can be extracted using a Sand Pit. Sand can be used to create glassware, a luxury item that increases villager happiness.",
+  "th": "พื้นที่ที่อุดมด้วยทรายซึ่งขุดได้โดยใช้บ่อทราย ทรายใช้ทำภาชนะแก้ว ซึ่งเป็นของหรูหราที่เพิ่มความสุขของชาวบ้าน"
+ },
+ "ResourceInfo_Description_LinenClothes": {
+  "en": "Linen clothes for year-round comfort.",
+  "th": "เสื้อผ้าลินินเพื่อความสบายตลอดทั้งปี"
+ },
+ "ResourceInfo_Description_Logs": {
+  "en": "A gathered supply of logs.",
+  "th": "ท่อนไม้ที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_MapleTree": {
+  "en": "Maple trees may be chopped down by villagers to produce logs.",
+  "th": "ต้นเมเปิลอาจถูกตัดโค่นโดยชาวบ้านเพื่อผลิตท่อนไม้"
+ },
+ "ResourceInfo_Description_MarshElderBush": {
+  "en": "A low growing wetland shrub with fragrant leaves and nutlets that were once used for tea and as a flavoring for beer.",
+  "th": "ไม้พุ่มเตี้ยในพื้นที่ชุ่มน้ำที่มีใบหอมและผลถั่วเล็กๆ ซึ่งครั้งหนึ่งเคยใช้ชงชาและแต่งกลิ่นเบียร์"
+ },
+ "ResourceInfo_Description_Meat": {
+  "en": "A gathered supply of meat.",
+  "th": "เนื้อสัตว์ที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_Medicine": {
+  "en": "Medicine to treat various ailments.",
+  "th": "ยาสำหรับรักษาอาการเจ็บป่วยต่างๆ"
+ },
+ "ResourceInfo_Description_Milk": {
+  "en": "A gathered supply of milk.",
+  "th": "น้ำนมที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_Mushroom": {
+  "en": "A gathered supply of mushrooms.",
+  "th": "เห็ดที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_MushroomCluster": {
+  "en": "Mushrooms grow seasonally and can be harvested by a forager for villagers to eat.",
+  "th": "เห็ดเติบโตตามฤดูกาล และคนเก็บของป่าสามารถเก็บเกี่ยวได้เพื่อให้ชาวบ้านรับประทาน"
+ },
+ "ResourceInfo_Description_Mushrooms": {
+  "en": "A gathered supply of mushrooms.",
+  "th": "เห็ดที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_Nuts": {
+  "en": "Nuts can be harvested from wild trees and hazel bushes by a forager and used as a food source.",
+  "th": "ถั่วเปลือกแข็งเก็บเกี่ยวได้จากต้นไม้ป่าและพุ่มเฮเซลโดยคนเก็บของป่า และใช้เป็นแหล่งอาหาร"
+ },
+ "ResourceInfo_Description_OakTree": {
+  "en": "Oak trees may be chopped down by villagers to produce logs.",
+  "th": "ต้นโอ๊กอาจถูกตัดโค่นโดยชาวบ้านเพื่อผลิตท่อนไม้"
+ },
+ "ResourceInfo_Description_OakTreeStump": {
+  "en": "Oak tree stumps may be chopped down by villagers to produce logs.",
+  "th": "ตอต้นโอ๊กอาจถูกตัดโค่นโดยชาวบ้านเพื่อผลิตท่อนไม้"
+ },
+ "ResourceInfo_Description_Paper": {
+  "en": "Paper",
+  "th": "กระดาษ"
+ },
+ "ResourceInfo_Description_Pastry": {
+  "en": "Pastry",
+  "th": "ขนมอบ"
+ },
+ "ResourceInfo_Description_PatchofHerbs": {
+  "en": "Herbs grow seasonally and can be harvested by forager for use in treating illness or as an ingredient for soap and medicine.",
+  "th": "สมุนไพรเติบโตตามฤดูกาล และคนเก็บของป่าสามารถเก็บเกี่ยวได้ เพื่อใช้รักษาความเจ็บป่วยหรือเป็นส่วนผสมของสบู่และยา"
+ },
+ "ResourceInfo_Description_Planks": {
+  "en": "A gathered supply of wood planks.",
+  "th": "แผ่นไม้ที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_Platemail": {
+  "en": "A fine suit of platemail armor.",
+  "th": "ชุดเกราะแผ่นโลหะชั้นดี"
+ },
+ "ResourceInfo_Description_Poop": {
+  "en": "A pile of manure for composting.",
+  "th": "กองมูลสัตว์สำหรับทำปุ๋ยหมัก"
+ },
+ "ResourceInfo_Description_Pottery": {
+  "en": "A gathered supply of pottery.",
+  "th": "เครื่องปั้นดินเผาที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_PreservedVeg": {
+  "en": "Vegetables pickled and jarred for a longer shelf life.",
+  "th": "ผักดองและบรรจุขวดโหลเพื่อยืดอายุการเก็บ"
+ },
+ "ResourceInfo_Description_Preserves": {
+  "en": "Fruits preserved in jars for a longer shelf life.",
+  "th": "ผลไม้ถนอมอาหารบรรจุขวดโหลเพื่อยืดอายุการเก็บ"
+ },
+ "ResourceInfo_Description_RaiderCamp": {
+  "en": "Raiders encampments are a threat to your settlement. Clearing them out will yield spoils and delay future attacks on your people.",
+  "th": "ค่ายโจรเป็นภัยคุกคามต่อถิ่นฐาน การกำจัดค่ายจะได้ของที่ปล้นมาและชะลอการโจมตีผู้คนในอนาคต"
+ },
+ "ResourceInfo_Description_RaiderGuardTower": {
+  "en": "Raider lookout towers automatically attack any villagers that wander too close. They can be destroyed.",
+  "th": "หอคอยเฝ้าระวังของโจรจะโจมตีชาวบ้านที่เข้าใกล้เกินไปโดยอัตโนมัติ หอคอยเหล่านี้สามารถทำลายได้"
+ },
+ "ResourceInfo_Description_RedPine": {
+  "en": "Pine trees may be chopped down by villagers to produce logs.",
+  "th": "ต้นสนอาจถูกตัดโค่นโดยชาวบ้านเพื่อผลิตท่อนไม้"
+ },
+ "ResourceInfo_Description_Relic": {
+  "en": "A mysterious relic.",
+  "th": "วัตถุโบราณลึกลับ"
+ },
+ "ResourceInfo_Description_Rock": {
+  "en": "A resource for stone. Laborers can break down rocks to be used in constructing various buildings.",
+  "th": "แหล่งทรัพยากรหิน กรรมกรสามารถทุบหินเพื่อใช้ก่อสร้างสิ่งก่อสร้างต่างๆ"
+ },
+ "ResourceInfo_Description_RootVegetable": {
+  "en": "A gathered supply of root vegetable.",
+  "th": "พืชหัวที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_Roots": {
+  "en": "A gathered supply of roots for medicinal use.",
+  "th": "รากสมุนไพรที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_RoseBush": {
+  "en": "Rose bushes may be chopped down by villagers to produce logs.",
+  "th": "พุ่มกุหลาบอาจถูกตัดโค่นโดยชาวบ้านเพื่อผลิตท่อนไม้"
+ },
+ "ResourceInfo_Description_Ruins": {
+  "en": "These ruins have previously been extracted. Let this ancient structure endure or remove it to acquire extra stone.",
+  "th": "ซากปรักหักพังเหล่านี้ถูกขุดค้นไปแล้ว ปล่อยให้สิ่งก่อสร้างโบราณนี้คงอยู่ต่อไป หรือรื้อถอนเพื่อให้ได้หินเพิ่มเติม"
+ },
+ "ResourceInfo_Description_SalvageSite": {
+  "en": "The remains of a settlement that failed to thrive in the frontier. It can be salvaged for valuable resources.",
+  "th": "ซากของถิ่นฐานที่ไม่อาจเจริญรุ่งเรืองในดินแดนชายแดน สามารถกู้ซากเพื่อรับทรัพยากรที่มีค่าได้"
+ },
+ "ResourceInfo_Description_Sand": {
+  "en": "A pile of sand.",
+  "th": "กองทราย"
+ },
+ "ResourceInfo_Description_Shield": {
+  "en": "A finely forged shield.",
+  "th": "โล่ที่ตีขึ้นรูปอย่างประณีต"
+ },
+ "ResourceInfo_Description_Shoes": {
+  "en": "A gathered supply of shoes.",
+  "th": "รองเท้าที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_SimpleWeapon": {
+  "en": "A crude weapon, but better than nothing.",
+  "th": "อาวุธทำหยาบๆ แต่ยังดีกว่าไม่มีเลย"
+ },
+ "ResourceInfo_Description_SmallCarcass": {
+  "en": "Carcass of a small animal.",
+  "th": "ซากสัตว์ขนาดเล็ก"
+ },
+ "ResourceInfo_Description_SmallClayPit": {
+  "en": "An area rich in clay that can be extracted using a Clay Pit. Clay can be used to create pottery, a luxury item that increases villager happiness.",
+  "th": "พื้นที่ที่อุดมด้วยดินเหนียวซึ่งขุดได้โดยใช้บ่อดินเหนียว ดินเหนียวใช้ทำเครื่องปั้นดินเผา ซึ่งเป็นของหรูหราที่เพิ่มความสุขของชาวบ้าน"
+ },
+ "ResourceInfo_Description_SmallDeepClayPit": {
+  "en": "A bountiful deposit of clay. Can be extracted with a Deep Clay Mine to produce clay indefinitely, although at a slower rate than shallow pits.",
+  "th": "แหล่งดินเหนียวที่อุดมสมบูรณ์ สามารถขุดได้ด้วยเหมืองดินเหนียวลึกเพื่อผลิตดินเหนียวอย่างไม่จำกัด แม้จะมีอัตราการผลิตต่ำกว่าบ่อตื้น"
+ },
+ "ResourceInfo_Description_SmallDeepSandPit": {
+  "en": "A bountiful deposit of sand. Can be extracted with a Deep Sand Mine to produce sand indefinitely, although at a slower rate than shallow pits.",
+  "th": "แหล่งทรายที่อุดมสมบูรณ์ สามารถขุดได้ด้วยเหมืองทรายลึกเพื่อผลิตทรายอย่างไม่จำกัด แม้จะมีอัตราการผลิตต่ำกว่าบ่อตื้น"
+ },
+ "ResourceInfo_Description_SmallDeepStonePit": {
+  "en": "A bountiful deposit of Stone. Can be extracted with a Quarry to produce stone indefinitely.",
+  "th": "แหล่งหินที่อุดมสมบูรณ์ สามารถขุดได้ด้วยเหมืองหินเพื่อผลิตหินอย่างไม่จำกัด"
+ },
+ "ResourceInfo_Description_SmallSandPit": {
+  "en": "An area rich in sand that can be extracted using a Sand Pit. Sand can be used to create glassware, a luxury item that increases villager happiness.",
+  "th": "พื้นที่ที่อุดมด้วยทรายซึ่งขุดได้โดยใช้บ่อทราย ทรายใช้ทำภาชนะแก้ว ซึ่งเป็นของหรูหราที่เพิ่มความสุขของชาวบ้าน"
+ },
+ "ResourceInfo_Description_SmallThicket": {
+  "en": "A small cluster of shrubs and bushes with little lumber value.",
+  "th": "กลุ่มพุ่มไม้ขนาดเล็กที่มีคุณค่าทางไม้เพียงเล็กน้อย"
+ },
+ "ResourceInfo_Description_SmokedFish": {
+  "en": "A gathered supply of smoked fish.",
+  "th": "ปลารมควันที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_SmokedMeat": {
+  "en": "A gathered supply of smoked meat.",
+  "th": "เนื้อรมควันที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_Soap": {
+  "en": "A gathered supply of soap.",
+  "th": "สบู่ที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_Spice": {
+  "en": "A gathered supply of spices.",
+  "th": "เครื่องเทศที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_SpruceTree": {
+  "en": "Spruce trees may be chopped down by villagers to produce logs.",
+  "th": "ต้นสปรูซอาจถูกตัดโค่นโดยชาวบ้านเพื่อผลิตท่อนไม้"
+ },
+ "ResourceInfo_Description_Stone": {
+  "en": "A gathered supply of stone.",
+  "th": "หินที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_Sumac": {
+  "en": "Sumac produces seasonal berries, which can be collected by laborers or a forager. Sumac bushes are not an efficient food source as the berries are small and not pleasant to eat plain, but they are a source of vitamin C. ",
+  "th": "ซูแมคออกผลเบอร์รีตามฤดูกาล ซึ่งกรรมกรหรือคนเก็บของป่าเก็บรวบรวมได้ พุ่มซูแมคไม่ใช่แหล่งอาหารที่มีประสิทธิภาพ เนื่องจากผลเบอร์รีมีขนาดเล็กและไม่ชวนรับประทานเมื่อกินเปล่าๆ แต่เป็นแหล่งวิตามินซี "
+ },
+ "ResourceInfo_Description_Tallow": {
+  "en": "A gathered supply of tallow.",
+  "th": "ไขมันสัตว์ที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_Thicket": {
+  "en": "A dense cluster of shrubs and small trees without much lumber value.",
+  "th": "กลุ่มหนาแน่นของพุ่มไม้และต้นไม้เล็กที่มีคุณค่าทางไม้ไม่มากนัก"
+ },
+ "ResourceInfo_Description_Tool": {
+  "en": "A set of tools.",
+  "th": "ชุดเครื่องมือ"
+ },
+ "ResourceInfo_Description_Water": {
+  "en": "A gathered supply of water.",
+  "th": "น้ำที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_Wax": {
+  "en": "A gathered supply of wax.",
+  "th": "ขี้ผึ้งที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_WaypointFlag": {
+  "en": "Points along a path.",
+  "th": "จุดตามเส้นทาง"
+ },
+ "ResourceInfo_Description_Weapon": {
+  "en": "Finely forged weapons.",
+  "th": "อาวุธที่ตีขึ้นรูปอย่างประณีต"
+ },
+ "ResourceInfo_Description_WheatBeer": {
+  "en": "A gathered supply of wheat beer.",
+  "th": "เบียร์ข้าวสาลีที่เก็บรวบรวมไว้"
+ },
+ "ResourceInfo_Description_WhiteFir": {
+  "en": "Fir trees may be chopped down by villagers to produce logs.",
+  "th": "ต้นเฟอร์อาจถูกตัดโค่นโดยชาวบ้านเพื่อผลิตท่อนไม้"
+ },
+ "ResourceInfo_Description_Willow": {
+  "en": "Willow bushes produce flexible stalks that can be collected by foragers and used to weave baskets. Willow is also in medicine due to the presence of salicin in its bark, which reduces fever and inflammation.",
+  "th": "พุ่มวิลโลว์ผลิกิ่งก้านที่ยืดหยุ่นซึ่งคนเก็บของป่าเก็บรวบรวมได้และใช้สานตะกร้า วิลโลว์ยังใช้ในยาด้วยเนื่องจากมีซาลิซินในเปลือกไม้ ซึ่งช่วยลดไข้และลดการอักเสบ"
+ },
+ "ResourceInfo_Description_WillowBush": {
+  "en": "Willow bushes produce flexible stalks that can be collected by foragers and used to weave baskets. Willow is also in medicine due to the presence of salacin in its bark, which reduces fever and inflammation.",
+  "th": "พุ่มวิลโลว์ผลิกิ่งก้านที่ยืดหยุ่นซึ่งคนเก็บของป่าเก็บรวบรวมได้และใช้สานตะกร้า วิลโลว์ยังใช้ในยาด้วยเนื่องจากมีซาลิซินในเปลือกไม้ ซึ่งช่วยลดไข้และลดการอักเสบ"
+ },
+ "ResourceInfo_Description_Wolf": {
+  "en": "Wolves are aggressive animals that pose a moderate danger to villagers and livestock. Provides meat, hides, and tallow if butchered by a hunter.",
+  "th": "หมาป่าเป็นสัตว์ก้าวร้าวที่เป็นอันตรายระดับปานกลางต่อชาวบ้านและปศุสัตว์ ให้เนื้อสัตว์ หนังสัตว์ และไขมันสัตว์เมื่อนายพรานชำแหละ"
+ },
+ "ResourceInfo_Description_WolfCarcass": {
+  "en": "Carcass of a slain wolf",
+  "th": "ซากหมาป่าที่ถูกสังหาร"
+ },
+ "ResourceInfo_ForagingReduction_ChoppedBushes": {
+  "en": "Nearby chopped bushes",
+  "th": "พุ่มไม้ที่ถูกตัดใกล้เคียง"
+ },
+ "ResourceInfo_ForagingReduction_ChoppedTrees": {
+  "en": "Nearby chopped trees",
+  "th": "ต้นไม้ที่ถูกตัดใกล้เคียง"
+ },
+ "ResourceInfo_ForagingReduction_Description": {
+  "en": "This resource has reduced replenishment due to nearby conditions:",
+  "th": "ทรัพยากรนี้มีการเกิดใหม่ลดลงเนื่องจากสภาพแวดล้อมใกล้เคียง:"
+ },
+ "ResourceInfo_ForagingReduction_NearbyBuildings": {
+  "en": "Nearby buildings",
+  "th": "สิ่งก่อสร้างใกล้เคียง"
+ },
+ "ResourceInfo_FruitTreeInfo_Fertility": {
+  "en": "Soil Fertility:",
+  "th": "ความอุดมสมบูรณ์ของดิน:"
+ },
+ "ResourceInfo_FruitTreeInfo_FruitCapacity": {
+  "en": "Production Capacity:",
+  "th": "กำลังการผลิต:"
+ },
+ "ResourceInfo_FruitTreeInfo_Left": {
+  "en": "Terrain Fertility: {0}%\nMaturity: {1}%\nRemaining Lifespan: {2} months",
+  "th": "ความอุดมสมบูรณ์ของภูมิประเทศ: {0}%\nการเติบโตเต็มที่: {1}%\nอายุขัยที่เหลืออยู่: {2} เดือน"
+ },
+ "ResourceInfo_FruitTreeInfo_Lifespan": {
+  "en": "Lifespan [months]:",
+  "th": "อายุขัย [เดือน]:"
+ },
+ "ResourceInfo_FruitTreeInfo_Maturity": {
+  "en": "Tree Maturity:",
+  "th": "การเติบโตเต็มที่ของต้นไม้:"
+ },
+ "ResourceInfo_FruitTreeInfo_Right": {
+  "en": "Current Fruit Growth Potential: {0}%\nFruit Produced (Last 12 Months): {1}\nTotal Fruit Produced: {2}",
+  "th": "ศักยภาพการเติบโตของผลไม้ในปัจจุบัน: {0}%\nผลไม้ที่ผลิตได้ (12 เดือนล่าสุด): {1}\nผลไม้ที่ผลิตได้ทั้งหมด: {2}"
+ },
+ "ResourceInfo_FruitTreeInfo_TotalProduction": {
+  "en": "Grand Total:",
+  "th": "รวมทั้งหมด:"
+ },
+ "ResourceInfo_FruitTreeInfo_YearProduction": {
+  "en": "Last 12 months:",
+  "th": "12 เดือนล่าสุด:"
+ },
+ "ResourceInfo_SalvagingProgress": {
+  "en": "Salvaging Progress: {0:N0}%",
+  "th": "ความคืบหน้าการกู้ซาก: {0:N0}%"
+ },
+ "ResourceInfo_Title_AnimalTrap": {
+  "en": "Animal Trap",
+  "th": "กับดักสัตว์"
+ },
+ "ResourceInfo_Title_Arrow": {
+  "en": "Arrows",
+  "th": "ลูกธนู"
+ },
+ "ResourceInfo_Title_Barrel": {
+  "en": "Barrels",
+  "th": "ถังไม้"
+ },
+ "ResourceInfo_Title_Basket": {
+  "en": "Basket",
+  "th": "ตะกร้า"
+ },
+ "ResourceInfo_Title_Beans": {
+  "en": "Beans",
+  "th": "ถั่ว"
+ },
+ "ResourceInfo_Title_Bear": {
+  "en": "Bear",
+  "th": "หมี"
+ },
+ "ResourceInfo_Title_BeaverLodge": {
+  "en": "Beaver Lodge",
+  "th": "รังบีเวอร์"
+ },
+ "ResourceInfo_Title_Berries": {
+  "en": "Berries",
+  "th": "เบอร์รี"
+ },
+ "ResourceInfo_Title_BirchTree": {
+  "en": "Birch Tree",
+  "th": "ต้นเบิร์ช"
+ },
+ "ResourceInfo_Title_BirdsNest": {
+  "en": "Bird's Nest",
+  "th": "รังนก"
+ },
+ "ResourceInfo_Title_BlueberryBush": {
+  "en": "Blueberry Bush",
+  "th": "พุ่มบลูเบอร์รี"
+ },
+ "ResourceInfo_Title_Boar": {
+  "en": "Boar",
+  "th": "หมูป่า"
+ },
+ "ResourceInfo_Title_BoarCarcass": {
+  "en": "Boar Carcass",
+  "th": "ซากหมูป่า"
+ },
+ "ResourceInfo_Title_Books": {
+  "en": "Books",
+  "th": "หนังสือ"
+ },
+ "ResourceInfo_Title_Bow": {
+  "en": "Bow",
+  "th": "ธนู"
+ },
+ "ResourceInfo_Title_Bread": {
+  "en": "Bread",
+  "th": "ขนมปัง"
+ },
+ "ResourceInfo_Title_Brick": {
+  "en": "Bricks",
+  "th": "อิฐ"
+ },
+ "ResourceInfo_Title_ButtonBush": {
+  "en": "Button Bush",
+  "th": "พุ่มบัตตันบุช"
+ },
+ "ResourceInfo_Title_Candle": {
+  "en": "Candle",
+  "th": "เทียน"
+ },
+ "ResourceInfo_Title_Carcass": {
+  "en": "Carcass",
+  "th": "ซากสัตว์"
+ },
+ "ResourceInfo_Title_Cat": {
+  "en": "Cat",
+  "th": "แมว"
+ },
+ "ResourceInfo_Title_CedarTree": {
+  "en": "Juniper Bush",
+  "th": "พุ่มจูนิเปอร์"
+ }
+}

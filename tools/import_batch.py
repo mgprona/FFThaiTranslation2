@@ -109,6 +109,32 @@ def main() -> int:
 
     target = TRANSLATIONS / category
     merged = json.loads(target.read_text(encoding="utf-8")) if target.exists() else {}
+
+    # กัน duplicate key ข้ามไฟล์: ชนได้เฉพาะ dev fixture (ถอด key ออกให้); ไฟล์จริงชนกัน = error
+    for path in sorted(TRANSLATIONS.glob("*.json")):
+        if path in (target, GLOSSARY) or path.name in (
+            "_glossary.json",
+            "_non_i2.json",
+        ):
+            continue
+        other = json.loads(path.read_text(encoding="utf-8"))
+        overlap = sorted(set(other) & set(th_entries))
+        if not overlap:
+            continue
+        if path.name != "00_fixture_ui.json":
+            print(f"[FAIL] duplicate keys กับ {path.name}: {overlap[:5]}")
+            return 1
+        for key in overlap:
+            del other[key]
+        if other:
+            path.write_text(
+                json.dumps(other, ensure_ascii=False, indent=1) + "\n", encoding="utf-8"
+            )
+            print(f"[OK] ถอด {len(overlap)} key ที่ทับซ้ำออกจาก {path.name}")
+        else:
+            path.unlink()
+            print(f"[OK] fixture ว่างทั้งหมด — ลบ {path.name}")
+
     for key, th in th_entries.items():
         merged[key] = {"en": en_entries[key], "th": th}
     target.write_text(

@@ -1,0 +1,802 @@
+{
+ "ACH001_DESC": {
+  "en": "Construct the Town Center.",
+  "th": "สร้างที่ทำการเมือง"
+ },
+ "ACH001_NAME": {
+  "en": "Founding a Settlement",
+  "th": "การก่อตั้งถิ่นฐาน"
+ },
+ "ACH002_DESC": {
+  "en": "Upgrade the Town Center to Tier 2.",
+  "th": "อัปเกรดที่ทำการเมืองเป็นระดับ 2"
+ },
+ "ACH002_NAME": {
+  "en": "Establishing a Foothold",
+  "th": "การสร้างที่มั่น"
+ },
+ "ACH003_DESC": {
+  "en": "Upgrade the Town Center to Tier 3.",
+  "th": "อัปเกรดที่ทำการเมืองเป็นระดับ 3"
+ },
+ "ACH003_NAME": {
+  "en": "Heart of the Frontier",
+  "th": "หัวใจแห่งพรมแดน"
+ },
+ "ACH004_DESC": {
+  "en": "Upgrade the Town Center to Tier 4.",
+  "th": "อัปเกรดที่ทำการเมืองเป็นระดับ 4"
+ },
+ "ACH004_NAME": {
+  "en": "Master of the Frontier",
+  "th": "เจ้าแห่งพรมแดน"
+ },
+ "ACH005_DESC": {
+  "en": "Construct 6 Shelters in a single settlement.",
+  "th": "สร้างที่พัก 6 หลังในถิ่นฐานเดียว"
+ },
+ "ACH005_NAME": {
+  "en": "Sheltering",
+  "th": "ที่พักพิง"
+ },
+ "ACH006_DESC": {
+  "en": "Construct 25 Shelters in a single settlement.",
+  "th": "สร้างที่พัก 25 หลังในถิ่นฐานเดียว"
+ },
+ "ACH006_NAME": {
+  "en": "Neighborhood",
+  "th": "ละแวกบ้าน"
+ },
+ "ACH007_DESC": {
+  "en": "Construct 50 Shelters in a single settlement.",
+  "th": "สร้างที่พัก 50 หลังในถิ่นฐานเดียว"
+ },
+ "ACH007_NAME": {
+  "en": "Locality",
+  "th": "ท้องถิ่น"
+ },
+ "ACH008_DESC": {
+  "en": "Construct 100 Shelters in a single settlement.",
+  "th": "สร้างที่พัก 100 หลังในถิ่นฐานเดียว"
+ },
+ "ACH008_NAME": {
+  "en": "Ward",
+  "th": "เขต"
+ },
+ "ACH009_DESC": {
+  "en": "Upgrade 20 Shelters to Tier 2 in a single settlement.",
+  "th": "อัปเกรดที่พัก 20 หลังเป็นระดับ 2 ในถิ่นฐานเดียว"
+ },
+ "ACH009_NAME": {
+  "en": "Renovation",
+  "th": "การบูรณะ"
+ },
+ "ACH010_DESC": {
+  "en": "Upgrade 20 Shelters to Tier 3 in a single settlement.",
+  "th": "อัปเกรดที่พัก 20 หลังเป็นระดับ 3 ในถิ่นฐานเดียว"
+ },
+ "ACH010_NAME": {
+  "en": "Moving Up",
+  "th": "ไต่เต้าขึ้น"
+ },
+ "ACH011_DESC": {
+  "en": "Upgrade 20 Shelters to Tier 4 in a single settlement.",
+  "th": "อัปเกรดที่พัก 20 หลังเป็นระดับ 4 ในถิ่นฐานเดียว"
+ },
+ "ACH011_NAME": {
+  "en": "Gentrification",
+  "th": "การยกระดับย่าน"
+ },
+ "ACH012_DESC": {
+  "en": "Upgrade 20 Shelters to Tier 5 in a single settlement.",
+  "th": "อัปเกรดที่พัก 20 หลังเป็นระดับ 5 ในถิ่นฐานเดียว"
+ },
+ "ACH012_NAME": {
+  "en": "Generational Wealth",
+  "th": "ความมั่งคั่งข้ามรุ่น"
+ },
+ "ACH013_DESC": {
+  "en": "Reach 100 population in a single settlement.",
+  "th": "มีประชากรถึง 100 คนในถิ่นฐานเดียว"
+ },
+ "ACH013_NAME": {
+  "en": "Town",
+  "th": "เมือง"
+ },
+ "ACH014_DESC": {
+  "en": "Reach 250 population in a single settlement.",
+  "th": "มีประชากรถึง 250 คนในถิ่นฐานเดียว"
+ },
+ "ACH014_NAME": {
+  "en": "City",
+  "th": "นคร"
+ },
+ "ACH015_DESC": {
+  "en": "Reach 500 population in a single settlement.",
+  "th": "มีประชากรถึง 500 คนในถิ่นฐานเดียว"
+ },
+ "ACH015_NAME": {
+  "en": "Metropolis",
+  "th": "มหานคร"
+ },
+ "ACH016_DESC": {
+  "en": "Reach 500 population in the Arid Highlands on non-pacifist Vanquisher Difficulty.",
+  "th": "มีประชากรถึง 500 คนบนที่ราบสูงแห้งแล้ง ในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+ },
+ "ACH016_NAME": {
+  "en": "Jewel in the Desert",
+  "th": "อัญมณีแห่งทะเลทราย"
+ },
+ "ACH017_DESC": {
+  "en": "Survive the first winter without losing a villager.",
+  "th": "รอดชีวิตจากฤดูหนาวแรกโดยไม่สูญเสียชาวบ้านสักคน"
+ },
+ "ACH017_NAME": {
+  "en": "The First Winter",
+  "th": "ฤดูหนาวแรก"
+ },
+ "ACH018_DESC": {
+  "en": "Survive the first winter without losing a villager on Vanquisher difficulty.",
+  "th": "รอดชีวิตจากฤดูหนาวแรกโดยไม่สูญเสียชาวบ้านสักคนในระดับความยากผู้พิชิต"
+ },
+ "ACH018_NAME": {
+  "en": "The First Winter Vanquished",
+  "th": "พิชิตฤดูหนาวแรก"
+ },
+ "ACH019_DESC": {
+  "en": "Find or purchase 10 relics in a single settlement.",
+  "th": "ค้นพบหรือซื้อวัตถุโบราณ 10 ชิ้นในถิ่นฐานเดียว"
+ },
+ "ACH019_NAME": {
+  "en": "The Collector",
+  "th": "นักสะสม"
+ },
+ "ACH020_DESC": {
+  "en": "Discover all Relics.",
+  "th": "ค้นพบวัตถุโบราณทั้งหมด"
+ },
+ "ACH020_NAME": {
+  "en": "True Devotion",
+  "th": "ศรัทธาแท้"
+ },
+ "ACH021_DESC": {
+  "en": "Discover all Martyr Relics.",
+  "th": "ค้นพบวัตถุโบราณของผู้พลีชีพทั้งหมด"
+ },
+ "ACH021_NAME": {
+  "en": "Faith through Sacrifice",
+  "th": "ศรัทธาด้วยการเสียสละ"
+ },
+ "ACH022_DESC": {
+  "en": "Discover all Warrior Relics.",
+  "th": "ค้นพบวัตถุโบราณของนักรบทั้งหมด"
+ },
+ "ACH022_NAME": {
+  "en": "Faith through Conquest",
+  "th": "ศรัทธาด้วยการพิชิต"
+ },
+ "ACH023_DESC": {
+  "en": "Discover all Wilds Relics.",
+  "th": "ค้นพบวัตถุโบราณแห่งถิ่นไพรทั้งหมด"
+ },
+ "ACH023_NAME": {
+  "en": "Faith through Harmony",
+  "th": "ศรัทธาด้วยความกลมกลืน"
+ },
+ "ACH024_DESC": {
+  "en": "Earn 5 Knowledge Points in a single settlement.",
+  "th": "ได้ 5 แต้มความรู้ในถิ่นฐานเดียว"
+ },
+ "ACH024_NAME": {
+  "en": "Scholar",
+  "th": "นักปราชญ์"
+ },
+ "ACH025_DESC": {
+  "en": "Earn 10 Knowledge Points in a single settlement.",
+  "th": "ได้ 10 แต้มความรู้ในถิ่นฐานเดียว"
+ },
+ "ACH025_NAME": {
+  "en": "Intellectual Scholar",
+  "th": "นักปราชญ์ผู้รอบรู้"
+ },
+ "ACH026_DESC": {
+  "en": "Earn 25 Knowledge Points in a single settlement.",
+  "th": "ได้ 25 แต้มความรู้ในถิ่นฐานเดียว"
+ },
+ "ACH026_NAME": {
+  "en": "Distinguished Scholar",
+  "th": "นักปราชญ์ผู้ทรงคุณวุฒิ"
+ },
+ "ACH027_DESC": {
+  "en": "Complete all Research in the Technology Tree.",
+  "th": "วิจัยทั้งหมดในผังเทคโนโลยีให้สำเร็จ"
+ },
+ "ACH027_NAME": {
+  "en": "Philosopher",
+  "th": "นักปรัชญา"
+ },
+ "ACH028_DESC": {
+  "en": "Construct the Theater and upgrade it to Tier 2.",
+  "th": "สร้างโรงละครและอัปเกรดเป็นระดับ 2"
+ },
+ "ACH028_NAME": {
+  "en": "Curator of the Arts",
+  "th": "ภัณฑารักษ์ศิลปะ"
+ },
+ "ACH029_DESC": {
+  "en": "Construct the Guild Hall.",
+  "th": "สร้างหอสมาคม"
+ },
+ "ACH029_NAME": {
+  "en": "Guild Dues",
+  "th": "ค่าบำรุงหอสมาคม"
+ },
+ "ACH030_DESC": {
+  "en": "Construct the Trading Post and upgrade it to Tier 2.",
+  "th": "สร้างสถานีการค้าและอัปเกรดเป็นระดับ 2"
+ },
+ "ACH030_NAME": {
+  "en": "Market Forces",
+  "th": "กลไกตลาด"
+ },
+ "ACH031_DESC": {
+  "en": "Contruct the Academy and upgrade it to Tier 2.",
+  "th": "สร้างสถาบันและอัปเกรดเป็นระดับ 2"
+ },
+ "ACH031_NAME": {
+  "en": "Academia",
+  "th": "โลกวิชาการ"
+ },
+ "ACH032_DESC": {
+  "en": "Construct the Temple and upgrade it to Tier 2.",
+  "th": "สร้างวิหารและอัปเกรดเป็นระดับ 2"
+ },
+ "ACH032_NAME": {
+  "en": "Piety",
+  "th": "ความศรัทธา"
+ },
+ "ACH033_DESC": {
+  "en": "Construct 100 Decorative Structures in a single settlement.",
+  "th": "สร้างสิ่งก่อสร้างตกแต่ง 100 แห่งในถิ่นฐานเดียว"
+ },
+ "ACH033_NAME": {
+  "en": "Beautification",
+  "th": "การประดับประดา"
+ },
+ "ACH034_DESC": {
+  "en": "Construct 10 Deep Mines of any kind in a single settlement.",
+  "th": "สร้างเหมืองลึกชนิดใดก็ได้ 10 แห่งในถิ่นฐานเดียว"
+ },
+ "ACH034_NAME": {
+  "en": "Dig Greedily and Deeply",
+  "th": "ขุดอย่างละโมบและลึก"
+ },
+ "ACH035_DESC": {
+  "en": "Construct the Civic Monument.",
+  "th": "สร้างอนุสาวรีย์พลเรือน"
+ },
+ "ACH035_NAME": {
+  "en": "Era of Civility",
+  "th": "ยุคแห่งอารยธรรม"
+ },
+ "ACH036_DESC": {
+  "en": "Construct the Civic Monument on non-pacifist Vanquisher Difficulty.",
+  "th": "สร้างอนุสาวรีย์พลเรือนในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+ },
+ "ACH036_NAME": {
+  "en": "Monumental Era of Civility",
+  "th": "ยุคแห่งอารยธรรมอันยิ่งใหญ่"
+ },
+ "ACH037_DESC": {
+  "en": "Construct the Economic Monument.",
+  "th": "สร้างอนุสาวรีย์เศรษฐกิจ"
+ },
+ "ACH037_NAME": {
+  "en": "Golden Age",
+  "th": "ยุคทอง"
+ },
+ "ACH038_DESC": {
+  "en": "Construct the Economic Monument on non-pacifist Vanquisher Difficulty.",
+  "th": "สร้างอนุสาวรีย์เศรษฐกิจในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+ },
+ "ACH038_NAME": {
+  "en": "Monumental Golden Age",
+  "th": "ยุคทองอันยิ่งใหญ่"
+ },
+ "ACH039_DESC": {
+  "en": "Construct the Military Monument.",
+  "th": "สร้างอนุสาวรีย์การทหาร"
+ },
+ "ACH039_NAME": {
+  "en": "Age of Heroes",
+  "th": "ยุควีรบุรุษ"
+ },
+ "ACH040_DESC": {
+  "en": "Construct the Military Monument on non-pacifist Vanquisher Difficulty.",
+  "th": "สร้างอนุสาวรีย์การทหารในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+ },
+ "ACH040_NAME": {
+  "en": "Monumental Age of Heroes",
+  "th": "ยุควีรบุรุษอันยิ่งใหญ่"
+ },
+ "ACH041_DESC": {
+  "en": "Generate 1,000,000 Gold Ingots in total.",
+  "th": "ผลิตทองแท่งให้ได้รวม 1,000,000 แท่ง"
+ },
+ "ACH041_NAME": {
+  "en": "Playing the Market",
+  "th": "เก็งกำไรตลาด"
+ },
+ "ACH042_DESC": {
+  "en": "Generate 1,000,000 Gold Ingots in total on non-pacifist Vanquisher Difficulty.",
+  "th": "ผลิตทองแท่งให้ได้รวม 1,000,000 แท่ง ในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+ },
+ "ACH042_NAME": {
+  "en": "Stocks Only Go Up",
+  "th": "หุ้นมีแต่ขึ้น"
+ },
+ "ACH043_DESC": {
+  "en": "Accumulate 100,000 Gold Ingots in a single settlement.",
+  "th": "สะสมทองแท่ง 100,000 แท่งในถิ่นฐานเดียว"
+ },
+ "ACH043_NAME": {
+  "en": "Rainy Day Fund",
+  "th": "เงินสำรองยามจำเป็น"
+ },
+ "ACH044_DESC": {
+  "en": "Accumulate 100,000 Gold Ingots in a single settlement on non-pacifist Vanquisher Difficulty.",
+  "th": "สะสมทองแท่ง 100,000 แท่งในถิ่นฐานเดียวในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+ },
+ "ACH044_NAME": {
+  "en": "Legendary Hoard",
+  "th": "ขุมทรัพย์ในตำนาน"
+ },
+ "ACH045_DESC": {
+  "en": "Recruit 12 military units.",
+  "th": "รับสมัครหน่วยทหาร 12 หน่วย"
+ },
+ "ACH045_NAME": {
+  "en": "Militia",
+  "th": "กองกำลังอาสา"
+ },
+ "ACH046_DESC": {
+  "en": "Recruit 50 military units.",
+  "th": "รับสมัครหน่วยทหาร 50 หน่วย"
+ },
+ "ACH046_NAME": {
+  "en": "Garrison",
+  "th": "กองทหารรักษาการณ์"
+ },
+ "ACH047_DESC": {
+  "en": "Recruit 100 military units.",
+  "th": "รับสมัครหน่วยทหาร 100 หน่วย"
+ },
+ "ACH047_NAME": {
+  "en": "Standing Army",
+  "th": "กองทัพประจำการ"
+ },
+ "ACH048_DESC": {
+  "en": "Defeat 100 Raiders on non-pacifist difficulty.",
+  "th": "ปราบโจร 100 คนในระดับความยากแบบเปิดการต่อสู้"
+ },
+ "ACH048_NAME": {
+  "en": "Raider Threat",
+  "th": "ภัยจากโจร"
+ },
+ "ACH049_DESC": {
+  "en": "Defeat 500 Raiders on non-pacifist difficulty.",
+  "th": "ปราบโจร 500 คนในระดับความยากแบบเปิดการต่อสู้"
+ },
+ "ACH049_NAME": {
+  "en": "Raider Incursion",
+  "th": "การบุกของโจร"
+ },
+ "ACH050_DESC": {
+  "en": "Defeat 1000 Raiders on non-pacifist difficulty.",
+  "th": "ปราบโจร 1000 คนในระดับความยากแบบเปิดการต่อสู้"
+ },
+ "ACH050_NAME": {
+  "en": "Raider Invasion",
+  "th": "การบุกครั้งใหญ่ของโจร"
+ },
+ "ACH051_DESC": {
+  "en": "Defeat 2000 Raiders on non-pacifist difficulty.",
+  "th": "ปราบโจร 2000 คนในระดับความยากแบบเปิดการต่อสู้"
+ },
+ "ACH051_NAME": {
+  "en": "Raider Menace",
+  "th": "ภัยคุกคามจากโจร"
+ },
+ "ACH052_DESC": {
+  "en": "Defeat 2000 Raiders on non-pacifist Vanquisher Difficulty.",
+  "th": "ปราบโจร 2000 คนในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+ },
+ "ACH052_NAME": {
+  "en": "Vanquished Raider Menace",
+  "th": "ปราบภัยคุกคามจากโจร"
+ },
+ "ACH053_DESC": {
+  "en": "Defeat 5000 Raiders on non-pacifist Vanquisher Difficulty.",
+  "th": "ปราบโจร 5000 คนในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+ },
+ "ACH053_NAME": {
+  "en": "Vanquished Raider Scourge",
+  "th": "ปราบหายนะจากโจร"
+ },
+ "ACH054_DESC": {
+  "en": "Defeat 10,000 Raiders on non-pacifist Vanquisher Difficulty.",
+  "th": "ปราบโจร 10,000 คนในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+ },
+ "ACH054_NAME": {
+  "en": "Vanquished Raider Horde",
+  "th": "ปราบฝูงโจร"
+ },
+ "ACH055_DESC": {
+  "en": "Recover all loot after getting robbed by raiders on non-pacifist Vanquisher Difficulty.",
+  "th": "กู้ของที่ถูกโจรปล้นไปคืนมาให้ครบในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+ },
+ "ACH055_NAME": {
+  "en": "Not on My Watch",
+  "th": "ไม่มีทางรอด"
+ },
+ "ACH056_DESC": {
+  "en": "Defeat all raider camps on the map on non-pacifist Vanquisher Difficulty without training any tier 2 or cavalry units.",
+  "th": "ปราบค่ายโจรทั้งหมดบนแผนที่ในระดับความยากผู้พิชิตแบบเปิดการต่อสู้โดยไม่ฝึกหน่วยระดับ 2 หรือทหารม้าเลย"
+ },
+ "ACH056_NAME": {
+  "en": "Elite Squad",
+  "th": "หน่วยชั้นยอด"
+ },
+ "ACH057_DESC": {
+  "en": "Upgrade the Town Center to Tier 4 without producing or consuming any meat on Vanquisher Difficulty.",
+  "th": "อัปเกรดที่ทำการเมืองเป็นระดับ 4 โดยไม่ผลิตหรือบริโภคเนื้อใด ๆ ในระดับความยากผู้พิชิต"
+ },
+ "ACH057_NAME": {
+  "en": "Conscientious Diet",
+  "th": "โภชนาการอย่างมีสำนึก"
+ },
+ "ACH058_DESC": {
+  "en": "Upgrade the Town Center to Tier 4 while never building crop fields on Vanquisher Difficulty.",
+  "th": "อัปเกรดที่ทำการเมืองเป็นระดับ 4 โดยไม่สร้างแปลงเพาะปลูกเลยในระดับความยากผู้พิชิต"
+ },
+ "ACH058_NAME": {
+  "en": "Barren Land",
+  "th": "แผ่นดินไร้พืชผล"
+ },
+ "ACH059_DESC": {
+  "en": "Crush raiders in 3 consecutive Flawless Victories in a row on non-pacifist difficulty.",
+  "th": "กำจัดโจรด้วยชัยชนะสมบูรณ์แบบ 3 ครั้งติดต่อกันในระดับความยากแบบเปิดการต่อสู้"
+ },
+ "ACH059_NAME": {
+  "en": "Barely a Scratch",
+  "th": "แทบไม่มีรอยข่วน"
+ },
+ "ACH060_DESC": {
+  "en": "Crush raiders in 3 consecutive Flawless Victories in a row on non-pacifist Vanquisher Difficulty.",
+  "th": "กำจัดโจรด้วยชัยชนะสมบูรณ์แบบ 3 ครั้งติดต่อกันในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+ },
+ "ACH060_NAME": {
+  "en": "Finish Them!",
+  "th": "จัดการให้สิ้นซาก!"
+ },
+ "ACH061_DESC": {
+  "en": "Survive to 500 population without building a single defensive wall in non-pacifist mode.",
+  "th": "รอดชีวิตจนมีประชากร 500 คนโดยไม่สร้างกำแพงป้องกันแม้แต่แห่งเดียวในโหมดเปิดการต่อสู้"
+ },
+ "ACH061_NAME": {
+  "en": "Highlanders",
+  "th": "ชาวที่ราบสูง"
+ },
+ "ACH062_DESC": {
+  "en": "Survive to 500 population without building a single defensive wall or gate on non-pacifist Vanquisher Difficulty.",
+  "th": "รอดชีวิตจนมีประชากร 500 คนโดยไม่สร้างกำแพงป้องกันหรือประตูแม้แต่แห่งเดียวในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+ },
+ "ACH062_NAME": {
+  "en": "There can only be 500",
+  "th": "มีได้เพียง 500"
+ },
+ "ACH063_DESC": {
+  "en": "Kill 10 raiders with a hunter in a single settlement on non-pacifist difficulty.",
+  "th": "สังหารโจร 10 คนด้วยนายพรานในถิ่นฐานเดียวในระดับความยากแบบเปิดการต่อสู้"
+ },
+ "ACH063_NAME": {
+  "en": "Most Dangerous Game",
+  "th": "เกมอันตรายที่สุด"
+ },
+ "ACH064_DESC": {
+  "en": "Destroy a wolf den on Vanquisher, using only villagers.",
+  "th": "ทำลายถ้ำหมาป่าในระดับความยากผู้พิชิตโดยใช้เพียงชาวบ้าน"
+ },
+ "ACH064_NAME": {
+  "en": "Cry Wolf",
+  "th": "หมาป่ามาแล้ว"
+ },
+ "ACH065_DESC": {
+  "en": "Survive for 10 consecutive years while the Ark of the Vengeful Dead is active within your Temple in non-pacifist mode.",
+  "th": "รอดชีวิตติดต่อกัน 10 ปีในโหมดเปิดการต่อสู้ ขณะที่หีบแห่งผู้ตายอาฆาตทำงานอยู่ในวิหาร"
+ },
+ "ACH065_NAME": {
+  "en": "Vengeful Survivor",
+  "th": "ผู้รอดชีวิตอาฆาต"
+ },
+ "ACH066_DESC": {
+  "en": "Survive for 10 consecutive years on non-pacifist Vanquisher Difficulty while the Ark of the Vengeful Dead is active within your Temple.",
+  "th": "รอดชีวิตติดต่อกัน 10 ปีในระดับความยากผู้พิชิตแบบเปิดการต่อสู้ขณะที่หีบแห่งผู้ตายอาฆาตทำงานอยู่ในวิหาร"
+ },
+ "ACH066_NAME": {
+  "en": "Vengeful Vanquisher",
+  "th": "ผู้พิชิตอาฆาต"
+ },
+ "ACH067_DESC": {
+  "en": "Reach 100% overall happiness in a Tier 4 Settlement on Vanquisher difficulty.",
+  "th": "มีความสุขโดยรวมถึง 100% ในถิ่นฐานระดับ 4 ด้วยระดับความยากผู้พิชิต"
+ },
+ "ACH067_NAME": {
+  "en": "My Happy Place",
+  "th": "ที่แห่งความสุข"
+ },
+ "ACH068_DESC": {
+  "en": "Have a bubonic plague outbreak that sickens 50 villagers at once.",
+  "th": "เกิดการระบาดของกาฬโรคที่ทำให้ชาวบ้าน 50 คนล้มป่วยพร้อมกัน"
+ },
+ "ACH068_NAME": {
+  "en": "Black Death",
+  "th": "กาฬโรค"
+ },
+ "ACH069_DESC": {
+  "en": "Buy 2000 meat from Scorv the Butcher in a single settlement.",
+  "th": "ซื้อเนื้อ 2000 ชิ้นจากสกอร์ฟคนขายเนื้อในถิ่นฐานเดียว"
+ },
+ "ACH069_NAME": {
+  "en": "Forbidden Flesh",
+  "th": "เนื้อต้องห้าม"
+ },
+ "ACH070_DESC": {
+  "en": "Construct 5 Shelters on the tallest mountain tops.",
+  "th": "สร้างที่พัก 5 หลังบนยอดเขาที่สูงที่สุด"
+ },
+ "ACH070_NAME": {
+  "en": "Extreme Living",
+  "th": "อยู่อย่างสุดขั้ว"
+ },
+ "ACH071_DESC": {
+  "en": "Bury 10 dead.",
+  "th": "ฝังผู้ตาย 10 คน"
+ },
+ "ACH071_NAME": {
+  "en": "Death Rites",
+  "th": "พิธีศพ"
+ },
+ "ACH072_DESC": {
+  "en": "Bury 100 dead.",
+  "th": "ฝังผู้ตาย 100 คน"
+ },
+ "ACH072_NAME": {
+  "en": "Mourn the Dead",
+  "th": "ไว้อาลัยผู้ตาย"
+ },
+ "ACH073_DESC": {
+  "en": "Bury 1000 dead.",
+  "th": "ฝังผู้ตาย 1000 คน"
+ },
+ "ACH073_NAME": {
+  "en": "Honor the Dead",
+  "th": "สดุดีผู้ตาย"
+ },
+ "ACH074_DESC": {
+  "en": "Activate Bear Mode.",
+  "th": "เปิดใช้งานโหมดหมี"
+ },
+ "ACH074_NAME": {
+  "en": "Bearly Tried",
+  "th": "แค่ลองหมี"
+ },
+ "NEW_ACHIEVEMENT_11_0_DESC": {
+  "en": "Complete all Research in the Technology Tree.",
+  "th": "วิจัยทั้งหมดในผังเทคโนโลยีให้สำเร็จ"
+ },
+ "NEW_ACHIEVEMENT_11_0_NAME": {
+  "en": "Philosopher",
+  "th": "นักปรัชญา"
+ },
+ "NEW_ACHIEVEMENT_11_10_DESC": {
+  "en": "Construct the Economic Monument on non-pacifist Vanquisher Difficulty.",
+  "th": "สร้างอนุสาวรีย์เศรษฐกิจในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+ },
+ "NEW_ACHIEVEMENT_11_10_NAME": {
+  "en": "Monumental Golden Age",
+  "th": "ยุคทองอันยิ่งใหญ่"
+ },
+ "NEW_ACHIEVEMENT_11_11_DESC": {
+  "en": "Construct the Military Monument.",
+  "th": "สร้างอนุสาวรีย์การทหาร"
+ },
+ "NEW_ACHIEVEMENT_11_11_NAME": {
+  "en": "Age of Heroes",
+  "th": "ยุควีรบุรุษ"
+ },
+ "NEW_ACHIEVEMENT_11_12_DESC": {
+  "en": "Construct the Military Monument on non-pacifist Vanquisher Difficulty.",
+  "th": "สร้างอนุสาวรีย์การทหารในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+ },
+ "NEW_ACHIEVEMENT_11_12_NAME": {
+  "en": "Monumental Age of Heroes",
+  "th": "ยุควีรบุรุษอันยิ่งใหญ่"
+ },
+ "NEW_ACHIEVEMENT_11_13_DESC": {
+  "en": "Construct 100 Shelters in a single settlement.",
+  "th": "สร้างที่พัก 100 หลังในถิ่นฐานเดียว"
+ },
+ "NEW_ACHIEVEMENT_11_13_NAME": {
+  "en": "Ward",
+  "th": "เขต"
+ },
+ "NEW_ACHIEVEMENT_11_14_DESC": {
+  "en": "Construct 25 Shelters in a single settlement.",
+  "th": "สร้างที่พัก 25 หลังในถิ่นฐานเดียว"
+ },
+ "NEW_ACHIEVEMENT_11_14_NAME": {
+  "en": "Neighborhood",
+  "th": "ละแวกบ้าน"
+ },
+ "NEW_ACHIEVEMENT_11_15_DESC": {
+  "en": "Construct 50 Shelters in a single settlement.",
+  "th": "สร้างที่พัก 50 หลังในถิ่นฐานเดียว"
+ },
+ "NEW_ACHIEVEMENT_11_15_NAME": {
+  "en": "Locality",
+  "th": "ท้องถิ่น"
+ },
+ "NEW_ACHIEVEMENT_11_16_DESC": {
+  "en": "Construct 6 Shelters in a single settlement.",
+  "th": "สร้างที่พัก 6 หลังในถิ่นฐานเดียว"
+ },
+ "NEW_ACHIEVEMENT_11_16_NAME": {
+  "en": "Sheltering",
+  "th": "ที่พักพิง"
+ },
+ "NEW_ACHIEVEMENT_11_17_DESC": {
+  "en": "Construct 5 Shelters on the tallest mountain tops.",
+  "th": "สร้างที่พัก 5 หลังบนยอดเขาที่สูงที่สุด"
+ },
+ "NEW_ACHIEVEMENT_11_17_NAME": {
+  "en": "Extreme Living",
+  "th": "อยู่อย่างสุดขั้ว"
+ },
+ "NEW_ACHIEVEMENT_11_18_DESC": {
+  "en": "Upgrade 20 Shelters to Tier 2 in a single settlement.",
+  "th": "อัปเกรดที่พัก 20 หลังเป็นระดับ 2 ในถิ่นฐานเดียว"
+ },
+ "NEW_ACHIEVEMENT_11_18_NAME": {
+  "en": "Renovation",
+  "th": "การบูรณะ"
+ },
+ "NEW_ACHIEVEMENT_11_19_DESC": {
+  "en": "Upgrade 20 Shelters to Tier 3 in a single settlement.",
+  "th": "อัปเกรดที่พัก 20 หลังเป็นระดับ 3 ในถิ่นฐานเดียว"
+ },
+ "NEW_ACHIEVEMENT_11_19_NAME": {
+  "en": "Moving Up",
+  "th": "ไต่เต้าขึ้น"
+ },
+ "NEW_ACHIEVEMENT_11_1_DESC": {
+  "en": "Upgrade the Town Center to Tier 4 while never building crop fields on Vanquisher Difficulty.",
+  "th": "อัปเกรดที่ทำการเมืองเป็นระดับ 4 โดยไม่สร้างแปลงเพาะปลูกเลยในระดับความยากผู้พิชิต"
+ },
+ "NEW_ACHIEVEMENT_11_1_NAME": {
+  "en": "Barren Land",
+  "th": "แผ่นดินไร้พืชผล"
+ },
+ "NEW_ACHIEVEMENT_11_20_DESC": {
+  "en": "Upgrade 20 Shelters to Tier 4 in a single settlement.",
+  "th": "อัปเกรดที่พัก 20 หลังเป็นระดับ 4 ในถิ่นฐานเดียว"
+ },
+ "NEW_ACHIEVEMENT_11_20_NAME": {
+  "en": "Gentrification",
+  "th": "การยกระดับย่าน"
+ },
+ "NEW_ACHIEVEMENT_11_21_DESC": {
+  "en": "Upgrade 20 Shelters to Tier 5 in a single settlement.",
+  "th": "อัปเกรดที่พัก 20 หลังเป็นระดับ 5 ในถิ่นฐานเดียว"
+ },
+ "NEW_ACHIEVEMENT_11_21_NAME": {
+  "en": "Generational Wealth",
+  "th": "ความมั่งคั่งข้ามรุ่น"
+ },
+ "NEW_ACHIEVEMENT_11_22_DESC": {
+  "en": "Construct the Town Center.",
+  "th": "สร้างที่ทำการเมือง"
+ },
+ "NEW_ACHIEVEMENT_11_22_NAME": {
+  "en": "Founding a Settlement",
+  "th": "การก่อตั้งถิ่นฐาน"
+ },
+ "NEW_ACHIEVEMENT_11_23_DESC": {
+  "en": "Upgrade the Town Center to Tier 2.",
+  "th": "อัปเกรดที่ทำการเมืองเป็นระดับ 2"
+ },
+ "NEW_ACHIEVEMENT_11_23_NAME": {
+  "en": "Establishing a Foothold",
+  "th": "การสร้างที่มั่น"
+ },
+ "NEW_ACHIEVEMENT_11_24_DESC": {
+  "en": "Upgrade the Town Center to Tier 3.",
+  "th": "อัปเกรดที่ทำการเมืองเป็นระดับ 3"
+ },
+ "NEW_ACHIEVEMENT_11_24_NAME": {
+  "en": "Heart of the Frontier",
+  "th": "หัวใจแห่งพรมแดน"
+ },
+ "NEW_ACHIEVEMENT_11_25_DESC": {
+  "en": "Upgrade the Town Center to Tier 4.",
+  "th": "อัปเกรดที่ทำการเมืองเป็นระดับ 4"
+ },
+ "NEW_ACHIEVEMENT_11_25_NAME": {
+  "en": "Master of the Frontier",
+  "th": "เจ้าแห่งพรมแดน"
+ },
+ "NEW_ACHIEVEMENT_11_26_DESC": {
+  "en": "Construct the Temple and upgrade it to Tier 2.",
+  "th": "สร้างวิหารและอัปเกรดเป็นระดับ 2"
+ },
+ "NEW_ACHIEVEMENT_11_26_NAME": {
+  "en": "Piety",
+  "th": "ความศรัทธา"
+ },
+ "NEW_ACHIEVEMENT_11_27_DESC": {
+  "en": "Construct the Theater and upgrade it to Tier 2.",
+  "th": "สร้างโรงละครและอัปเกรดเป็นระดับ 2"
+ },
+ "NEW_ACHIEVEMENT_11_27_NAME": {
+  "en": "Curator of the Arts",
+  "th": "ภัณฑารักษ์ศิลปะ"
+ },
+ "NEW_ACHIEVEMENT_11_28_DESC": {
+  "en": "Construct the Trading Post and upgrade it to Tier 2.",
+  "th": "สร้างสถานีการค้าและอัปเกรดเป็นระดับ 2"
+ },
+ "NEW_ACHIEVEMENT_11_28_NAME": {
+  "en": "Market Forces",
+  "th": "กลไกตลาด"
+ },
+ "NEW_ACHIEVEMENT_11_29_DESC": {
+  "en": "Bury 10 dead.",
+  "th": "ฝังผู้ตาย 10 คน"
+ },
+ "NEW_ACHIEVEMENT_11_29_NAME": {
+  "en": "Death Rites",
+  "th": "พิธีศพ"
+ },
+ "NEW_ACHIEVEMENT_11_2_DESC": {
+  "en": "Activate Bear Mode.",
+  "th": "เปิดใช้งานโหมดหมี"
+ },
+ "NEW_ACHIEVEMENT_11_2_NAME": {
+  "en": "Bearly Tried",
+  "th": "แค่ลองหมี"
+ },
+ "NEW_ACHIEVEMENT_11_30_DESC": {
+  "en": "Bury 100 dead.",
+  "th": "ฝังผู้ตาย 100 คน"
+ },
+ "NEW_ACHIEVEMENT_11_30_NAME": {
+  "en": "Mourn the Dead",
+  "th": "ไว้อาลัยผู้ตาย"
+ },
+ "NEW_ACHIEVEMENT_11_31_DESC": {
+  "en": "Bury 1000 dead.",
+  "th": "ฝังผู้ตาย 1000 คน"
+ },
+ "NEW_ACHIEVEMENT_11_31_NAME": {
+  "en": "Honor the Dead",
+  "th": "สดุดีผู้ตาย"
+ },
+ "NEW_ACHIEVEMENT_11_3_DESC": {
+  "en": "Have a bubonic plague outbreak that sickens 50 villagers at once.",
+  "th": "เกิดการระบาดของกาฬโรคที่ทำให้ชาวบ้าน 50 คนล้มป่วยพร้อมกัน"
+ },
+ "NEW_ACHIEVEMENT_11_3_NAME": {
+  "en": "Black Death",
+  "th": "กาฬโรค"
+ }
+}
