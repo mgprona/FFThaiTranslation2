@@ -83,7 +83,7 @@ translations/
 | Tool | หน้าที่ | Gate |
 |---|---|---|
 | `extract_terms.py` | แงะ EN จาก binary | feed pipeline |
-| `plan_batches.py` | แบ่ง batch +  contexte | — |
+| `plan_batches.py` | แบ่ง batch + คงบริบท | — |
 | `check_translations.py` | blockers/infos ตาม §5 | blockers = 0 |
 | `glossary_check.py` | ตรวจ adherence + auto-fix (`fixes`) | flags triage แล้ว |
 | `progress.py` | coverage ต่อหมวด/รวม (นิยามเดียว) | ใช้ในทุกเอกสาร |
