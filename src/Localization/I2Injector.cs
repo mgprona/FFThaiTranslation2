@@ -6,24 +6,41 @@ using UnityEngine;
 
 namespace FFThaiTranslation2.Localization
 {
-    // Spike: คำทดสอบ 1 คำ — โครง coroutine ตาม B-03..B-10, B-25..B-28
-    // ตั้งใจเว้น (Phase 2): วน term เต็ม + chunk 500/frame (B-24), watcher re-inject (B-11),
-    // MissingTermDumper + LanguageState.Refresh + ApplyLastLanguage (B-29)
+    // B-03..B-30: coroutine ฉีดภาษาไทย + watcher re-inject
     internal static class I2Injector
     {
-        private static bool _injectRunning; // B-04 — เจ้าของเดียวตาม state table
+        private const int ChunkSize = 500; // B-24
+        private static bool _injectRunning; // B-04
+        private static int _injectedTermTotal = -1;
+        private static float _nextTermSyncCheck;
 
-        public static void Start(string testWord)
+        public static void Start()
         {
-            if (_injectRunning || string.IsNullOrEmpty(testWord)) return; // B-04 + G-01 (gate บนโหลดสำเร็จ)
-            MelonCoroutines.Start(Run(testWord));
+            if (_injectRunning) return;
+            MelonCoroutines.Start(Run());
         }
 
-        // Wrapper: catch exception ที่โยนออกมาจาก iterator ได้ (C# ห้าม yield ใน try/catch)
-        // RunCore ใช้ try/finally เพื่อรีเซ็ต flag เสมอตาม B-10
-        private static IEnumerator Run(string testWord)
+        // B-11: เฝ้าการเติบโตของ term ทุก 5s แล้ว re-inject
+        public static void Tick()
         {
-            var inner = RunCore(testWord);
+            if (Time.unscaledTime < _nextTermSyncCheck) return;
+            _nextTermSyncCheck = Time.unscaledTime + 5f;
+            if (_injectRunning || LanguageState.Prop == null) return; // ยังไม่เคย inject สำเร็จ → รอ scene ปกติ
+
+            var sources = GameBridge.GetSourcesSnapshot();
+            int total = GameBridge.TotalTerms(sources);
+            if (total > 0 && total != _injectedTermTotal)
+            {
+                ModLog.I2($"term count changed ({_injectedTermTotal} -> {total}) — re-injecting");
+                Start();
+            }
+        }
+
+        // Wrapper: C# ห้าม yield ใน try/catch — catch exception ที่โยนจาก iterator ด้านนอก
+        // RunCore ใช้ try/finally เพื่อรีเซ็ต flag เสมอ (B-10)
+        private static IEnumerator Run()
+        {
+            var inner = RunCore();
             while (true)
             {
                 bool hasNext;
@@ -41,7 +58,7 @@ namespace FFThaiTranslation2.Localization
             }
         }
 
-        private static IEnumerator RunCore(string testWord)
+        private static IEnumerator RunCore()
         {
             _injectRunning = true;
             try
@@ -66,7 +83,7 @@ namespace FFThaiTranslation2.Localization
                     yield return new WaitForSeconds(0.5f);
                 }
 
-                // B-07: รอ term count นิ่ง 4 รอบติด (0.5s), สูงสุด 120 รอบ — ดึง sources ใหม่ทุกรอบ (B-93: source ที่ 2 โผล่หลัง boot)
+                // B-07: รอ term count นิ่ง 4 รอบติด (0.5s) — กัน 1.1.2a async loader; refresh sources ทุกรอบ (B-93)
                 int last = -1, stable = 0;
                 for (int polls = 0; polls < 120; polls++)
                 {
@@ -87,10 +104,10 @@ namespace FFThaiTranslation2.Localization
 
                 int byKeyTotal = 0, fallbackTotal = 0, expandedTotal = 0, errorsTotal = 0;
 
-                for (int s = 0; s < sources.Length; s++) // B-15: inject ทุก source
+                for (int s = 0; s < sources.Length; s++) // B-15: ทุก source
                 {
                     var src = sources[s];
-                    if (src == null) continue; // B-15: source เสีย → ข้ามเฉพาะตัว
+                    if (src == null) continue;
 
                     int thaiIdx = GameBridge.EnsureThaiLanguage(src); // B-16..B-18
                     int termsN = 0, byKey = 0, fallback = 0, expanded = 0, errors = 0;
@@ -101,37 +118,50 @@ namespace FFThaiTranslation2.Localization
                         if (snapshot != null)
                         {
                             termsN = snapshot.Length;
-                            // Spike: เขียนคำทดสอบลง term Text ตัวแรกของ source 0 เท่านั้น
-                            if (s == 0)
+                            int processed = 0;
+                            foreach (var term in snapshot)
                             {
-                                foreach (var term in snapshot)
+                                try
                                 {
-                                    if (!GameBridge.IsInjectableTextTerm(term)) continue;
-                                    if (GameBridge.SetTermTranslation(term, thaiIdx, testWord, out var expandedArray))
+                                    if (GameBridge.IsInjectableTextTerm(term)) // B-19/B-20
                                     {
-                                        byKey = 1;
-                                        if (expandedArray) expanded = 1;
-                                        ModLog.I2($"spike overwrote term '{GameBridge.GetTermKey(term)}'");
+                                        string key = GameBridge.GetTermKey(term);
+                                        string byKeyValue = null;
+                                        if (!string.IsNullOrEmpty(key)) TranslationStore.TryGetByKey(key, out byKeyValue);
+
+                                        string kind = GameBridge.FillTerm(term, thaiIdx, byKeyValue, out bool expandedArray); // B-21/B-22
+                                        if (kind == "byKey") byKey++;
+                                        else if (kind == "fallback") fallback++;
+                                        if (expandedArray) expanded++;
                                     }
-                                    else errors = 1;
-                                    break;
                                 }
+                                catch (Exception e)
+                                {
+                                    if (++errors <= 5) ModLog.I2("term error: " + e.Message); // B-23
+                                }
+                                if (++processed % ChunkSize == 0) yield return null; // B-24
                             }
                         }
                     }
 
                     ModLog.I2($"source {s}: Thai @ {thaiIdx} | terms {termsN} | expanded {expanded} | by-key {byKey} | fallback {fallback}"); // B-27
                     byKeyTotal += byKey; fallbackTotal += fallback; expandedTotal += expanded; errorsTotal += errors;
-                    yield return null; // B-26: yield ระหว่าง source
+                    yield return null; // B-26
                 }
 
                 ModLog.I2($"TOTAL by-key {byKeyTotal} | fallback {fallbackTotal} | expanded {expandedTotal} | errors {errorsTotal}"); // B-28
                 if (byKeyTotal + fallbackTotal == 0)
-                    ModLog.I2("nothing injected — term data may have changed, check dump"); // B-28
+                    ModLog.I2("nothing injected — term data may have changed, check dump");
+
+                var postSources = GameBridge.GetSourcesSnapshot() ?? sources;
+                _injectedTermTotal = GameBridge.TotalTerms(postSources); // B-29
+                MissingTermDumper.Dump(postSources);
+                LanguageState.Refresh();
+                PreferencesStore.ApplyLastLanguage();
             }
             finally
             {
-                _injectRunning = false; // B-10: รีเซ็ต flag เสมอ (timeout/exception)
+                _injectRunning = false; // B-10: รีเซ็ตเสมอ (timeout/exception)
             }
         }
     }

@@ -1,58 +1,40 @@
-using System;
-using System.IO;
 using System.Reflection;
 using FFThaiTranslation2.Core;
 using FFThaiTranslation2.Localization;
+using FFThaiTranslation2.Patches;
+using FFThaiTranslation2.Typography;
 using MelonLoader;
 
-[assembly: MelonInfo(typeof(FFThaiTranslation2.Plugin), "FF Thai Translation 2", "0.1.0", "MennzKTR")]
+[assembly: MelonInfo(typeof(FFThaiTranslation2.Plugin), "FF Thai Translation 2", "0.2.0", "MennzKTR")]
 [assembly: MelonGame("Crate Entertainment", "Farthest Frontier")]
 
 namespace FFThaiTranslation2
 {
-    // Entry + composition root (ไม่มี business logic — ARCHITECTURE §2)
+    // Entry + composition root (ARCHITECTURE §7) — ไม่มี business logic
     public class Plugin : MelonMod
     {
-        internal static string SpikeTestWord = "";
-
         public override void OnInitializeMelon()
         {
             ModLog.Init(LoggerInstance);
-            ModLog.Raw("FF Thai Translation 2 v0.1.0"); // B-88: version 3 จุด (csproj/MelonInfo/log)
+            ModLog.Raw("FF Thai Translation 2 v0.2.0"); // B-88: version 3 จุด (csproj/MelonInfo/log)
 
-            SpikeTestWord = LoadTestWord();
-            if (SpikeTestWord.Length == 0)
-            {
-                ModLog.I2("spike test data missing — injection disabled (G-01)"); // B-84 spirit: bail
-                return;
-            }
-            I2Injector.Start(SpikeTestWord);
+            FontService.ExtractBundledFont(); // B-01 ลำดับ init
+            if (!TranslationStore.Load(Assembly.GetExecutingAssembly())) return; // B-84: by-key ว่าง = bail ก่อน prefs/patches
+            PreferencesStore.Init();
+            PatchRegistrar.ApplyAll();
         }
 
-        public override void OnSceneWasLoaded(int buildIndex, string sceneName) // B-03: re-inject ทุก scene
+        public override void OnSceneWasLoaded(int buildIndex, string sceneName) // B-03
         {
-            I2Injector.Start(SpikeTestWord);
+            if (TranslationStore.ByKeyCount == 0) return; // G-01
+            I2Injector.Start();
+            FontService.EnsureFallbackOnce(); // B-54
         }
 
-        private static string LoadTestWord()
+        public override void OnUpdate()
         {
-            try
-            {
-                var asm = Assembly.GetExecutingAssembly();
-                foreach (var name in asm.GetManifestResourceNames())
-                {
-                    if (!name.EndsWith("spike_test.txt", StringComparison.Ordinal)) continue;
-                    using (var stream = asm.GetManifestResourceStream(name))
-                    using (var reader = new StreamReader(stream))
-                        return reader.ReadToEnd().Trim();
-                }
-                ModLog.I2("spike_test resource not found");
-            }
-            catch (Exception e)
-            {
-                ModLog.I2("spike_test load failed: " + e.Message);
-            }
-            return "";
+            I2Injector.Tick(); // B-11
+            FontService.Tick(); // G-02
         }
     }
 }

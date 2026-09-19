@@ -2,19 +2,25 @@ using System;
 using System.Collections;
 using System.Reflection;
 using HarmonyLib;
+using UnityEngine;
 
 namespace FFThaiTranslation2.Core
 {
     // จุดเดียวที่ reflect type เกม/I2 (ARCHITECTURE §3/§5) — ทุก API null-safe ไม่ throw
-    // Spike subset — Phase 2 ขยาย: SettingsManager (B-36), per-term diag เต็ม
     internal static class GameBridge
     {
         private static readonly Type TManager = AccessTools.TypeByName("I2.Loc.LocalizationManager");
         private static readonly Type TSource = AccessTools.TypeByName("I2.Loc.LanguageSourceData");
         private static readonly Type TTerm = AccessTools.TypeByName("I2.Loc.TermData");
+        private static readonly Type TPanel = AccessTools.TypeByName("UISettingsPanel");
+        private static readonly Type TDropdown = AccessTools.TypeByName("SetLanguageDropdown");
+        private static readonly Type TSettings = AccessTools.TypeByName("SettingsManager");
+        private static readonly Type TLocalize = AccessTools.TypeByName("I2.Loc.Localize");
 
         private static readonly FieldInfo FISources =
             TManager?.GetField("Sources", BindingFlags.Public | BindingFlags.Static);
+        private static readonly PropertyInfo PICurrentLanguage =
+            TManager?.GetProperty("CurrentLanguage", BindingFlags.Public | BindingFlags.Static);
         private static readonly FieldInfo FILanguages =
             TSource?.GetField("mLanguages", BindingFlags.Public | BindingFlags.Instance);
         private static readonly FieldInfo FITerms =
@@ -28,17 +34,24 @@ namespace FFThaiTranslation2.Core
         private static readonly MethodInfo MIAddLanguage =
             TSource?.GetMethod("AddLanguage", new[] { typeof(string) });
 
+        private static readonly FieldInfo FIToggleEnglish =
+            TPanel?.GetField("english", BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance);
+        private static readonly FieldInfo FIToggleGroup =
+            TPanel?.GetField("languageToggleGroup", BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance);
+
+        // ---------- I2 readiness / sources ----------
+
         public static bool RequiredTypesPresent()
         {
-            if (TManager != null && FISources != null && TSource != null && FILanguages != null &&
-                FITerms != null && TTerm != null && FITermType != null && FITermLanguages != null &&
-                MIAddLanguage != null)
+            if (TManager != null && FISources != null && PICurrentLanguage != null && TSource != null &&
+                FILanguages != null && FITerms != null && TTerm != null && FITermType != null &&
+                FITermLanguages != null && MIAddLanguage != null)
                 return true;
             ModLog.I2("Required types not found"); // B-12
             return false;
         }
 
-        // B-05: Sources ไม่ null, Count>0, [0]!=null, mLanguages Count>0; exception = not ready
+        // B-05
         public static bool IsI2Ready()
         {
             try
@@ -85,6 +98,38 @@ namespace FFThaiTranslation2.Core
             }
         }
 
+        // ---------- language ----------
+
+        public static PropertyInfo GetCurrentLanguageProperty() => PICurrentLanguage;
+
+        // B-36: sync เกม PlayerPrefs (SettingsManager.Instance.currentLanguage) — walk base types
+        public static void SyncSettingsManagerLanguage(string lang, Action<string> warn)
+        {
+            try
+            {
+                if (TSettings == null) { warn("[PREF] SettingsManager not found — game language pref not synced"); return; }
+                object inst = null;
+                for (var t = TSettings; t != null && t != typeof(object); t = t.BaseType)
+                {
+                    var pi = t.GetProperty("Instance", BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Static);
+                    if (pi == null) continue;
+                    try { inst = pi.GetValue(null); } catch { }
+                    if (inst != null) break;
+                }
+                if (inst == null) { warn("[PREF] SettingsManager.Instance not found — game language pref not synced"); return; }
+
+                PropertyInfo langProp = null;
+                for (var t = TSettings; t != null && t != typeof(object); t = t.BaseType)
+                {
+                    langProp = t.GetProperty("currentLanguage", BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance);
+                    if (langProp != null) break;
+                }
+                if (langProp == null) { warn("[PREF] SettingsManager.currentLanguage not found — game language pref not synced"); return; }
+                langProp.SetValue(inst, lang);
+            }
+            catch (Exception e) { warn($"[PREF] Game language pref sync failed: {e.Message}"); }
+        }
+
         // B-16..B-18 idempotent — คืน index ของ "Thai" หรือ -1
         public static int EnsureThaiLanguage(object source)
         {
@@ -92,7 +137,7 @@ namespace FFThaiTranslation2.Core
             {
                 if (!(FILanguages?.GetValue(source) is IList langs)) return -1;
 
-                for (int i = 0; i < langs.Count; i++) // B-16 idempotent
+                for (int i = 0; i < langs.Count; i++) // B-16
                 {
                     var nameField = langs[i]?.GetType().GetField("Name", BindingFlags.Public | BindingFlags.Instance);
                     if ((nameField?.GetValue(langs[i]) as string) == "Thai") return i;
@@ -132,7 +177,9 @@ namespace FFThaiTranslation2.Core
             }
         }
 
-        // B-25: snapshot ด้วย CopyTo ก่อนวนเสมอ (async mutate)
+        // ---------- terms ----------
+
+        // B-25
         public static object[] GetTermsSnapshot(object source)
         {
             try
@@ -149,7 +196,7 @@ namespace FFThaiTranslation2.Core
             }
         }
 
-        // B-19: TermType==0 (Text) + B-20: Languages ไม่ null/ว่าง
+        // B-19 + B-20
         public static bool IsInjectableTextTerm(object term)
         {
             try
@@ -167,37 +214,90 @@ namespace FFThaiTranslation2.Core
 
         public static string GetTermKey(object term)
         {
+            try { return FITermKey?.GetValue(term) as string; }
+            catch { return null; }
+        }
+
+        public static string GetTermEnglish(object term)
+        {
             try
             {
-                return FITermKey?.GetValue(term) as string;
+                return FITermLanguages?.GetValue(term) is string[] langs && langs.Length > 0 ? langs[0] : null;
             }
-            catch
+            catch { return null; }
+        }
+
+        // B-21 + B-22: by-key ก่อน; ถ้าช่องไทยว่างและ EN (langs[0]) มี → คัด EN ลงช่องไทย
+        // คืน kind = "byKey" | "fallback" | null (reflection ไม่หลุดออกนอก Core)
+        public static string FillTerm(object term, int thaiIdx, string byKeyValue, out bool expanded)
+        {
+            expanded = false;
+            try
             {
+                if (!(FITermLanguages?.GetValue(term) is string[] langs) || langs.Length == 0) return null;
+                if (langs.Length <= thaiIdx)
+                {
+                    Array.Resize(ref langs, thaiIdx + 1);
+                    expanded = true;
+                }
+
+                string kind = null;
+                if (!string.IsNullOrEmpty(byKeyValue))
+                {
+                    langs[thaiIdx] = byKeyValue;
+                    kind = "byKey";
+                }
+                else if (string.IsNullOrEmpty(langs[thaiIdx]) && !string.IsNullOrEmpty(langs[0]))
+                {
+                    langs[thaiIdx] = langs[0];
+                    kind = "fallback";
+                }
+
+                if (kind != null) FITermLanguages.SetValue(term, langs);
+                return kind;
+            }
+            catch (Exception e)
+            {
+                ModLog.I2("term error: " + e.Message); // B-23 (caller may rate-limit further)
                 return null;
             }
         }
 
-        // B-21: ขยายอาเรย์เป็น thaiIdx+1 ด้วย Array.Resize ก่อนเขียน
-        public static bool SetTermTranslation(object term, int thaiIdx, string text, out bool expandedArray)
+        // ---------- UI panel / dropdown (patch targets + toggle fields) ----------
+
+        public static MethodInfo GetPanelSetInitialStateMethod() => TPanel == null ? null : AccessTools.Method(TPanel, "SetInitialState");
+        public static MethodInfo GetPanelSetLanguageTogglesMethod() => TPanel == null ? null : AccessTools.Method(TPanel, "SetLanguageToggles");
+        public static MethodInfo GetPanelOnLanguageToggleValueChangedMethod() => TPanel == null ? null : AccessTools.Method(TPanel, "OnLanguageToggleValueChanged");
+        public static MethodInfo GetDropdownOnValueChangedMethod() => TDropdown == null ? null : AccessTools.Method(TDropdown, "OnValueChanged");
+
+        public static UnityEngine.UI.Toggle GetPanelToggle(object panel, string fieldName)
         {
-            expandedArray = false;
             try
             {
-                if (!(FITermLanguages?.GetValue(term) is string[] langs)) return false;
-                if (langs.Length <= thaiIdx)
-                {
-                    Array.Resize(ref langs, thaiIdx + 1);
-                    expandedArray = true;
-                }
-                langs[thaiIdx] = text;
-                FITermLanguages.SetValue(term, langs);
-                return true;
+                var fi = TPanel?.GetField(fieldName, BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance);
+                return fi?.GetValue(panel) as UnityEngine.UI.Toggle;
             }
-            catch (Exception e)
-            {
-                ModLog.I2("term error: " + e.Message);
-                return false;
-            }
+            catch { return null; }
+        }
+
+        public static UnityEngine.UI.Toggle GetEnglishToggle(object panel)
+        {
+            try { return FIToggleEnglish?.GetValue(panel) as UnityEngine.UI.Toggle; }
+            catch { return null; }
+        }
+
+        public static UnityEngine.UI.ToggleGroup GetLanguageToggleGroup(object panel)
+        {
+            try { return FIToggleGroup?.GetValue(panel) as UnityEngine.UI.ToggleGroup; }
+            catch { return null; }
+        }
+
+        // B-43: ลบ I2.Loc.Localize ใน clone (ไม่งั้นมัน re-localize ทับ label "ไทย")
+        public static void DestroyI2Localize(GameObject go)
+        {
+            if (TLocalize == null) return;
+            foreach (var component in go.GetComponentsInChildren(TLocalize, true))
+                UnityEngine.Object.Destroy(component);
         }
     }
 }
