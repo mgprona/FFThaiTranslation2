@@ -1,0 +1,21 @@
+{
+  "comment": "map key -> ไฟล์หมวด (data ไม่ใช่โค้ด) — เรียงตามลำดับความสำคัญ, ตัวแรกที่ match ชนะ; ชื่อไม่ผันตาม case ของ key",
+  "rules": [
+    {"pattern": "^ACH|^NEW_ACHIEVEMENT", "file": "ACH.json"},
+    {"pattern": "^BuildersData_DisplayName", "file": "Buildings.json"},
+    {"pattern": "^BuildersData_Description", "file": "BuildingDescriptions.json"},
+    {"pattern": "^ResourceInfo", "file": "Resources.json"},
+    {"pattern": "^VillagerState|^VillagerOccupation|^VillagerWindow|^ProfessionsWindow", "file": "Villagers.json"},
+    {"pattern": "^ItemDescription", "file": "Items.json"},
+    {"pattern": "^TechTree", "file": "TechTree.json"},
+    {"pattern": "^StartScreen", "file": "StartScreen.json"},
+    {"pattern": "^TutorialScreen|^LoadingTips|^DF_PlayerTip", "file": "Tutorials.json"},
+    {"pattern": "^Blurb|^BlurbType", "file": "Blurbs.json"},
+    {"pattern": "^UIWidget|Window|^BuildingInfo|^Crop|^UITemple|^Minimap|^SettingsMenu|^HappinessEntry|^ExpenseManager|^UpgradeBonus|^InvalidPlacement|^HelpText", "file": "UI.json"},
+    {"pattern": "^Hotkey|^ControlDisplay", "file": "Controls.json"},
+    {"pattern": "^Credits", "file": "Credits.json"},
+    {"pattern": "^Objectives|^Report|^Event|^Disease|^TTE|^ResourcesWindow", "file": "Misc.json"}
+  ],
+  "fallback": "Other.json",
+  "batching": {"target_size": 200, "note": "plan_batches.py แบ่ง batch ในหมวดตาม target_size และคงบริบท (หน้าจอเดียวกันอยู่ด้วยกัน)"}
+}
