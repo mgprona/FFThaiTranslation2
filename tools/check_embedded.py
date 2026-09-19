@@ -1,0 +1,39 @@
+# G-03 (B-85): fail build when an embedded resource is missing, empty, or invalid JSON.
+# Phase 1 spike: checks spike_test.txt. Phase 2 adds translations_by_key.json, _non_i2.json, thai_font.ttf.
+import json
+import sys
+
+
+def main() -> int:
+    bad = []
+    for path in sys.argv[1:]:
+        try:
+            with open(path, "rb") as f:
+                data = f.read()
+        except OSError as e:
+            bad.append(f"{path}: missing ({e.strerror})")
+            continue
+        if not data.strip():
+            bad.append(f"{path}: empty")
+            continue
+        if path.endswith(".json"):
+            try:
+                json.loads(data.decode("utf-8-sig"))
+            except (ValueError, UnicodeDecodeError) as e:
+                bad.append(f"{path}: invalid json ({e})")
+
+    if not sys.argv[1:]:
+        bad.append("no resource paths given")
+
+    if bad:
+        print("[G-03] build completeness FAILED:")
+        for b in bad:
+            print("  " + b)
+        return 1
+
+    print(f"[G-03] build completeness OK ({len(sys.argv) - 1} resource(s))")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
