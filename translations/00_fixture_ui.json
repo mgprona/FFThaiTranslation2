@@ -1,0 +1,38 @@
+{
+  "MainMenu_Continue": {
+    "en": "Continue",
+    "th": "เล่นต่อ"
+  },
+  "MainMenu_LoadGame": {
+    "en": "Load Game",
+    "th": "โหลดเกม"
+  },
+  "MainMenu_NewSettlement": {
+    "en": "New Settlement",
+    "th": "ตั้งถิ่นฐานใหม่"
+  },
+  "ButtonText_Settings": {
+    "en": "Settings",
+    "th": "ตั้งค่า"
+  },
+  "ButtonText_Exit": {
+    "en": "Exit",
+    "th": "ออกเกม"
+  },
+  "GameSettings_Language": {
+    "en": "Language",
+    "th": "ภาษา"
+  },
+  "GameSettings_Title": {
+    "en": "Game Settings",
+    "th": "ตั้งค่าเกม"
+  },
+  "ACH001_DESC": {
+    "en": "Build a town center",
+    "th": "สร้างศูนย์กลางเมือง"
+  },
+  "ACH001_NAME": {
+    "en": "Founding a Settlement",
+    "th": "การก่อตั้งเมือง"
+  }
+}
