@@ -5,10 +5,10 @@
     <LangVersion>latest</LangVersion>
     <AssemblyName>FFThaiTranslation2</AssemblyName>
     <RootNamespace>FFThaiTranslation2</RootNamespace>
-    <Version>0.2.0</Version>
-    <AssemblyVersion>0.2.0</AssemblyVersion>
-    <FileVersion>0.2.0</FileVersion>
-    <InformationalVersion>0.2.0</InformationalVersion>
+    <Version>0.3.0</Version>
+    <AssemblyVersion>0.3.0</AssemblyVersion>
+    <FileVersion>0.3.0</FileVersion>
+    <InformationalVersion>0.3.0</InformationalVersion>
     <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <GameDir>C:\Program Files (x86)\Steam\steamapps\common\Farthest Frontier\Farthest Frontier (Mono)</GameDir>
@@ -61,7 +61,7 @@
   <ItemGroup>
     <EmbeddedResource Include="translations_by_key.json" LogicalName="FFThaiTranslation2.translations_by_key.json" />
     <EmbeddedResource Include="translations\_non_i2.json" LogicalName="FFThaiTranslation2._non_i2.json" />
-    <!-- Phase 3: assets/thai_font.ttf will be embedded here when the from-scratch font exists -->
+    <EmbeddedResource Include="assets\thai_font.ttf" LogicalName="FFThaiTranslation2.thai_font.ttf" />
   </ItemGroup>
 
   <!-- ข้อมูล runtime ต้อง generate ก่อนตรวจ/ฝัง (AGENTS hard rule 3) -->
@@ -69,9 +69,9 @@
     <Exec Command="python -X utf8 tools\build_translations.py" />
   </Target>
 
-  <!-- G-03 (B-85): build fail ถ้าข้อมูลที่ฝังหาย/ว่าง; Phase 3 เพิ่ม thai_font.ttf เข้ารายการ -->
+  <!-- G-03 (B-85): build fail ถ้าข้อมูล/ฟอนต์ที่ฝังหาย/ว่าง/ผิดรูปแบบ -->
   <Target Name="VerifyEmbeddedResources" BeforeTargets="BeforeBuild">
-    <Exec Command="python -X utf8 tools\check_embedded.py translations_by_key.json translations\_non_i2.json" />
+    <Exec Command="python -X utf8 tools\check_embedded.py translations_by_key.json translations\_non_i2.json assets\thai_font.ttf" />
   </Target>
 
 </Project>

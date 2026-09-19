@@ -31,7 +31,7 @@ namespace FFThaiTranslation2.Typography
                 {
                     if (stream == null)
                     {
-                        ModLog.Font("Embedded font not found (Phase 3 pending) — OS fallbacks only"); // B-52
+                        ModLog.Font("Embedded font not found — OS fallbacks only"); // B-52
                         return;
                     }
                     using (var fs = File.Create(dest))

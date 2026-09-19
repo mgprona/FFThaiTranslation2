@@ -21,6 +21,9 @@ def main() -> int:
                 json.loads(data.decode("utf-8-sig"))
             except (ValueError, UnicodeDecodeError) as e:
                 bad.append(f"{path}: invalid json ({e})")
+        if path.endswith(".ttf"):
+            if data[:4] not in (b"\x00\x01\x00\x00", b"OTTO", b"true", b"ttcf"):
+                bad.append(f"{path}: invalid sfnt magic {data[:4]!r}")
 
     if not sys.argv[1:]:
         bad.append("no resource paths given")
