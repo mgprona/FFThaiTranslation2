@@ -25,7 +25,7 @@
  },
  "StartScreen_Confirmation_RestartGame": {
   "en": "Are you sure you want to <color=#FFC83D>restart</color> this settlement?",
-  "th": "แน่ใจหรือไม่ว่าต้องการ <color=#FFC83D>เริ่มใหม่</color> ถิ่นฐานนี้?"
+  "th": "แน่ใจหรือไม่ว่าต้องการ <color=#FFC83D>เริ่มถิ่นฐานนี้ใหม่</color>?"
  },
  "StartScreen_Custom_Boar_Multiplier": {
   "en": "Boar Multiplier",
@@ -65,7 +65,7 @@
  },
  "StartScreen_Custom_Disable_Animal_Attacks_TT": {
   "en": "Toggle to disable hostile animal spawns on the map. This overrides the Boar and Wolf Multiplier custom settings.",
-  "th": "เปิดเพื่อปิดการเกิดสัตว์ศัตรูบนแผนที่ การตั้งค่านี้จะแทนที่ตัวคูณหมูป่าและหมาป่าในการตั้งค่ากำหนดเอง"
+  "th": "เลือกเพื่อปิดการเกิดสัตว์ศัตรูบนแผนที่ การตั้งค่านี้จะแทนที่ตัวคูณหมูป่าและหมาป่าในการตั้งค่ากำหนดเอง"
  },
  "StartScreen_Custom_Disable_Crop_Diseases": {
   "en": "Disable Crop Diseases",
@@ -73,7 +73,7 @@
  },
  "StartScreen_Custom_Disable_Crop_Diseases_TT": {
   "en": "Toggle to disable crop diseases, which can reduce the yield of Crop Fields.",
-  "th": "เปิดเพื่อปิดโรคพืช ซึ่งสามารถลดผลผลิตของแปลงเพาะปลูก"
+  "th": "เลือกเพื่อปิดโรคพืช ซึ่งสามารถลดผลผลิตของแปลงเพาะปลูก"
  },
  "StartScreen_Custom_Disable_Desirability": {
   "en": "Disable Desirabilty",
@@ -81,7 +81,7 @@
  },
  "StartScreen_Custom_Disable_Desirability_TT": {
   "en": "Toggle to disable the Desirability mechanic, making villagers 100% satisfied with the settlement's desirability.\n\nDesirability upgrade requirements are automatically fulfilled.",
-  "th": "เปิดเพื่อปิดกลไกความน่าอยู่ ทำให้ชาวบ้านพึงพอใจกับความน่าอยู่ของถิ่นฐาน 100%\n\nข้อกำหนดการอัปเกรดด้านความน่าอยู่จะผ่านโดยอัตโนมัติ"
+  "th": "เลือกเพื่อปิดกลไกความน่าอยู่ ทำให้ชาวบ้านพึงพอใจกับความน่าอยู่ของถิ่นฐาน 100%\n\nข้อกำหนดการอัปเกรดด้านความน่าอยู่จะผ่านโดยอัตโนมัติ"
  },
  "StartScreen_Custom_Disable_Diseases": {
   "en": "Disable Villager Diseases",
@@ -89,7 +89,7 @@
  },
  "StartScreen_Custom_Disable_Diseases_TT": {
   "en": "Toggle to disable villager diseases, which can be fatal to villagers.",
-  "th": "เปิดเพื่อปิดโรคของชาวบ้าน ซึ่งอาจถึงแก่ชีวิตได้"
+  "th": "เลือกเพื่อปิดโรคของชาวบ้าน ซึ่งอาจถึงแก่ชีวิตได้"
  },
  "StartScreen_Custom_Disable_Hunger": {
   "en": "Disable Hunger",
@@ -97,7 +97,7 @@
  },
  "StartScreen_Custom_Disable_Hunger_TT": {
   "en": "Toggle to disable the hunger mechanic, making villagers 100% satisfied with the settlement's food supply and allowing villagers to survive without food.",
-  "th": "เปิดเพื่อปิดกลไกความหิว ทำให้ชาวบ้านพึงพอใจกับปริมาณอาหารของถิ่นฐาน 100% และสามารถอยู่รอดได้โดยไม่มีอาหาร"
+  "th": "เลือกเพื่อปิดกลไกความหิว ทำให้ชาวบ้านพึงพอใจกับปริมาณอาหารของถิ่นฐาน 100% และสามารถอยู่รอดได้โดยไม่มีอาหาร"
  },
  "StartScreen_Custom_Disable_Raider_Attacks": {
   "en": "Disable Raider Attacks",
@@ -105,7 +105,7 @@
  },
  "StartScreen_Custom_Disable_Raider_Attacks_TT": {
   "en": "Toggle to disable Invading Armies and Raiders from assaulting your settlement. Raider Camps will not appear on the map.\n\nUse this setting instead of the Pacifist game option if you wish to disable raiders but still play with aggressive animals.",
-  "th": "เปิดเพื่อปิดการโจมตีถิ่นฐานจากกองทัพรุกรานและโจร ค่ายโจรจะไม่ปรากฏบนแผนที่\n\nใช้การตั้งค่านี้แทนตัวเลือกเกมสันติภาพ หากต้องการปิดโจรแต่ยังเล่นกับสัตว์ที่ก้าวร้าว"
+  "th": "เลือกเพื่อปิดการโจมตีถิ่นฐานจากกองทัพรุกรานและโจร ค่ายโจรจะไม่ปรากฏบนแผนที่\n\nใช้การตั้งค่านี้แทนตัวเลือกเกมสันติภาพ หากต้องการปิดโจรแต่ยังเล่นกับสัตว์ดุร้าย"
  },
  "StartScreen_Custom_Disable_Spirituality": {
   "en": "Disable Spirituality",
@@ -113,7 +113,7 @@
  },
  "StartScreen_Custom_Disable_Spirituality_TT": {
   "en": "Toggle to disable the Spirituality mechanic, making villagers 100% satisfied with the settlement's spirituality.\n\nRelics will no longer be sold by merchants or drop from raiders. Excavation Sites will not appear on the map.",
-  "th": "เปิดเพื่อปิดกลไกจิตวิญญาณ ทำให้ชาวบ้านพึงพอใจกับจิตวิญญาณของถิ่นฐาน 100%\n\nพ่อค้าจะไม่ขายและโจรจะไม่ทิ้งวัตถุโบราณอีกต่อไป แหล่งขุดค้นจะไม่ปรากฏบนแผนที่"
+  "th": "เลือกเพื่อปิดกลไกจิตวิญญาณ ทำให้ชาวบ้านพึงพอใจกับจิตวิญญาณของถิ่นฐาน 100%\n\nพ่อค้าจะไม่ขายและโจรจะไม่ทิ้งวัตถุโบราณอีกต่อไป แหล่งขุดค้นจะไม่ปรากฏบนแผนที่"
  },
  "StartScreen_Custom_Enable_Free_Buildings": {
   "en": "Enable Free Buildings",
@@ -277,19 +277,19 @@
  },
  "StartScreen_Difficulty_Detail_Wildlife_Hard_Tooltip": {
   "en": "As challenge level increases, more aggressive animals will spawn more often, while deer populations decline slightly.\n<color=\"#66FF66\">\nDeer: Average\nBoar: Average\nWolves: Average\nBears: Rare\n</color>",
-  "th": "เมื่อระดับความท้าทายสูงขึ้น สัตว์ที่ก้าวร้าวจะปรากฏตัวบ่อยขึ้น ขณะที่จำนวนกวางลดลงเล็กน้อย\n<color=\"#66FF66\">\nกวาง: ปานกลาง\nหมูป่า: ปานกลาง\nหมาป่า: ปานกลาง\nหมี: หายาก\n</color>"
+  "th": "เมื่อระดับความท้าทายสูงขึ้น สัตว์ดุร้ายจะปรากฏตัวบ่อยขึ้น ขณะที่จำนวนกวางลดลงเล็กน้อย\n<color=\"#66FF66\">\nกวาง: ปานกลาง\nหมูป่า: ปานกลาง\nหมาป่า: ปานกลาง\nหมี: หายาก\n</color>"
  },
  "StartScreen_Difficulty_Detail_Wildlife_Normal_Tooltip": {
   "en": "As challenge level increases, more aggressive animals will spawn more often, while deer populations decline slightly.\n<color=\"#66FF66\">\nDeer: Plentiful\nBoar: Rare\nWolves: Rare\nBears: Extremely Rare\n</color>",
-  "th": "เมื่อระดับความท้าทายสูงขึ้น สัตว์ที่ก้าวร้าวจะปรากฏตัวบ่อยขึ้น ขณะที่จำนวนกวางลดลงเล็กน้อย\n<color=\"#66FF66\">\nกวาง: อุดมสมบูรณ์\nหมูป่า: หายาก\nหมาป่า: หายาก\nหมี: หายากมาก\n</color>"
+  "th": "เมื่อระดับความท้าทายสูงขึ้น สัตว์ดุร้ายจะปรากฏตัวบ่อยขึ้น ขณะที่จำนวนกวางลดลงเล็กน้อย\n<color=\"#66FF66\">\nกวาง: อุดมสมบูรณ์\nหมูป่า: หายาก\nหมาป่า: หายาก\nหมี: หายากมาก\n</color>"
  },
  "StartScreen_Difficulty_Detail_Wildlife_Tooltip": {
   "en": "As challenge level increases, more aggressive animals such as boars, wolves and bears spawn, while deer populations decline slightly.",
-  "th": "เมื่อระดับความท้าทายสูงขึ้น สัตว์ที่ก้าวร้าวมากขึ้นเช่นหมูป่า หมาป่า และหมีจะปรากฏตัว ขณะที่จำนวนกวางลดลงเล็กน้อย"
+  "th": "เมื่อระดับความท้าทายสูงขึ้น สัตว์ดุร้าย เช่น หมูป่า หมาป่า และหมี จะเกิดมากขึ้น ขณะที่จำนวนกวางลดลงเล็กน้อย"
  },
  "StartScreen_Difficulty_Detail_Wildlife_VeryHard_Tooltip": {
   "en": "As challenge level increases, more aggressive animals will spawn more often, while deer populations decline slightly.\n<color=\"#66FF66\">\nDeer: Rare\nBoar: Plentiful\nWolves: Plentiful\nBears: Average\n</color>",
-  "th": "เมื่อระดับความท้าทายสูงขึ้น สัตว์ที่ก้าวร้าวจะปรากฏตัวบ่อยขึ้น ขณะที่จำนวนกวางลดลงเล็กน้อย\n<color=\"#66FF66\">\nกวาง: หายาก\nหมูป่า: อุดมสมบูรณ์\nหมาป่า: อุดมสมบูรณ์\nหมี: ปานกลาง\n</color>"
+  "th": "เมื่อระดับความท้าทายสูงขึ้น สัตว์ดุร้ายจะปรากฏตัวบ่อยขึ้น ขณะที่จำนวนกวางลดลงเล็กน้อย\n<color=\"#66FF66\">\nกวาง: หายาก\nหมูป่า: อุดมสมบูรณ์\nหมาป่า: อุดมสมบูรณ์\nหมี: ปานกลาง\n</color>"
  },
  "StartScreen_Difficulty_Easy": {
   "en": "Pioneer",
@@ -377,11 +377,11 @@
  },
  "StartScreen_Difficulty_Tooltip_PacifistMode": {
   "en": "Pacifist disables raiding parties, invading armies, and aggressive animals like wolves and bears.",
-  "th": "โหมดสันติภาพจะปิดกลุ่มโจร กองทัพรุกราน และสัตว์ที่ก้าวร้าวอย่างหมาป่าและหมี"
+  "th": "โหมดสันติภาพจะปิดกลุ่มโจร กองทัพรุกราน และสัตว์ดุร้ายอย่างหมาป่าและหมี"
  },
  "StartScreen_Difficulty_Tooltip_PacifistModePetDLC": {
   "en": "Toggle on to disable foxes and groundhogs from spawning in the Cats and Dogs DLC, for a more relaxed experience.",
-  "th": "เปิดเพื่อปิดการเกิดของสุนัขจิ้งจอกและมาร์มอตใน DLC Cats and Dogs เพื่อประสบการณ์ที่ผ่อนคลายยิ่งขึ้น"
+  "th": "เลือกเพื่อปิดการเกิดของสุนัขจิ้งจอกและมาร์มอตใน DLC Cats and Dogs เพื่อประสบการณ์ที่ผ่อนคลายยิ่งขึ้น"
  },
  "StartScreen_Difficulty_Tooltip_RandomName": {
   "en": "Choose Random Settlement Name",

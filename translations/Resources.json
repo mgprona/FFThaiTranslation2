@@ -93,7 +93,7 @@
  },
  "ResourceInfo_Description_Bear": {
   "en": "Bears are aggressive animals that pose a significant danger to villagers and livestock. Bears are also very curious animals, and will rummage through stores of goods looking for food. Provides meat, hides, and tallow if butchered by a hunter.",
-  "th": "หมีเป็นสัตว์ก้าวร้าวที่เป็นอันตรายอย่างมากต่อชาวบ้านและปศุสัตว์ หมีเป็นสัตว์ที่อยากรู้อยากเห็นมากและจะคุ้ยเขี่ยคลังสินค้าเพื่อหาอาหาร ให้เนื้อสัตว์ หนังสัตว์ และไขมันสัตว์เมื่อนายพรานชำแหละ"
+  "th": "หมีเป็นสัตว์ดุร้ายที่เป็นอันตรายอย่างมากต่อชาวบ้านและปศุสัตว์ หมีเป็นสัตว์ที่อยากรู้อยากเห็นมากและจะคุ้ยเขี่ยคลังสินค้าเพื่อหาอาหาร ให้เนื้อสัตว์ หนังสัตว์ และไขมันสัตว์เมื่อนายพรานชำแหละ"
  },
  "ResourceInfo_Description_BeaverLodge": {
   "en": "A beaver's home.",
@@ -225,7 +225,7 @@
  },
  "ResourceInfo_Description_DireWolf": {
   "en": "Dire Wolves are aggressive animals that pose a moderate danger to villagers and livestock. Provides meat, hides, and tallow if butchered by a hunter.",
-  "th": "หมาป่าดุร้ายเป็นสัตว์ก้าวร้าวที่เป็นอันตรายระดับปานกลางต่อชาวบ้านและปศุสัตว์ ให้เนื้อสัตว์ หนังสัตว์ และไขมันสัตว์เมื่อนายพรานชำแหละ"
+  "th": "หมาป่าดุร้ายเป็นสัตว์ดุร้ายที่เป็นอันตรายระดับปานกลางต่อชาวบ้านและปศุสัตว์ ให้เนื้อสัตว์ หนังสัตว์ และไขมันสัตว์เมื่อนายพรานชำแหละ"
  },
  "ResourceInfo_Description_Dog": {
   "en": "Dogs wander the settlement and scare away pests such as Deer, Foxes, and Groundhogs. They can accompany Hunters to protect them from wildlife and with Rat Catchers to increase their effectiveness. Dogs are bred as pets at the Dog Kennel.",
@@ -373,7 +373,7 @@
  },
  "ResourceInfo_Description_Human": {
   "en": "Humans are aggressive and pose a significant danger to villagers and livestock. Humans are also very curious animals, and will rummage through stores of goods looking for food. Provides meat, hides, and tallow if butchered by a hunter.",
-  "th": "มนุษย์เป็นสัตว์ก้าวร้าวที่เป็นอันตรายอย่างมากต่อชาวบ้านและปศุสัตว์ มนุษย์เป็นสัตว์ที่อยากรู้อยากเห็นมากและจะคุ้ยเขี่ยคลังสินค้าเพื่อหาอาหาร ให้เนื้อสัตว์ หนังสัตว์ และไขมันสัตว์เมื่อนายพรานชำแหละ"
+  "th": "มนุษย์เป็นสัตว์ดุร้ายที่เป็นอันตรายอย่างมากต่อชาวบ้านและปศุสัตว์ มนุษย์เป็นสัตว์ที่อยากรู้อยากเห็นมากและจะคุ้ยเขี่ยคลังสินค้าเพื่อหาอาหาร ให้เนื้อสัตว์ หนังสัตว์ และไขมันสัตว์เมื่อนายพรานชำแหละ"
  },
  "ResourceInfo_Description_Iron": {
   "en": "A gathered supply of iron.",
@@ -653,7 +653,7 @@
  },
  "ResourceInfo_Description_Wolf": {
   "en": "Wolves are aggressive animals that pose a moderate danger to villagers and livestock. Provides meat, hides, and tallow if butchered by a hunter.",
-  "th": "หมาป่าเป็นสัตว์ก้าวร้าวที่เป็นอันตรายระดับปานกลางต่อชาวบ้านและปศุสัตว์ ให้เนื้อสัตว์ หนังสัตว์ และไขมันสัตว์เมื่อนายพรานชำแหละ"
+  "th": "หมาป่าเป็นสัตว์ดุร้ายที่เป็นอันตรายระดับปานกลางต่อชาวบ้านและปศุสัตว์ ให้เนื้อสัตว์ หนังสัตว์ และไขมันสัตว์เมื่อนายพรานชำแหละ"
  },
  "ResourceInfo_Description_WolfCarcass": {
   "en": "Carcass of a slain wolf",

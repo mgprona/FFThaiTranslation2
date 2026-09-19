@@ -433,7 +433,7 @@
  },
  "ACH055_DESC": {
   "en": "Recover all loot after getting robbed by raiders on non-pacifist Vanquisher Difficulty.",
-  "th": "กู้ของที่ถูกโจรปล้นไปคืนมาให้ครบในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+  "th": "ชิงของที่ถูกโจรปล้นไปคืนมาให้ครบ ในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
  },
  "ACH055_NAME": {
   "en": "Not on My Watch",
@@ -521,7 +521,7 @@
  },
  "ACH066_DESC": {
   "en": "Survive for 10 consecutive years on non-pacifist Vanquisher Difficulty while the Ark of the Vengeful Dead is active within your Temple.",
-  "th": "รอดชีวิตติดต่อกัน 10 ปีในระดับความยากผู้พิชิตแบบเปิดการต่อสู้ขณะที่หีบแห่งผู้ตายอาฆาตทำงานอยู่ในวิหาร"
+  "th": "รอดชีวิตติดต่อกัน 10 ปีในระดับความยากผู้พิชิตแบบเปิดการต่อสู้ ขณะที่หีบแห่งผู้ตายอาฆาตทำงานอยู่ในวิหาร"
  },
  "ACH066_NAME": {
   "en": "Vengeful Vanquisher",
