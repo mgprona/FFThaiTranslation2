@@ -22,7 +22,9 @@ Greenfield rewrite (mod #2) of the Thai translation mod for Farthest Frontier. *
 ## Environment (verified)
 
 - Game: `C:\Program Files (x86)\Steam\steamapps\common\Farthest Frontier\Farthest Frontier (Mono)\` (Mods, MelonLoader\Latest.log). Mod #1 is parked in `Mods_disabled\` during v2 development — move it back only when testing mod #1.
-- **In-game testing (verified 2026-09-19):** launch the Mono build directly — `Farthest Frontier (Mono)\Farthest Frontier.exe` with the Steam client running. Launching `steam://rungameid/1044720` did NOT load MelonLoader / did not start the Mono build (Steam's default Play path runs the IL2CPP build at the parent folder).
+- **In-game testing (verified 2026-09-19 22:45):** ต้องกด **Play ใน Steam client** เท่านั้น — Steam จะเปิด Mono build ให้ (หน้าจอขึ้น `v1.1.2a (Mono)` + MelonLoader โหลด mod + log ที่ `MelonLoader\Latest.log`)
+- **ห้ามรัน exe ตรง:** `Farthest Frontier (Mono)\Farthest Frontier.exe` (หรือ `steam://rungameid`) ทำให้ Steam เปิด IL2CPP instance ที่ parent folder ตามมาอีกตัว (สองอินสแตนซ์ชนกัน + Melon console ทับจอ) — incident 2026-09-19 22:39
+- **คลิก UI ในเกม:** Settings dialog เป็น Unity UI ไม่มี accessibility tree — หาพิกัดจาก screenshot full-res (คำนวณด้วย PIL/pixel grid) อย่าประเมินจากภาพย่อ (hitbox ปุ่มแคบ; พลาดง่าย)
 - Toolchain: git 2.54, Python 3.14.7, .NET SDK 10.0.401.
 - **PowerShell console mangles Thai/UTF-8:** always run Python as `python -X utf8 ...`; never inline Thai text in `python -c`/`\x`/`\u` escapes — write a temp script file instead.
 - Build (mod): `dotnet build -c Release` — the only build flow. Deploy = copy DLL to game `Mods\`; verify deployed hash matches `bin\Release`.
