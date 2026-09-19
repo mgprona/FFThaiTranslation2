@@ -1,0 +1,42 @@
+# AGENTS.md — FFThaiTranslation2
+
+Greenfield rewrite (mod #2) of the Thai translation mod for Farthest Frontier. **Parity scope** with mod #1 (`C:\Users\MennzKTR\repo\FFThaiTranslation`) — same feature set, rebuilt architecture, QA built in from day one. Everything is written from scratch: runtime C#, toolchain, glossary, translations, font pipeline. Mod #1 keeps shipping until v2 is demonstrably better.
+
+## Phase 0 (current) — docs before code
+
+- Do NOT write runtime code, translations, or font pipeline code until the Phase 0 specs are reviewed and approved.
+- Phase 0 deliverables live in `doc/`: `BEHAVIOR_SPEC.md`, `ARCHITECTURE.md`, `TRANSLATION_SYSTEM.md`, `FONT_PIPELINE.md`, `QA_GATES.md`, `RELEASE_PLAN.md`.
+- Work order: BEHAVIOR_SPEC first (everything else derives from it).
+
+## Hard rules
+
+1. **Never install mod #1 and mod #2 together in `Mods\`.** Both inject language "Thai" into I2 and patch `TMP_Text.set_text` / the settings panel → they fight. Before any in-game test of mod #2, confirm `FFThaiTranslation.dll` (mod #1) is NOT in the game's Mods folder.
+2. **No copying from mod #1.** Code: write fresh (old code is reference-only for behavior archaeology). Translations: **blind** — translate from the EN source without reading mod #1's Thai; old translations may only be used as a *post-hoc diff signal* after a batch is reviewed and locked, never as input.
+3. **One canonical truth per topic.** Never edit generated files by hand (`translations_by_key.json`-equivalents). Glossary is the terminology truth; changes go through it.
+4. **QA gates before every commit** that touches runtime, translations, or font. A red gate blocks the commit. Gates are defined in `doc/QA_GATES.md`.
+5. **Identity:** assembly/MelonInfo `FFThaiTranslation2` — do not reuse mod #1's assembly name or Workshop item. New Workshop item is created only at release time (Phase 6).
+6. **Runtime constraints (parity with mod #1):** `net472`, MelonLoader 0.7.0 (Unity 2022.3 Mono), single-file DLL distribution, all resources embedded (font + translation data). No new runtime dependencies.
+7. **Commits:** concise conventional style (`feat:`, `fix:`, `docs:`, `chore:`, `test:`), Thai/EN mix ok. No empty commits.
+8. **Never commit secrets.** Steam credentials etc. stay out of the repo.
+
+## Environment (verified)
+
+- Game: `C:\Program Files (x86)\Steam\steamapps\common\Farthest Frontier\Farthest Frontier (Mono)\` (Mods, MelonLoader\Latest.log).
+- Toolchain: git 2.54, Python 3.14.7, .NET SDK 10.0.401.
+- **PowerShell console mangles Thai/UTF-8:** always run Python as `python -X utf8 ...`; never inline Thai text in `python -c`/`\x`/`\u` escapes — write a temp script file instead.
+- Build (mod): `dotnet build -c Release` — the only build flow. Deploy = copy DLL to game `Mods\`; verify deployed hash matches `bin\Release`.
+
+## Repo layout
+
+```text
+src\            C# runtime (created in Phase 1; laid out per doc/ARCHITECTURE.md)
+tools\          Python toolchain: translation pipeline, font pipeline, QA gates, release
+translations\   Source of truth per-category translation files + _glossary.json
+assets\         Fonts and other embedded resources
+doc\            Phase 0 specs + knowledge notes
+workshop\       Steam Workshop description sources + release checklist
+```
+
+## Reference material (read-only)
+
+Mod #1 repo: `C:\Users\MennzKTR\repo\FFThaiTranslation` — `doc/KNOWLEDGE.md` (game internals), `doc/THAI_MOD_PLAYBOOK.md` (modding playbook), `doc/AUDIT_2026-08-29.md` (translation audit method), `doc/PROJECT_COMPARISON.md` (vs the FFT prototype), `AGENTS.md` (hard-won runtime contracts), git history (bug fixes = requirements). Treat all of it as *requirements archaeology*, not code to copy.
