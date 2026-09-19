@@ -204,9 +204,8 @@ def build(profile_path, auto=False, write=False):
     if check["head"].created != HEAD_EPOCH or check["head"].modified != HEAD_EPOCH:
         raise SystemExit("[FAIL] head timestamp ไม่คงที่ (determinism เสีย)")
     sha = hashlib.sha256(font_out.read_bytes()).hexdigest()
-    print(
-        f"[OK] Saved {font_out.relative_to(ROOT)} ({font_out.stat().st_size:,} bytes)"
-    )
+    shown = font_out.relative_to(ROOT) if font_out.is_relative_to(ROOT) else font_out
+    print(f"[OK] Saved {shown} ({font_out.stat().st_size:,} bytes)")
     print(f"[OK] self-check: 27/27 PUA in cmap | sha256 {sha}")
 
 
