@@ -77,8 +77,12 @@ def main() -> int:
 
     errors = []
     fixed = 0
+    skipped_empty_en = 0
     for key, th in th_entries.items():
         en = en_entries[key]
+        if not en.strip():
+            skipped_empty_en += 1  # EN ว่าง = เกม fallback เอง; ไม่เก็บ entry
+            continue
         for f in fixes:
             if f["bad"] in th:
                 th = th.replace(f["bad"], f["good"])
@@ -136,6 +140,8 @@ def main() -> int:
             print(f"[OK] fixture ว่างทั้งหมด — ลบ {path.name}")
 
     for key, th in th_entries.items():
+        if not en_entries[key].strip():
+            continue  # EN ว่าง = ข้าม (เกม fallback เอง)
         merged[key] = {"en": en_entries[key], "th": th}
     target.write_text(
         json.dumps(merged, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
@@ -153,7 +159,8 @@ def main() -> int:
         )
 
     print(
-        f"[OK] batch {batch} ({category}) imported {len(th_entries)} entries → {target.name} (fixes applied {fixed})"
+        f"[OK] batch {batch} ({category}) imported {len(th_entries) - skipped_empty_en} entries → {target.name} "
+        f"(fixes applied {fixed}, skipped empty-EN {skipped_empty_en})"
     )
     return 0
 
