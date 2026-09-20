@@ -30,11 +30,11 @@
 - Create: `tools/term_categories.json`
 - Create: `translations/_glossary.json` (draft → lock หลังผู้ใช้อนุมัติ)
 
-- [ ] `extract_terms.py`: parse `resources.assets` (anchor `ACH001_DESC`, TermData sequential) → `dump/i2_terms.json` `{key: {en, type}}`; validate: จำนวนเทียบ runtime log (5988), anchor sanity, sample non-ASCII check; skip prefixes `VillagerNames|SettlementNames|MilitaryCompanyNames`
-- [ ] `term_categories.json`: regex → filename ตาม key ชุดจริง (ACH, Buildings, Jobs, Items, UI*, Tutorial*, …)
-- [ ] วิเคราะห์ corpus: คำเดี่ยวเกิดซ้ำสูง (Town Center, Shelter, Villager, …) + proper nouns → ร่าง glossary vocabulary 60-80 คำ + style S-01..S-08 + fixes (ถ้ามี)
-- [ ] **หยุด: ผู้ใช้อนุมัติ glossary** → commit `translations/_glossary.json` (version 1)
-- [ ] Commit: `feat: phase-4 term extractor + categories + glossary v1 (locked)`
+- [x] `extract_terms.py`: parse `resources.assets` (anchor `ACH001_DESC`, TermData sequential) → `dump/i2_terms.json` `{key: {en, type}}`; validate: จำนวนเทียบ runtime log (5988), anchor sanity, sample non-ASCII check; skip prefixes `VillagerNames|SettlementNames|MilitaryCompanyNames`
+- [x] `term_categories.json`: regex → filename ตาม key ชุดจริง (ACH, Buildings, Jobs, Items, UI*, Tutorial*, …)
+- [x] วิเคราะห์ corpus: คำเดี่ยวเกิดซ้ำสูง (Town Center, Shelter, Villager, …) + proper nouns → ร่าง glossary vocabulary 60-80 คำ + style S-01..S-08 + fixes (ถ้ามี)
+- [x] **หยุด: ผู้ใช้อนุมัติ glossary** → commit `translations/_glossary.json` (version 1)
+- [x] Commit: `feat: phase-4 term extractor + categories + glossary v1 (locked)`
 
 ### T-M2: Batch pilot (2-3 batches)
 
@@ -65,13 +65,19 @@
 
 ### T-M4: Coverage 100% + diff-vs-mod1
 
-- [ ] `diff_vs_mod1.py`: เทียบ key ต่อ key กับ translations.json ของ mod #1 (อ่านได้อย่างเดียว) → report เฉพาะจุดต่างมีความหมาย
-- [ ] triage report กับผู้ใช้ (ไม่แก้ตาม report โดยไม่ตรวจ)
+- [x] `diff_vs_mod1.py`: เทียบ key ต่อ key กับ translations.json ของ mod #1 (อ่านได้อย่างเดียว) → report เฉพาะจุดต่างมีความหมาย
+- [x] triage report กับผู้ใช้ (ไม่แก้ตาม report โดยไม่ตรวจ)
+
+**ผล T-M4 (2026-09-20):** `tools/diff_vs_mod1.py` + `doc/2026-09-20-diff-vs-mod1.md` — triage แล้ว; พบ violation การใช้ mod#1 เป็น input ในงาน non-I2 → แก้ด้วย blind re-translation (commit `693fbc7`)
 
 ### T-M5: Final QA + freeze
 
-- [ ] non-I2 dict ครบ (`_non_i2.json` จาก `[EN?]` dump + ตรวจ key ซ้ำ/ชน glossary)
-- [ ] G1/G2/G3 + G5 เต็มรูปแบบ (รวม non-I2 ในเกม) → freeze v1 + tag ภายใน (ยังไม่ release — Phase 6)
+- [x] non-I2 dict ครบ (`_non_i2.json` จาก `[EN?]` dump + ตรวจ key ซ้ำ/ชน glossary)
+- [x] G1/G2/G3 + G5 เต็มรูปแบบ (รวม non-I2 ในเกม) → freeze v1 + tag ภายใน (ยังไม่ release — Phase 6)
+
+**ผล T-M5 (2026-09-20):** non-I2 = 704 canonical (blind re-translation 193 คำ, ไม่พึ่ง mod#1); G1 ✅ 0 warnings; G2 ✅ 100% parity 6,065 strings; G3 ✅ blockers=0 (5,345)
+- G5: crash incident (TMP setter recursion จาก self-mapped key) → fix commit `589f121`; smoke ซ้ำผ่าน — เมนู/Settings→ภาษา/ในเกม (ผู้ใช้ทดสอบเอง) — หลักฐาน `dump/gates/20260920-131633-phase4-g5-fixed/` + `doc/2026-09-20-phase4-g5-smoke.md`
+- DLL ที่ freeze: `39BCE473E5813331553D27F490F38423C03833074DE1239EEAED0C22E15F854A`
 
 ## Acceptance (จบ Phase 4)
 

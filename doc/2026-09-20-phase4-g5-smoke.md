@@ -36,5 +36,5 @@ deploy ตรงกับ `bin\Release`, เปิดเกมผ่าน Steam
 
 ## Gaps / ยังไม่ครอบคลุมในรอบนี้
 
-- ยังไม่ได้เข้า save จริง (in-game screens: Trading Post/TechTree/TownOverview/tooltip) — เมนูกับ Settings เท่านั้น
+- ~~ยังไม่ได้เข้า save จริง~~ → ผู้ใช้ทดสอบในเกมเอง (ในเซฟ) 2026-09-20 หลัง fix: "ดูดีใช้ได้" (human acceptance)
 - ยังไม่ทดสอบ dropdown เปลี่ยนภาษาสลับไป-กลับในรอบนี้ (Phase 3 เคยทดสอบ; รอบนี้ดูค่า persisted เท่านั้น)
