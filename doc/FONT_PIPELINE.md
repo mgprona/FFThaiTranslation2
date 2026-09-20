@@ -50,8 +50,9 @@
   - mark: วรรณยุกต์ 5 + สระบน 7 + สระล่าง 3 + ำ + ํ
   - รูปแบบ: เดี่ยว, base+upper, base+tone, base+upper+tone, base+lower, base+tone(+ำ/ํ), คำจริงจาก dictionary
 - วิธีวัด (ตามบทเรียนที่พิสูจน์แล้ว): render 48px, padding ใหญ่กันการ clip ของ PUA ที่ถูกเลื่อน, paste mark ที่ตำแหน่ง advance ของ base, นับ overlap pixel — เกิน threshold = fail
-- output: รายงาน + ภาพเคสที่ fail; เกณฑ์ผ่าน: **0 collision**
-- runtime เป้าหมาย: ไม่เกินไม่กี่นาที (ประมวลผลเป็นชุด batch ได้)
+- output: รายงาน + ภาพเคสที่ fail; เกณฑ์ผ่าน: **0 collision ที่ไม่รู้จัก** (unexpected)
+- **Allowlist (2026-09-20):** คู่ glyph ที่รีวิวแล้วว่าเป็น "tail touch" ระหว่าง glyph ข้างเคียง (tone `.low` × สระนำ ไ/ใ/โ, สระอี × ใ) อยู่ใน `tools/font/collision_allowlist.json` พร้อม max px ต่อคู่ — เกิดจาก TMP ไม่มี GPOS + mark advance=0 (parity กับ mod #1). คู่ใหม่นอกลิสต์ หรือคู่เดิมที่เกิน max = gate แดง; หลักฐาน triage: `dump/triage/shots/overlay_*.png` + `doc/2026-09-20-phase5-result.md`
+- runtime: corpus เต็ม 8,600 clusters ~2s (fast crop เฉพาะ bbox ที่ทับ + cache ตาม hash(font+corpus+allowlist))
 
 ## 5. Visual review (มนุษย์)
 
