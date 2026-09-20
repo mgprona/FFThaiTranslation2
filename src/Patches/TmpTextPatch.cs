@@ -21,7 +21,9 @@ namespace FFThaiTranslation2.Patches
                 if (LanguageState.IsThai && TranslationStore.NonI2Count > 0 && !ThaiTextShaper.ContainsThai(text)
                     && text.Length < 64 && TranslationStore.TryGetNonI2(text, out string translated))
                 {
-                    __instance.text = ThaiTextShaper.AdjustThaiText(translated);
+                    string replaced = ThaiTextShaper.AdjustThaiText(translated);
+                    // ห้ามเขียนทับด้วยค่าเดิม: คีย์ที่ map เป็นตัวเอง (เช่น PageUp) จะทำให้ setter เรียกซ้ำไม่จำกัด (incident 2026-09-20)
+                    if (replaced != text) __instance.text = replaced;
                     return;
                 }
 
