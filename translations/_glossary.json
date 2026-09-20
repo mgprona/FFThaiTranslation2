@@ -1,7 +1,7 @@
 {
-  "version": 6,
+  "version": 7,
   "status": "locked",
-  "comment": "v6 2026-09-19: ล็อกคำทหาร/สถานะ/UI จากรีวิว wave 5 (Archer, Pikeman, Overlay, Cooldown, Lord ฯลฯ) — v5 items/อาหาร; v1 corpus",
+  "comment": "v7 2026-09-19: คำเกษตร/สมาคมช่างก่อน Wave 6A (Leek, Cabbage, guilds ฯลฯ) — v6 ทหาร/UI; v5 items; v1 corpus",
   "vocabulary": [
     {
       "en": "Town Center",
@@ -1279,6 +1279,75 @@
     {
       "en": "Brewery",
       "th": "โรงเบียร์"
+    },
+    {
+      "en": "Leek",
+      "th": "กระเทียมต้น",
+      "note": "Leeks ใช้รูปเดียวกัน"
+    },
+    {
+      "en": "Cabbage",
+      "th": "กะหล่ำปลี"
+    },
+    {
+      "en": "Peas",
+      "th": "ถั่วลันเตา"
+    },
+    {
+      "en": "Clover",
+      "th": "โคลเวอร์"
+    },
+    {
+      "en": "Crypt",
+      "th": "สุสานใต้ดิน"
+    },
+    {
+      "en": "Clay Pit",
+      "th": "บ่อดินเหนียว"
+    },
+    {
+      "en": "Sand Pit",
+      "th": "บ่อทราย"
+    },
+    {
+      "en": "Deep Clay Deposit",
+      "th": "แหล่งดินเหนียวลึก"
+    },
+    {
+      "en": "Soil Fertility",
+      "th": "ความอุดมสมบูรณ์ของดิน"
+    },
+    {
+      "en": "Yield",
+      "th": "ผลผลิต"
+    },
+    {
+      "en": "The Armaments Guild",
+      "th": "สมาคมยุทโธปกรณ์"
+    },
+    {
+      "en": "The Artisans Guild",
+      "th": "สมาคมช่างศิลป์"
+    },
+    {
+      "en": "The Clothiers Guild",
+      "th": "สมาคมช่างเสื้อผ้า"
+    },
+    {
+      "en": "The Culinarians Guild",
+      "th": "สมาคมผู้ประกอบอาหาร"
+    },
+    {
+      "en": "The Metallurgy Guild",
+      "th": "สมาคมโลหกรรม"
+    },
+    {
+      "en": "The Miners Guild",
+      "th": "สมาคมคนเหมือง"
+    },
+    {
+      "en": "The Woodworkers Guild",
+      "th": "สมาคมช่างไม้"
     }
   ],
   "proper_nouns": [

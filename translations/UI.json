@@ -1,0 +1,2402 @@
+{
+ "BuildingInfoWindow_ProductionHalted": {
+  "en": "Production Halted",
+  "th": "การผลิตหยุดชะงัก"
+ },
+ "BuildingInfoWindow_Tooltip_Deactivation": {
+  "en": "Toggle activity at this building.",
+  "th": "สลับเปิด/ปิดการทำงานของสิ่งก่อสร้างนี้"
+ },
+ "BuildingInfo_ArmorTooltip": {
+  "en": "Armor: {0:N0}\nIncoming damage is reduced by a building's armor.",
+  "th": "เกราะ: {0:N0}\nความเสียหายที่ได้รับจะลดลงตามเกราะของสิ่งก่อสร้าง"
+ },
+ "BuildingInfo_AvailableResources": {
+  "en": "Available Resources",
+  "th": "ทรัพยากรที่มี"
+ },
+ "BuildingInfo_BuildingInfoLabel": {
+  "en": "Building Info:",
+  "th": "ข้อมูลสิ่งก่อสร้าง:"
+ },
+ "BuildingInfo_ButtonDisband": {
+  "en": "Disband Company",
+  "th": "ยุบกองร้อย"
+ },
+ "BuildingInfo_ButtonFlagCombat": {
+  "en": "Flag Combat Area",
+  "th": "กำหนดพื้นที่การต่อสู้"
+ },
+ "BuildingInfo_ButtonGuildArmaments": {
+  "en": "The Armaments Guild provides support for the production of armor, arrows, bows, crossbows, shields, and weapons for the settlement's troops.",
+  "th": "สมาคมยุทโธปกรณ์สนับสนุนการผลิตเกราะ ลูกธนู ธนู หน้าไม้ โล่ และอาวุธสำหรับกองกำลังของถิ่นฐาน"
+ },
+ "BuildingInfo_ButtonGuildArtisans": {
+  "en": "The Artisans Guild manages the production of the finest luxury items such as beer, candles, glassware, and pottery.",
+  "th": "สมาคมช่างศิลป์ดูแลการผลิตของหรูหราชั้นเยี่ยม เช่น เบียร์ เทียน เครื่องแก้ว และเครื่องปั้นดินเผา"
+ },
+ "BuildingInfo_ButtonGuildClothiers": {
+  "en": "The Clothiers Guild oversees the production of clothes, coats, and shoes.",
+  "th": "สมาคมช่างเสื้อผ้าดูแลการผลิตเสื้อผ้า เสื้อกันหนาว และรองเท้า"
+ },
+ "BuildingInfo_ButtonGuildCulinarians": {
+  "en": "The Culinarians Guild ensures that bread, cheese, and preserves are produced to the utmost standards.",
+  "th": "สมาคมผู้ประกอบอาหารรับประกันว่าขนมปัง ชีส และผลไม้ถนอมอาหารผลิตได้ตามมาตรฐานสูงสุด"
+ },
+ "BuildingInfo_ButtonGuildMetallurgy": {
+  "en": "The Metallurgy Guild oversees the heavy industry involved in the production of heavy tools, gold ingots, iron ingots, and tools.",
+  "th": "สมาคมโลหกรรมดูแลภาคอุตสาหกรรมหนักที่เกี่ยวข้องกับการผลิตเครื่องมือหนัก ทองแท่ง เหล็กแท่ง และเครื่องมือ"
+ },
+ "BuildingInfo_ButtonGuildMiners": {
+  "en": "The Miners Guild handles the mining of stone and runs the settlement's mines, pits, and quarries.",
+  "th": "สมาคมคนเหมืองจัดการการขุดหินและดูแลเหมือง บ่อ และเหมืองหินของถิ่นฐาน"
+ },
+ "BuildingInfo_ButtonGuildWoodworkers": {
+  "en": "The Woodworkers Guild handles all levels of wood production and consumption, improving the harvesting of logs and the production of firewood, furniture, and wood planks.",
+  "th": "สมาคมช่างไม้จัดการการผลิตและการใช้ไม้ทุกระดับ ช่วยให้การเก็บเกี่ยวท่อนไม้และการผลิตฟืน เฟอร์นิเจอร์ และแผ่นไม้ดีขึ้น"
+ },
+ "BuildingInfo_ButtonMove": {
+  "en": "Move Building",
+  "th": "ย้ายสิ่งก่อสร้าง"
+ },
+ "BuildingInfo_ButtonProductionToggle": {
+  "en": "Toggle Building Production",
+  "th": "สลับเปิด/ปิดการผลิตของสิ่งก่อสร้าง"
+ },
+ "BuildingInfo_ButtonProductionToggle_MonthlyCost": {
+  "en": "Toggles building production on and off.  Turning it off also stops monthly service charges for buildings that have them.",
+  "th": "สลับเปิด/ปิดการผลิตของสิ่งก่อสร้าง การปิดยังหยุดค่าบริการรายเดือนสำหรับสิ่งก่อสร้างที่มีค่าดังกล่าว"
+ },
+ "BuildingInfo_ButtonRelocate": {
+  "en": "Relocate Building Location",
+  "th": "ย้ายตำแหน่งสิ่งก่อสร้าง"
+ },
+ "BuildingInfo_ButtonRepairNow": {
+  "en": "Mark Building for Immediate Repairs",
+  "th": "ทำเครื่องหมายซ่อมสิ่งก่อสร้างทันที"
+ },
+ "BuildingInfo_ButtonRetarget": {
+  "en": "Retarget Building Work Area",
+  "th": "กำหนดพื้นที่ทำงานของสิ่งก่อสร้างใหม่"
+ },
+ "BuildingInfo_ButtonSalvage": {
+  "en": "Salvage Building",
+  "th": "รื้อถอนสิ่งก่อสร้าง"
+ },
+ "BuildingInfo_CopySettings": {
+  "en": "Copy Building Settings",
+  "th": "คัดลอกการตั้งค่าสิ่งก่อสร้าง"
+ },
+ "BuildingInfo_DesirabilityFactors": {
+  "en": "Desirability Factors",
+  "th": "ปัจจัยความน่าอยู่"
+ },
+ "BuildingInfo_GuildArmaments": {
+  "en": "Armaments",
+  "th": "ยุทโธปกรณ์"
+ },
+ "BuildingInfo_GuildArtisans": {
+  "en": "Artisans",
+  "th": "ช่างศิลป์"
+ },
+ "BuildingInfo_GuildBonus": {
+  "en": "{0} Guild Bonus: {1}",
+  "th": "โบนัสสมาคม{0}: {1}"
+ },
+ "BuildingInfo_GuildClothiers": {
+  "en": "Clothiers",
+  "th": "ช่างเสื้อผ้า"
+ },
+ "BuildingInfo_GuildConfirm_Text": {
+  "en": "Are you sure you wish to switch to the {0} guild? Once a guild is set, it can't be changed again for {1} months.",
+  "th": "ยืนยันการเปลี่ยนไปใช้สมาคม{0} หรือไม่ เมื่อกำหนดสมาคมแล้วจะเปลี่ยนอีกไม่ได้เป็นเวลา {1} เดือน"
+ },
+ "BuildingInfo_GuildConfirm_Title": {
+  "en": "Confirm Guild Change",
+  "th": "ยืนยันการเปลี่ยนสมาคม"
+ },
+ "BuildingInfo_GuildCooldown": {
+  "en": "Months until Guild Change: {0}",
+  "th": "จำนวนเดือนก่อนเปลี่ยนสมาคมได้: {0}"
+ },
+ "BuildingInfo_GuildCooldownActive": {
+  "en": "The guild hall has recently processed a guild change and requires {0} more months before the guild can be changed again.",
+  "th": "หอสมาคมเพิ่งดำเนินการเปลี่ยนสมาคมไป และต้องรออีก {0} เดือนจึงจะเปลี่ยนสมาคมได้อีกครั้ง"
+ },
+ "BuildingInfo_GuildCulinarians": {
+  "en": "Culinarians",
+  "th": "ผู้ประกอบอาหาร"
+ },
+ "BuildingInfo_GuildMetallurgy": {
+  "en": "Metallurgy",
+  "th": "โลหกรรม"
+ },
+ "BuildingInfo_GuildMiners": {
+  "en": "Miners",
+  "th": "คนเหมือง"
+ },
+ "BuildingInfo_GuildWoodworkers": {
+  "en": "Woodworkers",
+  "th": "ช่างไม้"
+ },
+ "BuildingInfo_HealthTooltip": {
+  "en": "Health: {0:N0}/{1:N0}",
+  "th": "สุขภาพ: {0:N0}/{1:N0}"
+ },
+ "BuildingInfo_JumpToTarget": {
+  "en": "Jump to Target",
+  "th": "ไปที่เป้าหมาย"
+ },
+ "BuildingInfo_MatureTreesOnly": {
+  "en": "Mature Trees Only\n",
+  "th": "เฉพาะต้นไม้โตเต็มวัย\n"
+ },
+ "BuildingInfo_Misc_Patients": {
+  "en": "Patients:",
+  "th": "ผู้ป่วย:"
+ },
+ "BuildingInfo_Misc_PatientsHealed": {
+  "en": "\nPatients Healed This Year: {0:N0}\nPatients Healed Last Year: {1:N0}",
+  "th": "\nผู้ป่วยที่รักษาหายปีนี้: {0:N0}\nผู้ป่วยที่รักษาหายปีที่แล้ว: {1:N0}"
+ },
+ "BuildingInfo_Misc_RodentsKilled": {
+  "en": "\nRodents Killed This Year: {0:N0}\nRodents Killed Last Year: {1:N0}",
+  "th": "\nสัตว์ฟันแทะที่กำจัดปีนี้: {0:N0}\nสัตว์ฟันแทะที่กำจัดปีที่แล้ว: {1:N0}"
+ },
+ "BuildingInfo_Misc_TemporaryShelter": {
+  "en": "\nOccupants This Year: {0:N0}\nOccupants Last Year: {1:N0}",
+  "th": "\nผู้พักอาศัยปีนี้: {0:N0}\nผู้พักอาศัยปีที่แล้ว: {1:N0}"
+ },
+ "BuildingInfo_MonthlyIncomeGenerated": {
+  "en": "Monthly Income:",
+  "th": "รายได้ต่อเดือน:"
+ },
+ "BuildingInfo_MonthlyTaxes": {
+  "en": "Monthly Income:",
+  "th": "รายได้ต่อเดือน:"
+ },
+ "BuildingInfo_NeedsDisplay_Tooltip_Clothing": {
+  "en": "Clothing: {0:N0}/{1:N0}",
+  "th": "เสื้อผ้า: {0:N0}/{1:N0}"
+ },
+ "BuildingInfo_NeedsDisplay_Tooltip_Coats": {
+  "en": "Hide Coats: {0:N0}/{1:N0}",
+  "th": "เสื้อหนังสัตว์: {0:N0}/{1:N0}"
+ },
+ "BuildingInfo_NeedsDisplay_Tooltip_Entertainment": {
+  "en": "<b>Current Entertainment Value: {0:N0}%</b>\n\nThis building provides entertainment to nearby occupied residences and increases happiness within your town. To maximize its influence, place this building within <b>{1:N0}m</b> of <b>{2:N0}</b> residences. There are currently <b>{3:N0}</b> residences in this range.\n",
+  "th": "<b>ค่าความบันเทิงปัจจุบัน: {0:N0}%</b>\n\nสิ่งก่อสร้างนี้ให้ความบันเทิงแก่ที่อยู่อาศัยที่มีผู้พักอาศัยอยู่ใกล้เคียง และเพิ่มความสุขภายในเมือง หากต้องการให้มีอิทธิพลสูงสุด ให้วางสิ่งก่อสร้างนี้ภายในระยะ <b>{1:N0}m</b> จากที่อยู่อาศัย <b>{2:N0}</b> หลัง ปัจจุบันมีที่อยู่อาศัย <b>{3:N0}</b> หลังในระยะนี้\n"
+ },
+ "BuildingInfo_NeedsDisplay_Tooltip_Entertainment_2": {
+  "en": "\nThis building consumes <b>{0} {1}</b> per <b>{2}</b> in entertainment fees. These payments are automatically deducted from your town's gold supply. If these fees are not available at the time of billing, this building will not generate any entertainment value.\n",
+  "th": "\nสิ่งก่อสร้างนี้ใช้ <b>{0} {1}</b> ต่อ <b>{2}</b> เป็นค่าความบันเทิง ค่าใช้จ่ายเหล่านี้จะถูกหักจากคลังทองของเมืองโดยอัตโนมัติ หากไม่มีค่าใช้จ่ายเพียงพอในรอบเรียกเก็บ สิ่งก่อสร้างนี้จะไม่สร้างค่าความบันเทิงใดๆ\n"
+ },
+ "BuildingInfo_NeedsDisplay_Tooltip_Entertainment_2b": {
+  "en": "\nSufficient <b>funds were not available</b> to cover this building's entertainment fees last billing cycle. As a result, <b>this building is not generating any entertainment value</b>.",
+  "th": "\n<b>ไม่มีเงินเพียงพอ</b>สำหรับค่าความบันเทิงของสิ่งก่อสร้างนี้ในรอบเรียกเก็บครั้งล่าสุด จึงทำให้<b>สิ่งก่อสร้างนี้ไม่สร้างค่าความบันเทิงใดๆ</b>"
+ },
+ "BuildingInfo_NeedsDisplay_Tooltip_Entertainment_2c": {
+  "en": "\nSufficient <b>funds were available</b> to cover this building's entertainment fees last billing cycle.",
+  "th": "\n<b>มีเงินเพียงพอ</b>สำหรับค่าความบันเทิงของสิ่งก่อสร้างนี้ในรอบเรียกเก็บครั้งล่าสุด"
+ },
+ "BuildingInfo_NeedsDisplay_Tooltip_Entertainment_Global": {
+  "en": "Entertainment Buildings: {0:N0}\nMonthly Entertainment Cost: {1:N0}",
+  "th": "สิ่งก่อสร้างเพื่อความบันเทิง: {0:N0}\nค่าความบันเทิงต่อเดือน: {1:N0}"
+ },
+ "BuildingInfo_NeedsDisplay_Tooltip_Entertainment_Library": {
+  "en": "\nAlso, if this <b>Library</b> runs out of <b>Books</b>, it will stop generating entertainment value. Keep producing books and keep your readers happy!",
+  "th": "\nนอกจากนี้ หาก<b>ห้องสมุด</b>นี้<b>หนังสือ</b>หมด จะหยุดสร้างค่าความบันเทิง ผลิตหนังสือต่อไปเพื่อให้ผู้อ่านมีความสุข!"
+ },
+ "BuildingInfo_NeedsDisplay_Tooltip_Entertainment_Pub": {
+  "en": "\nAlso, if this <b>Pub</b> runs out of <b>Beer</b> for more than <b>{0}</b> day(s), it will stop generating entertainment value. Keep producing beer and keep your patrons happy!",
+  "th": "\nนอกจากนี้ หาก<b>ผับ</b>นี้มี<b>เบียร์</b>ไม่พอเป็นเวลานานกว่า <b>{0}</b> วัน จะหยุดสร้างค่าความบันเทิง ผลิตเบียร์ต่อไปเพื่อให้ลูกค้ามีความสุข!"
+ },
+ "BuildingInfo_NeedsDisplay_Tooltip_Firewood": {
+  "en": "Firewood: {0:N0}/{1:N0}\n\nFirewood is used to keep villagers warm when indoors during cold weather. A healthy supply is recommended to get through the winter.",
+  "th": "ฟืน: {0:N0}/{1:N0}\n\nฟืนใช้เพื่อให้ชาวบ้านอบอุ่นเมื่ออยู่ในบ้านช่วงอากาศหนาว แนะนำให้สำรองฟืนไว้อย่างเพียงพอเพื่อให้ผ่านฤดูหนาวไปได้"
+ },
+ "BuildingInfo_NeedsDisplay_Tooltip_Food": {
+  "en": "Food: {0:N0}/{1:N0}\n\nVillagers require a certain amount of food each month to survive, as well as a variety of different foods for both health and happiness.",
+  "th": "อาหาร: {0:N0}/{1:N0}\n\nชาวบ้านต้องการอาหารในปริมาณหนึ่งในแต่ละเดือนเพื่อความอยู่รอด รวมทั้งอาหารหลากหลายชนิดเพื่อทั้งสุขภาพและความสุข"
+ },
+ "BuildingInfo_NeedsDisplay_Tooltip_Global_Firewood": {
+  "en": "{0:N0}/{1:N0} Residences Are Stocked With Firewood",
+  "th": "ที่อยู่อาศัย {0:N0}/{1:N0} หลังมีฟืนสำรอง"
+ },
+ "BuildingInfo_NeedsDisplay_Tooltip_Global_Food": {
+  "en": "{0:N0}/{1:N0} Residences Are Stocked With Food\n\nVillagers require a certain amount of food each month to survive, as well as a variety of different foods for both health and happiness.",
+  "th": "ที่อยู่อาศัย {0:N0}/{1:N0} หลังมีอาหารสำรอง\n\nชาวบ้านต้องการอาหารในปริมาณหนึ่งในแต่ละเดือนเพื่อความอยู่รอด รวมทั้งอาหารหลากหลายชนิดเพื่อทั้งสุขภาพและความสุข"
+ },
+ "BuildingInfo_NeedsDisplay_Tooltip_Global_Luxury": {
+  "en": "{0:N0}/{1:N0} Residences Are Stocked With Luxury Items\n\n{2}\n\nA supply of luxury items increases villager happiness and improves work rate. Villagers also pay taxes on luxury goods they consume.",
+  "th": "ที่อยู่อาศัย {0:N0}/{1:N0} หลังมีของหรูหราสำรอง\n\n{2}\n\nของหรูหราช่วยเพิ่มความสุขของชาวบ้านและปรับปรุงอัตราการทำงาน ชาวบ้านยังต้องจ่ายภาษีสำหรับของหรูหราที่ใช้บริโภคด้วย"
+ },
+ "BuildingInfo_NeedsDisplay_Tooltip_Global_LuxuryEntry": {
+  "en": "{0:N0}: {1:N0} Residences Stocked",
+  "th": "{0:N0}: ที่อยู่อาศัยสำรองแล้ว {1:N0} หลัง"
+ },
+ "BuildingInfo_NeedsDisplay_Tooltip_Global_Medicine": {
+  "en": "{0:N0}/{1:N0} Residences Are Stocked With Medicine",
+  "th": "ที่อยู่อาศัย {0:N0}/{1:N0} หลังมียาสำรอง"
+ },
+ "BuildingInfo_NeedsDisplay_Tooltip_Global_Water": {
+  "en": "{0:N0}/{1:N0} Residences Are Stocked With Water\n\nVillagers require a certain amount of water each month to survive, and clean water to prevent illness.",
+  "th": "ที่อยู่อาศัย {0:N0}/{1:N0} หลังมีน้ำสำรอง\n\nชาวบ้านต้องการน้ำในปริมาณหนึ่งในแต่ละเดือนเพื่อความอยู่รอด และน้ำสะอาดเพื่อป้องกันอาการป่วย"
+ },
+ "BuildingInfo_NeedsDisplay_Tooltip_Luxury": {
+  "en": "Luxury Items: {0}\n\nA supply of luxury items increases villager happiness and improves work rate. Villagers also pay taxes on luxury goods they consume.",
+  "th": "ของหรูหรา: {0}\n\nของหรูหราช่วยเพิ่มความสุขของชาวบ้านและปรับปรุงอัตราการทำงาน ชาวบ้านยังต้องจ่ายภาษีสำหรับของหรูหราที่ใช้บริโภคด้วย"
+ },
+ "BuildingInfo_NeedsDisplay_Tooltip_Medicine": {
+  "en": "Medicine: {0:N0}/{1:N0}\n\nKeeping herbs/medicine on hand can quickly cure illnesses and prevent villagers from becoming bedridden.",
+  "th": "ยา: {0:N0}/{1:N0}\n\nการมีสมุนไพร/ยาไว้พร้อมใช้สามารถรักษาอาการป่วยได้อย่างรวดเร็วและป้องกันไม่ให้ชาวบ้านต้องนอนติดเตียง"
+ },
+ "BuildingInfo_NeedsDisplay_Tooltip_Shoes": {
+  "en": "Shoes: {0:N0}/{1:N0}",
+  "th": "รองเท้า: {0:N0}/{1:N0}"
+ },
+ "BuildingInfo_NeedsDisplay_Tooltip_Spirituality": {
+  "en": "<b>Current Spirituality Value: {0:N0}%</b>\n\nThis building provides spirituality to nearby occupied residences and increases happiness within your town. To maximize its influence, place this building within <b>{1:N0}m</b> of <b>{2:N0}</b> residences. There are currently <b>{3:N0}</b> residences in this range.\n",
+  "th": "<b>ค่าจิตวิญญาณปัจจุบัน: {0:N0}%</b>\n\nสิ่งก่อสร้างนี้ให้จิตวิญญาณแก่ที่อยู่อาศัยที่มีผู้พักอาศัยอยู่ใกล้เคียง และเพิ่มความสุขภายในเมือง หากต้องการให้มีอิทธิพลสูงสุด ให้วางสิ่งก่อสร้างนี้ภายในระยะ <b>{1:N0}m</b> จากที่อยู่อาศัย <b>{2:N0}</b> หลัง ปัจจุบันมีที่อยู่อาศัย <b>{3:N0}</b> หลังในระยะนี้\n"
+ },
+ "BuildingInfo_NeedsDisplay_Tooltip_Spirituality_2": {
+  "en": "\nThis building consumes <b>{0} {1}</b> per <b>{2}</b> in upkeep fees. These payments are automatically deducted from your town's gold supply. If these fees are not available at the time of billing, this building will not generate any spirituality value.\n",
+  "th": "\nสิ่งก่อสร้างนี้ใช้ <b>{0} {1}</b> ต่อ <b>{2}</b> เป็นค่าดูแล ค่าใช้จ่ายเหล่านี้จะถูกหักจากคลังทองของเมืองโดยอัตโนมัติ หากไม่มีค่าใช้จ่ายเพียงพอในรอบเรียกเก็บ สิ่งก่อสร้างนี้จะไม่สร้างค่าจิตวิญญาณใดๆ\n"
+ },
+ "BuildingInfo_NeedsDisplay_Tooltip_Spirituality_2b": {
+  "en": "\nSufficient <b>funds were not available</b> to cover this building's upkeep last billing cycle. As a result, <b>this building is not generating any spirituality value</b>.",
+  "th": "\n<b>ไม่มีเงินเพียงพอ</b>สำหรับค่าดูแลของสิ่งก่อสร้างนี้ในรอบเรียกเก็บครั้งล่าสุด จึงทำให้<b>สิ่งก่อสร้างนี้ไม่สร้างค่าจิตวิญญาณใดๆ</b>"
+ },
+ "BuildingInfo_NeedsDisplay_Tooltip_Spirituality_2c": {
+  "en": "\nSufficient <b>funds were available</b> to cover this building's upkeep last billing cycle.",
+  "th": "\n<b>มีเงินเพียงพอ</b>สำหรับค่าดูแลของสิ่งก่อสร้างนี้ในรอบเรียกเก็บครั้งล่าสุด"
+ },
+ "BuildingInfo_NeedsDisplay_Tooltip_Traveling": {
+  "en": "Traveling: {0:N0}%\n\nExcessive time spent traveling from place to place can cause inefficiencies in work, and failure to get needed supplies in time. This can be reduced by storing raw materials closer to manufacturing, and keeping basic needs like food and water closer to homes.",
+  "th": "การเดินทาง: {0:N0}%\n\nการใช้เวลาเดินทางไปมาระหว่างที่ต่างๆ มากเกินไปอาจทำให้การทำงานไร้ประสิทธิภาพและไม่ได้รับเสบียงที่จำเป็นทันเวลา ซึ่งลดได้โดยเก็บวัตถุดิบไว้ใกล้แหล่งผลิต และเก็บของจำเป็นพื้นฐานอย่างอาหารและน้ำไว้ใกล้บ้าน"
+ },
+ "BuildingInfo_NeedsDisplay_Tooltip_Water": {
+  "en": "Water: {0:N0}/{1:N0}\n\nAccess to clean water staves off dehydration and helps to prevent illnesses such as cholera, typhoid, and dysentery.",
+  "th": "น้ำ: {0:N0}/{1:N0}\n\nการเข้าถึงน้ำสะอาดช่วยป้องกันภาวะขาดน้ำและช่วยป้องกันอาการป่วย เช่น อหิวาตกโรค ไทฟอยด์ และโรคบิด"
+ },
+ "BuildingInfo_NoGuildSelected": {
+  "en": "No Guild Selected",
+  "th": "ยังไม่ได้เลือกสมาคม"
+ },
+ "BuildingInfo_PasteSettings": {
+  "en": "Paste Building Settings",
+  "th": "วางการตั้งค่าสิ่งก่อสร้าง"
+ },
+ "BuildingInfo_ProducedItem": {
+  "en": "Produced\nItem",
+  "th": "ไอเทม\nที่ผลิต"
+ },
+ "BuildingInfo_ProductionRatio": {
+  "en": "Production\nRatio",
+  "th": "อัตราส่วน\nการผลิต"
+ },
+ "BuildingInfo_RecruitmentCost": {
+  "en": "Recruitment Cost:",
+  "th": "ค่าเกณฑ์ทหาร:"
+ },
+ "BuildingInfo_RequiredMaterials": {
+  "en": "Required\nMaterials",
+  "th": "วัสดุ\nที่ต้องใช้"
+ },
+ "BuildingInfo_Retreat": {
+  "en": "Retreat",
+  "th": "ล่าถอย"
+ },
+ "BuildingInfo_SelectWagon": {
+  "en": "Select Wagon",
+  "th": "เลือกเกวียน"
+ },
+ "BuildingInfo_StateBreakdown": {
+  "en": "State Breakdown:",
+  "th": "การแจกแจงสถานะ:"
+ },
+ "BuildingInfo_StateBreakdown_Tooltip_BasicNeeds": {
+  "en": "Basic Needs: {0:N0}%\n\nBasic needs tasks include seeking food, clothing, shelter, or medicine. Reduce time spent on basic needs tasks by keeping villagers healthy, and keeping basic needs close to villager homes.",
+  "th": "ความจำเป็นพื้นฐาน: {0:N0}%\n\nงานด้านความจำเป็นพื้นฐาน ได้แก่ การหาอาหาร เสื้อผ้า ที่พัก หรือยา ลดเวลาที่ใช้กับงานเหล่านี้ได้โดยดูแลให้ชาวบ้านมีสุขภาพดี และให้ของจำเป็นพื้นฐานอยู่ใกล้บ้านของชาวบ้าน"
+ },
+ "BuildingInfo_StateBreakdown_Tooltip_Building": {
+  "en": "Building: {0:N0}%",
+  "th": "การก่อสร้าง: {0:N0}%"
+ },
+ "BuildingInfo_StateBreakdown_Tooltip_Combat": {
+  "en": "Combat: {0:N0}%\n\nTime spent defending the village from external threats, such as animal attacks or raiders.",
+  "th": "การต่อสู้: {0:N0}%\n\nเวลาที่ใช้ป้องกันหมู่บ้านจากภัยคุกคามภายนอก เช่น การโจมตีของสัตว์หรือโจร"
+ },
+ "BuildingInfo_StateBreakdown_Tooltip_Idle": {
+  "en": "Idle: {0:N0}%\n\nVillagers may spend time being idle if they are waiting for work that needs to be done. Ensure villagers have enough supplies for manufacturing, and storage space available for crafted goods.",
+  "th": "ว่าง: {0:N0}%\n\nชาวบ้านอาจใช้เวลาว่างหากกำลังรอทำงานที่ต้องทำ ตรวจสอบให้ชาวบ้านมีเสบียงสำหรับการผลิตเพียงพอ และมีพื้นที่จัดเก็บสำหรับสินค้าที่ผลิตได้"
+ },
+ "BuildingInfo_StateBreakdown_Tooltip_TransferringGoods": {
+  "en": "Transferring Goods: {0:N0}%\n\nExcessive time spent transferring goods could indicate that your storage buildings are set too far from manufacturing sources or residences. Move storage buildings, or construct new ones, closer to these buildings.",
+  "th": "การขนย้ายสินค้า: {0:N0}%\n\nการใช้เวลาในการขนย้ายสินค้ามากเกินไปอาจบ่งชี้ว่าสิ่งก่อสร้างจัดเก็บถูกตั้งไว้ไกลจากแหล่งผลิตหรือที่อยู่อาศัยมากเกินไป ให้ย้ายสิ่งก่อสร้างจัดเก็บหรือสร้างใหม่ให้ใกล้กับสิ่งก่อสร้างเหล่านี้"
+ },
+ "BuildingInfo_StateBreakdown_Tooltip_Working": {
+  "en": "Working: {0:N0}%\n\nTime spent manufacturing goods and gathering resources is very valuable, and efficiency is key. Improve time spent working by keeping villagers healthy and happy, while ensuring plenty of storage space and supplies of raw materials.",
+  "th": "การทำงาน: {0:N0}%\n\nเวลาที่ใช้ในการผลิตสินค้าและเก็บรวบรวมทรัพยากรมีค่ามาก ประสิทธิภาพจึงเป็นสิ่งสำคัญ เพิ่มเวลาการทำงานโดยดูแลให้ชาวบ้านมีสุขภาพดีและมีความสุข พร้อมทั้งจัดหาพื้นที่จัดเก็บและเสบียงวัตถุดิบให้เพียงพอ"
+ },
+ "BuildingInfo_StorageTooltip": {
+  "en": "Storage Capacity: {0:N0}/{1:N0}",
+  "th": "ความจุคลังเก็บของ: {0:N0}/{1:N0}"
+ },
+ "BuildingInfo_Title_Details": {
+  "en": "Details",
+  "th": "รายละเอียด"
+ },
+ "BuildingInfo_Title_Occupancy": {
+  "en": "Occupancy",
+  "th": "ผู้พักอาศัย"
+ },
+ "BuildingInfo_Title_Storage": {
+  "en": "Storage",
+  "th": "คลังเก็บของ"
+ },
+ "BuildingInfo_Title_Subwidgets": {
+  "en": "Misc.",
+  "th": "อื่นๆ"
+ },
+ "BuildingInfo_Title_YearlyProduction": {
+  "en": "Items Produced In The Last Year",
+  "th": "ไอเทมที่ผลิตในปีที่แล้ว"
+ },
+ "BuildingInfo_TravelTime": {
+  "en": "Travel Time:",
+  "th": "เวลาเดินทาง:"
+ },
+ "BuildingInfo_UpgradeBonuses": {
+  "en": "Upgrade Bonuses:",
+  "th": "โบนัสการอัปเกรด:"
+ },
+ "BuildingInfo_UpgradeCost": {
+  "en": "Upgrade Cost:",
+  "th": "ค่าอัปเกรด:"
+ },
+ "BuildingInfo_UpgradeRequirements": {
+  "en": "Upgrade Requirements:",
+  "th": "ข้อกำหนดการอัปเกรด:"
+ },
+ "BuildingInfo_UpkeepTooltip": {
+  "en": "Structural Integrity: {0}%",
+  "th": "ความสมบูรณ์ของโครงสร้าง: {0}%"
+ },
+ "BuildingInfo_WorkRate": {
+  "en": "Work\nRate",
+  "th": "อัตรา\nการทำงาน"
+ },
+ "BuildingWindow_ActiveFireText": {
+  "en": "This building is on fire.",
+  "th": "สิ่งก่อสร้างนี้กำลังถูกไฟไหม้"
+ },
+ "BuildingWindow_CondemnedText": {
+  "en": "This building is condemned.",
+  "th": "สิ่งก่อสร้างนี้ถูกตัดสินให้รื้อถอน"
+ },
+ "BuildingWindow_HarvestedItems": {
+  "en": "Harvested Items",
+  "th": "ไอเทมที่เก็บเกี่ยว"
+ },
+ "BuildingWindow_ItemsDistributedInPastYear_Title": {
+  "en": "Items Distributed in the Past Year:",
+  "th": "ไอเทมที่แจกจ่ายในปีที่แล้ว:"
+ },
+ "BuildingWindow_ItemsProducedInPastYear_Title": {
+  "en": "Items Produced in the Past Year:",
+  "th": "ไอเทมที่ผลิตในปีที่แล้ว:"
+ },
+ "BuildingWindow_ManufacturingStorage": {
+  "en": "Manufacturing Storage",
+  "th": "คลังเก็บของสำหรับการผลิต"
+ },
+ "BuildingWindow_Manufacturing_NotEnoughOfResource": {
+  "en": "There is not enough of this material available in order to begin production",
+  "th": "มีวัสดุนี้ไม่เพียงพอที่จะเริ่มการผลิต"
+ },
+ "BuildingWindow_MovedItems": {
+  "en": "Items Transferred Last Year",
+  "th": "ไอเทมที่ขนย้ายปีที่แล้ว"
+ },
+ "BuildingWindow_PublicStorage": {
+  "en": "Public Storage",
+  "th": "คลังสาธารณะ"
+ },
+ "BuildingWindow_ResidenceStorage": {
+  "en": "Residence Storage",
+  "th": "คลังเก็บของที่อยู่อาศัย"
+ },
+ "BuildingWindow_StrategicPlanningBonus": {
+  "en": "Location Desirability Bonus: {0}",
+  "th": "โบนัสความน่าอยู่ของตำแหน่ง: {0}"
+ },
+ "BuildingWindow_Tab_Livestock": {
+  "en": "Livestock",
+  "th": "ปศุสัตว์"
+ },
+ "BuildingWindow_Tab_Occupancy": {
+  "en": "Occupants",
+  "th": "ผู้พักอาศัย"
+ },
+ "BuildingWindow_Tab_Production": {
+  "en": "Production",
+  "th": "การผลิต"
+ },
+ "BuildingWindow_Tab_Storage": {
+  "en": "Storage",
+  "th": "คลังเก็บของ"
+ },
+ "BuildingWindow_ToolMessage01": {
+  "en": "Tools are needed to work efficiently at this building.",
+  "th": "ต้องใช้เครื่องมือเพื่อทำงานที่สิ่งก่อสร้างนี้ได้อย่างมีประสิทธิภาพ"
+ },
+ "BuildingWindow_ToolMessage02": {
+  "en": "Tools are required by villagers at this building.",
+  "th": "ชาวบ้านที่สิ่งก่อสร้างนี้ต้องใช้เครื่องมือ"
+ },
+ "BuildingWindow_TraderStorage": {
+  "en": "Items for Trade",
+  "th": "ไอเทมสำหรับการค้า"
+ },
+ "BuildingWindow_UncategorizedStorage": {
+  "en": "Storage",
+  "th": "คลังเก็บของ"
+ },
+ "BuildingWindow_WorkCampPriority": {
+  "en": "Priority",
+  "th": "ลำดับความสำคัญ"
+ },
+ "BuildingWindow_WorkCamp_NeverBuild": {
+  "en": "Never Build",
+  "th": "ไม่สร้าง"
+ },
+ "BuildingWindow_WorkCamp_PrioritizeBuild": {
+  "en": "Prioritize Build",
+  "th": "เน้นการสร้าง"
+ },
+ "BuildingWindow_WorkCamp_PrioritizeWork": {
+  "en": "Prioritize Harvest",
+  "th": "เน้นการเก็บเกี่ยว"
+ },
+ "BuildingWindow_WorkCamp_TreePrioritizeAge": {
+  "en": "Prioritize Age",
+  "th": "เน้นตามอายุ"
+ },
+ "BuildingWindow_WorkCamp_TreePrioritizeDistance": {
+  "en": "Prioritize Distance",
+  "th": "เน้นตามระยะทาง"
+ },
+ "BuildingsWindow_ThisStorageIsEmpty": {
+  "en": "This Storage is Empty",
+  "th": "คลังเก็บของนี้ว่างเปล่า"
+ },
+ "BuildingsWindow_Title": {
+  "en": "BUILDINGS",
+  "th": "สิ่งก่อสร้าง"
+ },
+ "BuildingsWindow_Tooltip_BuildingCount": {
+  "en": "{0} Built: {1}",
+  "th": "สร้าง{0}แล้ว: {1}"
+ },
+ "BuildingsWindow_TownCenterTier": {
+  "en": "Tier",
+  "th": "ระดับ"
+ },
+ "CropDisease_AsterYellows": {
+  "en": "Aster Yellows",
+  "th": "โรคใบเหลืองแอสเตอร์"
+ },
+ "CropDisease_AsterYellows_Desc": {
+  "en": "An insect-borne disease that causes stunted growth and significant yield loss, especially in buckwheat, carrots, and wheat. Long rotations are beneficial but it is often best to destroy infected crops.",
+  "th": "โรคที่แพร่โดยแมลง ทำให้พืชชะงักการเจริญเติบโตและผลผลิตลดลงอย่างมาก โดยเฉพาะบักวีต แครอท และข้าวสาลี การหมุนเวียนพืชผลแบบยาวนานช่วยได้ แต่ส่วนใหญ่แล้วควรทำลายพืชที่ติดโรค"
+ },
+ "CropDisease_BeanBrownSpot": {
+  "en": "Bean Brown Spot",
+  "th": "โรคใบจุดน้ำตาลถั่ว"
+ },
+ "CropDisease_BeanBrownSpot_Desc": {
+  "en": "Brown Spot often appears in the autumn after cool weather or hard rains. It damages leaves and causes stunted, malformed beans. A 2-3 year crop rotation and avoiding late plantings can minimize chances of brown spot.",
+  "th": "โรคใบจุดน้ำตาลมักปรากฏในฤดูใบไม้ร่วงหลังอากาศเย็นหรือฝนตกหนัก ทำลายใบและทำให้ถั่วชะงักการเจริญเติบโตและผิดรูป การหมุนเวียนพืชผล 2-3 ปีและการหลีกเลี่ยงการเพาะปลูกล่าช้าช่วยลดโอกาสเกิดโรคใบจุดน้ำตาลได้"
+ },
+ "CropDisease_BeanWilt": {
+  "en": "Bean Wilt",
+  "th": "โรคเหี่ยวถั่ว"
+ },
+ "CropDisease_BeanWilt_Desc": {
+  "en": "A fungal disease that lives in the soil and affects bean and pea crops. Plants become yellow and wilted, then eventually die. Crop loss is moderate and the disease is most active in hot weather. It can be controlled by rotating with resistant crops.",
+  "th": "โรคจากเชื้อราที่อาศัยอยู่ในดินและส่งผลต่อพืชถั่วและถั่วลันเตา พืชจะเหลืองและเหี่ยว แล้วในที่สุดก็ตาย ผลผลิตสูญเสียปานกลาง และโรคจะรุนแรงที่สุดในอากาศร้อน สามารถควบคุมได้โดยการหมุนเวียนกับพืชที่ต้านทานโรค"
+ },
+ "CropDisease_Clubroot": {
+  "en": "Clubroot",
+  "th": "โรครากบวม"
+ },
+ "CropDisease_Clubroot_Desc": {
+  "en": "Clubroot is a tenacious fungal disease that can accumulate in the soil and attacks turnips and cabbage. It causes moderate crop loss. Managed with crop rotation, it dissipates slowly and may require turnips, cabbages and other plants in that family not to be grown in the affected field for several years. It has only a low chance of spreading to immediately adjacent fields. ",
+  "th": "โรครากบวมเป็นโรคจากเชื้อราที่ดื้อรั้นและสะสมในดิน โจมตีหัวผักกาดและกะหล่ำปลี ทำให้ผลผลิตสูญเสียปานกลาง แม้จัดการด้วยการหมุนเวียนพืชผล โรคจะลดลงอย่างช้าๆ และอาจต้องงดปลูกหัวผักกาด กะหล่ำปลี และพืชอื่นในวงศ์เดียวกันในแปลงที่ได้รับผลกระทบเป็นเวลาหลายปี โรคมีโอกาสต่ำที่จะแพร่ไปยังแปลงที่อยู่ติดกัน "
+ },
+ "CropDisease_FlaxRust": {
+  "en": "Flax Rust",
+  "th": "โรคสนิมแฟลกซ์"
+ },
+ "CropDisease_FlaxRust_Desc": {
+  "en": "Flax Rust is carried by the wind and can grow out of control quickly, with the potential to wipe out entire crops. It spreads easily and far to other flax fields if not stopped quickly. Flax Rust declines quickly in magnitude if the field is left fallow or other crop types are planted.",
+  "th": "โรคสนิมแฟลกซ์แพร่ตามลมและอาจลุกลามเกินควบคุมอย่างรวดเร็ว จนอาจทำลายพืชผลทั้งหมดได้ หากไม่หยุดยั้งอย่างรวดเร็ว โรคจะแพร่กระจายได้ง่ายและไกลไปยังแปลงแฟลกซ์อื่น โรคสนิมแฟลกซ์จะลดลงอย่างรวดเร็วหากปล่อยแปลงว่างหรือปลูกพืชชนิดอื่น"
+ },
+ "CropDisease_FlaxWilt": {
+  "en": "Flax Wilt",
+  "th": "โรคเหี่ยวแฟลกซ์"
+ },
+ "CropDisease_FlaxWilt_Desc": {
+  "en": "Flax Wilt begins in the roots, traveling up the plant and causing significant yield loss. It can accumulate quickly but has only a low chance to spread to nearby fields as it is borne by seeds and soil. It may take multiple years to abate with rotation.",
+  "th": "โรคเหี่ยวแฟลกซ์เริ่มจากรากแล้วลุกลามขึ้นสู่ต้นพืช ทำให้ผลผลิตสูญเสียอย่างมาก โรคสามารถสะสมได้อย่างรวดเร็ว แต่มีโอกาสต่ำที่จะแพร่ไปยังแปลงใกล้เคียง เนื่องจากมากับเมล็ดพันธุ์และดิน อาจต้องใช้เวลาหลายปีจึงจะบรรเทาลงด้วยการหมุนเวียนพืชผล"
+ },
+ "CropDisease_LeekBlight": {
+  "en": "Leek Blight",
+  "th": "โรคใบไหม้กระเทียมต้น"
+ },
+ "CropDisease_LeekBlight_Desc": {
+  "en": "A fungal disease that causes white blotches and wilting of leaves. It appears in warm weather but, due to the long growing season of leeks, it can only really be mitagated through crop rotation.",
+  "th": "โรคจากเชื้อราที่ทำให้เกิดจุดสีขาวและใบเหี่ยว ปรากฏในอากาศอบอุ่น แต่เนื่องจากกระเทียมต้นมีฤดูเพาะปลูกที่ยาวนาน จึงบรรเทาได้จริงด้วยการหมุนเวียนพืชผลเท่านั้น"
+ },
+ "CropDisease_PinkRoot": {
+  "en": "Pink Root Rot",
+  "th": "โรครากเน่าสีชมพู"
+ },
+ "CropDisease_PinkRoot_Desc": {
+  "en": "A pink-hued infection of the roots caused by soil-dwelling fungus that can accumulate in fields. Crop rotation can keep it from getting out of control but, even at high levels, it doesn't seriously impact leeks.",
+  "th": "การติดเชื้อที่รากซึ่งมีสีชมพู เกิดจากเชื้อราที่อาศัยในดินและสามารถสะสมในแปลงได้ การหมุนเวียนพืชผลช่วยไม่ให้ลุกลามเกินควบคุม แต่แม้อยู่ในระดับสูงก็ไม่ส่งผลร้ายแรงต่อกระเทียมต้น"
+ },
+ "CropDisease_PowderyMildew": {
+  "en": "Powdery Mildew",
+  "th": "โรคราแป้ง"
+ },
+ "CropDisease_PowderyMildew_Desc": {
+  "en": "First visible in the weeks following full bloom, Powdery Mildew colonizes the blossoms and leaves of beans, peas and buckwheat, leading to pale lesions which grow to become thick white mold. The spread of white mold can be slowed or eliminated by allowing the field to fallow or by planting less affected crops.",
+  "th": "โรคราแป้งจะเริ่มมองเห็นได้ในสัปดาห์หลังดอกบานเต็มที่ โดยเข้าทำลายดอกและใบของถั่ว ถั่วลันเตา และบักวีต ทำให้เกิดแผลสีซีดที่ขยายกลายเป็นราสีขาวหนา การแพร่กระจายของราสีขาวสามารถชะลอหรือกำจัดได้โดยปล่อยแปลงว่างหรือปลูกพืชที่ได้รับผลกระทบน้อยกว่า"
+ },
+ "CropDisease_RootRot": {
+  "en": "Root Rot",
+  "th": "โรครากเน่า"
+ },
+ "CropDisease_RyeRust": {
+  "en": "Rye Rust",
+  "th": "โรคสนิมข้าวไรย์"
+ },
+ "CropDisease_RyeRust_Desc": {
+  "en": "A fungal disease carried by the wind, that is particular to rye. It can grow out of control quickly unless rye crops are properly spaced. If the disease is severe, it may warrant destroying the crop.",
+  "th": "โรคจากเชื้อราที่แพร่ตามลม พบเฉพาะในข้าวไรย์ โรคอาจลุกลามเกินควบคุมอย่างรวดเร็วหากปลูกข้าวไรย์ไม่เว้นระยะห่างเหมาะสม หากโรครุนแรง อาจจำเป็นต้องทำลายพืชผลทิ้ง"
+ },
+ "CropDisease_StemRot": {
+  "en": "Stem Rot",
+  "th": "โรคลำต้นเน่า"
+ },
+ "CropDisease_StemRot_Desc": {
+  "en": "A soil-borne disease that affects buckwheat, beans and peas, causing stems to rot and girdling the plants. It is most active in cooler, moist weather. It can cause significant crop loss if not managed through rotation to other crops and remains in the soil for years.",
+  "th": "โรคที่มากับดินซึ่งส่งผลต่อบักวีต ถั่ว และถั่วลันเตา ทำให้ลำต้นเน่าและรัดรอบต้นพืช โรคจะรุนแรงที่สุดในอากาศเย็นและชื้น หากไม่จัดการด้วยการหมุนเวียนไปปลูกพืชอื่น โรคอาจทำให้ผลผลิตสูญเสียอย่างมาก และยังคงอยู่ในดินเป็นเวลาหลายปี"
+ },
+ "CropDisease_TurnipLeafSpot": {
+  "en": "Turnip Leaf Spot",
+  "th": "โรคใบจุดหัวผักกาด"
+ },
+ "CropDisease_TurnipLeafSpot_Desc": {
+  "en": "Carried by the wind, this disease damages the leaves of the turnip plant and can cause moderate crop loss. It can spead to nearby turnip fields if not properly managed.",
+  "th": "โรคนี้แพร่ตามลม ทำลายใบของหัวผักกาดและอาจทำให้ผลผลิตสูญเสียปานกลาง อาจแพร่ไปยังแปลงหัวผักกาดใกล้เคียงได้หากไม่จัดการอย่างเหมาะสม"
+ },
+ "CropDisease_WheatBlotch": {
+  "en": "Wheat Leaf Blotch",
+  "th": "โรคใบจุดข้าวสาลี"
+ },
+ "CropDisease_WheatBlotch_Desc": {
+  "en": "Wheat Blotch is a wind-borne disease that can grow quickly in magnitude, spread easily and far and cause severe crop yield loss. Infection will decline quickly if other crops are rotated in or the field is left fallow. ",
+  "th": "โรคใบจุดข้าวสาลีเป็นโรคที่แพร่ตามลม สามารถลุกลามอย่างรวดเร็ว แพร่กระจายได้ง่ายและไกล และทำให้ผลผลิตสูญเสียอย่างรุนแรง การติดเชื้อจะลดลงอย่างรวดเร็วหากหมุนเวียนพืชอื่นเข้ามาปลูกหรือปล่อยแปลงว่าง "
+ },
+ "CropDisease_WheatRootknots": {
+  "en": "Wheat Root Knot",
+  "th": "โรคปมรากข้าวสาลี"
+ },
+ "CropDisease_WheatRootknots_Desc": {
+  "en": "Wheat Root Knot is a parasitic disease that affects the root structure of wheat, resulting in stunted growth and reduced yield. Infection must be managed through crop rotation or leaving the fields fallow as the nematode eggs can survive for over a year.",
+  "th": "โรคปมรากข้าวสาลีเป็นโรคปรสิตที่ส่งผลต่อโครงสร้างรากของข้าวสาลี ทำให้พืชชะงักการเจริญเติบโตและผลผลิตลดลง ต้องจัดการการติดเชื้อด้วยการหมุนเวียนพืชผลหรือปล่อยแปลงว่าง เนื่องจากไข่ไส้เดือนฝอยสามารถมีชีวิตอยู่ได้นานกว่าหนึ่งปี"
+ },
+ "CropDisease_WheatRust": {
+  "en": "Wheat Rust",
+  "th": "โรคสนิมข้าวสาลี"
+ },
+ "CropDisease_WheatRust_Desc": {
+  "en": "Wheat Rust is carried by the wind and can grow out of control quickly, with the potential to wipe out entire crops. It spreads easily and far to other wheat fields if not stopped quickly. Wheat Rust declines quickly in magnitude if the field is left fallow or other crop types are planted.",
+  "th": "โรคสนิมข้าวสาลีแพร่ตามลมและอาจลุกลามเกินควบคุมอย่างรวดเร็ว จนอาจทำลายพืชผลทั้งหมดได้ หากไม่หยุดยั้งอย่างรวดเร็ว โรคจะแพร่กระจายได้ง่ายและไกลไปยังแปลงข้าวสาลีอื่น โรคสนิมข้าวสาลีจะลดลงอย่างรวดเร็วหากปล่อยแปลงว่างหรือปลูกพืชชนิดอื่น"
+ },
+ "CropDisease_YellowDwarfing": {
+  "en": "Yellow Dwarfing",
+  "th": "โรคแคระเหลือง"
+ },
+ "CropDisease_YellowDwarfing_Desc": {
+  "en": "A disease common to many grains but particularly devastating to wheat. It stunts growth and can cause sterility, leading to less grain development. Rye is not as significantly damaged.",
+  "th": "โรคที่พบได้ทั่วไปในธัญพืชหลายชนิด แต่รุนแรงเป็นพิเศษกับข้าวสาลี ทำให้พืชชะงักการเจริญเติบโตและอาจทำให้เป็นหมัน ส่งผลให้เมล็ดพัฒนาได้น้อยลง ข้าวไรย์ได้รับความเสียหายไม่มากเท่า"
+ },
+ "CropFieldPanel_Title": {
+  "en": "Crop Field",
+  "th": "แปลงเพาะปลูก"
+ },
+ "CropFieldPlant_Description_Beans": {
+  "en": "Bean crops yield moderate amounts of dried beans that can be stored longer than other crops. Beans are sensitive to frost. As a nitrogen fixing plant, beans can help improve soil fertility.",
+  "th": "พืชตระกูลถั่วให้ผลผลิตถั่วแห้งในปริมาณปานกลาง ซึ่งเก็บรักษาได้นานกว่าพืชอื่น ถั่วไวต่อน้ำค้างแข็ง ในฐานะพืชตรึงไนโตรเจน ถั่วช่วยปรับปรุงความอุดมสมบูรณ์ของดินได้"
+ },
+ "CropFieldPlant_Description_Buckwheat": {
+  "en": "Buckwheat yields grain, which must be milled into flour. Despite its name, it is not related to wheat or even a grass and so is not affected by diseases of other grains. Buckwheat does not typically yield as much grain as wheat or rye and is not frost tolerant, but it has a short growing period and does not need fertile soil.",
+  "th": "บักวีตให้ธัญพืชซึ่งต้องโม่เป็นแป้ง แม้ชื่อจะดูเกี่ยวข้อง แต่บักวีตไม่เกี่ยวข้องกับข้าวสาลีหรือแม้แต่พืชตระกูลหญ้า จึงไม่ได้รับผลกระทบจากโรคของธัญพืชอื่น โดยทั่วไปบักวีตให้ผลผลิตธัญพืชไม่มากเท่าข้าวสาลีหรือข้าวไรย์ และไม่ทนทานต่อน้ำค้างแข็ง แต่มีระยะเวลาการเจริญเติบโตสั้นและไม่ต้องการดินที่อุดมสมบูรณ์"
+ },
+ "CropFieldPlant_Description_Cabbage": {
+  "en": "Cabbage is a source of vegetable greens, which only have a moderate storage life. It is fairly frost tolerant, but requires fertile soil. Food yields are good.",
+  "th": "กะหล่ำปลีเป็นแหล่งของผักใบ ซึ่งมีอายุการเก็บรักษาปานกลาง ทนทานต่อน้ำค้างแข็งพอสมควร แต่ต้องการดินที่อุดมสมบูรณ์ ให้ผลผลิตอาหารดี"
+ },
+ "CropFieldPlant_Description_Carrot": {
+  "en": "Carrots provide a moderate yield of root vegetables. They are frost tolerant and store well. Carrots do not require high soil fertility but do less well in rocky fields.",
+  "th": "แครอทให้ผลผลิตพืชหัวในปริมาณปานกลาง ทนทานต่อน้ำค้างแข็งและเก็บรักษาได้ดี แครอทไม่ต้องการความอุดมสมบูรณ์ของดินสูง แต่จะเติบโตได้ไม่ดีในแปลงที่มีหินมาก"
+ },
+ "CropFieldPlant_Description_Clover": {
+  "en": "Can be grown to replenish soil fertility in a field.",
+  "th": "ปลูกเพื่อฟื้นฟูความอุดมสมบูรณ์ของดินในแปลงได้"
+ },
+ "CropFieldPlant_Description_Flax": {
+  "en": "Flax fiber is used to make linen. Flax is resilient, but requires adequate soil fertility.",
+  "th": "เส้นใยแฟลกซ์ใช้ทำผ้าลินิน แฟลกซ์ทนทาน แต่ต้องการความอุดมสมบูรณ์ของดินที่เพียงพอ"
+ },
+ "CropFieldPlant_Description_Hay": {
+  "en": "Hay is grown solely as feed for animals, such as chickens, cows, goats, and horses.",
+  "th": "หญ้าแห้งปลูกเพื่อใช้เป็นอาหารสัตว์เท่านั้น เช่น ไก่ วัว แพะ และม้า"
+ },
+ "CropFieldPlant_Description_Leek": {
+  "en": "Leeks produce vegetable greens, which only have a moderate storage life. Leeks have a long growing period and require good soil, but have a very high food yield and high frost tolerance.",
+  "th": "กระเทียมต้นให้ผักใบ ซึ่งมีอายุการเก็บรักษาปานกลาง กระเทียมต้นมีระยะเวลาการเจริญเติบโตยาวนานและต้องการดินดี แต่ให้ผลผลิตอาหารสูงมากและทนทานต่อน้ำค้างแข็งสูง"
+ },
+ "CropFieldPlant_Description_Peas": {
+  "en": "Peas yield moderate amounts of food in the form of dried beans, which can be stored for longer than other crops. They are very frost tolerant and can contribute to soil fertility. Peas are best grown in early spring before diseases are most active.",
+  "th": "ถั่วลันเตาให้อาหารในรูปของถั่วแห้งปริมาณปานกลาง ซึ่งเก็บรักษาได้นานกว่าพืชอื่น ทนทานต่อน้ำค้างแข็งมากและช่วยเพิ่มความอุดมสมบูรณ์ของดินได้ ควรปลูกถั่วลันเตาในต้นฤดูใบไม้ผลิก่อนที่โรคจะระบาดรุนแรงที่สุด"
+ },
+ "CropFieldPlant_Description_Rye": {
+  "en": "Rye is a cereal crop similar to wheat that yields grain, which is milled into flour. Rye yields are not as high as wheat but it is less affected by lower fertility and diseases. Rye is also more frost tolerant than wheat.",
+  "th": "ข้าวไรย์เป็นธัญพืชคล้ายข้าวสาลีที่ให้ธัญพืชซึ่งโม่เป็นแป้ง ผลผลิตข้าวไรย์ไม่สูงเท่าข้าวสาลี แต่ได้รับผลกระทบจากความอุดมสมบูรณ์ต่ำและโรคน้อยกว่า ข้าวไรย์ยังทนทานต่อน้ำค้างแข็งมากกว่าข้าวสาลีด้วย"
+ },
+ "CropFieldPlant_Description_Turnips": {
+  "en": "Turnips are a dependable crop with moderately high yield of root vegetables, which store well. Turnips grow very quickly, are frost tolerant, and do well even in average soil. Turnips tolerate disease better than most crops.",
+  "th": "หัวผักกาดเป็นพืชที่เชื่อถือได้ ให้ผลผลิตพืชหัวในปริมาณค่อนข้างสูงและเก็บรักษาได้ดี หัวผักกาดเติบโตเร็วมาก ทนทานต่อน้ำค้างแข็ง และเติบโตได้ดีแม้ในดินทั่วไป หัวผักกาดทนทานต่อโรคได้ดีกว่าพืชส่วนใหญ่"
+ },
+ "CropFieldPlant_Description_Wheat": {
+  "en": "Wheat produces grain that must be milled into flour and baked. Wheat has high food yields and grain can be stored longer than most crops. Wheat requires fertile soil and diseases can cause significant crop loss.",
+  "th": "ข้าวสาลีให้ธัญพืชที่ต้องโม่เป็นแป้งแล้วอบ ข้าวสาลีให้ผลผลิตอาหารสูงและธัญพืชเก็บรักษาได้นานกว่าพืชส่วนใหญ่ ข้าวสาลีต้องการดินที่อุดมสมบูรณ์ และโรคอาจทำให้ผลผลิตสูญเสียอย่างมาก"
+ },
+ "CropFieldSubWidget_Empty": {
+  "en": "EMPTY",
+  "th": "ว่างเปล่า"
+ },
+ "CropFieldSubWidget_Growing": {
+  "en": "GROWING",
+  "th": "กำลังเติบโต"
+ },
+ "CropFieldSubWidget_Harvesting": {
+  "en": "HARVESTING",
+  "th": "กำลังเก็บเกี่ยว"
+ },
+ "CropFieldSubWidget_Maintenance": {
+  "en": "Maintenance",
+  "th": "การดูแลแปลง"
+ },
+ "CropFieldSubWidget_OutOfSeason": {
+  "en": "OFF SEASON",
+  "th": "นอกฤดู"
+ },
+ "CropFieldSubWidget_Planting": {
+  "en": "PLANTING",
+  "th": "กำลังเพาะปลูก"
+ },
+ "CropFieldToolTip_DescriptionLabel": {
+  "en": "Description:",
+  "th": "คำอธิบาย:"
+ },
+ "CropFieldToolTip_NameLabel": {
+  "en": "Name:",
+  "th": "ชื่อ:"
+ },
+ "CropFieldToolTip_SizeLabel": {
+  "en": "Size",
+  "th": "ขนาด"
+ },
+ "CropFieldToolTip_SizeValue": {
+  "en": "{0} x {1}",
+  "th": "{0} x {1}"
+ },
+ "CropFieldWindow_AutumnWorkLabel": {
+  "en": "Field Maintenance Left:",
+  "th": "งานดูแลแปลงที่เหลือ:"
+ },
+ "CropFieldWindow_CropName": {
+  "en": "Crop:",
+  "th": "พืชผล:"
+ },
+ "CropFieldWindow_CurrentCropLossDueToDisease": {
+  "en": "{0}% now, {1}% at peak.",
+  "th": "ปัจจุบัน {0}%, สูงสุด {1}%"
+ },
+ "CropFieldWindow_CurrentCropTypeLabel": {
+  "en": "Current crop type:",
+  "th": "ชนิดพืชผลปัจจุบัน:"
+ },
+ "CropFieldWindow_DaysRemaining": {
+  "en": "Days Until Planting:",
+  "th": "วันก่อนเพาะปลูก:"
+ },
+ "CropFieldWindow_Decrease": {
+  "en": "decrease",
+  "th": "ลด"
+ },
+ "CropFieldWindow_DiedOfDisease": {
+  "en": "Lost To Disease:",
+  "th": "สูญเสียจากโรค:"
+ },
+ "CropFieldWindow_DiedOfFire": {
+  "en": "Lost To Fire:",
+  "th": "สูญเสียจากไฟ:"
+ },
+ "CropFieldWindow_DiedOfFrost": {
+  "en": "Lost To Frost:",
+  "th": "สูญเสียจากน้ำค้างแข็ง:"
+ },
+ "CropFieldWindow_DiedOfRot": {
+  "en": "Lost To Rot:",
+  "th": "สูญเสียจากการเน่า:"
+ },
+ "CropFieldWindow_DiseaseAndPests": {
+  "en": "Current Disease:",
+  "th": "โรคปัจจุบัน:"
+ },
+ "CropFieldWindow_DiseaseCropsLabel": {
+  "en": "Affected:",
+  "th": "พืชที่ได้รับผลกระทบ:"
+ },
+ "CropFieldWindow_DiseaseCropsLossLabel": {
+  "en": "Crop Loss:",
+  "th": "ผลผลิตที่สูญเสีย:"
+ },
+ "CropFieldWindow_DiseaseDescriptionLabel": {
+  "en": "Description:",
+  "th": "คำอธิบาย:"
+ },
+ "CropFieldWindow_DiseaseSpreadChanceLabel": {
+  "en": "Spread Chance:",
+  "th": "โอกาสแพร่กระจาย:"
+ },
+ "CropFieldWindow_EstimatedFood": {
+  "en": "This field can produce up to {0} {1} per planting depending upon the number of farmers, weather, and soil conditions. A full planting of this crop will {2} field fertility by {3}%. Field fertility will not decrease below {4}% or increase above {5}%.",
+  "th": "แปลงนี้สามารถผลิตได้สูงสุด {0} {1} ต่อการเพาะปลูกหนึ่งครั้ง ขึ้นอยู่กับจำนวนเกษตรกร สภาพอากาศ และสภาพดิน การเพาะปลูกพืชนี้เต็มแปลงจะ{2}ความอุดมสมบูรณ์ของแปลง {3}% ความอุดมสมบูรณ์ของแปลงจะไม่ลดต่ำกว่า {4}% หรือเพิ่มสูงกว่า {5}%"
+ },
+ "CropFieldWindow_FertilityLabel": {
+  "en": "Crop Fertility:",
+  "th": "ความอุดมสมบูรณ์ของแปลง:"
+ },
+ "CropFieldWindow_Harvested": {
+  "en": "Harvested:",
+  "th": "เก็บเกี่ยวแล้ว:"
+ },
+ "CropFieldWindow_HeatStress": {
+  "en": "Heat Stress",
+  "th": "ภาวะร้อนเกิน"
+ },
+ "CropFieldWindow_HelpMessage_ClearCrop": {
+  "en": "Click to remove the selected crop from the rotation",
+  "th": "คลิกเพื่อนำพืชผลที่เลือกออกจากการหมุนเวียน"
+ },
+ "CropFieldWindow_HelpMessage_CropRotation": {
+  "en": "(1) Click any of the three crop rotation bars to add or remove crops to plant.\nEach bar represents one year, and farmers will cycle through them sequentially.\nFill each bar to create a full crop rotation.",
+  "th": "(1) คลิกแถบการหมุนเวียนพืชผลแถบใดก็ได้ในสามแถบเพื่อเพิ่มหรือนำพืชผลที่จะปลูกออก\nแต่ละแถบแทนหนึ่งปี และเกษตรกรจะวนปลูกตามแถบเหล่านั้นตามลำดับ\nเติมให้ครบทุกแถบเพื่อสร้างการหมุนเวียนพืชผลแบบเต็มรอบ"
+ },
+ "CropFieldWindow_HelpMessage_CropSelection": {
+  "en": "(2) Mouse over a crop to see detailed information about it.\n\nSelect a crop to add it to the current rotation.\n\nNote: There must be enough room in the selected crop season to add it to the rotation for that year.",
+  "th": "(2) ชี้เมาส์เหนือพืชผลเพื่อดูข้อมูลโดยละเอียด\n\nเลือกพืชผลเพื่อเพิ่มเข้าในการหมุนเวียนปัจจุบัน\n\nหมายเหตุ: ต้องมีที่ว่างเพียงพอในฤดูปลูกที่เลือกจึงจะเพิ่มพืชผลนั้นเข้าในการหมุนเวียนของปีนั้นได้"
+ },
+ "CropFieldWindow_HelpMessage_EnvironmentFertility": {
+  "en": "Environment Fertility Factor impacts how effective compost and crops such as Peas and Clover are for improving the crop field's fertility.",
+  "th": "ปัจจัยความอุดมสมบูรณ์ของสภาพแวดล้อมส่งผลต่อประสิทธิภาพของปุ๋ยหมักและพืชผลอย่างถั่วลันเตาและโคลเวอร์ในการเพิ่มความอุดมสมบูรณ์ของแปลงเพาะปลูก"
+ },
+ "CropFieldWindow_HelpMessage_ExpandField": {
+  "en": "Click to expand the size of the crop field.\nExpanding a crop field requires additional work and may increase the number of farmers needed to maintain it.",
+  "th": "คลิกเพื่อขยายขนาดแปลงเพาะปลูก\nการขยายแปลงเพาะปลูกต้องใช้แรงงานเพิ่ม และอาจเพิ่มจำนวนเกษตรกรที่ต้องใช้ดูแลแปลง"
+ },
+ "CropFieldWindow_HelpMessage_SoilMixture": {
+  "en": "Here you can adjust the clay/sand mixture in the soil for optimal yield. Each crop has its own mixture requirements, so make sure to set the right mix for your crops.",
+  "th": "ที่นี่สามารถปรับส่วนผสมดินเหนียว/ทรายในดินเพื่อผลผลิตสูงสุด พืชผลแต่ละชนิดมีข้อกำหนดส่วนผสมของตัวเอง จึงควรตั้งส่วนผสมให้เหมาะกับพืชผลที่ปลูก"
+ },
+ "CropFieldWindow_Increase": {
+  "en": "increase",
+  "th": "เพิ่ม"
+ },
+ "CropFieldWindow_InfestationLabel": {
+  "en": "Infestation:",
+  "th": "การระบาด:"
+ },
+ "CropFieldWindow_InfestationPercent": {
+  "en": "{0}%",
+  "th": "{0}%"
+ },
+ "CropFieldWindow_MaxWorkers": {
+  "en": "Max Workers",
+  "th": "แรงงานสูงสุด"
+ },
+ "CropFieldWindow_MetersAbbreviation": {
+  "en": "m",
+  "th": "m"
+ },
+ "CropFieldWindow_ModalDelete_Text": {
+  "en": "Are you sure you want to delete this field?",
+  "th": "ยืนยันลบแปลงนี้หรือไม่"
+ },
+ "CropFieldWindow_ModalDelete_Title": {
+  "en": "Delete Field",
+  "th": "ลบแปลง"
+ },
+ "CropFieldWindow_NameLabel": {
+  "en": "Name:",
+  "th": "ชื่อ:"
+ },
+ "CropFieldWindow_NoCropName": {
+  "en": "No crop selected.",
+  "th": "ยังไม่ได้เลือกพืชผล"
+ },
+ "CropFieldWindow_NothingToHarvest": {
+  "en": "Nothing to Harvest",
+  "th": "ไม่มีอะไรให้เก็บเกี่ยว"
+ },
+ "CropFieldWindow_Planted": {
+  "en": "Planted:",
+  "th": "ปลูกแล้ว:"
+ },
+ "CropFieldWindow_PlantedCropsLabel": {
+  "en": "Planted Crops:",
+  "th": "พืชผลที่ปลูก:"
+ },
+ "CropFieldWindow_PlantingInfo": {
+  "en": "Planting Info",
+  "th": "ข้อมูลการเพาะปลูก"
+ },
+ "CropFieldWindow_SelectCropTypeLabel": {
+  "en": "Select a crop type:",
+  "th": "เลือกชนิดพืชผล:"
+ },
+ "CropFieldWindow_SoilMixture_TargetDisplayText_Current": {
+  "en": "Clay/Sand Target: Current Crop ({0})",
+  "th": "เป้าหมายดินเหนียว/ทราย: พืชผลปัจจุบัน ({0})"
+ },
+ "CropFieldWindow_SoilMixture_TargetDisplayText_Default": {
+  "en": "Select Crop to View Soil Preference",
+  "th": "เลือกพืชผลเพื่อดูความต้องการดิน"
+ },
+ "CropFieldWindow_SoilMixture_TargetDisplayText_Next": {
+  "en": "Clay/Sand Target: Next Crop ({0})",
+  "th": "เป้าหมายดินเหนียว/ทราย: พืชผลถัดไป ({0})"
+ },
+ "CropFieldWindow_SoilMixture_TargetDisplayText_Selected": {
+  "en": "Clay/Sand Target: Selected Crop ({0})",
+  "th": "เป้าหมายดินเหนียว/ทราย: พืชผลที่เลือก ({0})"
+ },
+ "CropFieldWindow_SpreadStats": {
+  "en": "{0}% within {1}{2}",
+  "th": "{0}% ภายใน {1}{2}"
+ },
+ "CropFieldWindow_StandardYield": {
+  "en": "Standard Yield",
+  "th": "ผลผลิตมาตรฐาน"
+ },
+ "CropFieldWindow_StatusLabel": {
+  "en": "Status:",
+  "th": "สถานะ:"
+ },
+ "CropFieldWindow_Status_Empty": {
+  "en": "Empty",
+  "th": "ว่างเปล่า"
+ },
+ "CropFieldWindow_Status_Growing": {
+  "en": "Growing",
+  "th": "กำลังเติบโต"
+ },
+ "CropFieldWindow_Status_Harvesting": {
+  "en": "Harvesting",
+  "th": "กำลังเก็บเกี่ยว"
+ },
+ "CropFieldWindow_Status_Planting": {
+  "en": "Planting",
+  "th": "กำลังเพาะปลูก"
+ },
+ "CropFieldWindow_Status_WaitingForNextSeason": {
+  "en": "Off Season",
+  "th": "นอกฤดู"
+ },
+ "CropFieldWindow_SwitchCropTypeLabel": {
+  "en": "Crop type to switch to:",
+  "th": "ชนิดพืชผลที่จะเปลี่ยนเป็น:"
+ },
+ "CropFieldWindow_TotalYield": {
+  "en": "Total Yield:",
+  "th": "ผลผลิตรวม:"
+ },
+ "CropField_ModalClear_Text": {
+  "en": "You are about to clear plantings this season but there is one planting that is currently active. Do you wish to clear it as well?",
+  "th": "กำลังจะล้างการเพาะปลูกของฤดูนี้ แต่มีการเพาะปลูกหนึ่งรายการที่ยังดำเนินอยู่ ต้องการล้างรายการนั้นด้วยหรือไม่"
+ },
+ "CropField_ModalClear_Title": {
+  "en": "Planting in Progress",
+  "th": "กำลังเพาะปลูกอยู่"
+ },
+ "CropField_ModalDrag_Text": {
+  "en": "This crop planting is currently in progress and cannot be moved unless the current plants are removed. Do you wish to remove them?",
+  "th": "การเพาะปลูกนี้กำลังดำเนินอยู่และไม่สามารถย้ายได้จนกว่าจะนำพืชที่ปลูกอยู่ออก ต้องการนำออกหรือไม่"
+ },
+ "CropField_ModalDrag_Title": {
+  "en": "Season in Progress",
+  "th": "ฤดูกำลังดำเนินอยู่"
+ },
+ "CropInfoWindow_Button_ClearCrop": {
+  "en": "Clear Selected Crop",
+  "th": "ล้างพืชผลที่เลือก"
+ },
+ "CropInfoWindow_Button_ExpandCrop": {
+  "en": "Expand Crop Field",
+  "th": "ขยายแปลงเพาะปลูก"
+ },
+ "CropInfoWindow_Button_ExpandCropDisabled": {
+  "en": "Over Max Grid Count",
+  "th": "เกินจำนวนช่องสูงสุด"
+ },
+ "CropInfoWindow_ClickToAddCrops": {
+  "en": "click to add crops",
+  "th": "คลิกเพื่อเพิ่มพืชผล"
+ },
+ "CropInfoWindow_CropInformation": {
+  "en": "Crop Information:",
+  "th": "ข้อมูลพืชผล:"
+ },
+ "CropInfoWindow_CropTooltip_CropDescr": {
+  "en": "Description",
+  "th": "คำอธิบาย"
+ },
+ "CropInfoWindow_CropTooltip_CropLabel": {
+  "en": "Crop Type",
+  "th": "ชนิดพืชผล"
+ },
+ "CropInfoWindow_CropTooltip_DaysInCycle": {
+  "en": "Days In Cycle",
+  "th": "จำนวนวันในรอบ"
+ },
+ "CropInfoWindow_CropTooltip_LockedByTech": {
+  "en": "Locked (Unlocked through the Tech Tree)",
+  "th": "ล็อกอยู่ (ปลดล็อกผ่านผังเทคโนโลยี)"
+ },
+ "CropInfoWindow_CropTooltip_MaintenanceDescr": {
+  "en": "Setting farmers to perform field maintenance instead of growing crops provides a chance to reduce weed levels and remove rocks from fields.",
+  "th": "การให้เกษตรกรทำการบำรุงรักษาแปลงแทนการปลูกพืชผลมีโอกาสลดระดับวัชพืชและกำจัดหินออกจากแปลง"
+ },
+ "CropInfoWindow_CropTooltip_MaintenanceDisplayName": {
+  "en": "Maintenance",
+  "th": "การบำรุงรักษา"
+ },
+ "CropInfoWindow_CropType": {
+  "en": "Crop Type:",
+  "th": "ชนิดพืชผล:"
+ },
+ "CropInfoWindow_CropYield": {
+  "en": "Crop Yield:",
+  "th": "ผลผลิตพืชผล:"
+ },
+ "CropInfoWindow_DroughtTolerance": {
+  "en": "Drought Tolerance:",
+  "th": "ความทนแล้ง:"
+ },
+ "CropInfoWindow_ErrorText_NoRoom": {
+  "en": "Not enough room to add crops.\nRemove or rearrange existing crops to make room in the planting season.",
+  "th": "มีที่ว่างไม่พอจะเพิ่มพืชผล\nนำพืชผลที่มีอยู่ออกหรือจัดเรียงใหม่เพื่อให้มีที่ว่างในฤดูเพาะปลูก"
+ },
+ "CropInfoWindow_FertilityDependence": {
+  "en": "Fertility Dependence:",
+  "th": "การพึ่งพาความอุดมสมบูรณ์:"
+ },
+ "CropInfoWindow_FrostTolerance": {
+  "en": "Frost Tolerance:",
+  "th": "ความทนหนาว:"
+ },
+ "CropInfoWindow_Growtime": {
+  "en": "Grow Time:",
+  "th": "ระยะเวลาเติบโต:"
+ },
+ "CropInfoWindow_Header_CropRotation": {
+  "en": "Crop Rotation",
+  "th": "การหมุนเวียนพืชผล"
+ },
+ "CropInfoWindow_Header_DiseaseStatus": {
+  "en": "Field Status: INFECTED",
+  "th": "สถานะแปลง: ติดโรค"
+ },
+ "CropInfoWindow_Header_EstimatedYield": {
+  "en": "Estimated Yield",
+  "th": "ผลผลิตโดยประมาณ"
+ },
+ "CropInfoWindow_Header_Main": {
+  "en": "Crop Field",
+  "th": "แปลงเพาะปลูก"
+ },
+ "CropInfoWindow_Header_SoilMixtureFor": {
+  "en": "Soil Mixture For",
+  "th": "ส่วนผสมดินสำหรับ"
+ },
+ "CropInfoWindow_Header_YieldFactors": {
+  "en": "Yield Factors",
+  "th": "ปัจจัยผลผลิต"
+ },
+ "CropInfoWindow_Header_YieldFactorsFor": {
+  "en": "Yield Factors For",
+  "th": "ปัจจัยผลผลิตสำหรับ"
+ },
+ "CropInfoWindow_HeatTolerance": {
+  "en": "Heat Tolerance:",
+  "th": "ความทนร้อน:"
+ },
+ "CropInfoWindow_ImpactOnYield": {
+  "en": "Positive Factors",
+  "th": "ปัจจัยบวก"
+ },
+ "CropInfoWindow_ImpactsFertility": {
+  "en": "Impacts Fertility:",
+  "th": "ส่งผลต่อความอุดมสมบูรณ์:"
+ },
+ "CropInfoWindow_Label_AddClay": {
+  "en": "Add Clay",
+  "th": "เติมดินเหนียว"
+ },
+ "CropInfoWindow_Label_AddSand": {
+  "en": "Add Sand",
+  "th": "เติมทราย"
+ },
+ "CropInfoWindow_Label_AssignedWorkers": {
+  "en": "Assigned Workers:",
+  "th": "แรงงานที่ได้รับมอบหมาย:"
+ },
+ "CropInfoWindow_Label_AverageYield": {
+  "en": "Average Yield",
+  "th": "ผลผลิตเฉลี่ย"
+ },
+ "CropInfoWindow_Label_Crop": {
+  "en": "Crop:",
+  "th": "พืชผล:"
+ },
+ "CropInfoWindow_Label_Current": {
+  "en": "Current",
+  "th": "ปัจจุบัน"
+ },
+ "CropInfoWindow_Label_CurrentSoilBonus": {
+  "en": "Current Soil Bonus",
+  "th": "โบนัสจากดินปัจจุบัน"
+ },
+ "CropInfoWindow_Label_DiseaseYieldFactor": {
+  "en": "Disease(s)",
+  "th": "โรค"
+ },
+ "CropInfoWindow_Label_EnvironmentModifier": {
+  "en": "Environment Fertility Factor:",
+  "th": "ปัจจัยความอุดมสมบูรณ์ของสภาพแวดล้อม:"
+ },
+ "CropInfoWindow_Label_EnvironmentModifier_Desc": {
+  "en": "Fertility gains in this crop field are modified by: {0}\n\nFertile environments are easier to improve than barren wastelands.",
+  "th": "การเพิ่มความอุดมสมบูรณ์ในแปลงเพาะปลูกนี้ถูกปรับโดย: {0}\n\nสภาพแวดล้อมที่อุดมสมบูรณ์ปรับปรุงได้ง่ายกว่าถิ่นทุรกันดารแห้งแล้ง"
+ },
+ "CropInfoWindow_Label_Fertility": {
+  "en": "Fertility:",
+  "th": "ความอุดมสมบูรณ์:"
+ },
+ "CropInfoWindow_Label_FertilityYieldFactor": {
+  "en": "Fertility",
+  "th": "ความอุดมสมบูรณ์"
+ },
+ "CropInfoWindow_Label_Harvested": {
+  "en": "Harvested:",
+  "th": "เก็บเกี่ยวแล้ว:"
+ },
+ "CropInfoWindow_Label_MaxWorkers": {
+  "en": "Max Workers:",
+  "th": "แรงงานสูงสุด:"
+ },
+ "CropInfoWindow_Label_MaxYield": {
+  "en": "Max Yield:",
+  "th": "ผลผลิตสูงสุด:"
+ },
+ "CropInfoWindow_Label_NegativeFactors": {
+  "en": "Negative Factors",
+  "th": "ปัจจัยลบ"
+ },
+ "CropInfoWindow_Label_Planted": {
+  "en": "Planted:",
+  "th": "ปลูกแล้ว:"
+ },
+ "CropInfoWindow_Label_Previous": {
+  "en": "Previous",
+  "th": "ก่อนหน้า"
+ },
+ "CropInfoWindow_Label_RockinessYieldFactor": {
+  "en": "Rockiness",
+  "th": "ปริมาณหิน"
+ },
+ "CropInfoWindow_Label_SoilBonusYieldFactor": {
+  "en": "Soil Bonus",
+  "th": "โบนัสจากดิน"
+ },
+ "CropInfoWindow_Label_TargetSoilBonus": {
+  "en": "Target Soil Bonus",
+  "th": "โบนัสจากดินเป้าหมาย"
+ },
+ "CropInfoWindow_Label_WeedLevelYieldFactor": {
+  "en": "Weed Level",
+  "th": "ระดับวัชพืช"
+ },
+ "CropInfoWindow_NoCropSelected": {
+  "en": "No Crop Selected",
+  "th": "ยังไม่ได้เลือกพืชผล"
+ },
+ "CropInfoWindow_PlantingTooltip_Cleared": {
+  "en": "Cleared",
+  "th": "แผ้วถางแล้ว"
+ },
+ "CropInfoWindow_PlantingTooltip_Disease": {
+  "en": "Diseased",
+  "th": "เป็นโรค"
+ },
+ "CropInfoWindow_PlantingTooltip_EndOfSeason": {
+  "en": "End of Season",
+  "th": "สิ้นสุดฤดู"
+ },
+ "CropInfoWindow_PlantingTooltip_Fertility": {
+  "en": "Fertility",
+  "th": "ความอุดมสมบูรณ์"
+ },
+ "CropInfoWindow_PlantingTooltip_Fire": {
+  "en": "Fire",
+  "th": "ไฟ"
+ },
+ "CropInfoWindow_PlantingTooltip_Frost": {
+  "en": "Frost",
+  "th": "น้ำค้างแข็ง"
+ },
+ "CropInfoWindow_PlantingTooltip_Rockiness": {
+  "en": "Rocks",
+  "th": "หิน"
+ },
+ "CropInfoWindow_PlantingTooltip_Rotted": {
+  "en": "Rotted",
+  "th": "เน่า"
+ },
+ "CropInfoWindow_PlantingTooltip_SandClay": {
+  "en": "Clay/Sand",
+  "th": "ดินเหนียว/ทราย"
+ },
+ "CropInfoWindow_PlantingTooltip_WeedLevel": {
+  "en": "Weeds",
+  "th": "วัชพืช"
+ },
+ "CropInfoWindow_PlantingTooltip_Wildlife": {
+  "en": "Wildlife",
+  "th": "สัตว์ป่า"
+ },
+ "CropInfoWindow_RockinessResilience": {
+  "en": "Rockiness Resilience:",
+  "th": "ความทนทานต่อหิน:"
+ },
+ "CropInfoWindow_SelectedCrop": {
+  "en": "Selected crop:",
+  "th": "พืชผลที่เลือก:"
+ },
+ "CropInfoWindow_SoilMixture_AddClayTooltip": {
+  "en": "Add clay to the crop field, shifting the soil mixture.",
+  "th": "เติมดินเหนียวลงในแปลงเพาะปลูก ปรับเปลี่ยนส่วนผสมดิน"
+ },
+ "CropInfoWindow_SoilMixture_AddSandTooltip": {
+  "en": "Add sand to the crop field, shifting the soil mixture.",
+  "th": "เติมทรายลงในแปลงเพาะปลูก ปรับเปลี่ยนส่วนผสมดิน"
+ },
+ "CropInfoWindow_WeedSuppression": {
+  "en": "Weed Suppression:",
+  "th": "การยับยั้งวัชพืช:"
+ },
+ "CropInfo_Chevron_Bad": {
+  "en": "Will negatively affect the expected yield for the selected crop",
+  "th": "จะส่งผลลบต่อผลผลิตที่คาดหวังของพืชผลที่เลือก"
+ },
+ "CropInfo_Chevron_Good": {
+  "en": "Will give a bonus to the expected yield for the selected crop",
+  "th": "จะให้โบนัสต่อผลผลิตที่คาดหวังของพืชผลที่เลือก"
+ },
+ "CropInfo_Chevron_VeryBad": {
+  "en": "Will have a significant negative effect on the expected yield for the selected crop",
+  "th": "จะส่งผลลบอย่างมากต่อผลผลิตที่คาดหวังของพืชผลที่เลือก"
+ },
+ "CropInfo_Chevron_VeryGood": {
+  "en": "Will give a significant bonus to the expected yield for the selected crop",
+  "th": "จะให้โบนัสอย่างมากต่อผลผลิตที่คาดหวังของพืชผลที่เลือก"
+ },
+ "CropPlanting_StatusTooltip_FailedBegin": {
+  "en": "Failed To Begin Planting",
+  "th": "เริ่มเพาะปลูกไม่สำเร็จ"
+ },
+ "CropPlanting_StatusTooltip_LateHarvest": {
+  "en": "Late Harvest",
+  "th": "เก็บเกี่ยวช้า"
+ },
+ "CropSummary_Button_Expand": {
+  "en": "Expand",
+  "th": "ขยาย"
+ },
+ "CropSummary_Button_FindField": {
+  "en": "Go to Crop Field",
+  "th": "ไปที่แปลงเพาะปลูก"
+ },
+ "CropSummary_CurrentDiseases": {
+  "en": "Current Diseases:",
+  "th": "โรคปัจจุบัน:"
+ },
+ "CropSummary_EstimatedYearlyYield": {
+  "en": "Estimated Yearly Yield",
+  "th": "ผลผลิตโดยประมาณต่อปี"
+ },
+ "CropSummary_FieldCount": {
+  "en": "Field Count",
+  "th": "จำนวนแปลง"
+ },
+ "CropSummary_Title": {
+  "en": "Crop Summary",
+  "th": "สรุปพืชผล"
+ },
+ "CropSummary_TotalFieldArea": {
+  "en": "Total Field Area",
+  "th": "พื้นที่แปลงรวม"
+ },
+ "EventLogWindow_Title": {
+  "en": "Event Log",
+  "th": "บันทึกเหตุการณ์"
+ },
+ "ExpenseManager_Excavation": {
+  "en": "Excavations",
+  "th": "การขุดค้น"
+ },
+ "ExpenseManager_Misc": {
+  "en": "Miscellaneous",
+  "th": "เบ็ดเตล็ด"
+ },
+ "ExpenseManager_Services": {
+  "en": "Services",
+  "th": "บริการ"
+ },
+ "ExpenseManager_Taxes": {
+  "en": "Taxes",
+  "th": "ภาษี"
+ },
+ "ExpenseManager_Type_Construction": {
+  "en": "Construction",
+  "th": "การก่อสร้าง"
+ },
+ "ExpenseManager_Type_Entertainment": {
+  "en": "Entertainment",
+  "th": "ความบันเทิง"
+ },
+ "ExpenseManager_Type_Extortion": {
+  "en": "Extortion",
+  "th": "การรีดไถ"
+ },
+ "ExpenseManager_Type_GuardTraining": {
+  "en": "Guard Training",
+  "th": "การฝึกทหารยาม"
+ },
+ "ExpenseManager_Type_Maintenance": {
+  "en": "Maintenance",
+  "th": "การบำรุงรักษา"
+ },
+ "ExpenseManager_Type_Manufacturing": {
+  "en": "Manufacturing",
+  "th": "การผลิต"
+ },
+ "ExpenseManager_Type_Refund": {
+  "en": "Refund",
+  "th": "การคืนเงิน"
+ },
+ "ExpenseManager_Type_Services": {
+  "en": "Services",
+  "th": "บริการ"
+ },
+ "ExpenseManager_Type_SoldierRecruitment": {
+  "en": "Soldier Recruitment",
+  "th": "การเกณฑ์ทหาร"
+ },
+ "ExpenseManager_Type_SoldierTraining": {
+  "en": "Soldier Training",
+  "th": "การฝึกทหาร"
+ },
+ "ExpenseManager_Type_Spirituality": {
+  "en": "Spirituality",
+  "th": "จิตวิญญาณ"
+ },
+ "ExpenseManager_Type_Stolen": {
+  "en": "Stolen",
+  "th": "ถูกขโมย"
+ },
+ "ExpenseManager_Type_TaxCollection": {
+  "en": "Tax Collection",
+  "th": "การจัดเก็บภาษี"
+ },
+ "ExpenseManager_Type_Trade": {
+  "en": "Trade",
+  "th": "การค้า"
+ },
+ "FoodStoresWindow_MonthsOfFoodRemaining": {
+  "en": "Months of Food in Public Storage:",
+  "th": "อาหารในคลังสาธารณะพอใช้ได้อีกกี่เดือน:"
+ },
+ "FoodStoresWindow_MonthsOfSpoilage": {
+  "en": "Months of food lost to spoilage over\n the next 12 months:",
+  "th": "จำนวนเดือนที่อาหารจะเน่าเสียใน\n 12 เดือนข้างหน้า:"
+ },
+ "FoodStoresWindow_Title": {
+  "en": "Food Stores",
+  "th": "คลังอาหาร"
+ },
+ "FoodWindow_Title": {
+  "en": "Food Stores",
+  "th": "คลังอาหาร"
+ },
+ "HappinessEntry_Beer_1": {
+  "en": "Your villagers have all the beer their hearts desire.",
+  "th": "ชาวบ้านมีเบียร์เพียงพอตามที่ปรารถนา"
+ },
+ "HappinessEntry_Beer_2": {
+  "en": "Your villagers desire beer, but there just isn't enough to go around.",
+  "th": "ชาวบ้านอยากได้เบียร์ แต่มีไม่พอแจกจ่ายทั่วถึง"
+ },
+ "HappinessEntry_Beer_3": {
+  "en": "Your villagers could use some liquid happiness.",
+  "th": "ชาวบ้านคงอยากได้ความสุขจากของเหลวสักหน่อย"
+ },
+ "HappinessEntry_Beer_4": {
+  "en": "Your villagers are desperate for booze.",
+  "th": "ชาวบ้านกระหายเหล้าอย่างมาก"
+ },
+ "HappinessEntry_Cleanliness_1": {
+  "en": "Your villagers are happy with the cleanliness of the settlement.",
+  "th": "ชาวบ้านพอใจกับความสะอาดของถิ่นฐาน"
+ },
+ "HappinessEntry_Cleanliness_2": {
+  "en": "Your villagers are noticing a lack of cleanliness.",
+  "th": "ชาวบ้านเริ่มสังเกตเห็นความไม่สะอาด"
+ },
+ "HappinessEntry_Cleanliness_3": {
+  "en": "Villagers are complaining about the lack of cleanliness in the settlement!",
+  "th": "ชาวบ้านกำลังบ่นเรื่องความไม่สะอาดในถิ่นฐาน!"
+ },
+ "HappinessEntry_Cleanliness_4": {
+  "en": "Villagers are disgusted by the level of filth in the settlement!",
+  "th": "ชาวบ้านรู้สึกรังเกียจระดับความสกปรกในถิ่นฐาน!"
+ },
+ "HappinessEntry_Clothes_1": {
+  "en": "Your villagers are well dressed.",
+  "th": "ชาวบ้านแต่งกายดี"
+ },
+ "HappinessEntry_Clothes_2": {
+  "en": "Some of your villagers are forced to wear worn out clothes.",
+  "th": "ชาวบ้านบางส่วนต้องสวมเสื้อผ้าที่เก่าคร่ำคร่า"
+ },
+ "HappinessEntry_Clothes_3": {
+  "en": "Many of your villagers are forced to wear tattered old rags.",
+  "th": "ชาวบ้านจำนวนมากต้องสวมเสื้อผ้าขาดรุ่งริ่งเก่าๆ"
+ },
+ "HappinessEntry_Clothes_4": {
+  "en": "Nearly all of your villagers are in desperate need of clothing.",
+  "th": "ชาวบ้านเกือบทั้งหมดต้องการเสื้อผ้าอย่างเร่งด่วน"
+ },
+ "HappinessEntry_Entertainment_1": {
+  "en": "There are plenty of entertainment venues in town.",
+  "th": "ในเมืองมีสถานบันเทิงเพียงพอ"
+ },
+ "HappinessEntry_Entertainment_2": {
+  "en": "Your villagers desire entertainment, but there just aren't enough entertainment venues in town.",
+  "th": "ชาวบ้านอยากได้ความบันเทิง แต่ในเมืองมีสถานบันเทิงไม่พอ"
+ },
+ "HappinessEntry_Entertainment_3": {
+  "en": "Your villagers could use some more entertainment venues in town.",
+  "th": "ชาวบ้านน่าจะได้สถานบันเทิงในเมืองเพิ่มขึ้นอีก"
+ },
+ "HappinessEntry_Entertainment_4": {
+  "en": "Your villagers are desperate for entertainment venues in town.",
+  "th": "ชาวบ้านกระหายสถานบันเทิงในเมืองอย่างมาก"
+ },
+ "HappinessEntry_Food_1": {
+  "en": "Your villagers are pleased with their food supply.",
+  "th": "ชาวบ้านพอใจกับอาหารที่มีอยู่"
+ },
+ "HappinessEntry_Food_2": {
+  "en": "Your villagers are concerned about their food supply.",
+  "th": "ชาวบ้านกังวลเรื่องอาหารสำรอง"
+ },
+ "HappinessEntry_Food_3": {
+  "en": "Food supplies are low and your villagers are malnourished.",
+  "th": "อาหารมีน้อยและชาวบ้านขาดสารอาหาร"
+ },
+ "HappinessEntry_Food_4": {
+  "en": "Food supplies are critical and your villagers are nearly starving.",
+  "th": "อาหารอยู่ในขั้นวิกฤตและชาวบ้านเกือบอดตาย"
+ },
+ "HappinessEntry_Grief_1": {
+  "en": "Your villagers enjoy a quality family life.",
+  "th": "ชาวบ้านมีความสุขกับชีวิตครอบครัวที่มีคุณภาพ"
+ },
+ "HappinessEntry_Grief_2": {
+  "en": "Your villagers are concerned for the well-being of their families.",
+  "th": "ชาวบ้านกังวลเรื่องความเป็นอยู่ของครอบครัว"
+ },
+ "HappinessEntry_Grief_3": {
+  "en": "Death and illness have taken their toll on your villagers.",
+  "th": "ความตายและความเจ็บป่วยส่งผลกระทบต่อชาวบ้าน"
+ },
+ "HappinessEntry_Grief_4": {
+  "en": "Death and illness have left your villagers with no hope.",
+  "th": "ความตายและความเจ็บป่วยทำให้ชาวบ้านสิ้นหวัง"
+ },
+ "HappinessEntry_Health_1": {
+  "en": "Your villagers are healthy.",
+  "th": "ชาวบ้านมีสุขภาพดี"
+ },
+ "HappinessEntry_Health_2": {
+  "en": "Your villagers are concerned for their health.",
+  "th": "ชาวบ้านกังวลเรื่องสุขภาพ"
+ },
+ "HappinessEntry_Health_3": {
+  "en": "Poor living conditions have created a health crisis in your village.",
+  "th": "สภาพความเป็นอยู่ย่ำแย่ทำให้เกิดวิกฤตสุขภาพในหมู่บ้าน"
+ },
+ "HappinessEntry_Health_4": {
+  "en": "Overall health is critically low! Disease is running rampant!",
+  "th": "สุขภาพโดยรวมต่ำถึงขั้นวิกฤต! โรคระบาดไปทั่ว!"
+ },
+ "HappinessEntry_Inactive": {
+  "en": "Your villagers aren't concerned about this yet.",
+  "th": "ชาวบ้านยังไม่กังวลเรื่องนี้"
+ },
+ "HappinessEntry_Luxury_1": {
+  "en": "Your village is producing a steady stream of luxury items.",
+  "th": "หมู่บ้านผลิตของหรูหราอย่างต่อเนื่อง"
+ },
+ "HappinessEntry_Luxury_2": {
+  "en": "Your villagers desire luxury items.",
+  "th": "ชาวบ้านอยากได้ของหรูหรา"
+ },
+ "HappinessEntry_Luxury_3": {
+  "en": "Your villagers are unhappy due to a lack of luxury items.",
+  "th": "ชาวบ้านไม่มีความสุขเพราะขาดของหรูหรา"
+ },
+ "HappinessEntry_Luxury_4": {
+  "en": "Your villagers are very unhappy over the lack of luxury goods.",
+  "th": "ชาวบ้านไม่มีความสุขอย่างมากเพราะขาดของหรูหรา"
+ },
+ "HappinessEntry_Shelter_1": {
+  "en": "Your villagers are happy with their current living arrangements.",
+  "th": "ชาวบ้านพอใจกับที่พักในปัจจุบัน"
+ },
+ "HappinessEntry_Shelter_2": {
+  "en": "Some of your villagers are living without shelter.",
+  "th": "ชาวบ้านบางส่วนไม่มีที่พัก"
+ },
+ "HappinessEntry_Shelter_3": {
+  "en": "A large number of your villagers have nowhere to live.",
+  "th": "ชาวบ้านจำนวนมากไม่มีที่อยู่อาศัย"
+ },
+ "HappinessEntry_Shelter_4": {
+  "en": "Nearly all of your villagers are homeless.",
+  "th": "ชาวบ้านเกือบทั้งหมดไม่มีที่อยู่อาศัย"
+ },
+ "HappinessEntry_Shoes_1": {
+  "en": "Your villagers are all wearing shoes.",
+  "th": "ชาวบ้านทุกคนสวมรองเท้า"
+ },
+ "HappinessEntry_Shoes_2": {
+  "en": "Some of your villagers are without shoes.",
+  "th": "ชาวบ้านบางส่วนไม่มีรองเท้า"
+ },
+ "HappinessEntry_Shoes_3": {
+  "en": "A large number of your villagers lack shoes.",
+  "th": "ชาวบ้านจำนวนมากขาดรองเท้า"
+ },
+ "HappinessEntry_Shoes_4": {
+  "en": "Nearly all of your villagers lack shoes.",
+  "th": "ชาวบ้านเกือบทั้งหมดขาดรองเท้า"
+ },
+ "HappinessEntry_Spirituality_1": {
+  "en": "Your villagers are spiritually fulfilled.",
+  "th": "ชาวบ้านมีความสมบูรณ์ทางจิตวิญญาณ"
+ },
+ "HappinessEntry_Spirituality_2": {
+  "en": "Your villagers desire spiritual fulfillment, but there just aren't enough spiritual buildings in town.",
+  "th": "ชาวบ้านอยากได้ความสมบูรณ์ทางจิตวิญญาณ แต่ในเมืองมีอาคารทางจิตวิญญาณไม่พอ"
+ },
+ "HappinessEntry_Spirituality_3": {
+  "en": "Your villagers could use some more spiritual buildings in town.",
+  "th": "ชาวบ้านน่าจะได้อาคารทางจิตวิญญาณในเมืองเพิ่มขึ้นอีก"
+ },
+ "HappinessEntry_Spirituality_4": {
+  "en": "Your villagers are desperate for spiritual fulfillment, but there are insufficient places of worship in town.",
+  "th": "ชาวบ้านกระหายความสมบูรณ์ทางจิตวิญญาณอย่างมาก แต่ในเมืองมีศาสนสถานไม่พอ"
+ },
+ "HappinessEntry_StrategicPlanning_1": {
+  "en": "Your villagers appreciate the beauty, services, and entertainment available near their homes.",
+  "th": "ชาวบ้านชื่นชอบความสวยงาม บริการ และความบันเทิงที่มีใกล้บ้าน"
+ },
+ "HappinessEntry_StrategicPlanning_2": {
+  "en": "Some villagers wish the area around their homes was nicer looking and offered more services and entertainment.",
+  "th": "ชาวบ้านบางส่วนหวังว่าพื้นที่รอบบ้านจะสวยงามกว่านี้และมีบริการกับความบันเทิงมากกว่านี้"
+ },
+ "HappinessEntry_StrategicPlanning_3": {
+  "en": "Desirability is low and villagers are becoming unhappy with the lack of attractions, services, and entertainment near their homes.",
+  "th": "ความน่าอยู่ต่ำและชาวบ้านเริ่มไม่พอใจเพราะขาดสิ่งดึงดูด บริการ และความบันเทิงใกล้บ้าน"
+ },
+ "HappinessEntry_StrategicPlanning_4": {
+  "en": "Desirability of your villagers' housing is poor. People are depressed about the lack of beauty, services, and entertainment available.",
+  "th": "ความน่าอยู่ของที่อยู่อาศัยชาวบ้านย่ำแย่ ผู้คนหดหู่เพราะขาดความสวยงาม บริการ และความบันเทิง"
+ },
+ "HappinessWindow_Title": {
+  "en": "Villager Happiness",
+  "th": "ความสุขของชาวบ้าน"
+ },
+ "Hotkey_ToggleAnalyticsWindow": {
+  "en": "Toggle Analytics Window",
+  "th": "เปิด/ปิดหน้าต่างวิเคราะห์"
+ },
+ "InvalidPlacement_BadInput": {
+  "en": "Invalid Placeable (Right Click To Cancel)",
+  "th": "วางไม่ได้ (คลิกขวาเพื่อยกเลิก)"
+ },
+ "InvalidPlacement_EdgeOfMap": {
+  "en": "Out Of Map Bounds",
+  "th": "อยู่นอกขอบแผนที่"
+ },
+ "InvalidPlacement_EdgeOfMap_Required": {
+  "en": "Must Be Placed On The Edge Of The Map",
+  "th": "ต้องวางที่ขอบแผนที่"
+ },
+ "InvalidPlacement_Fertility": {
+  "en": "Soil Is Too Fertile",
+  "th": "ดินอุดมสมบูรณ์เกินไป"
+ },
+ "InvalidPlacement_Fertility_Required": {
+  "en": "Soil Not Fertile Enough",
+  "th": "ดินไม่อุดมสมบูรณ์พอ"
+ },
+ "InvalidPlacement_Fodder": {
+  "en": "Obstructed By Animal Fodder",
+  "th": "มีอาหารสัตว์ขวางอยู่"
+ },
+ "InvalidPlacement_Fodder_Required": {
+  "en": "No Animal Fodder In Area",
+  "th": "ไม่มีอาหารสัตว์ในพื้นที่"
+ },
+ "InvalidPlacement_Generic": {
+  "en": "Invalid Placement",
+  "th": "ตำแหน่งวางไม่ถูกต้อง"
+ },
+ "InvalidPlacement_Honey": {
+  "en": "High Pollen Levels",
+  "th": "ระดับละอองเกสรสูง"
+ },
+ "InvalidPlacement_Honey_Required": {
+  "en": "Pollen Levels Too Low",
+  "th": "ระดับละอองเกสรต่ำเกินไป"
+ },
+ "InvalidPlacement_Obstructed": {
+  "en": "Placement Blocked",
+  "th": "การวางถูกปิดกั้น"
+ },
+ "InvalidPlacement_OverMaxGridCount": {
+  "en": "Over Max Grid Count",
+  "th": "เกินจำนวนช่องสูงสุด"
+ },
+ "InvalidPlacement_OverMaxSize": {
+  "en": "Over Maximum Size",
+  "th": "เกินขนาดสูงสุด"
+ },
+ "InvalidPlacement_OverlapWorkArea": {
+  "en": "Overlaps Existing Work Area",
+  "th": "ทับซ้อนพื้นที่ทำงานเดิม"
+ },
+ "InvalidPlacement_OverlapWorkArea_Required": {
+  "en": "Must Overlap Existing Work Area",
+  "th": "ต้องทับซ้อนพื้นที่ทำงานเดิม"
+ },
+ "InvalidPlacement_Overlap_Building": {
+  "en": "Obstructed By Building",
+  "th": "ถูกสิ่งก่อสร้างกีดขวาง"
+ },
+ "InvalidPlacement_Overlap_Building_Required": {
+  "en": "Must Be Placed On A Building",
+  "th": "ต้องวางบนสิ่งก่อสร้าง"
+ },
+ "InvalidPlacement_Overlap_Clay": {
+  "en": "Obstructed By Clay Pit",
+  "th": "ถูกบ่อดินเหนียวกีดขวาง"
+ },
+ "InvalidPlacement_Overlap_Clay_Required": {
+  "en": "Must Be Placed On A Clay Pit",
+  "th": "ต้องวางบนบ่อดินเหนียว"
+ },
+ "InvalidPlacement_Overlap_CropField": {
+  "en": "Obstructed By Crop Field",
+  "th": "ถูกแปลงเพาะปลูกกีดขวาง"
+ },
+ "InvalidPlacement_Overlap_CropField_Required": {
+  "en": "Must Be Placed On A Crop Field",
+  "th": "ต้องวางบนแปลงเพาะปลูก"
+ },
+ "InvalidPlacement_Overlap_Crypt": {
+  "en": "Obstructed By Crypt",
+  "th": "ถูกสุสานใต้ดินกีดขวาง"
+ },
+ "InvalidPlacement_Overlap_Crypt_Required": {
+  "en": "Must Be Placed On A Crypt",
+  "th": "ต้องวางบนสุสานใต้ดิน"
+ },
+ "InvalidPlacement_Overlap_DecoTrees": {
+  "en": "Obstructed By Decorative Tree(s)",
+  "th": "ถูกต้นไม้ตกแต่งกีดขวาง"
+ },
+ "InvalidPlacement_Overlap_DecoTrees_Required": {
+  "en": "Must Be Placed Over Decorative Trees",
+  "th": "ต้องวางทับต้นไม้ตกแต่ง"
+ },
+ "InvalidPlacement_Overlap_FruitTrees": {
+  "en": "Obstructed By Fruit Tree(s)",
+  "th": "ถูกต้นไม้ผลกีดขวาง"
+ },
+ "InvalidPlacement_Overlap_FruitTrees_Required": {
+  "en": "Must Be Placed Over Fruit Trees",
+  "th": "ต้องวางทับต้นไม้ผล"
+ },
+ "InvalidPlacement_Overlap_Gates": {
+  "en": "Obstructed By Gate",
+  "th": "ถูกประตูกีดขวาง"
+ },
+ "InvalidPlacement_Overlap_Gates_Required": {
+  "en": "Must Be Placed On A Gate",
+  "th": "ต้องวางบนประตู"
+ },
+ "InvalidPlacement_Overlap_Graveyard": {
+  "en": "Obstructed By Graveyard",
+  "th": "ถูกสุสานกีดขวาง"
+ },
+ "InvalidPlacement_Overlap_Graveyard_Required": {
+  "en": "Must Be Placed On A Graveyard",
+  "th": "ต้องวางบนสุสาน"
+ },
+ "InvalidPlacement_Overlap_InfiniteClay": {
+  "en": "Obstructed By Deep Clay Deposit",
+  "th": "ถูกแหล่งดินเหนียวลึกกีดขวาง"
+ },
+ "InvalidPlacement_Overlap_InfiniteClay_Required": {
+  "en": "Must Be Placed On A Deep Clay Deposit",
+  "th": "ต้องวางบนแหล่งดินเหนียวลึก"
+ },
+ "InvalidPlacement_Overlap_InfiniteSand": {
+  "en": "Obstructed By Deep Sand Deposit",
+  "th": "ถูกแหล่งทรายลึกกีดขวาง"
+ },
+ "InvalidPlacement_Overlap_InfiniteSand_Required": {
+  "en": "Must Be Placed On A Deep Sand Deposit",
+  "th": "ต้องวางบนแหล่งทรายลึก"
+ },
+ "InvalidPlacement_Overlap_InfiniteStone": {
+  "en": "Obstructed By Deep Stone Deposit",
+  "th": "ถูกแหล่งหินลึกกีดขวาง"
+ },
+ "InvalidPlacement_Overlap_InfiniteStone_Required": {
+  "en": "Must Be Placed On A Deep Stone Deposit",
+  "th": "ต้องวางบนแหล่งหินลึก"
+ },
+ "InvalidPlacement_Overlap_Roads": {
+  "en": "Obstructed By Road",
+  "th": "ถูกถนนกีดขวาง"
+ },
+ "InvalidPlacement_Overlap_Roads_Required": {
+  "en": "Must Be Placed On A Road",
+  "th": "ต้องวางบนถนน"
+ },
+ "InvalidPlacement_Overlap_Sand": {
+  "en": "Obstructed By Sand Pit",
+  "th": "ถูกบ่อทรายกีดขวาง"
+ },
+ "InvalidPlacement_Overlap_Sand_Required": {
+  "en": "Must Be Placed On A Sand Pit",
+  "th": "ต้องวางบนบ่อทราย"
+ },
+ "InvalidPlacement_Overlap_Walls": {
+  "en": "Obstructed By Wall",
+  "th": "ถูกกำแพงกีดขวาง"
+ },
+ "InvalidPlacement_Overlap_Walls_Required": {
+  "en": "Must Be Placed On A Wall",
+  "th": "ต้องวางบนกำแพง"
+ },
+ "InvalidPlacement_Pathable": {
+  "en": "Must Be Placed On Pathable Terrain",
+  "th": "ต้องวางบนภูมิประเทศที่เดินได้"
+ },
+ "InvalidPlacement_Pathable_Required": {
+  "en": "Unpathable Terrain",
+  "th": "ภูมิประเทศที่เดินไม่ได้"
+ },
+ "InvalidPlacement_Slope": {
+  "en": "Slope Too Steep",
+  "th": "ความลาดชันสูงเกินไป"
+ },
+ "InvalidPlacement_Slope_Required": {
+  "en": "Must Be Placed On Sloped Terrain",
+  "th": "ต้องวางบนภูมิประเทศที่ลาดชัน"
+ },
+ "InvalidPlacement_UnderMinSize": {
+  "en": "Under Minimum Size",
+  "th": "ต่ำกว่าขนาดขั้นต่ำ"
+ },
+ "InvalidPlacement_Unexplored": {
+  "en": "Area Unexplored",
+  "th": "พื้นที่ยังไม่สำรวจ"
+ },
+ "InvalidPlacement_Unexplored_Required": {
+  "en": "Must Be Placed In Unexplored Area",
+  "th": "ต้องวางในพื้นที่ที่ยังไม่สำรวจ"
+ },
+ "InvalidPlacement_Water": {
+  "en": "Obstructed By Water",
+  "th": "ถูกน้ำกีดขวาง"
+ },
+ "InvalidPlacement_Water_Required": {
+  "en": "Must Be Placed In Water",
+  "th": "ต้องวางในน้ำ"
+ },
+ "Minimap_ButtonSettings": {
+  "en": "Toggle Minimap Settings.",
+  "th": "เปิด/ปิดการตั้งค่าแผนที่ย่อ"
+ },
+ "Minimap_ButtonToggle": {
+  "en": "Toggle the Minimap On/Off.",
+  "th": "เปิด/ปิดแผนที่ย่อ"
+ },
+ "Minimap_POI_AnimalDens": {
+  "en": "Show/Hide Animal Dens",
+  "th": "แสดง/ซ่อนรังสัตว์"
+ },
+ "Minimap_POI_ClayPit": {
+  "en": "Show/Hide Clay Deposits",
+  "th": "แสดง/ซ่อนแหล่งดินเหนียว"
+ },
+ "Minimap_POI_CoalDeposit": {
+  "en": "Show/Hide Coal Deposits",
+  "th": "แสดง/ซ่อนแหล่งถ่านหิน"
+ },
+ "Minimap_POI_DeepStone": {
+  "en": "Show/Hide Deep Stone Deposits",
+  "th": "แสดง/ซ่อนแหล่งหินลึก"
+ },
+ "Minimap_POI_DeerHerds": {
+  "en": "Show/Hide Deer Herds",
+  "th": "แสดง/ซ่อนฝูงกวาง"
+ },
+ "Minimap_POI_ExcavationSites": {
+  "en": "Show/Hide Excavation Sites",
+  "th": "แสดง/ซ่อนแหล่งขุดค้น"
+ },
+ "Minimap_POI_GoldDeposit": {
+  "en": "Show/Hide Gold Deposits",
+  "th": "แสดง/ซ่อนแหล่งแร่ทอง"
+ },
+ "Minimap_POI_IronDeposit": {
+  "en": "Show/Hide Iron Deposits",
+  "th": "แสดง/ซ่อนแหล่งแร่เหล็ก"
+ },
+ "Minimap_POI_RaidCamps": {
+  "en": "Show/Hide Raid Camps",
+  "th": "แสดง/ซ่อนค่ายโจร"
+ },
+ "Minimap_POI_SalvageSites": {
+  "en": "Show/Hide Salvage Sites",
+  "th": "แสดง/ซ่อนแหล่งเก็บกู้"
+ },
+ "Minimap_POI_SandPit": {
+  "en": "Show/Hide Sand Deposits",
+  "th": "แสดง/ซ่อนแหล่งทราย"
+ },
+ "Minimap_POI_ToggleAll": {
+  "en": "Show all icons",
+  "th": "แสดงไอคอนทั้งหมด"
+ },
+ "Minimap_POI_TownCenter": {
+  "en": "Show/Hide Town Center",
+  "th": "แสดง/ซ่อนที่ทำการเมือง"
+ },
+ "Minimap_POI_UntoggleAll": {
+  "en": "Hide all icons",
+  "th": "ซ่อนไอคอนทั้งหมด"
+ },
+ "Minimap_POI_WolfDens": {
+  "en": "Show/Hide Wolf Dens",
+  "th": "แสดง/ซ่อนรังหมาป่า"
+ },
+ "Minimap_ToggleMilitaryBanners": {
+  "en": "Toggle Military Banners",
+  "th": "เปิด/ปิดธงทหาร"
+ },
+ "ModalWindowButton_No": {
+  "en": "No",
+  "th": "ไม่"
+ },
+ "ModalWindowButton_Yes": {
+  "en": "Yes",
+  "th": "ใช่"
+ },
+ "Objectives_SubTask_WindowBuilding": {
+  "en": "Open Build Menu ({0})",
+  "th": "เปิดเมนูก่อสร้าง ({0})"
+ },
+ "Objectives_SubTask_WindowCropField": {
+  "en": "Select Crop Field",
+  "th": "เลือกแปลงเพาะปลูก"
+ },
+ "Objectives_SubTask_WindowCropField_Rotation": {
+  "en": "Set 3-year Crop Rotation",
+  "th": "ตั้งการหมุนเวียนพืชผล 3 ปี"
+ },
+ "Objectives_SubTask_WindowPopulation": {
+  "en": "Open Professions Window ({0})",
+  "th": "เปิดหน้าต่างอาชีพ ({0})"
+ },
+ "Objectives_SubTask_WindowPopulation_Builders": {
+  "en": "Increase Builders Allocation",
+  "th": "เพิ่มการจัดสรรช่างก่อสร้าง"
+ },
+ "Objectives_SubTask_WindowResources": {
+  "en": "Open Resources Window ({0})",
+  "th": "เปิดหน้าต่างทรัพยากร ({0})"
+ },
+ "Objectives_SubTask_WindowResources_Production Limit": {
+  "en": "Set Production Limit on {0}",
+  "th": "ตั้งขีดจำกัดการผลิตของ {0}"
+ },
+ "Objectives_SubTask_WindowResources_Select": {
+  "en": "Select {0}",
+  "th": "เลือก {0}"
+ },
+ "Objectives_SubTask_WindowTechTree": {
+  "en": "Open Tech Tree ({0})",
+  "th": "เปิดผังเทคโนโลยี ({0})"
+ },
+ "Objectives_SubTask_WindowTechTree_Point": {
+  "en": "Left-Click to Discover New Technology",
+  "th": "คลิกซ้ายเพื่อค้นพบเทคโนโลยีใหม่"
+ },
+ "PauseWindow_LoadGame_Instruction": {
+  "en": "Select Game To Load:",
+  "th": "เลือกเกมที่จะโหลด:"
+ },
+ "ReportWindow_AnimalAttack": {
+  "en": "Animal Attack",
+  "th": "สัตว์โจมตี"
+ },
+ "ReportWindow_Births": {
+  "en": "Births",
+  "th": "การเกิด"
+ },
+ "ReportWindow_Consumed": {
+  "en": "Consumed:\n",
+  "th": "ใช้ไป:\n"
+ },
+ "ReportWindow_Decline": {
+  "en": "Decline",
+  "th": "ลดลง"
+ },
+ "ReportWindow_Diseases": {
+  "en": "Diseases",
+  "th": "โรค"
+ },
+ "ReportWindow_Emigrations": {
+  "en": "Emigrations",
+  "th": "การอพยพออก"
+ },
+ "ReportWindow_Export": {
+  "en": "Export:",
+  "th": "ส่งออก:"
+ },
+ "ReportWindow_Exposure": {
+  "en": "Exposure",
+  "th": "ภาวะหนาวเกิน"
+ },
+ "ReportWindow_FoodPerFarmArea": {
+  "en": "Food Per Farm Area",
+  "th": "อาหารต่อพื้นที่ฟาร์ม"
+ },
+ "ReportWindow_FoodPerFarmer": {
+  "en": "Food Per Farmer",
+  "th": "อาหารต่อเกษตรกร"
+ },
+ "ReportWindow_FoodProduction": {
+  "en": "Food Production",
+  "th": "การผลิตอาหาร"
+ },
+ "ReportWindow_FoodType": {
+  "en": "Food Type:",
+  "th": "ประเภทอาหาร:"
+ },
+ "ReportWindow_GoodsAndMaterialsProduction": {
+  "en": "Goods & Materials Production",
+  "th": "การผลิตสินค้าและวัสดุ"
+ },
+ "ReportWindow_GoodsCategory_Agriculture": {
+  "en": "Agriculture",
+  "th": "เกษตรกรรม"
+ },
+ "ReportWindow_GoodsCategory_GatheringMining": {
+  "en": "Gathering And Mining",
+  "th": "การเก็บรวบรวมและการทำเหมือง"
+ },
+ "ReportWindow_GoodsCategory_LuxuryGoods": {
+  "en": "Luxury Goods",
+  "th": "ของหรูหรา"
+ },
+ "ReportWindow_GoodsCategory_Other": {
+  "en": "Other",
+  "th": "อื่นๆ"
+ },
+ "ReportWindow_GoodsCategory_ProducedMaterials": {
+  "en": "Produced Materials",
+  "th": "วัสดุแปรรูป"
+ },
+ "ReportWindow_GoodsCategory_UsableGoods": {
+  "en": "Usable Goods",
+  "th": "ไอเทมใช้สอย"
+ },
+ "ReportWindow_GoodsCategory_WeaponsAndArmor": {
+  "en": "Armaments",
+  "th": "ยุทโธปกรณ์"
+ },
+ "ReportWindow_GrandTotal": {
+  "en": "Grand Total",
+  "th": "รวมทั้งหมด"
+ },
+ "ReportWindow_Growth": {
+  "en": "Growth",
+  "th": "การเติบโต"
+ },
+ "ReportWindow_Immigrations": {
+  "en": "Immigrations",
+  "th": "การอพยพเข้า"
+ },
+ "ReportWindow_Import": {
+  "en": "Import:",
+  "th": "นำเข้า:"
+ },
+ "ReportWindow_Item": {
+  "en": "Item:",
+  "th": "ไอเทม:"
+ },
+ "ReportWindow_NaturalCauses": {
+  "en": "Natural Causes",
+  "th": "สาเหตุตามธรรมชาติ"
+ },
+ "ReportWindow_Other": {
+  "en": "Other",
+  "th": "อื่นๆ"
+ },
+ "ReportWindow_Population": {
+  "en": "Population",
+  "th": "ประชากร"
+ },
+ "ReportWindow_Produced": {
+  "en": "Produced:",
+  "th": "ผลิต:"
+ },
+ "ReportWindow_Raider": {
+  "en": "Raider",
+  "th": "โจร"
+ },
+ "ReportWindow_Repairs": {
+  "en": "Repairs:",
+  "th": "ซ่อมแซม:"
+ },
+ "ReportWindow_Spoiled": {
+  "en": "Spoiled:",
+  "th": "เน่าเสีย:"
+ },
+ "ReportWindow_Starvation": {
+  "en": "Starvation",
+  "th": "การอดอาหาร"
+ },
+ "ReportWindow_Stolen": {
+  "en": "Stolen:",
+  "th": "ถูกขโมย:"
+ },
+ "ReportWindow_Title": {
+  "en": "Report For Last 12 Months",
+  "th": "รายงานย้อนหลัง 12 เดือน"
+ },
+ "ReportWindow_VillagerInfo": {
+  "en": "Villager Info",
+  "th": "ข้อมูลชาวบ้าน"
+ },
+ "ReportWindow_Wildlife": {
+  "en": "Wildlife:\n",
+  "th": "สัตว์ป่า:\n"
+ },
+ "ResourcesWindow_ClothingWear": {
+  "en": "Clothing Wear:",
+  "th": "การสึกหรอของเสื้อผ้า:"
+ },
+ "ResourcesWindow_Constructs": {
+  "en": "Constructs:",
+  "th": "ใช้ก่อสร้าง:"
+ },
+ "ResourcesWindow_DescriptionTooltip": {
+  "en": "(Select to set Production Limits)",
+  "th": "(เลือกเพื่อตั้งขีดจำกัดการผลิต)"
+ },
+ "ResourcesWindow_Description_Basket": {
+  "en": "Baskets can be used by villagers to increase their carrying capacity.",
+  "th": "ชาวบ้านใช้ตะกร้าเพื่อเพิ่มความจุในการบรรทุก"
+ },
+ "ResourcesWindow_Description_Beans": {
+  "en": "Beans are a food source that can be grown in a field, and stored for longer than other crops.",
+  "th": "ถั่วเป็นแหล่งอาหารที่ปลูกในแปลงได้ และเก็บรักษาได้นานกว่าพืชผลอื่น"
+ },
+ "ResourcesWindow_Description_Chicken": {
+  "en": "Chickens",
+  "th": "ไก่"
+ },
+ "ResourcesWindow_Description_Eggs": {
+  "en": "Eggs",
+  "th": "ไข่"
+ },
+ "ResourcesWindow_Description_Goat": {
+  "en": "Goats",
+  "th": "แพะ"
+ },
+ "ResourcesWindow_Description_Greens": {
+  "en": "Greens",
+  "th": "ผักใบเขียว"
+ },
+ "ResourcesWindow_Description_Herbs": {
+  "en": "Herbs",
+  "th": "สมุนไพร"
+ },
+ "ResourcesWindow_Description_Honey": {
+  "en": "Honey",
+  "th": "น้ำผึ้ง"
+ },
+ "ResourcesWindow_Description_Horse": {
+  "en": "Horses",
+  "th": "ม้า"
+ },
+ "ResourcesWindow_Description_Mushroom": {
+  "en": "Mushrooms",
+  "th": "เห็ด"
+ },
+ "ResourcesWindow_Description_Nuts": {
+  "en": "Nuts",
+  "th": "ถั่วเปลือกแข็ง"
+ },
+ "ResourcesWindow_Description_Pottery": {
+  "en": "Pottery",
+  "th": "เครื่องปั้นดินเผา"
+ },
+ "ResourcesWindow_Description_Roots": {
+  "en": "Medicinal Roots",
+  "th": "รากสมุนไพร"
+ },
+ "ResourcesWindow_Description_WheatBeer": {
+  "en": "Wheat Beer",
+  "th": "เบียร์ข้าวสาลี"
+ },
+ "ResourcesWindow_Description_Willow": {
+  "en": "Willow",
+  "th": "วิลโลว์"
+ },
+ "ResourcesWindow_Description_animalTrap": {
+  "en": "Animal Traps",
+  "th": "กับดักสัตว์"
+ },
+ "ResourcesWindow_Description_arrows": {
+  "en": "Arrows",
+  "th": "ลูกธนู"
+ },
+ "ResourcesWindow_Description_barrel": {
+  "en": "Barrels",
+  "th": "ถังไม้"
+ },
+ "ResourcesWindow_Description_berries": {
+  "en": "Berries",
+  "th": "เบอร์รี"
+ },
+ "ResourcesWindow_Description_books": {
+  "en": "Books",
+  "th": "หนังสือ"
+ },
+ "ResourcesWindow_Description_bows": {
+  "en": "Bows",
+  "th": "ธนู"
+ },
+ "ResourcesWindow_Description_bread": {
+  "en": "Bread",
+  "th": "ขนมปัง"
+ },
+ "ResourcesWindow_Description_brick": {
+  "en": "Bricks",
+  "th": "อิฐ"
+ },
+ "ResourcesWindow_Description_bricks": {
+  "en": "Bricks",
+  "th": "อิฐ"
+ },
+ "ResourcesWindow_Description_candle": {
+  "en": "Candles",
+  "th": "เทียน"
+ },
+ "ResourcesWindow_Description_carcasses": {
+  "en": "Carcasses",
+  "th": "ซากสัตว์"
+ },
+ "ResourcesWindow_Description_cheese": {
+  "en": "Cheese",
+  "th": "ชีส"
+ },
+ "ResourcesWindow_Description_clay": {
+  "en": "Clay",
+  "th": "ดินเหนียว"
+ },
+ "ResourcesWindow_Description_clover": {
+  "en": "Clover",
+  "th": "โคลเวอร์"
+ },
+ "ResourcesWindow_Description_coal": {
+  "en": "Coal",
+  "th": "ถ่านหิน"
+ },
+ "ResourcesWindow_Description_cow": {
+  "en": "Cow",
+  "th": "วัว"
+ },
+ "ResourcesWindow_Description_crossbows": {
+  "en": "Crossbows",
+  "th": "หน้าไม้"
+ },
+ "ResourcesWindow_Description_firewood": {
+  "en": "Firewood",
+  "th": "ฟืน"
+ },
+ "ResourcesWindow_Description_fish": {
+  "en": "Fish",
+  "th": "ปลา"
+ },
+ "ResourcesWindow_Description_flax": {
+  "en": "Flax Fiber",
+  "th": "เส้นใยแฟลกซ์"
+ },
+ "ResourcesWindow_Description_flour": {
+  "en": "Flour",
+  "th": "แป้ง"
+ },
+ "ResourcesWindow_Description_fruit": {
+  "en": "Fruit",
+  "th": "ผลไม้"
+ },
+ "ResourcesWindow_Description_furniture": {
+  "en": "Furniture",
+  "th": "เฟอร์นิเจอร์"
+ },
+ "ResourcesWindow_Description_glass": {
+  "en": "Glass",
+  "th": "เครื่องแก้ว"
+ },
+ "ResourcesWindow_Description_goldIngot": {
+  "en": "Gold Ingot",
+  "th": "ทองแท่ง"
+ },
+ "ResourcesWindow_Description_goldOre": {
+  "en": "Gold Ore",
+  "th": "แร่ทอง"
+ },
+ "ResourcesWindow_Description_grain": {
+  "en": "Grain",
+  "th": "ธัญพืช"
+ },
+ "ResourcesWindow_Description_hauberk": {
+  "en": "Hauberks",
+  "th": "เสื้อเกราะโซ่"
+ },
+ "ResourcesWindow_Description_hay": {
+  "en": "Hay",
+  "th": "หญ้าแห้ง"
+ },
+ "ResourcesWindow_Description_healthyCarcasses": {
+  "en": "Healthy Carcasses",
+  "th": "ซากสัตว์แข็งแรง"
+ },
+ "ResourcesWindow_Description_heavyTools": {
+  "en": "Heavy Tools",
+  "th": "เครื่องมือหนัก"
+ },
+ "ResourcesWindow_Description_heavyWeapons": {
+  "en": "Heavy Weapons",
+  "th": "อาวุธหนัก"
+ },
+ "ResourcesWindow_Description_hidecoats": {
+  "en": "Hide Coats",
+  "th": "เสื้อหนังสัตว์"
+ },
+ "ResourcesWindow_Description_hides": {
+  "en": "Hides",
+  "th": "หนังสัตว์"
+ },
+ "ResourcesWindow_Description_iron": {
+  "en": "Iron",
+  "th": "เหล็ก"
+ },
+ "ResourcesWindow_Description_ironore": {
+  "en": "Iron Ore",
+  "th": "แร่เหล็ก"
+ },
+ "ResourcesWindow_Description_linenclothes": {
+  "en": "Linen Clothes",
+  "th": "เสื้อผ้าลินิน"
+ },
+ "ResourcesWindow_Description_logs": {
+  "en": "Logs",
+  "th": "ท่อนไม้"
+ },
+ "ResourcesWindow_Description_meat": {
+  "en": "Meat",
+  "th": "เนื้อ"
+ },
+ "ResourcesWindow_Description_medicine": {
+  "en": "Medicine",
+  "th": "ยา"
+ },
+ "ResourcesWindow_Description_milk": {
+  "en": "Milk",
+  "th": "นม"
+ },
+ "ResourcesWindow_Description_paper": {
+  "en": "Paper",
+  "th": "กระดาษ"
+ },
+ "ResourcesWindow_Description_pastry": {
+  "en": "Pastries",
+  "th": "ขนมอบ"
+ },
+ "ResourcesWindow_Description_planks": {
+  "en": "Wood Planks",
+  "th": "แผ่นไม้"
+ },
+ "ResourcesWindow_Description_platemail": {
+  "en": "Platemail",
+  "th": "เกราะแผ่นเหล็ก"
+ },
+ "ResourcesWindow_Description_preservedVeg": {
+  "en": "Preserved Vegetables",
+  "th": "ผักดอง"
+ },
+ "ResourcesWindow_Description_preserves": {
+  "en": "Preserves",
+  "th": "ผลไม้ถนอมอาหาร"
+ },
+ "ResourcesWindow_Description_rootVegetable": {
+  "en": "Root Vegetables",
+  "th": "พืชหัว"
+ },
+ "ResourcesWindow_Description_sand": {
+  "en": "Sand",
+  "th": "ทราย"
+ },
+ "ResourcesWindow_Description_shield": {
+  "en": "Shields",
+  "th": "โล่"
+ },
+ "ResourcesWindow_Description_shoes": {
+  "en": "Shoes",
+  "th": "รองเท้า"
+ },
+ "ResourcesWindow_Description_sicklyCarcasses": {
+  "en": "Sickly Carcasses",
+  "th": "ซากสัตว์ป่วย"
+ },
+ "ResourcesWindow_Description_simpleWeapons": {
+  "en": "Crude Weapons",
+  "th": "อาวุธคุณภาพต่ำ"
+ },
+ "ResourcesWindow_Description_smallCarcasses": {
+  "en": "Small Carcasses",
+  "th": "ซากสัตว์เล็ก"
+ },
+ "ResourcesWindow_Description_smokedfish": {
+  "en": "Smoked Fish",
+  "th": "ปลารมควัน"
+ },
+ "ResourcesWindow_Description_smokedmeat": {
+  "en": "Smoked Meat",
+  "th": "เนื้อรมควัน"
+ },
+ "ResourcesWindow_Description_soap": {
+  "en": "Soap",
+  "th": "สบู่"
+ },
+ "ResourcesWindow_Description_spice": {
+  "en": "Spices",
+  "th": "เครื่องเทศ"
+ },
+ "ResourcesWindow_Description_stone": {
+  "en": "Stone",
+  "th": "หิน"
+ },
+ "ResourcesWindow_Description_tallow": {
+  "en": "Tallow",
+  "th": "ไขมันสัตว์"
+ },
+ "ResourcesWindow_Description_tools": {
+  "en": "Tools",
+  "th": "เครื่องมือ"
+ },
+ "ResourcesWindow_Description_unhealthyCarcasses": {
+  "en": "Unhealthy Carcasses",
+  "th": "ซากสัตว์อ่อนแอ"
+ },
+ "ResourcesWindow_Description_villagers": {
+  "en": "Villagers",
+  "th": "ชาวบ้าน"
+ },
+ "ResourcesWindow_Description_water": {
+  "en": "Water",
+  "th": "น้ำ"
+ },
+ "ResourcesWindow_Description_wax": {
+  "en": "Wax",
+  "th": "ขี้ผึ้ง"
+ },
+ "ResourcesWindow_Description_weapons": {
+  "en": "Weapons",
+  "th": "อาวุธ"
+ },
+ "ResourcesWindow_Details_ClothingWear": {
+  "en": "Clothing Wear:",
+  "th": "การสึกหรอของเสื้อผ้า:"
+ },
+ "ResourcesWindow_Details_EquipmentWear": {
+  "en": "Equipment Wear:",
+  "th": "การสึกหรอของอุปกรณ์:"
+ },
+ "ResourcesWindow_Details_FoodSpoilage": {
+  "en": "Food Spoilage:",
+  "th": "การเน่าเสียของอาหาร:"
+ }
+}
