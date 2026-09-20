@@ -56,6 +56,13 @@ def build_corpus():
                     th = entry.get("th", "")
                     if th:
                         corpus.append(th)
+        non_i2_path = TRANSLATIONS / "_non_i2.json"
+        if non_i2_path.exists():
+            with open(non_i2_path, encoding="utf-8") as f:
+                data = json.load(f)
+            for th in data.values():
+                if th:
+                    corpus.append(th)
     return corpus
 
 
