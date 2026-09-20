@@ -1,5 +1,8 @@
 """G6 — release gate (RELEASE_PLAN §3): G1–G4 + deploy hash + version 3 จุด + workshop assets.
 
+หมายเหตุ: deploy hash = เทียบ bin ปัจจุบันกับ DLL ใน Mods — ต้อง build แล้ว deploy ก่อนรันเสมอ
+(SDK ฝัง git commit ใน InformationalVersion → hash เปลี่ยนทุกครั้งที่ HEAD เปลี่ยน)
+
 Usage:
     python -X utf8 tools/release_check.py [--mods-dir PATH] [--build-output PATH] [--skip-assets]
     python -X utf8 tools/release_check.py --self-test

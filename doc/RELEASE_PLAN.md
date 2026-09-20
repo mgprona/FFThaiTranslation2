@@ -28,11 +28,12 @@
 - **v1.0.0** = เปิดสาธารณะครั้งแรก: parity ครบ + gates ทั้งหมดเขียว + smoke ผ่าน
 - SemVer: `feat`/เนื้อหาใหม่ = minor, แก้บั๊ก = patch
 - Version string 3 จุด (csproj / MelonInfo / log) ต้องตรงกัน — G6 ตรวจ
-- Git tag `vX.Y.Z` + GitHub release (notes จาก `translations/_changelog.md` — generated โดย tool จาก batch changelogs; สร้าง tool ตอน Phase 2; ห้ามแก้มือ)
+- Git tag `vX.Y.Z` + GitHub release (notes จาก `translations/_changelog.md` — generated โดย `python -X utf8 tools/build_changelog.py`; ไฟล์ถูก gitignore แบบ `_progress.md` — generate ตอน release; ห้ามแก้มือ)
 
 ## 3. Release checklist (ก่อนอัปโหลด)
 
-1. G6 ผ่านทั้งหมด (`release_check.py`): G1–G4 + hash + version + assets
+1. G6 ผ่านทั้งหมด (`python -X utf8 tools/release_check.py`): G1–G4 + hash + version + assets
+   (dry-run ก่อนทำ assets ใช้ `--skip-assets` ได้ — ห้ามใช้ตอนอัปโหลดจริง)
 2. G5 smoke ครบ checklist + log assertions; เก็บหลักฐานใน `doc/releases/vX.Y.Z.md`
 3. ทดสอบติดตั้งจริง: ถอน mod #1 → subscribe/sideload v2 → เล่น 30 นาที (ครอบคลุมข้อ 4 ใน QA_GATES §4)
 4. ทดสอบสลับกลับอังกฤษ + restart (persistence)

@@ -11,7 +11,7 @@
 |---|---|---|---|---|
 | **G1** | Build + completeness | `dotnet build -c Release` | 0 errors; target ตรวจว่าข้อมูล/ฟอนต์ที่ฝังไม่ว่าง (G-03) | ทุก build |
 | **G2** | Shaper parity | `python -X utf8 tools/check_shaper_parity.py` | 100% byte-for-byte บน corpus: by-key + non-I2 + edge cases | commit ที่แตะ shaper/ฟอนต์/ข้อมูล by-key |
-| **G3** | Translation QA | `python -X utf8 tools/check_translations.py`, `glossary_check.py`, `progress.py` | blockers = 0; glossary flags triaged; coverage ≥ milestone ปัจจุบัน | commit ที่แตะ `translations/` |
+| **G3** | Translation QA | `python -X utf8 tools/check_translations.py`, `glossary_check.py`, `ingest_non_i2.py --check` | blockers = 0; glossary flags triaged; non-I2 sweep ผ่าน | commit ที่แตะ `translations/` |
 | **G4** | Font collision | `python -X utf8 tools/check_font_collisions.py` | 0 collision | commit ที่แตะฟอนต์/profile |
 | **G5** | Runtime smoke | checklist §4 + `python -X utf8 tools/check_runtime_log.py` | log ครบ/จำนวนตรง/ไม่มีข้อความต้องห้าม; ภาพ UI ถูกต้อง | ทุก milestone (Phase 2+) และก่อน release |
 | **G6** | Release | `python -X utf8 tools/release_check.py` | G1–G4 + deploy hash ตรง + version 3 จุดตรง + workshop assets ครบ | ก่อน tag/อัปโหลด |
@@ -43,6 +43,8 @@
 - `not ready after 30s`
 - `[I2] Required types not found`, `[I2] No source available`
 - `[FONT] No Thai font available`
+
+**Flood guard (เพิ่ม 2026-09-20):** บรรทัด (normalize ตัด timestamp) ที่ซ้ำ ≥ 100 ครั้งใน session = แดง — regression test ของ crash 2026-09-20 (TMP setter เรียกซ้ำไม่จำกัด)
 
 > เกณฑ์จำนวนเป็นค่าที่ tool เทียบกับ data จริง ไม่ใช่ตัวเลขตายตัวในเอกสาร (บทเรียน G-04)
 
