@@ -9,8 +9,10 @@ Usage:
 """
 
 import argparse
+import hashlib
 import json
 import sys
+import time
 from datetime import datetime
 from pathlib import Path
 
@@ -133,16 +135,36 @@ def main() -> int:
             f"[WARN] font missing {len(missing)} codepoints: {[hex(ord(c)) for c in missing]}"
         )
 
+    key_src = hashlib.sha256(font_path.read_bytes())
+    for text in corpus:
+        key_src.update(text.encode("utf-8"))
+        key_src.update(b"\x00")
+    cache_key = key_src.hexdigest()
+    cache_path = ROOT / "dump" / "gates" / "g4_cache.json"
+    if cache_path.exists():
+        try:
+            cache = json.loads(cache_path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            cache = {}
+        if cache.get("key") == cache_key and cache.get("fails") == []:
+            print(
+                f"[PASS] 0 collisions in {len(corpus)} clusters (cached {cache.get('when', '')})"
+            )
+            return 0
+
     stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
     out_dir = ROOT / "dump" / "gates" / f"{stamp}-font-collision"
     (out_dir / "fails").mkdir(parents=True, exist_ok=True)
 
     renderer = ClusterRenderer(font_path)
     fails = []
-    for text in corpus:
+    started = time.time()
+    for i, text in enumerate(corpus, 1):
         overlap = renderer.overlap_pixels(text)
         if overlap > 0:
             fails.append((text, overlap))
+        if i % 250 == 0:
+            print(f"[G4] {i}/{len(corpus)} ({time.time() - started:.0f}s)", flush=True)
 
     lines = [
         f"font: {font_path}",
@@ -163,6 +185,13 @@ def main() -> int:
             print(f"  overlap={overlap}px  {' '.join(f'{ord(c):04X}' for c in text)}")
         return 1
 
+    cache_path.parent.mkdir(parents=True, exist_ok=True)
+    cache_path.write_text(
+        json.dumps(
+            {"key": cache_key, "corpus": len(corpus), "when": stamp, "fails": []}
+        ),
+        encoding="utf-8",
+    )
     print(f"[PASS] 0 collisions in {len(corpus)} clusters (report: {out_dir})")
     return 0
 

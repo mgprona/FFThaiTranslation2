@@ -54,20 +54,33 @@ class ClusterRenderer:
         return out
 
     def overlap_pixels(self, text):
-        """จำนวน pixel ที่ ink ของ glyph ตั้งแต่ 2 ตัวทับกัน (0 = ผ่าน)"""
+        """คืนค่า pixel ที่ ink ของ glyph ชนกันเกิน 2 ตัวขึ้นไป (0 = ไม่ชน)
+
+        เทียบเฉพาะคู่ที่ bounding box ทับกัน แล้ว crop เฉพาะช่วงที่ทับ — ผลเท่ากับ
+        การเทียบ canvas เต็มทุก pixel (นอกช่วงทับ มี mask ใด mask หนึ่งเป็น 0 เสมอ)
+        แต่เร็วกว่ามากกับข้อความยาว (incident 2026-09-20: corpus เต็มรันไม่จบ)
+        """
         placed = self.glyphs(text)
         if len(placed) < 2:
             return 0
-        canvases = self._canvases(placed)
-        collide = Image.new("L", canvases[0].size, 0)
-        for i in range(len(canvases)):
-            for j in range(i + 1, len(canvases)):
-                prod = ImageChops.multiply(canvases[i], canvases[j])
-                hit = prod.point(
+        total = 0
+        for i in range(len(placed)):
+            xi, yi, mi = placed[i]
+            wi, hi = mi.size
+            for j in range(i + 1, len(placed)):
+                xj, yj, mj = placed[j]
+                wj, hj = mj.size
+                x0, x1 = max(xi, xj), min(xi + wi, xj + wj)
+                y0, y1 = max(yi, yj), min(yi + hi, yj + hj)
+                if x1 <= x0 or y1 <= y0:
+                    continue
+                ci = mi.crop((x0 - xi, y0 - yi, x1 - xi, y1 - yi))
+                cj = mj.crop((x0 - xj, y0 - yj, x1 - xj, y1 - yj))
+                prod = ImageChops.multiply(ci, cj)
+                total += prod.point(
                     lambda a: 255 if a > OVERLAP_TOLERANCE else 0, mode="L"
-                )
-                collide = ImageChops.lighter(collide, hit)
-        return collide.histogram()[255]
+                ).histogram()[255]
+        return total
 
     def save_cluster(self, text, path):
         """ภาพขาว-ดำของ cluster (สำหรับรายงานเคส fail / sheet ตรวจตา)"""
