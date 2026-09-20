@@ -17,6 +17,7 @@ from datetime import datetime
 from pathlib import Path
 
 from fontTools.ttLib import TTFont
+from PIL import ImageChops
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
@@ -27,6 +28,7 @@ from render_lib import SIZE, OVERLAP_TOLERANCE, ClusterRenderer  # noqa: E402
 from shaper_ref import adjust, contains_thai  # noqa: E402
 
 TRANSLATIONS = ROOT / "translations"
+ALLOWLIST = ROOT / "tools" / "font" / "collision_allowlist.json"
 MIN_CORPUS = 500
 
 BASES = [
@@ -107,11 +109,84 @@ def build_corpus():
     return corpus
 
 
+def load_allowlist(path):
+    """คู่ PUA/tone ที่รีวิวแล้วว่าเป็น 'tail touch' ยอมรับได้ -> {(cp_a, cp_b): max_px}"""
+    if not path.exists():
+        print(f"[WARN] allowlist not found: {path} — ถือว่าว่าง")
+        return {}
+    data = json.loads(path.read_text(encoding="utf-8"))
+    rules = {}
+    for rule in data.get("rules", []):
+        a, b = (int(c, 16) for c in rule["pair"])
+        rules[(a, b)] = int(rule["max_px"])
+    return rules
+
+
+def classify(hits, rules):
+    """-> (unexpected, suppressed_count); คู่ใหม่/เกิน max_px = unexpected"""
+    unexpected, suppressed = [], 0
+    for a, b, px in hits:
+        cap = rules.get((a, b), rules.get((b, a)))
+        if cap is not None and px <= cap:
+            suppressed += 1
+        else:
+            unexpected.append((a, b, px))
+    return unexpected, suppressed
+
+
+def pair_hits(renderer, text):
+    placed = renderer.glyphs(text)
+    hits = []
+    for i in range(len(placed)):
+        xi, yi, mi = placed[i]
+        wi, hi = mi.size
+        for j in range(i + 1, len(placed)):
+            xj, yj, mj = placed[j]
+            wj, hj = mj.size
+            x0, x1 = max(xi, xj), min(xi + wi, xj + wj)
+            y0, y1 = max(yi, yj), min(yi + hi, yj + hj)
+            if x1 <= x0 or y1 <= y0:
+                continue
+            ci = mi.crop((int(x0 - xi), int(y0 - yi), int(x1 - xi), int(y1 - yi)))
+            cj = mj.crop((int(x0 - xj), int(y0 - yj), int(x1 - xj), int(y1 - yj)))
+            n = (
+                ImageChops.multiply(ci, cj)
+                .point(lambda a: 255 if a > OVERLAP_TOLERANCE else 0, mode="L")
+                .histogram()[255]
+            )
+            if n:
+                hits.append((ord(text[i]), ord(text[j]), n))
+    return hits
+
+
+def run_self_test(rules):
+    cases = [
+        ("allowlisted within cap", [(0xF70B, 0x0E43, 20)], 0, 1),
+        ("allowlisted over cap", [(0xF70B, 0x0E43, 40)], 1, 0),
+        ("new pair", [(0xF70B, 0x0E01, 5)], 1, 0),
+        ("reversed pair", [(0x0E43, 0xF70B, 20)], 0, 1),
+    ]
+    ok_all = True
+    for name, hits, want_bad, want_suppressed in cases:
+        unexpected, suppressed = classify(hits, rules)
+        ok = len(unexpected) == want_bad and suppressed == want_suppressed
+        print(
+            f"[G4-selftest] {name}: {'PASS' if ok else f'FAIL {unexpected} suppressed={suppressed}'}"
+        )
+        ok_all &= ok
+    return ok_all
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--font", default=str(ROOT / "assets" / "thai_font.ttf"))
     ap.add_argument("--max-report", type=int, default=20, help="จำนวน PNG ของเคส fail")
+    ap.add_argument("--self-test", action="store_true")
     args = ap.parse_args()
+
+    rules = load_allowlist(ALLOWLIST)
+    if args.self_test:
+        return 0 if run_self_test(rules) else 1
 
     font_path = Path(args.font)
     if not font_path.exists():
@@ -120,7 +195,7 @@ def main() -> int:
 
     corpus = build_corpus()
     print(
-        f"[OK] corpus {len(corpus)} clusters | font {font_path.name} | size={SIZE} tol={OVERLAP_TOLERANCE}"
+        f"[OK] corpus {len(corpus)} clusters | font {font_path.name} | size={SIZE} tol={OVERLAP_TOLERANCE} | allowlist rules={len(rules)}"
     )
     if len(corpus) < MIN_CORPUS:
         print(
@@ -139,6 +214,7 @@ def main() -> int:
     for text in corpus:
         key_src.update(text.encode("utf-8"))
         key_src.update(b"\x00")
+    key_src.update(ALLOWLIST.read_bytes() if ALLOWLIST.exists() else b"")
     cache_key = key_src.hexdigest()
     cache_path = ROOT / "dump" / "gates" / "g4_cache.json"
     if cache_path.exists():
@@ -157,32 +233,37 @@ def main() -> int:
     (out_dir / "fails").mkdir(parents=True, exist_ok=True)
 
     renderer = ClusterRenderer(font_path)
-    fails = []
+    unexpected_texts = []
+    suppressed_total = 0
     started = time.time()
     for i, text in enumerate(corpus, 1):
-        overlap = renderer.overlap_pixels(text)
-        if overlap > 0:
-            fails.append((text, overlap))
+        unexpected, suppressed = classify(pair_hits(renderer, text), rules)
+        suppressed_total += suppressed
+        if unexpected:
+            unexpected_texts.append((text, unexpected))
         if i % 250 == 0:
             print(f"[G4] {i}/{len(corpus)} ({time.time() - started:.0f}s)", flush=True)
 
     lines = [
         f"font: {font_path}",
         f"corpus: {len(corpus)} clusters",
-        f"failures: {len(fails)}",
+        f"allowlist rules: {len(rules)} | suppressed known-pair hits: {suppressed_total}",
+        f"unexpected-failure clusters: {len(unexpected_texts)}",
     ]
-    for text, overlap in fails[: args.max_report]:
+    for text, hits in unexpected_texts[: args.max_report]:
         hexes = " ".join(f"{ord(c):04X}" for c in text)
-        lines.append(f"  overlap={overlap:5d}px  [{hexes}]")
+        detail = "; ".join(f"{a:04X}x{b:04X}={n}px" for a, b, n in hits[:3])
+        lines.append(f"  {detail}  [{hexes}]")
         renderer.save_cluster(text, out_dir / "fails" / f"{hexes.replace(' ', '')}.png")
     (out_dir / "report.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
-    if fails:
+    if unexpected_texts:
         print(
-            f"[FAIL] {len(fails)}/{len(corpus)} clusters collided (report: {out_dir})"
+            f"[FAIL] {len(unexpected_texts)}/{len(corpus)} clusters with unexpected collisions (report: {out_dir})"
         )
-        for text, overlap in fails[:5]:
-            print(f"  overlap={overlap}px  {' '.join(f'{ord(c):04X}' for c in text)}")
+        for text, hits in unexpected_texts[:5]:
+            detail = "; ".join(f"{a:04X}x{b:04X}={n}px" for a, b, n in hits[:3])
+            print(f"  {detail}  [{' '.join(f'{ord(c):04X}' for c in text)}]")
         return 1
 
     cache_path.parent.mkdir(parents=True, exist_ok=True)
@@ -192,7 +273,10 @@ def main() -> int:
         ),
         encoding="utf-8",
     )
-    print(f"[PASS] 0 collisions in {len(corpus)} clusters (report: {out_dir})")
+    print(
+        f"[PASS] 0 unexpected collisions in {len(corpus)} clusters "
+        f"(suppressed known-pair hits: {suppressed_total}; report: {out_dir})"
+    )
     return 0
 
 
