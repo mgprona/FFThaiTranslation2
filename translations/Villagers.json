@@ -1,0 +1,1902 @@
+{
+ "ProfessionsWindow_AutoSwapLaborers": {
+  "en": "Auto-Refill Professions",
+  "th": "เติมตำแหน่งอาชีพอัตโนมัติ"
+ },
+ "ProfessionsWindow_Bedridden": {
+  "en": "Bedridden",
+  "th": "นอนติดเตียง"
+ },
+ "ProfessionsWindow_Bedridden_Tooltip": {
+  "en": "There are workers assigned to this profession who are incapable of working.",
+  "th": "มีแรงงานที่ได้รับมอบหมายในอาชีพนี้ซึ่งไม่สามารถทำงานได้"
+ },
+ "ProfessionsWindow_Builder": {
+  "en": "Builder",
+  "th": "ช่างก่อสร้าง"
+ },
+ "ProfessionsWindow_BuildersCritical_Tooltip": {
+  "en": "You have zero builders. All construction is halted.",
+  "th": "ไม่มีช่างก่อสร้างเลย การก่อสร้างทั้งหมดหยุดชะงัก"
+ },
+ "ProfessionsWindow_BuildersLow_Tooltip": {
+  "en": "Too few builders will slow construction",
+  "th": "ช่างก่อสร้างน้อยเกินไปจะทำให้การก่อสร้างล่าช้า"
+ },
+ "ProfessionsWindow_Guard": {
+  "en": "Guard",
+  "th": "ทหารยาม"
+ },
+ "ProfessionsWindow_HelpMessage_AutoSwapLaborers": {
+  "en": "Auto-Refill Professions can be toggled on to automatically swap Laborers to other assignments to always maintain those professions at max capacity, if possible.\n\nManually managing professions is disabled if Auto-Refill is enabled.",
+  "th": "สามารถเปิดใช้เติมตำแหน่งอาชีพอัตโนมัติได้ เพื่อสลับกรรมกรไปยังงานอื่นโดยอัตโนมัติ เพื่อรักษาอาชีพเหล่านั้นให้มีคนครบตำแหน่งสูงสุดเสมอ หากเป็นไปได้\n\nการจัดการอาชีพด้วยตนเองจะถูกปิดเมื่อเปิดใช้การเติมอัตโนมัติ"
+ },
+ "ProfessionsWindow_HelpMessage_Builder": {
+  "en": "Builders perform all new construction tasks as well as maintenance on buildings that become damaged over time.\n\nBuilders are automatically drawn from the Laborer pool as needed. You may want to increase the maximum number of builders as your town grows to keep up with construction and maintenance needs.",
+  "th": "ช่างก่อสร้างทำงานก่อสร้างใหม่ทั้งหมดรวมทั้งซ่อมบำรุงอาคารที่เสียหายตามกาลเวลา\n\nช่างก่อสร้างจะถูกดึงจากกลุ่มกรรมกรโดยอัตโนมัติตามความจำเป็น เมื่อเมืองเติบโตขึ้น อาจต้องการเพิ่มจำนวนช่างก่อสร้างสูงสุดเพื่อรองรับงานก่อสร้างและซ่อมบำรุง"
+ },
+ "ProfessionsWindow_HelpMessage_Laborer": {
+  "en": "Laborers harvest resources such as trees and stone which are marked for harvest or clearing. Laborers also perform miscellaneous tasks such as cleaning up any items dropped on the ground, clearing build sites of debris, repairing buildings damaged in combat, and delivering clay or sand to crop fields to change their soil mixture.\n\nYou will always needs some laborers to perform these various duties. If your town ever has less than the recommended number of laborers, this number turns red.",
+  "th": "กรรมกรเก็บทรัพยากร เช่น ต้นไม้และหินที่ถูกทำเครื่องหมายให้เก็บหรือเคลียร์ กรรมกรยังทำงานเบ็ดเตล็ด เช่น เก็บของที่ตกอยู่บนพื้น เคลียร์เศษซากในพื้นที่ก่อสร้าง ซ่อมแซมอาคารที่เสียหายจากการต่อสู้ และขนดินเหนียวหรือทรายไปยังแปลงเพาะปลูกเพื่อปรับส่วนผสมของดิน\n\nจะต้องมีกรรมกรจำนวนหนึ่งเสมอเพื่อทำงานต่างๆ เหล่านี้ หากเมืองมีกรรมกรน้อยกว่าจำนวนที่แนะนำ ตัวเลขนี้จะเปลี่ยนเป็นสีแดง"
+ },
+ "ProfessionsWindow_HelpMessage_WorkerAssignment": {
+  "en": "Here, you can control how many villagers are assigned to various jobs around the town, up to the number of occupancy slots set in the respective buildings. If you do not have any buildings necessary to perform a job, that job is disabled here.\n\nClick increments by: +/- 1\nShift-Click increments by: +/- 10\nCtrl-Click increments by: +/- 100",
+  "th": "ที่นี่ สามารถควบคุมจำนวนชาวบ้านที่ได้รับมอบหมายให้ทำงานต่างๆ ทั่วเมือง สูงสุดไม่เกินจำนวนช่องประจำตำแหน่งที่ตั้งไว้ในอาคารนั้นๆ หากไม่มีอาคารที่จำเป็นสำหรับงานใด งานนั้นจะถูกปิดใช้งานที่นี่\n\nคลิกเพิ่มทีละ: +/- 1\nShift+คลิกเพิ่มทีละ: +/- 10\nCtrl+คลิกเพิ่มทีละ: +/- 100"
+ },
+ "ProfessionsWindow_Laborer": {
+  "en": "Laborer",
+  "th": "กรรมกร"
+ },
+ "ProfessionsWindow_Laborer_RecommendedCount": {
+  "en": "At least {0:N0} laborers is recommended for the town to function efficiently.",
+  "th": "แนะนำให้มีกรรมกรอย่างน้อย {0:N0} คนเพื่อให้เมืองทำงานได้อย่างมีประสิทธิภาพ"
+ },
+ "ProfessionsWindow_LaborersCritical_Tooltip": {
+  "en": "You have no laborers and cannot build or gather resources.",
+  "th": "ไม่มีกรรมกรและไม่สามารถก่อสร้างหรือเก็บทรัพยากรได้"
+ },
+ "ProfessionsWindow_LaborersLow_Tooltip": {
+  "en": "Too few laborers will slow building and resource gathering.",
+  "th": "กรรมกรน้อยเกินไปจะทำให้การก่อสร้างและการเก็บทรัพยากรล่าช้า"
+ },
+ "ProfessionsWindow_Preposition": {
+  "en": "of",
+  "th": "จาก"
+ },
+ "ProfessionsWindow_RecommendedBuilders_Tooltip": {
+  "en": "It is recommended to assign at least {0} builders, given your current population count.\n\nBuilders are necessary to construct new buildings and to perform structural maintenance within your settlement.",
+  "th": "แนะนำให้มอบหมายช่างก่อสร้างอย่างน้อย {0} คน ตามจำนวนประชากรปัจจุบัน\n\nช่างก่อสร้างจำเป็นสำหรับการสร้างอาคารใหม่และการซ่อมบำรุงโครงสร้างภายในถิ่นฐาน"
+ },
+ "ProfessionsWindow_RecommendedLaborers_Tooltip": {
+  "en": "It is recommended to assign at least {0} laborers, given your current population count.\n\nLaborers are necessary to transport goods, gather resources such as Wood and Stone, and to perform repairs on structures damaged in combat or by fires.",
+  "th": "แนะนำให้มอบหมายกรรมกรอย่างน้อย {0} คน ตามจำนวนประชากรปัจจุบัน\n\nกรรมกรจำเป็นสำหรับการขนส่งสินค้า เก็บทรัพยากร เช่น ไม้และหิน และซ่อมแซมสิ่งก่อสร้างที่เสียหายจากการต่อสู้หรือไฟไหม้"
+ },
+ "ProfessionsWindow_RequiresEducation": {
+  "en": "Education Required: {0}",
+  "th": "ต้องมีการศึกษา: {0}"
+ },
+ "ProfessionsWindow_Title": {
+  "en": "Professions",
+  "th": "อาชีพ"
+ },
+ "ProfessionsWindow_Tooltip_AssignmentDisabled": {
+  "en": "Workers can not be assigned here while Auto-Refill Professions is enabled. Available worker slots can still be managed on individual buildings.",
+  "th": "ไม่สามารถมอบหมายแรงงานที่นี่ได้ขณะเปิดใช้เติมตำแหน่งอาชีพอัตโนมัติ ยังคงจัดการช่องแรงงานที่มีได้ที่อาคารแต่ละแห่ง"
+ },
+ "ProfessionsWindow_Tooltip_AutoSwapLaborers": {
+  "en": "Fill profession assignments automatically if there are vacancies and Laborers are available.  Disables manual controls in the Professions Window.  Available worker slots can still be managed on individual buildings.",
+  "th": "เติมตำแหน่งอาชีพโดยอัตโนมัติเมื่อมีตำแหน่งว่างและมีกรรมกรพร้อม ปิดการควบคุมด้วยตนเองในหน้าต่างอาชีพ ยังคงจัดการช่องแรงงานที่มีได้ที่อาคารแต่ละแห่ง"
+ },
+ "ProfessionsWindow_Tooltip_MinimumLaborers": {
+  "en": "Minimum laborers that are in reserve",
+  "th": "จำนวนกรรมกรขั้นต่ำที่สำรองไว้"
+ },
+ "ProfessionsWindow_WorkCamp": {
+  "en": "Work Camp",
+  "th": "ค่ายงาน"
+ },
+ "ProfessionsWindow_WorkCampLaborer": {
+  "en": "Work Camp",
+  "th": "ค่ายงาน"
+ },
+ "VillagerOccupation_Amourer": {
+  "en": "Armourer",
+  "th": "ช่างทำเกราะ"
+ },
+ "VillagerOccupation_Apothecary": {
+  "en": "Apothecary",
+  "th": "ผู้ปรุงยา"
+ },
+ "VillagerOccupation_Arborist": {
+  "en": "Arborist",
+  "th": "ผู้ดูแลไม้ผล"
+ },
+ "VillagerOccupation_Armourer": {
+  "en": "Armourer",
+  "th": "ช่างทำเกราะ"
+ },
+ "VillagerOccupation_Baker": {
+  "en": "Baker",
+  "th": "คนทำขนมปัง"
+ },
+ "VillagerOccupation_BasketMaker": {
+  "en": "Basket Maker",
+  "th": "ช่างสานตะกร้า"
+ },
+ "VillagerOccupation_Bedridden": {
+  "en": "Bedridden",
+  "th": "นอนติดเตียง"
+ },
+ "VillagerOccupation_Blacksmith": {
+  "en": "Blacksmith",
+  "th": "ช่างตีเหล็ก"
+ },
+ "VillagerOccupation_BoatBuilder": {
+  "en": "Shipwright",
+  "th": "ช่างต่อเรือ"
+ },
+ "VillagerOccupation_BookBinder": {
+  "en": "Book Binder",
+  "th": "ช่างเย็บเล่มหนังสือ"
+ },
+ "VillagerOccupation_Brewer": {
+  "en": "Brewer",
+  "th": "ช่างต้มเบียร์"
+ },
+ "VillagerOccupation_Brickmaker": {
+  "en": "Brickmaker",
+  "th": "ช่างทำอิฐ"
+ },
+ "VillagerOccupation_Builder": {
+  "en": "Builder",
+  "th": "ช่างก่อสร้าง"
+ },
+ "VillagerOccupation_Chandler": {
+  "en": "Chandler",
+  "th": "ช่างทำเทียน"
+ },
+ "VillagerOccupation_CharcoalMaker": {
+  "en": "Charcoal Maker",
+  "th": "คนเผาถ่านไม้"
+ },
+ "VillagerOccupation_Cheesemaker": {
+  "en": "Cheesemaker",
+  "th": "ช่างทำชีส"
+ },
+ "VillagerOccupation_Child": {
+  "en": "Child",
+  "th": "เด็ก"
+ },
+ "VillagerOccupation_Cobbler": {
+  "en": "Cobbler",
+  "th": "ช่างทำรองเท้า"
+ },
+ "VillagerOccupation_Cooper": {
+  "en": "Cooper",
+  "th": "ช่างทำถังไม้"
+ },
+ "VillagerOccupation_Deserter": {
+  "en": "Deserter",
+  "th": "ทหารหนีทัพ"
+ },
+ "VillagerOccupation_Disabled": {
+  "en": "Disabled",
+  "th": "ทุพพลภาพ"
+ },
+ "VillagerOccupation_Elderly": {
+  "en": "Elderly",
+  "th": "ผู้สูงอายุ"
+ },
+ "VillagerOccupation_Farmer": {
+  "en": "Farmer",
+  "th": "เกษตรกร"
+ },
+ "VillagerOccupation_FireFighter": {
+  "en": "Villager (Fire Fighter)",
+  "th": "ชาวบ้าน (นักดับเพลิง)"
+ },
+ "VillagerOccupation_Fisherman": {
+  "en": "Fisherman",
+  "th": "ชาวประมง"
+ },
+ "VillagerOccupation_Fletcher": {
+  "en": "Fletcher",
+  "th": "ช่างทำลูกธนู"
+ },
+ "VillagerOccupation_Forager": {
+  "en": "Forager",
+  "th": "คนเก็บของป่า"
+ },
+ "VillagerOccupation_Foundryman": {
+  "en": "Foundryman",
+  "th": "ช่างหล่อโลหะ"
+ },
+ "VillagerOccupation_FurnitureMaker": {
+  "en": "Furniture Maker",
+  "th": "ช่างทำเฟอร์นิเจอร์"
+ },
+ "VillagerOccupation_Glassmaker": {
+  "en": "Glassmaker",
+  "th": "ช่างทำแก้ว"
+ },
+ "VillagerOccupation_Grocer": {
+  "en": "Grocer",
+  "th": "คนขายของชำ"
+ },
+ "VillagerOccupation_Groomer": {
+  "en": "Pet Handler",
+  "th": "ผู้ดูแลสัตว์เลี้ยง"
+ },
+ "VillagerOccupation_Guard": {
+  "en": "Guard",
+  "th": "ทหารยาม"
+ },
+ "VillagerOccupation_Guildmaster": {
+  "en": "Guildmaster",
+  "th": "หัวหน้าสมาคม"
+ },
+ "VillagerOccupation_Healer": {
+  "en": "Healer",
+  "th": "หมอ"
+ },
+ "VillagerOccupation_Herder": {
+  "en": "Herder",
+  "th": "คนเลี้ยงสัตว์"
+ },
+ "VillagerOccupation_Hunter": {
+  "en": "Hunter",
+  "th": "นายพราน"
+ },
+ "VillagerOccupation_Laborer": {
+  "en": "Laborer",
+  "th": "กรรมกร"
+ },
+ "VillagerOccupation_Librarian": {
+  "en": "Librarian",
+  "th": "บรรณารักษ์"
+ },
+ "VillagerOccupation_Miller": {
+  "en": "Miller",
+  "th": "คนโม่"
+ },
+ "VillagerOccupation_Miner": {
+  "en": "Miner",
+  "th": "คนเหมือง"
+ },
+ "VillagerOccupation_NightsoilMan": {
+  "en": "Nightsoil Collector",
+  "th": "คนเก็บของเสีย"
+ },
+ "VillagerOccupation_Papermaker": {
+  "en": "Papermaker",
+  "th": "ช่างทำกระดาษ"
+ },
+ "VillagerOccupation_Potter": {
+  "en": "Potter",
+  "th": "ช่างปั้นหม้อ"
+ },
+ "VillagerOccupation_Preservist": {
+  "en": "Preservist",
+  "th": "ช่างถนอมอาหาร"
+ },
+ "VillagerOccupation_Priest": {
+  "en": "Priest",
+  "th": "นักบวช"
+ },
+ "VillagerOccupation_Publican": {
+  "en": "Publican",
+  "th": "เจ้าของผับ"
+ },
+ "VillagerOccupation_RatCatcher": {
+  "en": "Rat Catcher",
+  "th": "คนดักหนู"
+ },
+ "VillagerOccupation_Sawyer": {
+  "en": "Sawyer",
+  "th": "คนเลื่อยไม้"
+ },
+ "VillagerOccupation_Scholar": {
+  "en": "Scholar",
+  "th": "นักปราชญ์"
+ },
+ "VillagerOccupation_Smoker": {
+  "en": "Smoker",
+  "th": "คนรมควันอาหาร"
+ },
+ "VillagerOccupation_SoapMaker": {
+  "en": "Soap Maker",
+  "th": "ช่างทำสบู่"
+ },
+ "VillagerOccupation_Soldier": {
+  "en": "Soldier",
+  "th": "ทหาร"
+ },
+ "VillagerOccupation_Tanner": {
+  "en": "Tanner",
+  "th": "ช่างฟอกหนัง"
+ },
+ "VillagerOccupation_Teacher": {
+  "en": "Teacher",
+  "th": "ครู"
+ },
+ "VillagerOccupation_Trader": {
+  "en": "Trader",
+  "th": "เจ้าหน้าที่การค้า"
+ },
+ "VillagerOccupation_TransitionToSoldier": {
+  "en": "Soldier Trainee",
+  "th": "ทหารฝึกหัด"
+ },
+ "VillagerOccupation_Villager": {
+  "en": "Villager",
+  "th": "ชาวบ้าน"
+ },
+ "VillagerOccupation_Wainwright": {
+  "en": "Wainwright",
+  "th": "ช่างทำเกวียน"
+ },
+ "VillagerOccupation_Weaver": {
+  "en": "Weaver",
+  "th": "ช่างทอ"
+ },
+ "VillagerOccupation_Woodcutter": {
+  "en": "Firewood Splitter",
+  "th": "คนผ่าฟืน"
+ },
+ "VillagerOccupation_WorkCampLaborer": {
+  "en": "Work Camp Laborer",
+  "th": "กรรมกรค่ายงาน"
+ },
+ "VillagerStateCategory_BasicNeeds": {
+  "en": "Basic Needs",
+  "th": "ความจำเป็นพื้นฐาน"
+ },
+ "VillagerStateCategory_Building": {
+  "en": "Building",
+  "th": "การก่อสร้าง"
+ },
+ "VillagerStateCategory_Combat": {
+  "en": "Combat",
+  "th": "การต่อสู้"
+ },
+ "VillagerStateCategory_Idle": {
+  "en": "Idle",
+  "th": "ว่างงาน"
+ },
+ "VillagerStateCategory_TransferringGoods": {
+  "en": "Transferring Goods",
+  "th": "การขนย้ายสินค้า"
+ },
+ "VillagerStateCategory_Traveling": {
+  "en": "Traveling",
+  "th": "การเดินทาง"
+ },
+ "VillagerStateCategory_Working": {
+  "en": "Working",
+  "th": "การทำงาน"
+ },
+ "VillagerState_Attacking": {
+  "en": "Attacking",
+  "th": "กำลังโจมตี"
+ },
+ "VillagerState_Baking": {
+  "en": "Baking",
+  "th": "กำลังอบขนมปัง"
+ },
+ "VillagerState_Bartering": {
+  "en": "Bartering",
+  "th": "กำลังแลกเปลี่ยน"
+ },
+ "VillagerState_BindingBook": {
+  "en": "Binding Books",
+  "th": "กำลังเย็บเล่มหนังสือ"
+ },
+ "VillagerState_BrewingBeer": {
+  "en": "Brewing Beer",
+  "th": "กำลังต้มเบียร์"
+ },
+ "VillagerState_Building": {
+  "en": "Building",
+  "th": "กำลังก่อสร้าง"
+ },
+ "VillagerState_BuildingBoats": {
+  "en": "Building Boats",
+  "th": "กำลังต่อเรือ"
+ },
+ "VillagerState_BuildingWagons": {
+  "en": "Building Wagons",
+  "th": "กำลังทำเกวียน"
+ },
+ "VillagerState_BuildsiteStocking": {
+  "en": "Build Site Stocking",
+  "th": "กำลังขนวัสดุเข้าพื้นที่ก่อสร้าง"
+ },
+ "VillagerState_BurningField": {
+  "en": "Burning Field",
+  "th": "กำลังเผาแปลง"
+ },
+ "VillagerState_BuryingDeceasedVillager": {
+  "en": "Burying Deceased Villager",
+  "th": "กำลังฝังศพชาวบ้าน"
+ },
+ "VillagerState_ButcheringMeat": {
+  "en": "Butchering Meat",
+  "th": "กำลังชำแหละเนื้อ"
+ },
+ "VillagerState_CatchingRats": {
+  "en": "Catching Rats",
+  "th": "กำลังจับหนู"
+ },
+ "VillagerState_CheckingAnimalTraps": {
+  "en": "Checking Animal Traps",
+  "th": "กำลังตรวจกับดักสัตว์"
+ },
+ "VillagerState_ChoppingLogs": {
+  "en": "Chopping Logs",
+  "th": "กำลังผ่าท่อนไม้"
+ },
+ "VillagerState_ChoppingTrees": {
+  "en": "Chopping Trees",
+  "th": "กำลังตัดต้นไม้"
+ },
+ "VillagerState_ClearingBrush": {
+  "en": "Clearing Brush",
+  "th": "กำลังถางไม้พุ่ม"
+ },
+ "VillagerState_ClearingBush": {
+  "en": "Clearing Bush",
+  "th": "กำลังถางพุ่มไม้"
+ },
+ "VillagerState_Cooking": {
+  "en": "Cooking",
+  "th": "กำลังปรุงอาหาร"
+ },
+ "VillagerState_CuttingWoodPlanks": {
+  "en": "Cutting Wood Planks",
+  "th": "กำลังตัดแผ่นไม้"
+ },
+ "VillagerState_Dancing": {
+  "en": "Dancing",
+  "th": "กำลังเต้นรำ"
+ },
+ "VillagerState_Dead": {
+  "en": "Dead",
+  "th": "เสียชีวิต"
+ },
+ "VillagerState_DesertingVillage": {
+  "en": "Deserting Village",
+  "th": "กำลังทิ้งหมู่บ้าน"
+ },
+ "VillagerState_DistributingBeer": {
+  "en": "Distributing Beer",
+  "th": "กำลังแจกจ่ายเบียร์"
+ },
+ "VillagerState_DoingLaundry": {
+  "en": "Doing Laundry",
+  "th": "กำลังซักผ้า"
+ },
+ "VillagerState_Drinking": {
+  "en": "Drinking",
+  "th": "กำลังดื่ม"
+ },
+ "VillagerState_DrinkingWheatBeer": {
+  "en": "Drinking Wheat Beer",
+  "th": "กำลังดื่มเบียร์ข้าวสาลี"
+ },
+ "VillagerState_DrivingWagon": {
+  "en": "Driving Wagon",
+  "th": "กำลังขับเกวียน"
+ },
+ "VillagerState_DropOffMaterialsAtCropField": {
+  "en": "Mixing Soil",
+  "th": "กำลังผสมดิน"
+ },
+ "VillagerState_DroppingOffFish": {
+  "en": "Dropping Off Fish",
+  "th": "กำลังส่งปลา"
+ },
+ "VillagerState_Eating": {
+  "en": "Eating",
+  "th": "กำลังกิน"
+ },
+ "VillagerState_EatingCarriedFood": {
+  "en": "Eating Carried Food",
+  "th": "กำลังกินอาหารที่พกมา"
+ },
+ "VillagerState_EscortingWoundedSoldier": {
+  "en": "Escorting Wounded Villager",
+  "th": "กำลังพาชาวบ้านที่บาดเจ็บ"
+ },
+ "VillagerState_Excavating": {
+  "en": "Excavating",
+  "th": "กำลังขุดค้น"
+ },
+ "VillagerState_Exploring": {
+  "en": "Exploring",
+  "th": "กำลังสำรวจ"
+ },
+ "VillagerState_FetchingRogueLivestock": {
+  "en": "Fetching Rogue Livestock",
+  "th": "กำลังตามปศุสัตว์ที่หลุดออกมา"
+ },
+ "VillagerState_FieldMaintenance": {
+  "en": "Field Maintenance",
+  "th": "กำลังดูแลแปลง"
+ },
+ "VillagerState_FilingPaperwork": {
+  "en": "Filing Paperwork",
+  "th": "กำลังจัดเก็บเอกสาร"
+ },
+ "VillagerState_Fishing": {
+  "en": "Fishing",
+  "th": "กำลังตกปลา"
+ },
+ "VillagerState_ForagerGardenWork": {
+  "en": "Cultivating Garden",
+  "th": "กำลังเพาะปลูกในสวน"
+ },
+ "VillagerState_ForagingEggs": {
+  "en": "Foraging Eggs",
+  "th": "กำลังเก็บไข่"
+ },
+ "VillagerState_ForagingGreens": {
+  "en": "Foraging Greens",
+  "th": "กำลังเก็บผักใบเขียว"
+ },
+ "VillagerState_ForagingHerbs": {
+  "en": "Foraging Herbs",
+  "th": "กำลังเก็บสมุนไพร"
+ },
+ "VillagerState_ForagingMushrooms": {
+  "en": "Foraging Mushrooms",
+  "th": "กำลังเก็บเห็ด"
+ },
+ "VillagerState_ForagingNuts": {
+  "en": "Foraging Nuts",
+  "th": "กำลังเก็บถั่วเปลือกแข็ง"
+ },
+ "VillagerState_ForagingRoots": {
+  "en": "Foraging Medicinal Roots",
+  "th": "กำลังเก็บรากสมุนไพร"
+ },
+ "VillagerState_ForagingWillow": {
+  "en": "Foraging Willow",
+  "th": "กำลังเก็บวิลโลว์"
+ },
+ "VillagerState_Gardening": {
+  "en": "Gardening",
+  "th": "กำลังทำสวน"
+ },
+ "VillagerState_Garrisoning": {
+  "en": "Garrisoning",
+  "th": "กำลังประจำการ"
+ },
+ "VillagerState_GateheringPreservedVeg": {
+  "en": "Gathering Preserved Vegetables",
+  "th": "กำลังเก็บผักดอง"
+ },
+ "VillagerState_GatheringAnimalTraps": {
+  "en": "Gathering Animal Traps",
+  "th": "กำลังเก็บกับดักสัตว์"
+ },
+ "VillagerState_GatheringArmor": {
+  "en": "Gathering Armor",
+  "th": "กำลังเก็บเกราะ"
+ },
+ "VillagerState_GatheringArrows": {
+  "en": "Gathering Arrows",
+  "th": "กำลังเก็บลูกธนู"
+ },
+ "VillagerState_GatheringBarrels": {
+  "en": "Gathering Barrels",
+  "th": "กำลังเก็บถังไม้"
+ },
+ "VillagerState_GatheringBaskets": {
+  "en": "Gathering Baskets",
+  "th": "กำลังเก็บตะกร้า"
+ },
+ "VillagerState_GatheringBeans": {
+  "en": "Gathering Beans",
+  "th": "กำลังเก็บถั่ว"
+ },
+ "VillagerState_GatheringBooks": {
+  "en": "Gathering Books",
+  "th": "กำลังเก็บหนังสือ"
+ },
+ "VillagerState_GatheringBows": {
+  "en": "Gathering Bows",
+  "th": "กำลังเก็บธนู"
+ },
+ "VillagerState_GatheringBread": {
+  "en": "Gathering Bread",
+  "th": "กำลังเก็บขนมปัง"
+ },
+ "VillagerState_GatheringBricks": {
+  "en": "Gathering Bricks",
+  "th": "กำลังเก็บอิฐ"
+ },
+ "VillagerState_GatheringCandles": {
+  "en": "Gathering Candles",
+  "th": "กำลังเก็บเทียน"
+ },
+ "VillagerState_GatheringCarcass": {
+  "en": "Gathering Carcass",
+  "th": "กำลังเก็บซากสัตว์"
+ },
+ "VillagerState_GatheringCheese": {
+  "en": "Gathering Cheese",
+  "th": "กำลังเก็บชีส"
+ },
+ "VillagerState_GatheringClay": {
+  "en": "Gathering Clay",
+  "th": "กำลังเก็บดินเหนียว"
+ },
+ "VillagerState_GatheringClover": {
+  "en": "Gathering Clover",
+  "th": "กำลังเก็บโคลเวอร์"
+ },
+ "VillagerState_GatheringCoal": {
+  "en": "Gathering Coal",
+  "th": "กำลังเก็บถ่านหิน"
+ },
+ "VillagerState_GatheringCompost": {
+  "en": "Gathering Compost",
+  "th": "กำลังเก็บปุ๋ยหมัก"
+ },
+ "VillagerState_GatheringCrossbows": {
+  "en": "Gathering Crossbows",
+  "th": "กำลังเก็บหน้าไม้"
+ },
+ "VillagerState_GatheringEggs": {
+  "en": "Gathering Eggs",
+  "th": "กำลังเก็บไข่"
+ },
+ "VillagerState_GatheringFirewood": {
+  "en": "Gathering Firewood",
+  "th": "กำลังเก็บฟืน"
+ },
+ "VillagerState_GatheringFish": {
+  "en": "Gathering Fish",
+  "th": "กำลังเก็บปลา"
+ },
+ "VillagerState_GatheringFlax": {
+  "en": "Gathering Flax Fiber",
+  "th": "กำลังเก็บเส้นใยแฟลกซ์"
+ },
+ "VillagerState_GatheringFlour": {
+  "en": "Gathering Flour",
+  "th": "กำลังเก็บแป้ง"
+ },
+ "VillagerState_GatheringFruit": {
+  "en": "Gathering Fruit",
+  "th": "กำลังเก็บผลไม้"
+ },
+ "VillagerState_GatheringFurniture": {
+  "en": "Gathering Furniture",
+  "th": "กำลังเก็บเฟอร์นิเจอร์"
+ },
+ "VillagerState_GatheringGlass": {
+  "en": "Gathering Glass",
+  "th": "กำลังเก็บแก้ว"
+ },
+ "VillagerState_GatheringGoldIngots": {
+  "en": "Gathering Gold Ingots",
+  "th": "กำลังเก็บทองแท่ง"
+ },
+ "VillagerState_GatheringGoldOre": {
+  "en": "Gathering Gold Ore",
+  "th": "กำลังเก็บแร่ทอง"
+ },
+ "VillagerState_GatheringGrain": {
+  "en": "Gathering Grain",
+  "th": "กำลังเก็บธัญพืช"
+ },
+ "VillagerState_GatheringGreens": {
+  "en": "Gathering Greens",
+  "th": "กำลังเก็บผักใบเขียว"
+ },
+ "VillagerState_GatheringHay": {
+  "en": "Gathering Hay",
+  "th": "กำลังเก็บหญ้าแห้ง"
+ },
+ "VillagerState_GatheringHeavyTools": {
+  "en": "Gathering Heavy Tools",
+  "th": "กำลังเก็บเครื่องมือหนัก"
+ },
+ "VillagerState_GatheringHeavyWeapons": {
+  "en": "Gathering Heavy Weapons",
+  "th": "กำลังเก็บอาวุธหนัก"
+ },
+ "VillagerState_GatheringHerbs": {
+  "en": "Gathering Herbs",
+  "th": "กำลังเก็บสมุนไพร"
+ },
+ "VillagerState_GatheringHideCoats": {
+  "en": "Gathering Hide Coats",
+  "th": "กำลังเก็บเสื้อหนังสัตว์"
+ },
+ "VillagerState_GatheringHides": {
+  "en": "Gathering Pelts",
+  "th": "กำลังเก็บหนังสัตว์"
+ },
+ "VillagerState_GatheringHoney": {
+  "en": "Gathering Honey",
+  "th": "กำลังเก็บน้ำผึ้ง"
+ },
+ "VillagerState_GatheringIron": {
+  "en": "Gathering Iron",
+  "th": "กำลังเก็บเหล็ก"
+ },
+ "VillagerState_GatheringIronOre": {
+  "en": "Gathering Ore",
+  "th": "กำลังเก็บแร่"
+ },
+ "VillagerState_GatheringLinenClothes": {
+  "en": "Gathering Linen Clothes",
+  "th": "กำลังเก็บเสื้อผ้าลินิน"
+ },
+ "VillagerState_GatheringMeat": {
+  "en": "Gathering Meat",
+  "th": "กำลังเก็บเนื้อ"
+ },
+ "VillagerState_GatheringMedicine": {
+  "en": "Gathering Medicine",
+  "th": "กำลังเก็บยา"
+ },
+ "VillagerState_GatheringMilk": {
+  "en": "Gathering Milk",
+  "th": "กำลังเก็บนม"
+ },
+ "VillagerState_GatheringMushrooms": {
+  "en": "Gathering Mushrooms",
+  "th": "กำลังเก็บเห็ด"
+ },
+ "VillagerState_GatheringNuts": {
+  "en": "Gathering Nuts",
+  "th": "กำลังเก็บถั่วเปลือกแข็ง"
+ },
+ "VillagerState_GatheringOre": {
+  "en": "Gathering Ore",
+  "th": "กำลังเก็บแร่"
+ },
+ "VillagerState_GatheringPaper": {
+  "en": "Gathering Paper",
+  "th": "กำลังเก็บกระดาษ"
+ },
+ "VillagerState_GatheringPastry": {
+  "en": "Gathering Pastries",
+  "th": "กำลังเก็บขนมอบ"
+ },
+ "VillagerState_GatheringPoop": {
+  "en": "Gathering Poop",
+  "th": "กำลังเก็บของเสีย"
+ },
+ "VillagerState_GatheringPottery": {
+  "en": "Gathering Pottery",
+  "th": "กำลังเก็บเครื่องปั้นดินเผา"
+ },
+ "VillagerState_GatheringPreserves": {
+  "en": "Gathering Preserves",
+  "th": "กำลังเก็บผลไม้ถนอมอาหาร"
+ },
+ "VillagerState_GatheringRelic": {
+  "en": "Gathering Relic",
+  "th": "กำลังเก็บวัตถุโบราณ"
+ },
+ "VillagerState_GatheringRootVegetables": {
+  "en": "Gathering Root Vegetables",
+  "th": "กำลังเก็บพืชหัว"
+ },
+ "VillagerState_GatheringRoots": {
+  "en": "Gathering Medicinal Roots",
+  "th": "กำลังเก็บรากสมุนไพร"
+ },
+ "VillagerState_GatheringSand": {
+  "en": "Gathering Sand",
+  "th": "กำลังเก็บทราย"
+ },
+ "VillagerState_GatheringShoes": {
+  "en": "Gathering Shoes",
+  "th": "กำลังเก็บรองเท้า"
+ },
+ "VillagerState_GatheringSimpleWeapons": {
+  "en": "Gathering Crude Weapons",
+  "th": "กำลังเก็บอาวุธคุณภาพต่ำ"
+ },
+ "VillagerState_GatheringSmokedFish": {
+  "en": "Gathering Smoked Fish",
+  "th": "กำลังเก็บปลารมควัน"
+ },
+ "VillagerState_GatheringSmokedMeat": {
+  "en": "Gathering Smoked Meat",
+  "th": "กำลังเก็บเนื้อรมควัน"
+ },
+ "VillagerState_GatheringSoap": {
+  "en": "Gathering Soap",
+  "th": "กำลังเก็บสบู่"
+ },
+ "VillagerState_GatheringSpices": {
+  "en": "Gathering Spices",
+  "th": "กำลังเก็บเครื่องเทศ"
+ },
+ "VillagerState_GatheringTallow": {
+  "en": "Gathering Tallow",
+  "th": "กำลังเก็บไขมันสัตว์"
+ },
+ "VillagerState_GatheringTools": {
+  "en": "Gathering Tools",
+  "th": "กำลังเก็บเครื่องมือ"
+ },
+ "VillagerState_GatheringWater": {
+  "en": "Gathering Water",
+  "th": "กำลังเก็บน้ำ"
+ },
+ "VillagerState_GatheringWax": {
+  "en": "Gathering Wax",
+  "th": "กำลังเก็บขี้ผึ้ง"
+ },
+ "VillagerState_GatheringWeapons": {
+  "en": "Gathering Weapons",
+  "th": "กำลังเก็บอาวุธ"
+ },
+ "VillagerState_GatheringWheatBeer": {
+  "en": "Gathering Wheat Beer",
+  "th": "กำลังเก็บเบียร์ข้าวสาลี"
+ },
+ "VillagerState_GatheringWillow": {
+  "en": "Gathering Willow",
+  "th": "กำลังเก็บวิลโลว์"
+ },
+ "VillagerState_GoingToDriveWagon": {
+  "en": "Going To Wagon",
+  "th": "กำลังไปขับเกวียน"
+ },
+ "VillagerState_Guarding": {
+  "en": "Guarding",
+  "th": "กำลังเฝ้ายาม"
+ },
+ "VillagerState_HandlingUpkeep": {
+  "en": "Handling Upkeep",
+  "th": "กำลังดูแลรักษา"
+ },
+ "VillagerState_HarvestingBerries": {
+  "en": "Harvesting Berries",
+  "th": "กำลังเก็บเกี่ยวเบอร์รี"
+ },
+ "VillagerState_HarvestingCrops": {
+  "en": "Harvesting Crops",
+  "th": "กำลังเก็บเกี่ยวพืชผล"
+ },
+ "VillagerState_HarvestingFruit": {
+  "en": "Harvesting Fruit",
+  "th": "กำลังเก็บเกี่ยวผลไม้"
+ },
+ "VillagerState_HarvestingGrain": {
+  "en": "Harvesting Grain",
+  "th": "กำลังเก็บเกี่ยวธัญพืช"
+ },
+ "VillagerState_HarvestingHay": {
+  "en": "Harvesting Hay",
+  "th": "กำลังเก็บเกี่ยวหญ้าแห้ง"
+ },
+ "VillagerState_HarvestingNuts": {
+  "en": "Harvesting Nuts",
+  "th": "กำลังเก็บเกี่ยวถั่วเปลือกแข็ง"
+ },
+ "VillagerState_HarvestingWillow": {
+  "en": "Harvesting Willow",
+  "th": "กำลังเก็บเกี่ยววิลโลว์"
+ },
+ "VillagerState_HealingInHospital": {
+  "en": "Selling Snake Oil",
+  "th": "กำลังขายยาหลอก"
+ },
+ "VillagerState_Herding": {
+  "en": "Herding",
+  "th": "กำลังต้อนฝูงสัตว์"
+ },
+ "VillagerState_HoldingPosition": {
+  "en": "Holding Position",
+  "th": "กำลังรักษาตำแหน่ง"
+ },
+ "VillagerState_Hunting": {
+  "en": "Hunting",
+  "th": "กำลังล่าสัตว์"
+ },
+ "VillagerState_Idle": {
+  "en": "Idle",
+  "th": "ว่าง"
+ },
+ "VillagerState_IdleAtFarm": {
+  "en": "Tending Field",
+  "th": "กำลังดูแลแปลง"
+ },
+ "VillagerState_Idle_Chatting": {
+  "en": "Chatting",
+  "th": "กำลังพูดคุย"
+ },
+ "VillagerState_Idle_Contemplating": {
+  "en": "Contemplating",
+  "th": "กำลังครุ่นคิด"
+ },
+ "VillagerState_Idle_DisposingOfRats": {
+  "en": "Disposing of Rats",
+  "th": "กำลังกำจัดหนู"
+ },
+ "VillagerState_Idle_DoingInventory": {
+  "en": "Doing Inventory",
+  "th": "กำลังตรวจนับของ"
+ },
+ "VillagerState_Idle_EnjoyingNature": {
+  "en": "Enjoying Nature",
+  "th": "กำลังชื่นชมธรรมชาติ"
+ },
+ "VillagerState_Idle_PonderingExistence": {
+  "en": "Pondering Existence",
+  "th": "กำลังขบคิดถึงการมีอยู่"
+ },
+ "VillagerState_Idle_Relaxing": {
+  "en": "Relaxing",
+  "th": "กำลังพักผ่อน"
+ },
+ "VillagerState_Idle_Resting": {
+  "en": "Resting",
+  "th": "กำลังพัก"
+ },
+ "VillagerState_Idle_SortingSeeds": {
+  "en": "Sorting Seeds",
+  "th": "กำลังคัดแยกเมล็ดพันธุ์"
+ },
+ "VillagerState_Idle_TakingABreak": {
+  "en": "Taking a Break",
+  "th": "กำลังพักเบรก"
+ },
+ "VillagerState_Idle_TakingAWalk": {
+  "en": "Taking a Walk",
+  "th": "กำลังเดินเล่น"
+ },
+ "VillagerState_Idle_VisitingANeighbor": {
+  "en": "Visiting a Neighbor",
+  "th": "กำลังไปเยี่ยมเพื่อนบ้าน"
+ },
+ "VillagerState_IdlingInside": {
+  "en": "Idling - Unable to Work",
+  "th": "ว่าง - ทำงานไม่ได้"
+ },
+ "VillagerState_Intoxicated": {
+  "en": "Intoxicated",
+  "th": "มึนเมา"
+ },
+ "VillagerState_LearningLesson": {
+  "en": "Learning a Lesson",
+  "th": "กำลังเรียนบทเรียน"
+ },
+ "VillagerState_LibraryBookshelves": {
+  "en": "Organizing Bookshelves",
+  "th": "กำลังจัดชั้นหนังสือ"
+ },
+ "VillagerState_LookingForShore": {
+  "en": "Looking for Shore",
+  "th": "กำลังมองหาชายฝั่ง"
+ },
+ "VillagerState_MakingADeal": {
+  "en": "Making A Deal",
+  "th": "กำลังเจรจาตกลง"
+ },
+ "VillagerState_MakingAnimalTraps": {
+  "en": "Making Animal Traps",
+  "th": "กำลังทำกับดักสัตว์"
+ },
+ "VillagerState_MakingArmor": {
+  "en": "Making Armor",
+  "th": "กำลังทำเกราะ"
+ },
+ "VillagerState_MakingBarrels": {
+  "en": "Making Barrels",
+  "th": "กำลังทำถังไม้"
+ },
+ "VillagerState_MakingBaskets": {
+  "en": "Making Baskets",
+  "th": "กำลังสานตะกร้า"
+ },
+ "VillagerState_MakingBricks": {
+  "en": "Making Bricks",
+  "th": "กำลังทำอิฐ"
+ },
+ "VillagerState_MakingCandles": {
+  "en": "Making Candles",
+  "th": "กำลังทำเทียน"
+ },
+ "VillagerState_MakingCharcoal": {
+  "en": "Making Charcoal",
+  "th": "กำลังเผาถ่าน"
+ },
+ "VillagerState_MakingCheese": {
+  "en": "Making Cheese",
+  "th": "กำลังทำชีส"
+ },
+ "VillagerState_MakingClothes": {
+  "en": "Making Clothes",
+  "th": "กำลังทำเสื้อผ้า"
+ },
+ "VillagerState_MakingFurniture": {
+  "en": "Making Furniture",
+  "th": "กำลังทำเฟอร์นิเจอร์"
+ },
+ "VillagerState_MakingGlass": {
+  "en": "Making Glass",
+  "th": "กำลังทำแก้ว"
+ },
+ "VillagerState_MakingMedicine": {
+  "en": "Making Medicine",
+  "th": "กำลังทำยา"
+ },
+ "VillagerState_MakingPaper": {
+  "en": "Making Paper",
+  "th": "กำลังทำกระดาษ"
+ },
+ "VillagerState_MakingPottery": {
+  "en": "Making Pottery",
+  "th": "กำลังทำเครื่องปั้นดินเผา"
+ },
+ "VillagerState_MakingPreservedVeg": {
+  "en": "Preserving Vegetables",
+  "th": "กำลังดองผัก"
+ },
+ "VillagerState_MakingPreserves": {
+  "en": "Making Preserves",
+  "th": "กำลังทำผลไม้ถนอมอาหาร"
+ },
+ "VillagerState_MakingShoes": {
+  "en": "Making Shoes",
+  "th": "กำลังทำรองเท้า"
+ },
+ "VillagerState_MakingSoap": {
+  "en": "Making Soap",
+  "th": "กำลังทำสบู่"
+ },
+ "VillagerState_ManualMoveToDestination": {
+  "en": "Moving To Destination",
+  "th": "กำลังเคลื่อนไปยังจุดหมาย"
+ },
+ "VillagerState_MarketBrowsing": {
+  "en": "Browsing",
+  "th": "กำลังเดินดูสินค้า"
+ },
+ "VillagerState_MeetingUpToDesert": {
+  "en": "Preparing to desert",
+  "th": "กำลังเตรียมหนี"
+ },
+ "VillagerState_MilkingCows": {
+  "en": "Milking Cows",
+  "th": "กำลังรีดนมวัว"
+ },
+ "VillagerState_MilkingGoats": {
+  "en": "Milking Goats",
+  "th": "กำลังรีดนมแพะ"
+ },
+ "VillagerState_Milling": {
+  "en": "Milling",
+  "th": "กำลังโม่แป้ง"
+ },
+ "VillagerState_MiningOre": {
+  "en": "Mining Ore",
+  "th": "กำลังขุดแร่"
+ },
+ "VillagerState_MiningStone": {
+  "en": "Mining Stone",
+  "th": "กำลังขุดหิน"
+ },
+ "VillagerState_MixingCompost": {
+  "en": "Mixing Compost",
+  "th": "กำลังผสมปุ๋ยหมัก"
+ },
+ "VillagerState_MountingSteed": {
+  "en": "Mounting Steed",
+  "th": "กำลังขึ้นม้า"
+ },
+ "VillagerState_Mourning": {
+  "en": "Mourning",
+  "th": "กำลังไว้ทุกข์"
+ },
+ "VillagerState_MoveToFlaggedLocation": {
+  "en": "Meeting at point",
+  "th": "ไปรวมที่จุดนัดหมาย"
+ },
+ "VillagerState_None": {
+  "en": "None",
+  "th": "ไม่มี"
+ },
+ "VillagerState_ParkRelaxing": {
+  "en": "Relaxing",
+  "th": "กำลังพักผ่อน"
+ },
+ "VillagerState_PlanningLesson": {
+  "en": "Planning Lesson",
+  "th": "กำลังวางแผนบทเรียน"
+ },
+ "VillagerState_Planting": {
+  "en": "Planting",
+  "th": "กำลังเพาะปลูก"
+ },
+ "VillagerState_PlantingCrops": {
+  "en": "Planting Crops",
+  "th": "กำลังเพาะปลูกพืชผล"
+ },
+ "VillagerState_Playing": {
+  "en": "Playing",
+  "th": "กำลังเล่น"
+ },
+ "VillagerState_Praying": {
+  "en": "Praying",
+  "th": "กำลังสวดมนต์"
+ },
+ "VillagerState_Preaching": {
+  "en": "Preaching",
+  "th": "กำลังเทศน์"
+ },
+ "VillagerState_PreparingCrops": {
+  "en": "Preparing Crops",
+  "th": "กำลังเตรียมดินเพาะปลูก"
+ },
+ "VillagerState_ProducingArcheryItems": {
+  "en": "Producing Archery Items",
+  "th": "กำลังผลิตอุปกรณ์ยิงธนู"
+ },
+ "VillagerState_ProducingGoldIngots": {
+  "en": "Producing Gold Ingots",
+  "th": "กำลังผลิตทองแท่ง"
+ },
+ "VillagerState_ProducingIron": {
+  "en": "Producing Iron",
+  "th": "กำลังผลิตเหล็ก"
+ },
+ "VillagerState_ProducingTools": {
+  "en": "Producing Tools",
+  "th": "กำลังผลิตเครื่องมือ"
+ },
+ "VillagerState_ProducingWeapons": {
+  "en": "Producing Weapons",
+  "th": "กำลังผลิตอาวุธ"
+ },
+ "VillagerState_PruningWeeds": {
+  "en": "Tending the Garden",
+  "th": "กำลังดูแลสวน"
+ },
+ "VillagerState_PuttingOutFire": {
+  "en": "Putting Out Fire",
+  "th": "กำลังดับไฟ"
+ },
+ "VillagerState_RelocatingObject": {
+  "en": "Relocating an Object",
+  "th": "กำลังย้ายสิ่งของ"
+ },
+ "VillagerState_RepairingBuilding": {
+  "en": "Repairing a building",
+  "th": "กำลังซ่อมแซมสิ่งก่อสร้าง"
+ },
+ "VillagerState_Researching": {
+  "en": "Researching",
+  "th": "กำลังค้นคว้า"
+ },
+ "VillagerState_Retreating": {
+  "en": "Retreating",
+  "th": "กำลังล่าถอย"
+ },
+ "VillagerState_Salvaging": {
+  "en": "Salvaging",
+  "th": "กำลังเก็บกู้"
+ },
+ "VillagerState_SeekingClothes": {
+  "en": "Seeking Clothes",
+  "th": "กำลังหาเสื้อผ้า"
+ },
+ "VillagerState_SeekingDoctor": {
+  "en": "Visiting Doctor",
+  "th": "กำลังไปหาหมอ"
+ },
+ "VillagerState_SeekingFood": {
+  "en": "Seeking Food",
+  "th": "กำลังหาอาหาร"
+ },
+ "VillagerState_SeekingMedicine": {
+  "en": "Seeking Medicine",
+  "th": "กำลังหายา"
+ },
+ "VillagerState_SeekingProfessionItem": {
+  "en": "Seeking Profession Item",
+  "th": "กำลังหาไอเทมอาชีพ"
+ },
+ "VillagerState_SeekingProfessionItems": {
+  "en": "Seeking Profession Items",
+  "th": "กำลังหาไอเทมอาชีพ"
+ },
+ "VillagerState_SeekingShelter": {
+  "en": "Seeking Shelter",
+  "th": "กำลังหาที่พัก"
+ },
+ "VillagerState_SeekingTools": {
+  "en": "Seeking Tools",
+  "th": "กำลังหาเครื่องมือ"
+ },
+ "VillagerState_SeekingTraining": {
+  "en": "Seeking Training",
+  "th": "กำลังหาที่ฝึก"
+ },
+ "VillagerState_SeekingWeapons": {
+  "en": "Seeking Weapons",
+  "th": "กำลังหาอาวุธ"
+ },
+ "VillagerState_SettingAnimalTraps": {
+  "en": "Setting Animal Traps",
+  "th": "กำลังวางกับดักสัตว์"
+ },
+ "VillagerState_ShelterStocking": {
+  "en": "Shelter Stocking",
+  "th": "กำลังจัดเก็บเสบียงที่พัก"
+ },
+ "VillagerState_Shooing": {
+  "en": "Shooing",
+  "th": "กำลังไล่สัตว์"
+ },
+ "VillagerState_SkinningCarcass": {
+  "en": "Skinning Carcass",
+  "th": "กำลังถลกหนังซากสัตว์"
+ },
+ "VillagerState_SmokingFish": {
+  "en": "Smoking Fish",
+  "th": "กำลังรมควันปลา"
+ },
+ "VillagerState_SmokingMeat": {
+  "en": "Smoking Meat",
+  "th": "กำลังรมควันเนื้อ"
+ },
+ "VillagerState_Sorting": {
+  "en": "Sorting",
+  "th": "กำลังคัดแยก"
+ },
+ "VillagerState_SplittingFirewood": {
+  "en": "Splitting Firewood",
+  "th": "กำลังผ่าฟืน"
+ },
+ "VillagerState_Stealing": {
+  "en": "Stealing",
+  "th": "กำลังขโมย"
+ },
+ "VillagerState_StockPilingHerbs": {
+  "en": "Stockpiling Herbs",
+  "th": "กำลังกักตุนสมุนไพร"
+ },
+ "VillagerState_StockingApothecaryShop": {
+  "en": "Stocking Apothecary Shop",
+  "th": "กำลังจัดเก็บร้านขายยา"
+ },
+ "VillagerState_StockingArmory": {
+  "en": "Stocking Armory",
+  "th": "กำลังจัดเก็บคลังอาวุธ"
+ },
+ "VillagerState_StockingBakery": {
+  "en": "Stocking Bakery",
+  "th": "กำลังจัดเก็บโรงอบขนมปัง"
+ },
+ "VillagerState_StockingBasketShop": {
+  "en": "Stocking Basket Shop",
+  "th": "กำลังจัดเก็บร้านจักสาน"
+ },
+ "VillagerState_StockingBaskets": {
+  "en": "Stocking Baskets",
+  "th": "กำลังจัดเก็บตะกร้า"
+ },
+ "VillagerState_StockingBlacksmithForge": {
+  "en": "Stocking Blacksmith Forge",
+  "th": "กำลังจัดเก็บโรงตีเหล็ก"
+ },
+ "VillagerState_StockingBookbinder": {
+  "en": "Stocking Book Binder",
+  "th": "กำลังจัดเก็บโรงเย็บเล่มหนังสือ"
+ },
+ "VillagerState_StockingBrewery": {
+  "en": "Stocking Brewery",
+  "th": "กำลังจัดเก็บโรงเบียร์"
+ },
+ "VillagerState_StockingBrickyard": {
+  "en": "Stocking Brickyard",
+  "th": "กำลังจัดเก็บโรงทำอิฐ"
+ },
+ "VillagerState_StockingCandles": {
+  "en": "Stocking Candle Shop",
+  "th": "กำลังจัดเก็บร้านเทียน"
+ },
+ "VillagerState_StockingCharcoalKiln": {
+  "en": "Stocking Charcoal Kiln",
+  "th": "กำลังจัดเก็บเตาเผาถ่าน"
+ },
+ "VillagerState_StockingCheesemaker": {
+  "en": "Stocking Cheesemaker",
+  "th": "กำลังจัดเก็บโรงทำชีส"
+ },
+ "VillagerState_StockingCoal": {
+  "en": "Stocking Coal",
+  "th": "กำลังจัดเก็บถ่านหิน"
+ },
+ "VillagerState_StockingCompostYard": {
+  "en": "Collecting Waste",
+  "th": "กำลังเก็บของเสีย"
+ },
+ "VillagerState_StockingCooper": {
+  "en": "Stocking Cooper",
+  "th": "กำลังจัดเก็บโรงทำถังไม้"
+ },
+ "VillagerState_StockingDock": {
+  "en": "Stocking Dock",
+  "th": "กำลังจัดเก็บท่าเรือ"
+ },
+ "VillagerState_StockingFletcherBuilding": {
+  "en": "Stocking Fletcher Building",
+  "th": "กำลังจัดเก็บอาคารช่างทำธนู"
+ },
+ "VillagerState_StockingFoundry": {
+  "en": "Stocking Foundry",
+  "th": "กำลังจัดเก็บโรงหล่อ"
+ },
+ "VillagerState_StockingFurnitureWorkshop": {
+  "en": "Stocking Furniture Workshop",
+  "th": "กำลังจัดเก็บโรงงานเฟอร์นิเจอร์"
+ },
+ "VillagerState_StockingGlassmaker": {
+  "en": "Stocking Glassmaker",
+  "th": "กำลังจัดเก็บโรงทำแก้ว"
+ },
+ "VillagerState_StockingGuildHall": {
+  "en": "Stocking Guild Hall",
+  "th": "กำลังจัดเก็บหอสมาคม"
+ },
+ "VillagerState_StockingHunterShack": {
+  "en": "Stocking Hunter Cabin",
+  "th": "กำลังจัดเก็บกระท่อมนายพราน"
+ },
+ "VillagerState_StockingLibrary": {
+  "en": "Stocking Library",
+  "th": "กำลังจัดเก็บห้องสมุด"
+ },
+ "VillagerState_StockingLivestockFeed": {
+  "en": "Stocking Livestock Feed",
+  "th": "กำลังจัดเก็บอาหารสัตว์"
+ },
+ "VillagerState_StockingMarketBuilding": {
+  "en": "Stocking Market",
+  "th": "กำลังจัดเก็บตลาด"
+ },
+ "VillagerState_StockingMill": {
+  "en": "Stocking Mill",
+  "th": "กำลังจัดเก็บโรงโม่แป้ง"
+ },
+ "VillagerState_StockingPaperMill": {
+  "en": "Stocking Paper Mill",
+  "th": "กำลังจัดเก็บโรงทำกระดาษ"
+ },
+ "VillagerState_StockingPotterBuilding": {
+  "en": "Stocking Potter Building",
+  "th": "กำลังจัดเก็บอาคารช่างปั้นหม้อ"
+ },
+ "VillagerState_StockingPreservistBuilding": {
+  "en": "Stocking Preservist Building",
+  "th": "กำลังจัดเก็บอาคารถนอมอาหาร"
+ },
+ "VillagerState_StockingPub": {
+  "en": "Stocking Pub",
+  "th": "กำลังจัดเก็บร้านเหล้า"
+ },
+ "VillagerState_StockingSawPit": {
+  "en": "Stocking Saw Pit",
+  "th": "กำลังจัดเก็บหลุมเลื่อยไม้"
+ },
+ "VillagerState_StockingSmokeHouse": {
+  "en": "Stocking Smokehouse",
+  "th": "กำลังจัดเก็บโรงรมควัน"
+ },
+ "VillagerState_StockingSoap": {
+  "en": "Stocking Soap Shop",
+  "th": "กำลังจัดเก็บร้านสบู่"
+ },
+ "VillagerState_StockingTannery": {
+  "en": "Stocking Tannery",
+  "th": "กำลังจัดเก็บโรงฟอกหนัง"
+ },
+ "VillagerState_StockingTemporaryShelter": {
+  "en": "Stocking Temporary Shelter",
+  "th": "กำลังจัดเก็บที่พักชั่วคราว"
+ },
+ "VillagerState_StockingTradingPost": {
+  "en": "Stocking Trading Post",
+  "th": "กำลังจัดเก็บสถานีการค้า"
+ },
+ "VillagerState_StockingUpBeforeDeserting": {
+  "en": "Preparing to desert",
+  "th": "กำลังเตรียมหนี"
+ },
+ "VillagerState_StockingWagonShop": {
+  "en": "Stocking Wagon Shop",
+  "th": "กำลังจัดเก็บโรงทำเกวียน"
+ },
+ "VillagerState_StockingWeaverBuilding": {
+  "en": "Stocking Weaver Building",
+  "th": "กำลังจัดเก็บอาคารช่างทอผ้า"
+ },
+ "VillagerState_StockingWoodCutterBuilding": {
+  "en": "Stocking Firewood Splitter",
+  "th": "กำลังจัดเก็บโรงผ่าฟืน"
+ },
+ "VillagerState_StockpilingAnimalTraps": {
+  "en": "Stockpiling Animal Traps",
+  "th": "กำลังกักตุนกับดักสัตว์"
+ },
+ "VillagerState_StockpilingArmor": {
+  "en": "Stocking Armor",
+  "th": "กำลังจัดเก็บเกราะ"
+ },
+ "VillagerState_StockpilingArrows": {
+  "en": "Stockpiling Arrows",
+  "th": "กำลังกักตุนลูกธนู"
+ },
+ "VillagerState_StockpilingBarrels": {
+  "en": "Stockpiling Barrels",
+  "th": "กำลังกักตุนถังไม้"
+ },
+ "VillagerState_StockpilingBaskets": {
+  "en": "Stockpiling Baskets",
+  "th": "กำลังกักตุนตะกร้า"
+ },
+ "VillagerState_StockpilingBeans": {
+  "en": "Stockpiling Beans",
+  "th": "กำลังกักตุนถั่ว"
+ },
+ "VillagerState_StockpilingBerries": {
+  "en": "Stockpiling Berries",
+  "th": "กำลังกักตุนเบอร์รี"
+ },
+ "VillagerState_StockpilingBooks": {
+  "en": "Stockpiling Books",
+  "th": "กำลังกักตุนหนังสือ"
+ },
+ "VillagerState_StockpilingBows": {
+  "en": "Stockpiling Bows",
+  "th": "กำลังกักตุนธนู"
+ },
+ "VillagerState_StockpilingBread": {
+  "en": "Stockpiling Bread",
+  "th": "กำลังกักตุนขนมปัง"
+ },
+ "VillagerState_StockpilingBricks": {
+  "en": "Stockpiling Bricks",
+  "th": "กำลังกักตุนอิฐ"
+ },
+ "VillagerState_StockpilingCandles": {
+  "en": "Stockpiling Candles",
+  "th": "กำลังกักตุนเทียน"
+ },
+ "VillagerState_StockpilingCheese": {
+  "en": "Stockpiling Cheese",
+  "th": "กำลังกักตุนชีส"
+ },
+ "VillagerState_StockpilingClay": {
+  "en": "Stockpiling Clay",
+  "th": "กำลังกักตุนดินเหนียว"
+ },
+ "VillagerState_StockpilingClover": {
+  "en": "Stockpiling Clover",
+  "th": "กำลังกักตุนโคลเวอร์"
+ },
+ "VillagerState_StockpilingCoal": {
+  "en": "Stockpiling Coal",
+  "th": "กำลังกักตุนถ่านหิน"
+ },
+ "VillagerState_StockpilingCobblerShop": {
+  "en": "Stockpiling Cobbler Shop",
+  "th": "กำลังกักตุนร้านช่างรองเท้า"
+ },
+ "VillagerState_StockpilingCompost": {
+  "en": "Stockpiling Compost",
+  "th": "กำลังกักตุนปุ๋ยหมัก"
+ },
+ "VillagerState_StockpilingCrossbows": {
+  "en": "Stockpiling Crossbows",
+  "th": "กำลังกักตุนหน้าไม้"
+ },
+ "VillagerState_StockpilingEggs": {
+  "en": "Stockpiling Eggs",
+  "th": "กำลังกักตุนไข่"
+ },
+ "VillagerState_StockpilingFirewood": {
+  "en": "Stockpiling Firewood",
+  "th": "กำลังกักตุนฟืน"
+ },
+ "VillagerState_StockpilingFish": {
+  "en": "Stockpiling Fish",
+  "th": "กำลังกักตุนปลา"
+ },
+ "VillagerState_StockpilingFlax": {
+  "en": "Stockpiling Flax Fiber",
+  "th": "กำลังกักตุนเส้นใยแฟลกซ์"
+ },
+ "VillagerState_StockpilingFlour": {
+  "en": "Stockpiling Flour",
+  "th": "กำลังกักตุนแป้ง"
+ },
+ "VillagerState_StockpilingFruit": {
+  "en": "Stockpiling Fruit",
+  "th": "กำลังกักตุนผลไม้"
+ },
+ "VillagerState_StockpilingFurniture": {
+  "en": "Stockpiling Furniture",
+  "th": "กำลังกักตุนเฟอร์นิเจอร์"
+ },
+ "VillagerState_StockpilingGlass": {
+  "en": "Stockpiling Glass",
+  "th": "กำลังกักตุนแก้ว"
+ },
+ "VillagerState_StockpilingGoldIngots": {
+  "en": "Stockpiling Gold Ingots",
+  "th": "กำลังกักตุนทองแท่ง"
+ },
+ "VillagerState_StockpilingGoldOre": {
+  "en": "Stockpiling Gold Ore",
+  "th": "กำลังกักตุนแร่ทอง"
+ },
+ "VillagerState_StockpilingGrain": {
+  "en": "Stockpiling Wheat",
+  "th": "กำลังกักตุนข้าวสาลี"
+ },
+ "VillagerState_StockpilingGreens": {
+  "en": "Stockpiling Greens",
+  "th": "กำลังกักตุนผักใบเขียว"
+ },
+ "VillagerState_StockpilingHay": {
+  "en": "Stockpiling Hay",
+  "th": "กำลังกักตุนหญ้าแห้ง"
+ },
+ "VillagerState_StockpilingHeavyTools": {
+  "en": "Stocking Heavy Tools",
+  "th": "กำลังจัดเก็บเครื่องมือหนัก"
+ },
+ "VillagerState_StockpilingHeavyWeapons": {
+  "en": "Stockpiling Heavy Weapons",
+  "th": "กำลังกักตุนอาวุธหนัก"
+ },
+ "VillagerState_StockpilingHideCoats": {
+  "en": "Stockpiling Hide Coats",
+  "th": "กำลังกักตุนเสื้อหนังสัตว์"
+ },
+ "VillagerState_StockpilingHides": {
+  "en": "Stockpiling Pelts",
+  "th": "กำลังกักตุนหนังสัตว์"
+ },
+ "VillagerState_StockpilingHoney": {
+  "en": "Stockpiling Honey",
+  "th": "กำลังกักตุนน้ำผึ้ง"
+ },
+ "VillagerState_StockpilingIron": {
+  "en": "Stockpiling Iron",
+  "th": "กำลังกักตุนเหล็ก"
+ },
+ "VillagerState_StockpilingIronOre": {
+  "en": "Stockpiling Iron Ore",
+  "th": "กำลังกักตุนแร่เหล็ก"
+ },
+ "VillagerState_StockpilingLinenClothes": {
+  "en": "Stockpiling Linen Clothes",
+  "th": "กำลังกักตุนเสื้อผ้าลินิน"
+ },
+ "VillagerState_StockpilingLogs": {
+  "en": "Stockpiling Logs",
+  "th": "กำลังกักตุนท่อนไม้"
+ },
+ "VillagerState_StockpilingMeat": {
+  "en": "Stockpiling Meat",
+  "th": "กำลังกักตุนเนื้อ"
+ },
+ "VillagerState_StockpilingMedicine": {
+  "en": "Stockpiling Medicine",
+  "th": "กำลังกักตุนยา"
+ },
+ "VillagerState_StockpilingMilk": {
+  "en": "Stockpiling Milk",
+  "th": "กำลังกักตุนนม"
+ },
+ "VillagerState_StockpilingMushroom": {
+  "en": "Stockpiling Mushrooms",
+  "th": "กำลังกักตุนเห็ด"
+ },
+ "VillagerState_StockpilingMushrooms": {
+  "en": "Stockpiling Mushrooms",
+  "th": "กำลังกักตุนเห็ด"
+ },
+ "VillagerState_StockpilingNuts": {
+  "en": "Stockpiling Nuts",
+  "th": "กำลังกักตุนถั่วเปลือกแข็ง"
+ },
+ "VillagerState_StockpilingPaper": {
+  "en": "Stockpiling Paper",
+  "th": "กำลังกักตุนกระดาษ"
+ },
+ "VillagerState_StockpilingPastry": {
+  "en": "Stockpiling Pastries",
+  "th": "กำลังกักตุนขนมอบ"
+ },
+ "VillagerState_StockpilingPoop": {
+  "en": "Stockpiling Poop",
+  "th": "กำลังกักตุนของเสีย"
+ },
+ "VillagerState_StockpilingPottery": {
+  "en": "Stockpiling Pottery",
+  "th": "กำลังกักตุนเครื่องปั้นดินเผา"
+ },
+ "VillagerState_StockpilingPreservedVeg": {
+  "en": "Stockpiling Preserved Vegetables",
+  "th": "กำลังกักตุนผักดอง"
+ },
+ "VillagerState_StockpilingPreserves": {
+  "en": "Stockpiling Preserves",
+  "th": "กำลังกักตุนผลไม้ถนอมอาหาร"
+ },
+ "VillagerState_StockpilingRootVegetables": {
+  "en": "Stockpiling Root Vegetables",
+  "th": "กำลังกักตุนพืชหัว"
+ },
+ "VillagerState_StockpilingRoots": {
+  "en": "Stockpiling Medicinal Roots",
+  "th": "กำลังกักตุนรากสมุนไพร"
+ },
+ "VillagerState_StockpilingSand": {
+  "en": "Stockpiling Sand",
+  "th": "กำลังกักตุนทราย"
+ },
+ "VillagerState_StockpilingShoes": {
+  "en": "Stockpiling Shoes",
+  "th": "กำลังกักตุนรองเท้า"
+ },
+ "VillagerState_StockpilingSimpleWeapons": {
+  "en": "Stockpiling Crude Weapons",
+  "th": "กำลังกักตุนอาวุธคุณภาพต่ำ"
+ },
+ "VillagerState_StockpilingSmokedFish": {
+  "en": "Stockpiling Smoked Fish",
+  "th": "กำลังกักตุนปลารมควัน"
+ },
+ "VillagerState_StockpilingSmokedMeat": {
+  "en": "Stockpiling Smoked Meat",
+  "th": "กำลังกักตุนเนื้อรมควัน"
+ },
+ "VillagerState_StockpilingSoap": {
+  "en": "Stockpiling Soap",
+  "th": "กำลังกักตุนสบู่"
+ },
+ "VillagerState_StockpilingSpices": {
+  "en": "Stockpiling Spices",
+  "th": "กำลังกักตุนเครื่องเทศ"
+ },
+ "VillagerState_StockpilingStone": {
+  "en": "Stockpiling Stone",
+  "th": "กำลังกักตุนหิน"
+ },
+ "VillagerState_StockpilingTallow": {
+  "en": "Stockpiling Tallow",
+  "th": "กำลังกักตุนไขมันสัตว์"
+ },
+ "VillagerState_StockpilingTools": {
+  "en": "Stockpiling Tools",
+  "th": "กำลังกักตุนเครื่องมือ"
+ },
+ "VillagerState_StockpilingWater": {
+  "en": "Stockpiling Water",
+  "th": "กำลังกักตุนน้ำ"
+ },
+ "VillagerState_StockpilingWax": {
+  "en": "Stockpiling Wax",
+  "th": "กำลังกักตุนขี้ผึ้ง"
+ },
+ "VillagerState_StockpilingWeapons": {
+  "en": "Stockpiling Weapons",
+  "th": "กำลังกักตุนอาวุธ"
+ },
+ "VillagerState_StockpilingWheatBeer": {
+  "en": "Stockpiling Wheat Beer",
+  "th": "กำลังกักตุนเบียร์ข้าวสาลี"
+ },
+ "VillagerState_StockpilingWillow": {
+  "en": "Stockpiling Willow",
+  "th": "กำลังกักตุนวิลโลว์"
+ },
+ "VillagerState_StockpilingWoodPlanks": {
+  "en": "Stockpiling Wood Planks",
+  "th": "กำลังกักตุนแผ่นไม้"
+ },
+ "VillagerState_Talking": {
+  "en": "Talking",
+  "th": "กำลังพูดคุย"
+ },
+ "VillagerState_TanningHides": {
+  "en": "Tanning Hides",
+  "th": "กำลังฟอกหนัง"
+ },
+ "VillagerState_TeachingLesson": {
+  "en": "Teaching Students",
+  "th": "กำลังสอนนักเรียน"
+ },
+ "VillagerState_TheaterPerforming": {
+  "en": "Performing",
+  "th": "กำลังแสดง"
+ },
+ "VillagerState_Tilling": {
+  "en": "Tilling",
+  "th": "กำลังไถพรวน"
+ },
+ "VillagerState_TransferringProducedItems": {
+  "en": "Transferring Produced Items",
+  "th": "กำลังขนย้ายผลผลิต"
+ },
+ "VillagerState_TransportingBarrels": {
+  "en": "Transporting Barrels",
+  "th": "กำลังขนส่งถังไม้"
+ },
+ "VillagerState_TransportingStoredItems": {
+  "en": "Transporting Stored Items",
+  "th": "กำลังขนส่งของในคลัง"
+ },
+ "VillagerState_UnableToReachBuilding": {
+  "en": "Unable to Path",
+  "th": "หาเส้นทางไม่ได้"
+ },
+ "VillagerState_VisitingSickVillager": {
+  "en": "Tending To Sick",
+  "th": "กำลังดูแลผู้ป่วย"
+ },
+ "VillagerState_Vomiting": {
+  "en": "Vomiting",
+  "th": "กำลังอาเจียน"
+ },
+ "VillagerState_WaitingForWagonTask": {
+  "en": "Waiting for Task",
+  "th": "รอรับงาน"
+ },
+ "VillagerState_WaitingOnManualCommand": {
+  "en": "Waiting For Command",
+  "th": "รอคำสั่ง"
+ },
+ "VillagerState_WaitingOnSomeone": {
+  "en": "Waiting On Someone",
+  "th": "รอผู้อื่น"
+ },
+ "VillagerState_Wandering": {
+  "en": "Wandering - Unable to Work",
+  "th": "เดินเตร่ - ทำงานไม่ได้"
+ },
+ "VillagerState_Wounded": {
+  "en": "Wounded",
+  "th": "บาดเจ็บ"
+ },
+ "VillagerWindow_AgeLabel": {
+  "en": "Age:",
+  "th": "อายุ:"
+ },
+ "VillagerWindow_AilmentsLabel": {
+  "en": "Ailments:",
+  "th": "ภาวะเจ็บป่วย:"
+ },
+ "VillagerWindow_DietLabel": {
+  "en": "Diet:",
+  "th": "โภชนาการ:"
+ },
+ "VillagerWindow_EducationLabel": {
+  "en": "Education:",
+  "th": "การศึกษา:"
+ },
+ "VillagerWindow_EnduranceLabel": {
+  "en": "Endurance:",
+  "th": "ความทนทาน:"
+ },
+ "VillagerWindow_ExposureLabel": {
+  "en": "Exposure:",
+  "th": "ภาวะหนาวเกิน:"
+ },
+ "VillagerWindow_FoodTypes": {
+  "en": "Food Types:",
+  "th": "ประเภทอาหาร:"
+ },
+ "VillagerWindow_HappinessBeerLabel": {
+  "en": "Beer:",
+  "th": "เบียร์:"
+ },
+ "VillagerWindow_HappinessCleanlinessLabel": {
+  "en": "Cleanliness:",
+  "th": "ความสะอาด:"
+ },
+ "VillagerWindow_HappinessClothesLabel": {
+  "en": "Clothes:",
+  "th": "เสื้อผ้า:"
+ },
+ "VillagerWindow_HappinessEntertainmentLabel": {
+  "en": "Entertainment:",
+  "th": "ความบันเทิง:"
+ },
+ "VillagerWindow_HappinessFoodLabel": {
+  "en": "Food:",
+  "th": "อาหาร:"
+ },
+ "VillagerWindow_HappinessGriefLabel": {
+  "en": "Family:",
+  "th": "ครอบครัว:"
+ },
+ "VillagerWindow_HappinessHealthLabel": {
+  "en": "Health:",
+  "th": "สุขภาพ:"
+ },
+ "VillagerWindow_HappinessLabel": {
+  "en": "Happiness:",
+  "th": "ความสุข:"
+ },
+ "VillagerWindow_HappinessLuxuryLabel": {
+  "en": "Luxury:",
+  "th": "ของหรูหรา:"
+ },
+ "VillagerWindow_HappinessOverallLabel": {
+  "en": "Overall:",
+  "th": "ภาพรวม:"
+ },
+ "VillagerWindow_HappinessShelterCapacityLabel": {
+  "en": "Shelter:",
+  "th": "ที่พัก:"
+ },
+ "VillagerWindow_HappinessShoesLabel": {
+  "en": "Shoes:",
+  "th": "รองเท้า:"
+ },
+ "VillagerWindow_HappinessSpiritualityLabel": {
+  "en": "Spirituality:",
+  "th": "จิตวิญญาณ:"
+ },
+ "VillagerWindow_HappinessStrategicPlanningLabel": {
+  "en": "Desirability:",
+  "th": "ความน่าอยู่:"
+ },
+ "VillagerWindow_HealthLabel": {
+  "en": "Health:",
+  "th": "สุขภาพ:"
+ },
+ "VillagerWindow_HungerLabel": {
+  "en": "Hunger:",
+  "th": "ความหิว:"
+ },
+ "VillagerWindow_MissingItemText": {
+  "en": "Missing {0}",
+  "th": "ขาด {0}"
+ },
+ "VillagerWindow_NameLabel": {
+  "en": "Name:",
+  "th": "ชื่อ:"
+ },
+ "VillagerWindow_None": {
+  "en": "None",
+  "th": "ไม่มี"
+ },
+ "VillagerWindow_Occupation": {
+  "en": "Occupation:",
+  "th": "อาชีพ:"
+ },
+ "VillagerWindow_StatusLabel": {
+  "en": "Status:",
+  "th": "สถานะ:"
+ },
+ "VillagerWindow_StorageLabel": {
+  "en": "Villager Storage",
+  "th": "คลังเก็บของชาวบ้าน"
+ },
+ "VillagerWindow_ThirstLabel": {
+  "en": "Thirst:",
+  "th": "ความกระหาย:"
+ },
+ "VillagerWindow_WarmthLabel": {
+  "en": "Warmth:",
+  "th": "ความอบอุ่น:"
+ }
+}

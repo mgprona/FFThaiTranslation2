@@ -1,7 +1,7 @@
 {
-  "version": 7,
+  "version": 8,
   "status": "locked",
-  "comment": "v7 2026-09-19: คำเกษตร/สมาคมช่างก่อน Wave 6A (Leek, Cabbage, guilds ฯลฯ) — v6 ทหาร/UI; v5 items; v1 corpus",
+  "comment": "v8 2026-09-19: canonicalize Waste/Poop=ของเสีย vs Manure=มูลสัตว์ + คำ Villagers — v7 เกษตร/สมาคม; v6 ทหาร/UI; v5 items; v1 corpus",
   "vocabulary": [
     {
       "en": "Town Center",
@@ -1348,6 +1348,24 @@
     {
       "en": "The Woodworkers Guild",
       "th": "สมาคมช่างไม้"
+    },
+    {
+      "en": "Poop",
+      "th": "ของเสีย",
+      "note": "ครัวเรือน (Waste); Manure = มูลสัตว์"
+    },
+    {
+      "en": "Manure",
+      "th": "มูลสัตว์",
+      "note": "ปุ๋ยคอก/ขี้ปศุสัตว์"
+    },
+    {
+      "en": "Students",
+      "th": "นักเรียน"
+    },
+    {
+      "en": "Snake Oil",
+      "th": "ยาหลอก"
     }
   ],
   "proper_nouns": [
