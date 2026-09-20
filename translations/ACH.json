@@ -353,15 +353,15 @@
  },
  "ACH045_DESC": {
   "en": "Recruit 12 military units.",
-  "th": "รับสมัครหน่วยทหาร 12 หน่วย"
+  "th": "เกณฑ์ทหาร 12 หน่วย"
  },
  "ACH045_NAME": {
   "en": "Militia",
-  "th": "กองกำลังอาสา"
+  "th": "กองทหารอาสา"
  },
  "ACH046_DESC": {
   "en": "Recruit 50 military units.",
-  "th": "รับสมัครหน่วยทหาร 50 หน่วย"
+  "th": "เกณฑ์ทหาร 50 หน่วย"
  },
  "ACH046_NAME": {
   "en": "Garrison",
@@ -369,7 +369,7 @@
  },
  "ACH047_DESC": {
   "en": "Recruit 100 military units.",
-  "th": "รับสมัครหน่วยทหาร 100 หน่วย"
+  "th": "เกณฑ์ทหาร 100 หน่วย"
  },
  "ACH047_NAME": {
   "en": "Standing Army",
@@ -1069,7 +1069,7 @@
  },
  "NEW_ACHIEVEMENT_12_5_NAME": {
   "en": "The First Winter Vanquished",
-  "th": "ฤดูหนาวแรกที่พิชิตได้"
+  "th": "พิชิตฤดูหนาวแรก"
  },
  "NEW_ACHIEVEMENT_12_6_DESC": {
   "en": "Crush raiders in 3 consecutive Flawless Victories in a row on non-pacifist difficulty.",

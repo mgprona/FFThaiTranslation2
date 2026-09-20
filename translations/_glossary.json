@@ -1,7 +1,7 @@
 {
-  "version": 3,
+  "version": 4,
   "status": "locked",
-  "comment": "v3 2026-09-19: เพิ่มคำจากรีวิว pilot batch_01/20 (additions only); v2 เพิ่มจาก batch_22; v1 ล็อก 2026-09-19 จาก EN corpus dump/i2_terms.json (5,346 terms = 5,988 runtime − 642 name-list). defer: Gold→ทอง, Work Camp→ค่ายงาน, Barn (watch: โรงนาคือ granary — Buildings batch ตัดสิน)",
+  "comment": "v4 2026-09-19: เพิ่มคำจากรีวิว wave 1-2 (ACH/Blurbs/Buildings) + ปิด defer Barn=โรงวัว, Work Camp=ค่ายงาน; v3 เพิ่มจาก pilot; v1 ล็อกจาก EN corpus dump/i2_terms.json (5,346 terms = 5,988 runtime − 642 name-list)",
   "vocabulary": [
     {
       "en": "Town Center",
@@ -655,6 +655,396 @@
     {
       "en": "Carpenter",
       "th": "ช่างไม้"
+    },
+    {
+      "en": "Barn",
+      "th": "โรงวัว",
+      "note": "อาคารเลี้ยงวัว (Granary = ยุ้งฉาง) — ปิด defer เดิม"
+    },
+    {
+      "en": "Goat Barn",
+      "th": "โรงแพะ"
+    },
+    {
+      "en": "Granary",
+      "th": "ยุ้งฉาง"
+    },
+    {
+      "en": "Work Camp",
+      "th": "ค่ายงาน",
+      "note": "ปิด defer เดิม"
+    },
+    {
+      "en": "Horsemen",
+      "th": "พลขี่ม้า"
+    },
+    {
+      "en": "Lancers",
+      "th": "ทหารม้าหอก"
+    },
+    {
+      "en": "Fort",
+      "th": "ป้อมปราการ"
+    },
+    {
+      "en": "Hospital",
+      "th": "โรงพยาบาล"
+    },
+    {
+      "en": "Warehouse",
+      "th": "คลังสินค้า"
+    },
+    {
+      "en": "Altar",
+      "th": "แท่นบูชา"
+    },
+    {
+      "en": "Smeltery",
+      "th": "โรงถลุง"
+    },
+    {
+      "en": "Apiary",
+      "th": "โรงเลี้ยงผึ้ง"
+    },
+    {
+      "en": "Market Square",
+      "th": "ลานตลาด"
+    },
+    {
+      "en": "Lookout Tower",
+      "th": "หอคอยสังเกตการณ์"
+    },
+    {
+      "en": "Battlement Tower",
+      "th": "หอคอยเชิงเทิน"
+    },
+    {
+      "en": "Homestead",
+      "th": "บ้านไร่"
+    },
+    {
+      "en": "Manor",
+      "th": "คฤหาสน์"
+    },
+    {
+      "en": "Mansion",
+      "th": "คฤหาสน์หลังใหญ่"
+    },
+    {
+      "en": "Grand Temple",
+      "th": "มหาวิหาร"
+    },
+    {
+      "en": "Grand Theater",
+      "th": "โรงละครใหญ่",
+      "note": "Grand = มหา- ยกเว้น Theater"
+    },
+    {
+      "en": "Fieldstone Fence",
+      "th": "รั้วหิน"
+    },
+    {
+      "en": "Fortified Wall",
+      "th": "กำแพงปราการ"
+    },
+    {
+      "en": "Fortified Gate",
+      "th": "ประตูปราการ"
+    },
+    {
+      "en": "Palisade Wall",
+      "th": "กำแพงไม้ระเนียด",
+      "note": "ระเนียด ไม่ใช่ ระแนง"
+    },
+    {
+      "en": "Palisade Gate",
+      "th": "ประตูไม้ระเนียด"
+    },
+    {
+      "en": "Hedge Fence",
+      "th": "รั้วพุ่มไม้"
+    },
+    {
+      "en": "Wrought Iron Fence",
+      "th": "รั้วเหล็กดัด"
+    },
+    {
+      "en": "Wagon",
+      "th": "เกวียน"
+    },
+    {
+      "en": "Wagon Shop",
+      "th": "โรงทำเกวียน"
+    },
+    {
+      "en": "Weaver",
+      "th": "ช่างทอ",
+      "note": "Weaver Building = อาคารช่างทอผ้า"
+    },
+    {
+      "en": "Windmill",
+      "th": "โรงโม่แป้ง"
+    },
+    {
+      "en": "Well",
+      "th": "บ่อน้ำ"
+    },
+    {
+      "en": "Improved Well",
+      "th": "บ่อน้ำแบบปรับปรุง",
+      "note": "Improved X = X แบบปรับปรุง"
+    },
+    {
+      "en": "Industry",
+      "th": "ภาคอุตสาหกรรม"
+    },
+    {
+      "en": "Bakery",
+      "th": "โรงอบขนมปัง"
+    },
+    {
+      "en": "Book Binder",
+      "th": "โรงเย็บเล่มหนังสือ"
+    },
+    {
+      "en": "Shrine",
+      "th": "ศาล"
+    },
+    {
+      "en": "Flower Urn",
+      "th": "กระถางดอกไม้"
+    },
+    {
+      "en": "Garden Trail",
+      "th": "ทางเดินสวน"
+    },
+    {
+      "en": "Garden Path",
+      "th": "ทางเดินสวน"
+    },
+    {
+      "en": "Small Bench Plaza",
+      "th": "ลานกว้างเล็กมีม้านั่ง"
+    },
+    {
+      "en": "Forager Shack",
+      "th": "กระท่อมเก็บของป่า"
+    },
+    {
+      "en": "Forager's Garden",
+      "th": "สวนเก็บของป่า"
+    },
+    {
+      "en": "Preservist",
+      "th": "ช่างถนอมอาหาร"
+    },
+    {
+      "en": "Bridge Segment",
+      "th": "ช่วงสะพาน"
+    },
+    {
+      "en": "Miller",
+      "th": "คนโม่"
+    },
+    {
+      "en": "Defenders",
+      "th": "ผู้ป้องกัน"
+    },
+    {
+      "en": "Predator",
+      "th": "สัตว์นักล่า"
+    },
+    {
+      "en": "Upkeep",
+      "th": "ค่าดูแล"
+    },
+    {
+      "en": "Pest",
+      "th": "ศัตรูพืช"
+    },
+    {
+      "en": "Tannery",
+      "th": "โรงฟอกหนัง"
+    },
+    {
+      "en": "Scurvy",
+      "th": "เลือดออกตามไรฟัน"
+    },
+    {
+      "en": "Waste",
+      "th": "ของเสีย",
+      "note": "Waste Buildup = ของเสียสะสม"
+    },
+    {
+      "en": "Herd",
+      "th": "ฝูง"
+    },
+    {
+      "en": "Crop Rotation",
+      "th": "การหมุนเวียนพืชผล"
+    },
+    {
+      "en": "Coat",
+      "th": "เสื้อกันหนาว",
+      "note": "Hide Coats (item) = เสื้อหนังสัตว์"
+    },
+    {
+      "en": "Fodder",
+      "th": "อาหารสัตว์"
+    },
+    {
+      "en": "Starvation",
+      "th": "การอดอาหาร"
+    },
+    {
+      "en": "Spoiled",
+      "th": "เน่าเสีย"
+    },
+    {
+      "en": "Scholar",
+      "th": "นักปราชญ์"
+    },
+    {
+      "en": "Nightsoil man",
+      "th": "คนเก็บของเสีย"
+    },
+    {
+      "en": "Guard",
+      "th": "ทหารยาม"
+    },
+    {
+      "en": "Puppy",
+      "th": "ลูกสุนัข"
+    },
+    {
+      "en": "Flour",
+      "th": "แป้ง"
+    },
+    {
+      "en": "Illness",
+      "th": "อาการป่วย",
+      "note": "แยกจาก Disease = โรค"
+    },
+    {
+      "en": "Brawl",
+      "th": "ตะลุมบอน"
+    },
+    {
+      "en": "Blizzard",
+      "th": "พายุหิมะ"
+    },
+    {
+      "en": "Winter Storm",
+      "th": "พายุฤดูหนาว"
+    },
+    {
+      "en": "Drought",
+      "th": "ภัยแล้ง"
+    },
+    {
+      "en": "Heat Wave",
+      "th": "คลื่นความร้อน"
+    },
+    {
+      "en": "Unpaid",
+      "th": "ไม่ได้รับค่าตอบแทน"
+    },
+    {
+      "en": "Desertion",
+      "th": "หนีทัพ"
+    },
+    {
+      "en": "Produce",
+      "th": "ผลผลิต"
+    },
+    {
+      "en": "City",
+      "th": "นคร"
+    },
+    {
+      "en": "Metropolis",
+      "th": "มหานคร"
+    },
+    {
+      "en": "Militia",
+      "th": "กองทหารอาสา"
+    },
+    {
+      "en": "Garrison",
+      "th": "กองทหารรักษาการณ์"
+    },
+    {
+      "en": "Military Unit",
+      "th": "หน่วยทหาร"
+    },
+    {
+      "en": "Recruit",
+      "th": "เกณฑ์"
+    },
+    {
+      "en": "Martyr",
+      "th": "ผู้พลีชีพ"
+    },
+    {
+      "en": "Warrior",
+      "th": "นักรบ"
+    },
+    {
+      "en": "Butcher",
+      "th": "คนขายเนื้อ"
+    },
+    {
+      "en": "Hoard",
+      "th": "ขุมทรัพย์"
+    },
+    {
+      "en": "Wolf Den",
+      "th": "รังหมาป่า"
+    },
+    {
+      "en": "Defensive Wall",
+      "th": "กำแพงป้องกัน"
+    },
+    {
+      "en": "Gate",
+      "th": "ประตู"
+    },
+    {
+      "en": "Flawless Victory",
+      "th": "ชัยชนะแบบไร้ที่ติ"
+    },
+    {
+      "en": "Vanquished",
+      "th": "ปราบ",
+      "note": "Vanquisher = ผู้พิชิต; Vanquished X = ปราบ X"
+    },
+    {
+      "en": "Birch",
+      "th": "เบิร์ช"
+    },
+    {
+      "en": "Maple",
+      "th": "เมเปิล"
+    },
+    {
+      "en": "Oak",
+      "th": "โอ๊ก"
+    },
+    {
+      "en": "Spruce",
+      "th": "สปรูซ"
+    },
+    {
+      "en": "Juniper",
+      "th": "จูนิเปอร์"
+    },
+    {
+      "en": "Pear",
+      "th": "แพร์"
+    },
+    {
+      "en": "Peach",
+      "th": "ท้อ"
     }
   ],
   "proper_nouns": [

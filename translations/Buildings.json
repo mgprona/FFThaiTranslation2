@@ -1,0 +1,898 @@
+{
+ "BuildersData_DisplayName_Academy": {
+  "en": "Academy",
+  "th": "สถาบัน"
+ },
+ "BuildersData_DisplayName_Academy_Tier2": {
+  "en": "Grand Academy",
+  "th": "มหาสถาบัน"
+ },
+ "BuildersData_DisplayName_Apiary": {
+  "en": "Apiary",
+  "th": "โรงเลี้ยงผึ้ง"
+ },
+ "BuildersData_DisplayName_ApothecaryShop": {
+  "en": "Apothecary Shop",
+  "th": "ร้านขายยา"
+ },
+ "BuildersData_DisplayName_ArboristBuilding": {
+  "en": "Arborist Building",
+  "th": "อาคารผู้ดูแลไม้ผล"
+ },
+ "BuildersData_DisplayName_Armory": {
+  "en": "Armory",
+  "th": "คลังอาวุธ"
+ },
+ "BuildersData_DisplayName_Armory_Tier2": {
+  "en": "Arsenal",
+  "th": "คลังแสง"
+ },
+ "BuildersData_DisplayName_Bakery": {
+  "en": "Bakery",
+  "th": "โรงอบขนมปัง"
+ },
+ "BuildersData_DisplayName_Bakery_Tier2": {
+  "en": "Pastry Shop",
+  "th": "ร้านขนมอบ"
+ },
+ "BuildersData_DisplayName_Barn": {
+  "en": "Barn",
+  "th": "โรงวัว"
+ },
+ "BuildersData_DisplayName_Barn_Tier2": {
+  "en": "Large Barn",
+  "th": "โรงวัวใหญ่"
+ },
+ "BuildersData_DisplayName_Barracks": {
+  "en": "Barracks",
+  "th": "ค่ายทหาร"
+ },
+ "BuildersData_DisplayName_Barracks_Tier2": {
+  "en": "Fort",
+  "th": "ป้อมปราการ"
+ },
+ "BuildersData_DisplayName_BasketShop": {
+  "en": "Basket Shop",
+  "th": "ร้านจักสาน"
+ },
+ "BuildersData_DisplayName_BirchTree": {
+  "en": "Birch Tree",
+  "th": "ต้นเบิร์ช"
+ },
+ "BuildersData_DisplayName_BlacksmithForge": {
+  "en": "Blacksmith Forge",
+  "th": "โรงตีเหล็ก"
+ },
+ "BuildersData_DisplayName_BlacksmithForge_Tier2": {
+  "en": "Blacksmith Workshop",
+  "th": "โรงงานตีเหล็ก"
+ },
+ "BuildersData_DisplayName_BookBinder": {
+  "en": "Book Binder",
+  "th": "โรงเย็บเล่มหนังสือ"
+ },
+ "BuildersData_DisplayName_Brewery": {
+  "en": "Brewery",
+  "th": "โรงเบียร์"
+ },
+ "BuildersData_DisplayName_Brickyard": {
+  "en": "Brickyard",
+  "th": "โรงทำอิฐ"
+ },
+ "BuildersData_DisplayName_Bridge": {
+  "en": "Bridge",
+  "th": "สะพาน"
+ },
+ "BuildersData_DisplayName_CandleShop": {
+  "en": "Candle Shop",
+  "th": "ร้านเทียน"
+ },
+ "BuildersData_DisplayName_CatKennel": {
+  "en": "Cat Kennel",
+  "th": "คอกแมว"
+ },
+ "BuildersData_DisplayName_CavalryStable": {
+  "en": "Cavalry Stable",
+  "th": "คอกม้าทหารม้า"
+ },
+ "BuildersData_DisplayName_CedarTree": {
+  "en": "Juniper Bush",
+  "th": "พุ่มจูนิเปอร์"
+ },
+ "BuildersData_DisplayName_CharcoalKiln": {
+  "en": "Charcoal Kiln",
+  "th": "เตาเผาถ่าน"
+ },
+ "BuildersData_DisplayName_Cheesemaker": {
+  "en": "Cheesemaker",
+  "th": "โรงทำชีส"
+ },
+ "BuildersData_DisplayName_ChickenCoop": {
+  "en": "Chicken Coop",
+  "th": "เล้าไก่"
+ },
+ "BuildersData_DisplayName_ClayPitBuilding": {
+  "en": "Clay Pit",
+  "th": "บ่อดินเหนียว"
+ },
+ "BuildersData_DisplayName_CoalMine": {
+  "en": "Coal Mine",
+  "th": "เหมืองถ่านหิน"
+ },
+ "BuildersData_DisplayName_CobbledBridge": {
+  "en": "Cobbled Bridge",
+  "th": "สะพานปูหิน"
+ },
+ "BuildersData_DisplayName_CobbledRoad": {
+  "en": "Cobbled Road",
+  "th": "ถนนปูหิน"
+ },
+ "BuildersData_DisplayName_CobbledSplineRoad": {
+  "en": "Cobbled Road",
+  "th": "ถนนปูหิน"
+ },
+ "BuildersData_DisplayName_CobblerShop": {
+  "en": "Cobbler Shop",
+  "th": "ร้านช่างรองเท้า"
+ },
+ "BuildersData_DisplayName_CompostYard": {
+  "en": "Compost Yard",
+  "th": "ลานปุ๋ยหมัก"
+ },
+ "BuildersData_DisplayName_CooperBuilding": {
+  "en": "Cooper",
+  "th": "โรงทำถัง"
+ },
+ "BuildersData_DisplayName_CropField": {
+  "en": "Crop Field",
+  "th": "แปลงเพาะปลูก"
+ },
+ "BuildersData_DisplayName_Crypt": {
+  "en": "Crypt",
+  "th": "สุสานใต้ดิน"
+ },
+ "BuildersData_DisplayName_Deco_Bush_Juniper": {
+  "en": "Small Juniper Bush",
+  "th": "พุ่มจูนิเปอร์เล็ก"
+ },
+ "BuildersData_DisplayName_Deco_Bush_LowBrush": {
+  "en": "Low Brush",
+  "th": "พุ่มไม้เตี้ย"
+ },
+ "BuildersData_DisplayName_Deco_Bush_Rose": {
+  "en": "Rose Bush",
+  "th": "พุ่มกุหลาบ"
+ },
+ "BuildersData_DisplayName_Deco_Bush_TallBrush": {
+  "en": "Tall Brush",
+  "th": "พุ่มไม้สูง"
+ },
+ "BuildersData_DisplayName_Deco_ClearedGround": {
+  "en": "Small Dirt Clearing",
+  "th": "ลานดินเล็ก"
+ },
+ "BuildersData_DisplayName_Deco_Crates": {
+  "en": "Crates and Barrels",
+  "th": "ลังและถัง"
+ },
+ "BuildersData_DisplayName_Deco_FestivalPole": {
+  "en": "Festival Pole",
+  "th": "เสาเทศกาล"
+ },
+ "BuildersData_DisplayName_Deco_FestivalPole_Tier2": {
+  "en": "Paved Festival Pole",
+  "th": "เสาเทศกาลปูหิน"
+ },
+ "BuildersData_DisplayName_Deco_Flagpole": {
+  "en": "Flag Pole",
+  "th": "เสาธง"
+ },
+ "BuildersData_DisplayName_Deco_Flagpole_Tier2": {
+  "en": "Paved Flag Pole",
+  "th": "เสาธงปูหิน"
+ },
+ "BuildersData_DisplayName_Deco_GazeboPlaza": {
+  "en": "Gazebo Plaza",
+  "th": "ลานศาลา"
+ },
+ "BuildersData_DisplayName_Deco_GrandPlaza": {
+  "en": "Grand Plaza",
+  "th": "ลานกว้างใหญ่"
+ },
+ "BuildersData_DisplayName_Deco_HedgeGarden": {
+  "en": "Hedge Garden",
+  "th": "สวนพุ่มไม้"
+ },
+ "BuildersData_DisplayName_Deco_OrnamentalTree": {
+  "en": "Ornamental Tree",
+  "th": "ต้นไม้ประดับ"
+ },
+ "BuildersData_DisplayName_Deco_OrnamentalTree_Monument": {
+  "en": "Extravagant Ornamental Tree",
+  "th": "ต้นไม้ประดับอลังการ"
+ },
+ "BuildersData_DisplayName_Deco_SmallPlazaWithBench": {
+  "en": "Small Bench Plaza",
+  "th": "ลานกว้างเล็กมีม้านั่ง"
+ },
+ "BuildersData_DisplayName_Deco_SmallPlazaWithBench_Monument": {
+  "en": "Extravagant Small Bench Plaza",
+  "th": "ลานกว้างเล็กมีม้านั่งอลังการ"
+ },
+ "BuildersData_DisplayName_Deco_SmallPlazaWithBench_Monument_Tier2": {
+  "en": "Extravagant Small Brick Bench Plaza",
+  "th": "ลานกว้างเล็กมีม้านั่งปูอิฐอลังการ"
+ },
+ "BuildersData_DisplayName_Deco_SmallPlazaWithBench_Tier2": {
+  "en": "Small Brick Bench Plaza",
+  "th": "ลานกว้างเล็กมีม้านั่งปูอิฐ"
+ },
+ "BuildersData_DisplayName_Deco_SmallPlazaWithCornerBench": {
+  "en": "Small Corner-Bench Plaza",
+  "th": "ลานกว้างเล็กมีม้านั่งมุม"
+ },
+ "BuildersData_DisplayName_Deco_SmallPlazaWithCornerBench_Monument": {
+  "en": "Extravagant Small Corner-Bench Plaza",
+  "th": "ลานกว้างเล็กมีม้านั่งมุมอลังการ"
+ },
+ "BuildersData_DisplayName_Deco_SmallPlazaWithCornerBench_Monument_Tier2": {
+  "en": "Extravagant Small Brick Corner-Bench Plaza",
+  "th": "ลานกว้างเล็กมีม้านั่งมุมปูอิฐอลังการ"
+ },
+ "BuildersData_DisplayName_Deco_SmallPlazaWithCornerBench_Tier2": {
+  "en": "Small Brick Corner-Bench Plaza",
+  "th": "ลานกว้างเล็กมีม้านั่งมุมปูอิฐ"
+ },
+ "BuildersData_DisplayName_Deco_TopiaryGarden": {
+  "en": "Topiary Garden",
+  "th": "สวนไม้ตัดแต่ง"
+ },
+ "BuildersData_DisplayName_Deco_Trellis": {
+  "en": "Trellis",
+  "th": "ซุ้มไม้เลื้อย"
+ },
+ "BuildersData_DisplayName_Deco_Urn": {
+  "en": "Flower Urn",
+  "th": "กระถางดอกไม้"
+ },
+ "BuildersData_DisplayName_Deco_Urn_Monument": {
+  "en": "Extravagant Flower Urn",
+  "th": "กระถางดอกไม้อลังการ"
+ },
+ "BuildersData_DisplayName_Deco_Wildflowers": {
+  "en": "Wildflowers",
+  "th": "ดอกไม้ป่า"
+ },
+ "BuildersData_DisplayName_DeepMine_Clay": {
+  "en": "Deep Clay Mine",
+  "th": "เหมืองดินเหนียวลึก"
+ },
+ "BuildersData_DisplayName_DeepMine_Coal": {
+  "en": "Deep Coal Mine",
+  "th": "เหมืองถ่านหินลึก"
+ },
+ "BuildersData_DisplayName_DeepMine_Gold": {
+  "en": "Deep Gold Mine",
+  "th": "เหมืองทองลึก"
+ },
+ "BuildersData_DisplayName_DeepMine_Iron": {
+  "en": "Deep Iron Mine",
+  "th": "เหมืองเหล็กลึก"
+ },
+ "BuildersData_DisplayName_DeepMine_Sand": {
+  "en": "Deep Sand Mine",
+  "th": "เหมืองทรายลึก"
+ },
+ "BuildersData_DisplayName_DirtRoad": {
+  "en": "Dirt Road",
+  "th": "ถนนดิน"
+ },
+ "BuildersData_DisplayName_DirtSplineRoad": {
+  "en": "Dirt Road",
+  "th": "ถนนดิน"
+ },
+ "BuildersData_DisplayName_Dock": {
+  "en": "Dock",
+  "th": "ท่าเรือ"
+ },
+ "BuildersData_DisplayName_DogKennel": {
+  "en": "Dog Kennel",
+  "th": "คอกสุนัข"
+ },
+ "BuildersData_DisplayName_Doghouse": {
+  "en": "Doghouse",
+  "th": "บ้านสุนัข"
+ },
+ "BuildersData_DisplayName_Explorer": {
+  "en": "Explorer",
+  "th": "นักสำรวจ"
+ },
+ "BuildersData_DisplayName_FieldstoneWall": {
+  "en": "Fieldstone Fence",
+  "th": "รั้วหิน"
+ },
+ "BuildersData_DisplayName_FishingDock": {
+  "en": "Fishing Dock",
+  "th": "ท่าประมง"
+ },
+ "BuildersData_DisplayName_FishingShack": {
+  "en": "Fishing Shack",
+  "th": "กระท่อมประมง"
+ },
+ "BuildersData_DisplayName_FlattenTool": {
+  "en": "Flatten Tool",
+  "th": "เครื่องมือปรับระดับ"
+ },
+ "BuildersData_DisplayName_FletcherBuilding": {
+  "en": "Fletcher Building",
+  "th": "อาคารช่างทำธนู"
+ },
+ "BuildersData_DisplayName_FletcherBuilding_Tier2": {
+  "en": "Fletcher Workshop",
+  "th": "โรงงานช่างทำธนู"
+ },
+ "BuildersData_DisplayName_ForagerShack": {
+  "en": "Forager Shack",
+  "th": "กระท่อมเก็บของป่า"
+ },
+ "BuildersData_DisplayName_ForagerShack_Tier2": {
+  "en": "Forager's Garden",
+  "th": "สวนเก็บของป่า"
+ },
+ "BuildersData_DisplayName_Foundry": {
+  "en": "Foundry",
+  "th": "โรงหล่อ"
+ },
+ "BuildersData_DisplayName_Foundry_Tier2": {
+  "en": "Smeltery",
+  "th": "โรงถลุง"
+ },
+ "BuildersData_DisplayName_FruitTreeApple": {
+  "en": "Apple Tree",
+  "th": "ต้นแอปเปิล"
+ },
+ "BuildersData_DisplayName_FruitTreePeach": {
+  "en": "Peach Tree",
+  "th": "ต้นท้อ"
+ },
+ "BuildersData_DisplayName_FruitTreePear": {
+  "en": "Pear Tree",
+  "th": "ต้นแพร์"
+ },
+ "BuildersData_DisplayName_FurnitureWorkshop": {
+  "en": "Furniture Workshop",
+  "th": "โรงทำเฟอร์นิเจอร์"
+ },
+ "BuildersData_DisplayName_Glassmaker": {
+  "en": "Glassmaker",
+  "th": "โรงทำแก้ว"
+ },
+ "BuildersData_DisplayName_GoatBarn": {
+  "en": "Goat Barn",
+  "th": "คอกแพะ"
+ },
+ "BuildersData_DisplayName_GoatBarn_Tier2": {
+  "en": "Large Goat Barn",
+  "th": "คอกแพะใหญ่"
+ },
+ "BuildersData_DisplayName_GoldMine": {
+  "en": "Gold Mine",
+  "th": "เหมืองทอง"
+ },
+ "BuildersData_DisplayName_Granary": {
+  "en": "Granary",
+  "th": "ยุ้งฉาง"
+ },
+ "BuildersData_DisplayName_Graveyard": {
+  "en": "Graveyard",
+  "th": "สุสาน"
+ },
+ "BuildersData_DisplayName_GuildHall": {
+  "en": "Guild Hall",
+  "th": "หอสมาคม"
+ },
+ "BuildersData_DisplayName_HealersHouse": {
+  "en": "Healer's House",
+  "th": "บ้านหมอ"
+ },
+ "BuildersData_DisplayName_HealersHouse_Tier2": {
+  "en": "Hospital",
+  "th": "โรงพยาบาล"
+ },
+ "BuildersData_DisplayName_HunterBuilding": {
+  "en": "Hunter Cabin",
+  "th": "กระท่อมนายพราน"
+ },
+ "BuildersData_DisplayName_HunterBuilding_Tier2": {
+  "en": "Hunter Lodge",
+  "th": "บ้านพักนายพราน"
+ },
+ "BuildersData_DisplayName_IronMine": {
+  "en": "Iron Mine",
+  "th": "เหมืองเหล็ก"
+ },
+ "BuildersData_DisplayName_LargeField": {
+  "en": "Large Field",
+  "th": "แปลงใหญ่"
+ },
+ "BuildersData_DisplayName_LargePark": {
+  "en": "Large Park",
+  "th": "สวนสาธารณะใหญ่"
+ },
+ "BuildersData_DisplayName_LargePark_Monument": {
+  "en": "Extravagant Large Park",
+  "th": "สวนสาธารณะใหญ่อลังการ"
+ },
+ "BuildersData_DisplayName_LargePark_Monument_Tier2": {
+  "en": "Extravagant Large Paved Park",
+  "th": "สวนสาธารณะใหญ่ปูหินอลังการ"
+ },
+ "BuildersData_DisplayName_LargePark_Tier2": {
+  "en": "Large Paved Park",
+  "th": "สวนสาธารณะใหญ่ปูหิน"
+ },
+ "BuildersData_DisplayName_LargeStatue": {
+  "en": "Large Statue",
+  "th": "รูปปั้นใหญ่"
+ },
+ "BuildersData_DisplayName_LargeStatue_Monument": {
+  "en": "Extravagant Large Statue",
+  "th": "รูปปั้นใหญ่อลังการ"
+ },
+ "BuildersData_DisplayName_Library": {
+  "en": "Library",
+  "th": "ห้องสมุด"
+ },
+ "BuildersData_DisplayName_LongGarden": {
+  "en": "Garden Trail",
+  "th": "ทางเดินสวน"
+ },
+ "BuildersData_DisplayName_LongGarden_Monument": {
+  "en": "Extravagant Garden Trail",
+  "th": "ทางเดินสวนอลังการ"
+ },
+ "BuildersData_DisplayName_LongGarden_Monument_Tier2": {
+  "en": "Extravagant Garden Path",
+  "th": "ทางเดินสวนอลังการ"
+ },
+ "BuildersData_DisplayName_LongGarden_Tier2": {
+  "en": "Garden Path",
+  "th": "ทางเดินสวน"
+ },
+ "BuildersData_DisplayName_MapleTree": {
+  "en": "Maple Tree",
+  "th": "ต้นเมเปิล"
+ },
+ "BuildersData_DisplayName_MarketBuilding": {
+  "en": "Market",
+  "th": "ตลาด"
+ },
+ "BuildersData_DisplayName_MarketBuilding_Tier2": {
+  "en": "Market Square",
+  "th": "ลานตลาด"
+ },
+ "BuildersData_DisplayName_MediumGarden": {
+  "en": "Medium Garden",
+  "th": "สวนขนาดกลาง"
+ },
+ "BuildersData_DisplayName_MediumGarden_Monument": {
+  "en": "Extravagant Medium Garden",
+  "th": "สวนขนาดกลางอลังการ"
+ },
+ "BuildersData_DisplayName_MediumGarden_Monument_Tier2": {
+  "en": "Extravagant Medium Paved Garden",
+  "th": "สวนขนาดกลางปูหินอลังการ"
+ },
+ "BuildersData_DisplayName_MediumGarden_Tier2": {
+  "en": "Medium Paved Garden",
+  "th": "สวนขนาดกลางปูหิน"
+ },
+ "BuildersData_DisplayName_MediumPlaza": {
+  "en": "Medium Plaza",
+  "th": "ลานกว้างขนาดกลาง"
+ },
+ "BuildersData_DisplayName_MediumPlaza_Monument": {
+  "en": "Extravagant Medium Plaza",
+  "th": "ลานกว้างขนาดกลางอลังการ"
+ },
+ "BuildersData_DisplayName_MediumPlaza_Monument_Tier2": {
+  "en": "Extravagant Medium Brick Plaza",
+  "th": "ลานกว้างขนาดกลางปูอิฐอลังการ"
+ },
+ "BuildersData_DisplayName_MediumPlaza_Tier2": {
+  "en": "Medium Brick Plaza",
+  "th": "ลานกว้างขนาดกลางปูอิฐ"
+ },
+ "BuildersData_DisplayName_MediumStatue": {
+  "en": "Medium Statue",
+  "th": "รูปปั้นขนาดกลาง"
+ },
+ "BuildersData_DisplayName_MediumStatue_Monument": {
+  "en": "Extravagant Medium Statue",
+  "th": "รูปปั้นขนาดกลางอลังการ"
+ },
+ "BuildersData_DisplayName_MonumentCivic": {
+  "en": "Civic Monument",
+  "th": "อนุสาวรีย์พลเรือน"
+ },
+ "BuildersData_DisplayName_MonumentEconomic": {
+  "en": "Economic Monument",
+  "th": "อนุสาวรีย์เศรษฐกิจ"
+ },
+ "BuildersData_DisplayName_MonumentMilitary": {
+  "en": "Military Monument",
+  "th": "อนุสาวรีย์การทหาร"
+ },
+ "BuildersData_DisplayName_OakTree": {
+  "en": "Oak Tree",
+  "th": "ต้นโอ๊ก"
+ },
+ "BuildersData_DisplayName_PaperMill": {
+  "en": "Paper Mill",
+  "th": "โรงทำกระดาษ"
+ },
+ "BuildersData_DisplayName_PotterBuilding": {
+  "en": "Potter Building",
+  "th": "อาคารช่างปั้นหม้อ"
+ },
+ "BuildersData_DisplayName_PreservistBuilding": {
+  "en": "Preservist Building",
+  "th": "อาคารถนอมอาหาร"
+ },
+ "BuildersData_DisplayName_Pub": {
+  "en": "Pub",
+  "th": "ร้านเหล้า"
+ },
+ "BuildersData_DisplayName_Quarry": {
+  "en": "Quarry",
+  "th": "เหมืองหิน"
+ },
+ "BuildersData_DisplayName_RatCatcherBuilding": {
+  "en": "Rat Catcher",
+  "th": "คนดักหนู"
+ },
+ "BuildersData_DisplayName_Road": {
+  "en": "Road",
+  "th": "ถนน"
+ },
+ "BuildersData_DisplayName_RootCellar": {
+  "en": "Root Cellar",
+  "th": "ห้องเก็บของใต้ดิน"
+ },
+ "BuildersData_DisplayName_RootCellar_Tier2": {
+  "en": "Brick Root Cellar",
+  "th": "ห้องเก็บของใต้ดินก่ออิฐ"
+ },
+ "BuildersData_DisplayName_RoseGarden": {
+  "en": "Rose Garden",
+  "th": "สวนกุหลาบ"
+ },
+ "BuildersData_DisplayName_RoseGarden_Monument": {
+  "en": "Extravagant Rose Garden",
+  "th": "สวนกุหลาบอลังการ"
+ },
+ "BuildersData_DisplayName_SandPitBuilding": {
+  "en": "Sand Pit",
+  "th": "บ่อทราย"
+ },
+ "BuildersData_DisplayName_SawPit": {
+  "en": "Saw Pit",
+  "th": "หลุมเลื่อยไม้"
+ },
+ "BuildersData_DisplayName_SawPit_Tier2": {
+  "en": "Saw Mill",
+  "th": "โรงเลื่อย"
+ },
+ "BuildersData_DisplayName_School": {
+  "en": "School",
+  "th": "โรงเรียน"
+ },
+ "BuildersData_DisplayName_Shelter": {
+  "en": "Shelter",
+  "th": "ที่พัก"
+ },
+ "BuildersData_DisplayName_Shelter_Tier2": {
+  "en": "Homestead",
+  "th": "บ้านไร่"
+ },
+ "BuildersData_DisplayName_Shelter_Tier3": {
+  "en": "Large House",
+  "th": "บ้านหลังใหญ่"
+ },
+ "BuildersData_DisplayName_Shelter_Tier4": {
+  "en": "Manor",
+  "th": "คฤหาสน์"
+ },
+ "BuildersData_DisplayName_Shelter_Tier5": {
+  "en": "Mansion",
+  "th": "คฤหาสน์หลังใหญ่"
+ },
+ "BuildersData_DisplayName_Shrine": {
+  "en": "Shrine",
+  "th": "ศาล"
+ },
+ "BuildersData_DisplayName_Shrine_Tier2": {
+  "en": "Altar",
+  "th": "แท่นบูชา"
+ },
+ "BuildersData_DisplayName_SmallGarden": {
+  "en": "Small Garden",
+  "th": "สวนเล็ก"
+ },
+ "BuildersData_DisplayName_SmallGarden_Monument": {
+  "en": "Extravagant Small Garden",
+  "th": "สวนเล็กอลังการ"
+ },
+ "BuildersData_DisplayName_SmallGarden_Monument_Tier2": {
+  "en": "Extravagant Small Paved Garden",
+  "th": "สวนเล็กปูหินอลังการ"
+ },
+ "BuildersData_DisplayName_SmallGarden_Tier2": {
+  "en": "Small Paved Garden",
+  "th": "สวนเล็กปูหิน"
+ },
+ "BuildersData_DisplayName_SmallPark": {
+  "en": "Small Park",
+  "th": "สวนสาธารณะเล็ก"
+ },
+ "BuildersData_DisplayName_SmallPark_Monument": {
+  "en": "Extravagant Small Park",
+  "th": "สวนสาธารณะเล็กอลังการ"
+ },
+ "BuildersData_DisplayName_SmallPark_Monument_Tier2": {
+  "en": "Extravagant Small Paved Park",
+  "th": "สวนสาธารณะเล็กปูหินอลังการ"
+ },
+ "BuildersData_DisplayName_SmallPark_Tier2": {
+  "en": "Small Paved Park",
+  "th": "สวนสาธารณะเล็กปูหิน"
+ },
+ "BuildersData_DisplayName_SmallPlaza": {
+  "en": "Small Plaza",
+  "th": "ลานกว้างเล็ก"
+ },
+ "BuildersData_DisplayName_SmallPlaza_Grass": {
+  "en": "Small Grass Clearing",
+  "th": "ลานหญ้าเล็ก"
+ },
+ "BuildersData_DisplayName_SmallPlaza_Monument": {
+  "en": "Extravagant Small Plaza",
+  "th": "ลานกว้างเล็กอลังการ"
+ },
+ "BuildersData_DisplayName_SmallPlaza_Monument_Tier2": {
+  "en": "Extravagant Small Brick Plaza",
+  "th": "ลานกว้างเล็กปูอิฐอลังการ"
+ },
+ "BuildersData_DisplayName_SmallPlaza_Tier2": {
+  "en": "Small Brick Plaza",
+  "th": "ลานกว้างเล็กปูอิฐ"
+ },
+ "BuildersData_DisplayName_SmallShrub": {
+  "en": "Small Shrub",
+  "th": "พุ่มไม้เล็ก"
+ },
+ "BuildersData_DisplayName_SmallShrub_Monument": {
+  "en": "Extravagant Small Shrub",
+  "th": "พุ่มไม้เล็กอลังการ"
+ },
+ "BuildersData_DisplayName_SmallStatue": {
+  "en": "Small Statue",
+  "th": "รูปปั้นเล็ก"
+ },
+ "BuildersData_DisplayName_SmallStatue_Monument": {
+  "en": "Extravagant Small Statue",
+  "th": "รูปปั้นเล็กอลังการ"
+ },
+ "BuildersData_DisplayName_SmokeHouse": {
+  "en": "Smokehouse",
+  "th": "โรงรมควัน"
+ },
+ "BuildersData_DisplayName_SoapShop": {
+  "en": "Soap Shop",
+  "th": "ร้านสบู่"
+ },
+ "BuildersData_DisplayName_SpruceTree": {
+  "en": "Spruce Tree",
+  "th": "ต้นสปรูซ"
+ },
+ "BuildersData_DisplayName_Stable": {
+  "en": "Stable",
+  "th": "คอกม้า"
+ },
+ "BuildersData_DisplayName_Stable_Tier2": {
+  "en": "Large Stable",
+  "th": "คอกม้าใหญ่"
+ },
+ "BuildersData_DisplayName_Stockyard": {
+  "en": "Stockyard",
+  "th": "ลานเก็บของ"
+ },
+ "BuildersData_DisplayName_Stockyard_Tier2": {
+  "en": "Large Stockyard",
+  "th": "ลานเก็บของใหญ่"
+ },
+ "BuildersData_DisplayName_StorageBuilding": {
+  "en": "Storage Cart",
+  "th": "รถเข็นเก็บของ"
+ },
+ "BuildersData_DisplayName_StorageDepot": {
+  "en": "Storage Depot",
+  "th": "คลังพัสดุ"
+ },
+ "BuildersData_DisplayName_StorageDepot_Tier2": {
+  "en": "Large Storage Depot",
+  "th": "คลังพัสดุใหญ่"
+ },
+ "BuildersData_DisplayName_Storehouse": {
+  "en": "Storehouse",
+  "th": "โรงเก็บของ"
+ },
+ "BuildersData_DisplayName_Storehouse_Tier2": {
+  "en": "Warehouse",
+  "th": "คลังสินค้า"
+ },
+ "BuildersData_DisplayName_SupplyWagon": {
+  "en": "Supply Wagon",
+  "th": "เกวียนเสบียง"
+ },
+ "BuildersData_DisplayName_Tannery": {
+  "en": "Tannery",
+  "th": "โรงฟอกหนัง"
+ },
+ "BuildersData_DisplayName_Temple": {
+  "en": "Temple",
+  "th": "วิหาร"
+ },
+ "BuildersData_DisplayName_Temple_Tier2": {
+  "en": "Grand Temple",
+  "th": "มหาวิหาร"
+ },
+ "BuildersData_DisplayName_TemporaryShelter": {
+  "en": "Temporary Shelter",
+  "th": "ที่พักชั่วคราว"
+ },
+ "BuildersData_DisplayName_Theater": {
+  "en": "Theater",
+  "th": "โรงละคร"
+ },
+ "BuildersData_DisplayName_Theater_Tier4": {
+  "en": "Grand Theater",
+  "th": "โรงละครใหญ่"
+ },
+ "BuildersData_DisplayName_TowerLookout": {
+  "en": "Lookout Tower",
+  "th": "หอคอยสังเกตการณ์"
+ },
+ "BuildersData_DisplayName_TowerLookout_Tier2": {
+  "en": "Watch Tower",
+  "th": "หอคอยเฝ้าระวัง"
+ },
+ "BuildersData_DisplayName_TowerLookout_Tier3": {
+  "en": "Battlement Tower",
+  "th": "หอคอยเชิงเทิน"
+ },
+ "BuildersData_DisplayName_TownCenter": {
+  "en": "Town Center",
+  "th": "ที่ทำการเมือง"
+ },
+ "BuildersData_DisplayName_TownCenter_Tier2": {
+  "en": "Town Center - Tier 2",
+  "th": "ที่ทำการเมือง - ระดับ 2"
+ },
+ "BuildersData_DisplayName_TownCenter_Tier3": {
+  "en": "Town Center - Tier 3",
+  "th": "ที่ทำการเมือง - ระดับ 3"
+ },
+ "BuildersData_DisplayName_TownCenter_Tier4": {
+  "en": "Town Center - Tier 4",
+  "th": "ที่ทำการเมือง - ระดับ 4"
+ },
+ "BuildersData_DisplayName_TradingPost": {
+  "en": "Trading Post",
+  "th": "สถานีการค้า"
+ },
+ "BuildersData_DisplayName_TradingPost_Tier2": {
+  "en": "Trading Center",
+  "th": "ศูนย์กลางการค้า"
+ },
+ "BuildersData_DisplayName_TransportWagon": {
+  "en": "Transport Wagon",
+  "th": "เกวียนขนส่ง"
+ },
+ "BuildersData_DisplayName_Treasury": {
+  "en": "Vault",
+  "th": "ห้องนิรภัย"
+ },
+ "BuildersData_DisplayName_WagonShop": {
+  "en": "Wagon Shop",
+  "th": "โรงทำเกวียน"
+ },
+ "BuildersData_DisplayName_WallFence": {
+  "en": "Fence",
+  "th": "รั้ว"
+ },
+ "BuildersData_DisplayName_WallFenceGate": {
+  "en": "Fence Gate",
+  "th": "ประตูรั้ว"
+ },
+ "BuildersData_DisplayName_WallFieldstone": {
+  "en": "Fieldstone Fence",
+  "th": "รั้วหิน"
+ },
+ "BuildersData_DisplayName_WallFortified": {
+  "en": "Fortified Wall",
+  "th": "กำแพงปราการ"
+ },
+ "BuildersData_DisplayName_WallFortifiedGate": {
+  "en": "Fortified Gate",
+  "th": "ประตูปราการ"
+ },
+ "BuildersData_DisplayName_WallFortifiedGateWide": {
+  "en": "Wide Fortified Gate",
+  "th": "ประตูปราการกว้าง"
+ },
+ "BuildersData_DisplayName_WallHedge": {
+  "en": "Hedge Fence",
+  "th": "รั้วพุ่มไม้"
+ },
+ "BuildersData_DisplayName_WallHedgeGate": {
+  "en": "Hedge Fence Gate",
+  "th": "ประตูรั้วพุ่มไม้"
+ },
+ "BuildersData_DisplayName_WallIron": {
+  "en": "Wrought Iron Fence",
+  "th": "รั้วเหล็กดัด"
+ },
+ "BuildersData_DisplayName_WallIronGate": {
+  "en": "Wrought Iron Fence Gate",
+  "th": "ประตูรั้วเหล็กดัด"
+ },
+ "BuildersData_DisplayName_WallPalisade": {
+  "en": "Palisade Wall",
+  "th": "กำแพงไม้ระเนียด"
+ },
+ "BuildersData_DisplayName_WallPalisadeGate": {
+  "en": "Palisade Gate",
+  "th": "ประตูไม้ระเนียด"
+ },
+ "BuildersData_DisplayName_WallPalisadeGateWide": {
+  "en": "Wide Palisade Gate",
+  "th": "ประตูไม้ระเนียดกว้าง"
+ },
+ "BuildersData_DisplayName_WeaverBuilding": {
+  "en": "Weaver Building",
+  "th": "อาคารช่างทอผ้า"
+ },
+ "BuildersData_DisplayName_Well": {
+  "en": "Basic Well",
+  "th": "บ่อน้ำพื้นฐาน"
+ },
+ "BuildersData_DisplayName_Well_Tier2": {
+  "en": "Improved Well",
+  "th": "บ่อน้ำปรับปรุง"
+ },
+ "BuildersData_DisplayName_Windmill": {
+  "en": "Windmill",
+  "th": "โรงสีลม"
+ },
+ "BuildersData_DisplayName_WoodCutterBuilding": {
+  "en": "Firewood Splitter",
+  "th": "โรงผ่าฟืน"
+ },
+ "BuildersData_DisplayName_WoodCutterBuilding_Tier2": {
+  "en": "Firewood Splitter Workshop",
+  "th": "โรงงานผ่าฟืน"
+ },
+ "BuildersData_DisplayName_WoodenBridge": {
+  "en": "Wooden Bridge",
+  "th": "สะพานไม้"
+ },
+ "BuildersData_DisplayName_WorkCamp": {
+  "en": "Work Camp",
+  "th": "ค่ายงาน"
+ },
+ "BuildersData_DisplayName_WorkCamp_Tier2": {
+  "en": "Forester Camp",
+  "th": "ค่ายป่าไม้"
+ }
+}

@@ -1,0 +1,878 @@
+{
+ "BuildersData_Description_Academy": {
+  "en": "The Academy conducts the settlement's development of new technologies aimed at improving the lives and security of its denizens and improving future harvests.",
+  "th": "สถาบันรับผิดชอบการพัฒนาเทคโนโลยีใหม่ของถิ่นฐาน เพื่อยกระดับชีวิตและความปลอดภัยของผู้อยู่อาศัย รวมทั้งเพิ่มผลผลิตจากการเก็บเกี่ยวในอนาคต"
+ },
+ "BuildersData_Description_Academy_Tier2": {
+  "en": "The Grand Academy conducts the settlement's development of new technologies aimed at improving the lives and security of its denizens and improving future harvests.",
+  "th": "มหาสถาบันรับผิดชอบการพัฒนาเทคโนโลยีใหม่ของถิ่นฐาน เพื่อยกระดับชีวิตและความปลอดภัยของผู้อยู่อาศัย รวมทั้งเพิ่มผลผลิตจากการเก็บเกี่ยวในอนาคต"
+ },
+ "BuildersData_Description_Apiary": {
+  "en": "The apiary keeps beehives, which villagers can harvest for honey. Apiaries are more effective near shelters, gardens, farms, and orchards.\n\nFarmers are required to service this building.",
+  "th": "โรงเลี้ยงผึ้งใช้เลี้ยงรังผึ้ง ซึ่งชาวบ้านสามารถเก็บน้ำผึ้งได้ โรงเลี้ยงผึ้งจะได้ผลดีขึ้นเมื่ออยู่ใกล้ที่พัก สวน ฟาร์ม และสวนผลไม้\n\nต้องมีเกษตรกรคอยดูแลสิ่งก่อสร้างนี้"
+ },
+ "BuildersData_Description_ApothecaryShop": {
+  "en": "Apothecaries turn medicinal roots, willow, and honey into medicine, which can be used to cure illnesses or injury.",
+  "th": "ร้านขายยานำรากสมุนไพร วิลโลว์ และน้ำผึ้งมาแปรรูปเป็นยา ซึ่งใช้รักษาโรคภัยหรืออาการบาดเจ็บได้"
+ },
+ "BuildersData_Description_ArboristBuilding": {
+  "en": "A building that employs an arborist. An arborist will work at this building and maintain and harvest fruit trees nearby.",
+  "th": "อาคารที่จ้างผู้ดูแลไม้ผล ผู้ดูแลไม้ผลจะทำงานที่อาคารนี้และดูแลพร้อมเก็บเกี่ยวผลไม้จากต้นไม้ใกล้เคียง"
+ },
+ "BuildersData_Description_Armory": {
+  "en": "A building where armor is made.",
+  "th": "อาคารที่ใช้ผลิตชุดเกราะ"
+ },
+ "BuildersData_Description_Armory_Tier2": {
+  "en": "A building where armor is made.",
+  "th": "อาคารที่ใช้ผลิตชุดเกราะ"
+ },
+ "BuildersData_Description_Bakery": {
+  "en": "Bakers turn flour and water into dough, which is then baked into bread. The bakery requires a constant supply of firewood to operate.",
+  "th": "ช่างทำขนมปังนำแป้งสาลีและน้ำมาผสมเป็นโด แล้วนำไปอบเป็นขนมปัง โรงเบเกอรีต้องมีฟืนป้อนอย่างต่อเนื่องจึงจะทำงานได้"
+ },
+ "BuildersData_Description_Bakery_Tier2": {
+  "en": "The Pastry Shop turns flour and water into dough, which is then baked into bread. It also serves villagers with an assortment of luxurious baked treats. The pastry shop requires a constant supply of firewood to operate.",
+  "th": "ร้านขนมอบนำแป้งสาลีและน้ำมาผสมเป็นโด แล้วนำไปอบเป็นขนมปัง นอกจากนี้ยังให้บริการขนมอบสุดหรูหลากหลายชนิดแก่ชาวบ้าน ร้านขนมอบต้องมีฟืนป้อนอย่างต่อเนื่องจึงจะทำงานได้"
+ },
+ "BuildersData_Description_Barn": {
+  "en": "With a barn, cattle can be raised for food, hides, and milk. Cattle must be purchased from a visiting trader at the trading post.",
+  "th": "เมื่อมีโรงวัว จะสามารถเลี้ยงวัวเพื่อผลิตอาหาร หนังสัตว์ และน้ำนมได้ ต้องซื้อวัวจากพ่อค้าเร่ที่มาเยือน ณ สถานีการค้า"
+ },
+ "BuildersData_Description_Barn_Tier2": {
+  "en": "With a barn, cattle can be raised for food, hides, and milk. Cattle must be purchased from a visiting trader at the trading post.",
+  "th": "เมื่อมีโรงวัว จะสามารถเลี้ยงวัวเพื่อผลิตอาหาร หนังสัตว์ และน้ำนมได้ ต้องซื้อวัวจากพ่อค้าเร่ที่มาเยือน ณ สถานีการค้า"
+ },
+ "BuildersData_Description_Barracks": {
+  "en": "Soldiers are trained and housed in the barracks, which also serves as a defensive structure. Soldiers are needed to deal with more heavily armored attackers and siege rams.",
+  "th": "ทหารจะได้รับการฝึกฝนและพักอาศัยในค่ายทหาร ซึ่งยังใช้เป็นสิ่งก่อสร้างป้องกันได้ด้วย จำเป็นต้องมีทหารเพื่อรับมือกับศัตรูที่สวมเกราะหนาและรถกระทุ้ง"
+ },
+ "BuildersData_Description_Barracks_Tier2": {
+  "en": "Soldiers are trained and housed in the fort, which also serves as a defensive structure. Soldiers are needed to deal with more heavily armored attackers and siege rams.",
+  "th": "ทหารจะได้รับการฝึกฝนและพักอาศัยในป้อมปราการ ซึ่งยังใช้เป็นสิ่งก่อสร้างป้องกันได้ด้วย จำเป็นต้องมีทหารเพื่อรับมือกับศัตรูที่สวมเกราะหนาและรถกระทุ้ง"
+ },
+ "BuildersData_Description_BasketShop": {
+  "en": "A workshop where basket makers use willow, gathered at forager shacks, to make new baskets for workers. Baskets increase the efficiency of your villagers by allowing them to carry more.",
+  "th": "โรงงานที่ช่างสานตะกร้าใช้วิลโลว์ซึ่งเก็บรวบรวมได้จากกระท่อมคนเก็บของป่า มาสานเป็นตะกร้าใหม่ให้แรงงาน ตะกร้าช่วยเพิ่มประสิทธิภาพของชาวบ้านโดยทำให้พวกเขาหอบหิ้วได้มากขึ้น"
+ },
+ "BuildersData_Description_BirchTree": {
+  "en": "Plant a birch tree.",
+  "th": "ปลูกต้นเบิร์ช"
+ },
+ "BuildersData_Description_BlacksmithForge": {
+  "en": "Using coal as an energy source, blacksmiths turn iron into tools and weapons.",
+  "th": "ช่างตีเหล็กใช้ถ่านหินเป็นเชื้อเพลิงในการเปลี่ยนเหล็กให้เป็นเครื่องมือและอาวุธ"
+ },
+ "BuildersData_Description_BlacksmithForge_Tier2": {
+  "en": "Using coal as an energy source, blacksmiths turn iron into tools and weapons.",
+  "th": "ช่างตีเหล็กใช้ถ่านหินเป็นเชื้อเพลิงในการเปลี่ยนเหล็กให้เป็นเครื่องมือและอาวุธ"
+ },
+ "BuildersData_Description_BookBinder": {
+  "en": "The bookbinder binds paper in hides to produce quality books.",
+  "th": "ช่างเย็บเล่มหนังสือนำกระดาษมาห่อหุ้มด้วยหนังสัตว์เพื่อผลิตหนังสือคุณภาพดี"
+ },
+ "BuildersData_Description_Brewery": {
+  "en": "The Brewery uses firewood, water, honey, and wheat to craft Beer, which can be stocked at pubs for villager consumption.",
+  "th": "โรงต้มเบียร์ใช้ฟืน น้ำ น้ำผึ้ง และข้าวสาลีผลิตเบียร์ ซึ่งนำไปเก็บสต็อกไว้ที่ผับเพื่อให้ชาวบ้านดื่มได้"
+ },
+ "BuildersData_Description_Brickyard": {
+  "en": "By drying clay in a kiln using coal, workers at the brickyard produce bricks.",
+  "th": "คนงานที่โรงทำอิฐใช้ถ่านหินเผาดินเหนียวในเตาเผาเพื่อผลิตอิฐ"
+ },
+ "BuildersData_Description_Bridge": {
+  "en": "A roughly built bridge that allows your villagers to cross a small river.",
+  "th": "สะพานที่สร้างอย่างหยาบๆ ให้ชาวบ้านข้ามแม่น้ำสายเล็กได้"
+ },
+ "BuildersData_Description_CandleShop": {
+  "en": "Candles are made here using bees wax collected from an apiary.",
+  "th": "ที่นี่ผลิตเทียนจากขี้ผึ้งที่เก็บได้จากโรงเลี้ยงผึ้ง"
+ },
+ "BuildersData_Description_CatKennel": {
+  "en": "A building for raising and caring for cats. Cats must be purchased from a visiting trader at the trading post.\n\nCats wander the settlement in search of rats.",
+  "th": "คอกสำหรับเลี้ยงและดูแลแมว ต้องซื้อแมวจากพ่อค้าเร่ที่มาเยือน ณ สถานีการค้า\n\nแมวจะเดินเตร่ไปทั่วถิ่นฐานเพื่อล่าหนู"
+ },
+ "BuildersData_Description_CavalryStable": {
+  "en": "Horsemen and Lancers are trained and housed in the cavalry stable, which also serves as a defensive structure.",
+  "th": "พลขี่ม้าและทหารม้าหอกจะได้รับการฝึกฝนและพักอาศัยในคอกม้าทหารม้า ซึ่งยังใช้เป็นสิ่งก่อสร้างป้องกันได้ด้วย"
+ },
+ "BuildersData_Description_CedarTree": {
+  "en": "Plant a juniper bush.",
+  "th": "ปลูกพุ่มจูนิเปอร์"
+ },
+ "BuildersData_Description_CharcoalKiln": {
+  "en": "The charcoal kiln is used to burn logs down to charcoal. Charcoal can be used instead of coal when needed.",
+  "th": "เตาเผาถ่านใช้เผาท่อนไม้ให้กลายเป็นถ่าน ซึ่งใช้แทนถ่านหินได้เมื่อจำเป็น"
+ },
+ "BuildersData_Description_Cheesemaker": {
+  "en": "A building used to make cheese, a dairy product with a significantly longer shelf life than milk.",
+  "th": "อาคารที่ใช้ทำชีส ซึ่งเป็นผลิตภัณฑ์จากนมที่มีอายุการเก็บรักษานานกว่าน้ำนมอย่างมาก"
+ },
+ "BuildersData_Description_ChickenCoop": {
+  "en": "With a chicken coop, chickens can be raised for eggs, and slaughtered for meat. Chickens must be purchased from a visiting trader at the trading post.",
+  "th": "เมื่อมีเล้าไก่ จะสามารถเลี้ยงไก่เพื่อเก็บไข่และฆ่าเพื่อเอาเนื้อได้ ต้องซื้อไก่จากพ่อค้าเร่ที่มาเยือน ณ สถานีการค้า"
+ },
+ "BuildersData_Description_ClayPitBuilding": {
+  "en": "When built on top of a clay deposit, the clay pit allows laborers to gather clay.",
+  "th": "เมื่อสร้างบนแหล่งดินเหนียว บ่อขุดดินเหนียวจะเป็นสถานที่ให้กรรมกรเก็บรวบรวมดินเหนียว"
+ },
+ "BuildersData_Description_CoalMine": {
+  "en": "When built atop a coal deposit, the coal mine gives miners a place to harvest coal.",
+  "th": "เมื่อสร้างบนแหล่งถ่านหิน เหมืองถ่านหินจะเป็นสถานที่ให้คนงานเหมืองขุดเก็บถ่านหิน"
+ },
+ "BuildersData_Description_CobbledBridge": {
+  "en": "Bridges allow pathing over water to other landmasses. Costs are per bridge segment.",
+  "th": "สะพานช่วยให้เดินทางข้ามน้ำไปยังผืนดินอื่นได้ ค่าใช้จ่ายคิดต่อหนึ่งช่วงสะพาน"
+ },
+ "BuildersData_Description_CobbledRoad": {
+  "en": "Cobbled roads allow your villagers to travel faster, with a bigger bonus than dirt roads.",
+  "th": "ถนนปูหินช่วยให้ชาวบ้านเดินทางได้เร็วขึ้น โดยได้โบนัสมากกว่าถนนดิน"
+ },
+ "BuildersData_Description_CobbledSplineRoad": {
+  "en": "Cobbled roads allow your villagers to travel faster, with a bigger bonus than dirt roads. Costs are per 100m of road length.",
+  "th": "ถนนปูหินช่วยให้ชาวบ้านเดินทางได้เร็วขึ้น โดยได้โบนัสมากกว่าถนนดิน ค่าใช้จ่ายคิดตามความยาวถนนทุก 100m"
+ },
+ "BuildersData_Description_CobblerShop": {
+  "en": "Cobblers use hides to make shoes that enable villagers to walk faster and avoid injury while working.",
+  "th": "ช่างทำรองเท้าใช้หนังสัตว์ทำรองเท้าให้ชาวบ้านเดินเร็วขึ้นและหลีกเลี่ยงการบาดเจ็บขณะทำงาน"
+ },
+ "BuildersData_Description_CompostYard": {
+  "en": "At the compost yard, nightsoilmen collect human and animal waste which is converted into usable compost. Compost can be added to crop fields to increase fertility.",
+  "th": "ที่ลานปุ๋ยหมัก คนเก็บของเสียจะรวบรวมของเสียจากคนและสัตว์ไปแปรเป็นปุ๋ยหมักที่ใช้งานได้ ปุ๋ยหมักสามารถใส่ในแปลงเพาะปลูกเพื่อเพิ่มความอุดมสมบูรณ์ได้"
+ },
+ "BuildersData_Description_CooperBuilding": {
+  "en": "Coopers use iron and wood planks to make barrels, which increase the longevity of stored food items.",
+  "th": "ช่างทำถังใช้เหล็กและแผ่นไม้ทำถังไม้ ซึ่งช่วยยืดอายุการเก็บรักษาอาหารที่จัดเก็บไว้"
+ },
+ "BuildersData_Description_CropField": {
+  "en": "A tended plot of land to grow vegetables and grain.",
+  "th": "แปลงที่ได้รับการดูแลสำหรับปลูกผักและธัญพืช"
+ },
+ "BuildersData_Description_Crypt": {
+  "en": "A crypt offers villagers a place to bury their dead and lessen the grief of their household. Crypts must be constructed on a graveyard, but have significantly higher capacity.",
+  "th": "ห้องเก็บศพมอบสถานที่ให้ชาวบ้านฝังผู้ตายและบรรเทาความโศกเศร้าของครัวเรือน ต้องสร้างห้องเก็บศพบนสุสาน แต่มีความจุมากกว่าอย่างมาก"
+ },
+ "BuildersData_Description_Deco_Bush_Juniper": {
+  "en": "A decorative small juniper bush.",
+  "th": "พุ่มจูนิเปอร์ขนาดเล็กสำหรับตกแต่ง"
+ },
+ "BuildersData_Description_Deco_Bush_LowBrush": {
+  "en": "Decorative low brush.",
+  "th": "พุ่มไม้เตี้ยสำหรับตกแต่ง"
+ },
+ "BuildersData_Description_Deco_Bush_Rose": {
+  "en": "A decorative rose bush.",
+  "th": "พุ่มกุหลาบสำหรับตกแต่ง"
+ },
+ "BuildersData_Description_Deco_Bush_TallBrush": {
+  "en": "Decorative tall brush.",
+  "th": "พุ่มไม้สูงสำหรับตกแต่ง"
+ },
+ "BuildersData_Description_Deco_ClearedGround": {
+  "en": "A small patch of cleared ground that adds a rustic element to an area.\n\nSmall dirt clearings can be placed under roads.",
+  "th": "พื้นดินโล่งขนาดเล็กที่เพิ่มกลิ่นอายชนบทให้กับพื้นที่\n\nพื้นดินโล่งขนาดเล็กสามารถวางใต้ถนนได้"
+ },
+ "BuildersData_Description_Deco_Crates": {
+  "en": "A decorative stack of crates and barrels.",
+  "th": "กองลังและถังไม้สำหรับตกแต่ง"
+ },
+ "BuildersData_Description_Deco_FestivalPole": {
+  "en": "A a festive pole that provides entertainment that your villagers desire. Entertained villagers are happy villagers.",
+  "th": "เสาเทศกาลที่มอบความบันเทิงตามที่ชาวบ้านต้องการ ชาวบ้านที่มีความบันเทิงคือชาวบ้านที่มีความสุข"
+ },
+ "BuildersData_Description_Deco_FestivalPole_Tier2": {
+  "en": "A a paved festive pole that provides entertainment that your villagers desire. Entertained villagers are happy villagers.",
+  "th": "เสาเทศกาลแบบปูพื้นหินที่มอบความบันเทิงตามที่ชาวบ้านต้องการ ชาวบ้านที่มีความบันเทิงคือชาวบ้านที่มีความสุข"
+ },
+ "BuildersData_Description_Deco_Flagpole": {
+  "en": "A decorative flag that provides a desirability bonus to nearby residences.",
+  "th": "ธงประดับที่มอบโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_Deco_Flagpole_Tier2": {
+  "en": "A paved decorative flag that provides a desirability bonus to nearby residences.",
+  "th": "ธงประดับแบบปูพื้นหินที่มอบโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_Deco_GazeboPlaza": {
+  "en": "A decorative plaza with a gazebo that provides a desirability bonus to nearby residences.",
+  "th": "ลานกว้างประดับพร้อมศาลาที่มอบโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_Deco_GrandPlaza": {
+  "en": "A grand decorative plaza that provides a desirability bonus to nearby residences.",
+  "th": "ลานกว้างประดับอันโอ่อ่าที่มอบโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_Deco_HedgeGarden": {
+  "en": "A large elegant hedge garden that elevates the area's desirability for nearby shelters.",
+  "th": "สวนพุ่มไม้ตัดแต่งขนาดใหญ่ที่สง่างาม ช่วยเพิ่มความน่าอยู่ของพื้นที่ให้ที่พักใกล้เคียง"
+ },
+ "BuildersData_Description_Deco_OrnamentalTree": {
+  "en": "An ornamental flowering tree that provides a desirability bonus to nearby residences.",
+  "th": "ต้นไม้ประดับที่มีดอกซึ่งมอบโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_Deco_OrnamentalTree_Monument": {
+  "en": "An ornamental flowering tree that provides a desirability bonus to nearby residences.",
+  "th": "ต้นไม้ประดับที่มีดอกซึ่งมอบโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_Deco_SmallPlazaWithBench": {
+  "en": "A small decorative cobblestone-paved plaza with a bench.",
+  "th": "ลานกว้างปูหินขนาดเล็กสำหรับตกแต่งพร้อมม้านั่ง"
+ },
+ "BuildersData_Description_Deco_SmallPlazaWithBench_Monument": {
+  "en": "A small decorative cobblestone-paved plaza with a bench.",
+  "th": "ลานกว้างปูหินขนาดเล็กสำหรับตกแต่งพร้อมม้านั่ง"
+ },
+ "BuildersData_Description_Deco_SmallPlazaWithBench_Monument_Tier2": {
+  "en": "A small decorative brick-paved plaza with a bench.",
+  "th": "ลานกว้างปูอิฐขนาดเล็กสำหรับตกแต่งพร้อมม้านั่ง"
+ },
+ "BuildersData_Description_Deco_SmallPlazaWithBench_Tier2": {
+  "en": "A small decorative brick-paved plaza with a bench.",
+  "th": "ลานกว้างปูอิฐขนาดเล็กสำหรับตกแต่งพร้อมม้านั่ง"
+ },
+ "BuildersData_Description_Deco_SmallPlazaWithCornerBench": {
+  "en": "A small decorative cobblestone-paved plaza with a bench.",
+  "th": "ลานกว้างปูหินขนาดเล็กสำหรับตกแต่งพร้อมม้านั่ง"
+ },
+ "BuildersData_Description_Deco_SmallPlazaWithCornerBench_Monument": {
+  "en": "A small decorative cobblestone-paved plaza with a bench.",
+  "th": "ลานกว้างปูหินขนาดเล็กสำหรับตกแต่งพร้อมม้านั่ง"
+ },
+ "BuildersData_Description_Deco_SmallPlazaWithCornerBench_Monument_Tier2": {
+  "en": "A small decorative brick-paved plaza with a bench.",
+  "th": "ลานกว้างปูอิฐขนาดเล็กสำหรับตกแต่งพร้อมม้านั่ง"
+ },
+ "BuildersData_Description_Deco_SmallPlazaWithCornerBench_Tier2": {
+  "en": "A small decorative brick-paved plaza with a bench.",
+  "th": "ลานกว้างปูอิฐขนาดเล็กสำหรับตกแต่งพร้อมม้านั่ง"
+ },
+ "BuildersData_Description_Deco_TopiaryGarden": {
+  "en": "A large elegant topiary garden that elevates the area's desirability for nearby shelters.",
+  "th": "สวนไม้ตัดแต่งขนาดใหญ่ที่สง่างาม ช่วยเพิ่มความน่าอยู่ของพื้นที่ให้ที่พักใกล้เคียง"
+ },
+ "BuildersData_Description_Deco_Trellis": {
+  "en": "A decorative trellis that adds a desirability bonus to nearby residences.",
+  "th": "ซุ้มไม้เลื้อยสำหรับตกแต่งที่เพิ่มโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_Deco_Urn": {
+  "en": "A small urn with flowers that adds a desirability bonus to nearby residences.",
+  "th": "กระถางดอกไม้ขนาดเล็กที่เพิ่มโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_Deco_Urn_Monument": {
+  "en": "A small urn with flowers that adds a desirability bonus to nearby residences.",
+  "th": "กระถางดอกไม้ขนาดเล็กที่เพิ่มโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_Deco_Wildflowers": {
+  "en": "A decorative cluster of wildflowers.",
+  "th": "กลุ่มดอกไม้ป่าสำหรับตกแต่ง"
+ },
+ "BuildersData_Description_DeepMine_Clay": {
+  "en": "When built on a deep clay deposit, the deep mine allows laborers to harvest clay indefinitely.",
+  "th": "เมื่อสร้างบนแหล่งดินเหนียวลึก เหมืองลึกจะให้กรรมกรขุดเก็บดินเหนียวได้อย่างไม่จำกัด"
+ },
+ "BuildersData_Description_DeepMine_Coal": {
+  "en": "When built on a deep coal deposit, the deep mine allows miners to harvest coal indefinitely.",
+  "th": "เมื่อสร้างบนแหล่งถ่านหินลึก เหมืองลึกจะให้คนงานเหมืองขุดเก็บถ่านหินได้อย่างไม่จำกัด"
+ },
+ "BuildersData_Description_DeepMine_Gold": {
+  "en": "When built on a deep gold deposit, the deep mine allows miners to harvest gold ore indefinitely.",
+  "th": "เมื่อสร้างบนแหล่งแร่ทองลึก เหมืองลึกจะให้คนงานเหมืองขุดเก็บแร่ทองได้อย่างไม่จำกัด"
+ },
+ "BuildersData_Description_DeepMine_Iron": {
+  "en": "When built on a deep iron deposit, the deep mine allows miners to harvest iron ore indefinitely.",
+  "th": "เมื่อสร้างบนแหล่งแร่เหล็กลึก เหมืองลึกจะให้คนงานเหมืองขุดเก็บแร่เหล็กได้อย่างไม่จำกัด"
+ },
+ "BuildersData_Description_DeepMine_Sand": {
+  "en": "When built on a deep sand deposit, the deep mine allows laborers to harvest sand indefinitely.",
+  "th": "เมื่อสร้างบนแหล่งทรายลึก เหมืองลึกจะให้กรรมกรขุดเก็บทรายได้อย่างไม่จำกัด"
+ },
+ "BuildersData_Description_DirtRoad": {
+  "en": "Dirt roads allow your villagers to travel faster.",
+  "th": "ถนนดินช่วยให้ชาวบ้านเดินทางได้เร็วขึ้น"
+ },
+ "BuildersData_Description_DirtSplineRoad": {
+  "en": "Dirt roads allow your villagers to travel faster. Costs are per 100m of road length.",
+  "th": "ถนนดินช่วยให้ชาวบ้านเดินทางได้เร็วขึ้น ค่าใช้จ่ายคิดตามความยาวถนนทุก 100m"
+ },
+ "BuildersData_Description_Dock": {
+  "en": "Shoreline building that deploys boats.",
+  "th": "สิ่งก่อสร้างริมฝั่งที่ปล่อยเรือลงน้ำ"
+ },
+ "BuildersData_Description_DogKennel": {
+  "en": "A building for raising and caring for dogs. Dogs must be purchased from a visiting trader at the trading post.\n\nDogs wander the settlement and scare away pests such as Deer, Foxes, and Groundhogs. Dogs will follow Hunters and Rat Catchers (with the Ratting Dogs technology) to improve their effectiveness.",
+  "th": "อาคารสำหรับเลี้ยงและดูแลสุนัข ต้องซื้อสุนัขจากพ่อค้าเร่ที่มาเยือน ณ สถานีการค้า\n\nสุนัขจะเดินเตร่ไปทั่วถิ่นฐานและไล่สัตว์รบกวนอย่างกวาง หมาจิ้งจอก และมาร์มอต สุนัขจะติดตามนายพรานและคนดักหนู (เมื่อมีเทคโนโลยีสุนัขดักหนู) เพื่อเพิ่มประสิทธิภาพในการทำงาน"
+ },
+ "BuildersData_Description_Doghouse": {
+  "en": "A shelter for dogs. Dogs living in a Doghouse wander the nearby area to scare away pests.",
+  "th": "ที่พักสำหรับสุนัข สุนัขที่อาศัยอยู่ในบ้านสุนัขจะเดินเตร่ในบริเวณใกล้เคียงเพื่อไล่สัตว์รบกวน"
+ },
+ "BuildersData_Description_Explorer": {
+  "en": "Mobile unit used to explore.",
+  "th": "หน่วยเคลื่อนที่ที่ใช้สำรวจ"
+ },
+ "BuildersData_Description_FieldstoneWall": {
+  "en": "A sturdy low wall that can be used to keep animals away from crops, or predators away from livestock. Costs are per 5m length of wall.",
+  "th": "รั้วหินเตี้ยที่แข็งแรง ใช้กั้นสัตว์ไม่ให้เข้าใกล้พืชผล หรือกั้นนักล่าไม่ให้เข้าใกล้ปศุสัตว์ ค่าใช้จ่ายคิดตามความยาวรั้วทุก 5m"
+ },
+ "BuildersData_Description_FishingDock": {
+  "en": "The fishing dock allows villagers to launch boats and fish deeper waters away from shore.",
+  "th": "ท่าเรือประมงช่วยให้ชาวบ้านปล่อยเรือออกไปจับปลาในน้ำลึกที่ห่างจากฝั่งได้"
+ },
+ "BuildersData_Description_FishingShack": {
+  "en": "Placed along water's edge, the Fishing Shack gives villagers a place to fish from. Choosing a prime location will increase fishing production. ",
+  "th": "กระท่อมชาวประมงตั้งอยู่ริมน้ำ มอบจุดให้ชาวบ้านตกปลา การเลือกทำเลที่ดีที่สุดจะเพิ่มผลผลิตจากการประมง "
+ },
+ "BuildersData_Description_FletcherBuilding": {
+  "en": "A workshop where fletchers use logs to craft bows and arrows for use in hunting or defense of the village.",
+  "th": "โรงงานที่ช่างทำธนูใช้ท่อนไม้ประดิษฐ์ธนูและลูกศรสำหรับใช้ล่าสัตว์หรือป้องกันหมู่บ้าน"
+ },
+ "BuildersData_Description_FletcherBuilding_Tier2": {
+  "en": "A workshop where fletchers use logs and iron to craft bows, crossbows, and arrows for use in hunting or defense of the village.",
+  "th": "โรงงานที่ช่างทำธนูใช้ท่อนไม้และเหล็กประดิษฐ์ธนู หน้าไม้ และลูกศรสำหรับใช้ล่าสัตว์หรือป้องกันหมู่บ้าน"
+ },
+ "BuildersData_Description_ForagerShack": {
+  "en": "A place for foragers to store food items collected from the environment around the village. Foragers can provide essential resources like fruit, to avoid scurvy, and herbs used in medicines or the preparation of food.",
+  "th": "สถานที่ให้คนเก็บของป่าเก็บอาหารที่รวบรวมได้จากธรรมชาติรอบหมู่บ้าน คนเก็บของป่าสามารถจัดหาทรัพยากรสำคัญอย่างผลไม้เพื่อป้องกันโรคเลือดออกตามไรฟัน และสมุนไพรที่ใช้ทำยาหรือประกอบอาหาร"
+ },
+ "BuildersData_Description_ForagerShack_Tier2": {
+  "en": "A place for foragers to store food items that they cultivate. Foragers can provide essential resources like fruit, to avoid scurvy, and herbs used in medicines or the preparation of food.",
+  "th": "สถานที่ให้คนเก็บของป่าเก็บอาหารที่พวกเขาเพาะปลูก คนเก็บของป่าสามารถจัดหาทรัพยากรสำคัญอย่างผลไม้เพื่อป้องกันโรคเลือดออกตามไรฟัน และสมุนไพรที่ใช้ทำยาหรือประกอบอาหาร"
+ },
+ "BuildersData_Description_Foundry": {
+  "en": "Using coal as an energy source, foundrymen turn iron ore into iron and gold ore into gold ingots.",
+  "th": "ช่างหลอมโลหะใช้ถ่านหินเป็นเชื้อเพลิงในการหลอมแร่เหล็กเป็นเหล็ก และแร่ทองเป็นทองแท่ง"
+ },
+ "BuildersData_Description_Foundry_Tier2": {
+  "en": "Using coal as an energy source, foundrymen turn iron ore into iron and gold ore into gold ingots.",
+  "th": "ช่างหลอมโลหะใช้ถ่านหินเป็นเชื้อเพลิงในการหลอมแร่เหล็กเป็นเหล็ก และแร่ทองเป็นทองแท่ง"
+ },
+ "BuildersData_Description_FurnitureWorkshop": {
+  "en": "Craftsmen at the furniture workshop use wood planks to build sturdy, functional furniture, a fine luxury during such trying times.",
+  "th": "ช่างฝีมือที่โรงงานเฟอร์นิเจอร์ใช้แผ่นไม้ทำเฟอร์นิเจอร์ที่แข็งแรงและใช้งานได้จริง ซึ่งเป็นของหรูหราชั้นดีในยามยากลำบากเช่นนี้"
+ },
+ "BuildersData_Description_Glassmaker": {
+  "en": "By melting sand in a furnace, the glassmaker produces fine glassware.",
+  "th": "ช่างแก้วหลอมทรายในเตาเผาเพื่อผลิตเครื่องแก้วคุณภาพดี"
+ },
+ "BuildersData_Description_GoatBarn": {
+  "en": "With a goat barn, goats can be raised for food, hides, and milk. Goats must be purchased from a visiting trader at the trading post.",
+  "th": "เมื่อมีโรงแพะ จะสามารถเลี้ยงแพะเพื่อผลิตอาหาร หนังสัตว์ และน้ำนมได้ ต้องซื้อแพะจากพ่อค้าเร่ที่มาเยือน ณ สถานีการค้า"
+ },
+ "BuildersData_Description_GoatBarn_Tier2": {
+  "en": "With a goat barn, goats can be raised for food, hides, and milk. Goats must be purchased from a visiting trader at the trading post.",
+  "th": "เมื่อมีโรงแพะ จะสามารถเลี้ยงแพะเพื่อผลิตอาหาร หนังสัตว์ และน้ำนมได้ ต้องซื้อแพะจากพ่อค้าเร่ที่มาเยือน ณ สถานีการค้า"
+ },
+ "BuildersData_Description_GoldMine": {
+  "en": "When placed on a gold deposit, the gold mine gives miners a place to harvest gold ore.",
+  "th": "เมื่อสร้างบนแหล่งแร่ทอง เหมืองทองจะเป็นสถานที่ให้คนงานเหมืองขุดเก็บแร่ทอง"
+ },
+ "BuildersData_Description_Granary": {
+  "en": "An above ground structure for the storage of wheat and other grains. The Granary also makes it difficult for rats and other pests to steal food.",
+  "th": "สิ่งก่อสร้างเหนือพื้นดินสำหรับเก็บข้าวสาลีและธัญพืชอื่นๆ ยุ้งฉางยังทำให้หนูและสัตว์รบกวนอื่นๆ ขโมยอาหารได้ยากขึ้น"
+ },
+ "BuildersData_Description_Graveyard": {
+  "en": "A graveyard will ensure deceased villagers receive a proper burial and lessen the grief of their household. Without a graveyard for expedient burial, bodies can remain longer, spreading disease, causing rats to proliferate and increasing the despair of family members.",
+  "th": "สุสานจะช่วยให้ชาวบ้านที่เสียชีวิตได้รับการฝังอย่างเหมาะสมและบรรเทาความโศกเศร้าของครัวเรือน หากไม่มีสุสานเพื่อฝังอย่างทันท่วงที ศพอาจค้างอยู่นานขึ้น ทำให้โรคแพร่ระบาด หนูขยายพันธุ์ และเพิ่มความสิ้นหวังของสมาชิกในครอบครัว"
+ },
+ "BuildersData_Description_GuildHall": {
+  "en": "The guild hall manages the industries and services within the settlement, consuming paper to improve efficiency.",
+  "th": "หอสมาคมบริหารจัดการอุตสาหกรรมและบริการภายในถิ่นฐาน โดยใช้กระดาษเพื่อเพิ่มประสิทธิภาพ"
+ },
+ "BuildersData_Description_HealersHouse": {
+  "en": "The healer treats sick or injured villagers, saving their lives or reducing the time it takes for them to recover.",
+  "th": "หมอรักษาชาวบ้านที่เจ็บป่วยหรือบาดเจ็บ ช่วยชีวิตพวกเขาไว้หรือลดเวลาที่ต้องใช้ในการฟื้นตัว"
+ },
+ "BuildersData_Description_HealersHouse_Tier2": {
+  "en": "The hospital treats sick or injured villagers, saving their lives or reducing the time it takes for them to recover.",
+  "th": "โรงพยาบาลรักษาชาวบ้านที่เจ็บป่วยหรือบาดเจ็บ ช่วยชีวิตพวกเขาไว้หรือลดเวลาที่ต้องใช้ในการฟื้นตัว"
+ },
+ "BuildersData_Description_HunterBuilding": {
+  "en": "Hunters will venture out from this shelter to track game for meat and hides.",
+  "th": "นายพรานจะออกไปจากที่พักนี้เพื่อติดตามล่าสัตว์เอาเนื้อและหนังสัตว์"
+ },
+ "BuildersData_Description_HunterBuilding_Tier2": {
+  "en": "Hunters will venture out from this lodge to track and trap game for meat and hides.",
+  "th": "นายพรานจะออกไปจากกระท่อมล่าสัตว์นี้เพื่อติดตามและดักจับสัตว์เอาเนื้อและหนังสัตว์"
+ },
+ "BuildersData_Description_IronMine": {
+  "en": "When built on an iron deposit, the iron mine allows miners to harvest iron ore.",
+  "th": "เมื่อสร้างบนแหล่งแร่เหล็ก เหมืองเหล็กจะให้คนงานเหมืองขุดเก็บแร่เหล็ก"
+ },
+ "BuildersData_Description_LargeField": {
+  "en": "Select land to be cleared and conditioned for the cultivation of food crops. Larger fields require more work but may be ideal for the growing needs of the village.",
+  "th": "เลือกที่ดินที่จะถางและปรับสภาพสำหรับเพาะปลูกพืชอาหาร แปลงขนาดใหญ่ต้องใช้แรงงานมากกว่า แต่อาจเหมาะกับความต้องการที่เพิ่มขึ้นของหมู่บ้าน"
+ },
+ "BuildersData_Description_LargePark": {
+  "en": "This large landscaped area provides a considerable desirability bonus to nearby residences.",
+  "th": "พื้นที่จัดสวนขนาดใหญ่นี้มอบโบนัสความน่าอยู่อย่างมากให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_LargePark_Monument": {
+  "en": "This large landscaped area provides a considerable desirability bonus to nearby residences.",
+  "th": "พื้นที่จัดสวนขนาดใหญ่นี้มอบโบนัสความน่าอยู่อย่างมากให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_LargePark_Monument_Tier2": {
+  "en": "This large beautiful landscaped area provides a considerable desirability bonus to nearby residences.",
+  "th": "พื้นที่จัดสวนขนาดใหญ่ที่สวยงามนี้มอบโบนัสความน่าอยู่อย่างมากให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_LargePark_Tier2": {
+  "en": "This large beautiful landscaped area provides a considerable desirability bonus to nearby residences.",
+  "th": "พื้นที่จัดสวนขนาดใหญ่ที่สวยงามนี้มอบโบนัสความน่าอยู่อย่างมากให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_LargeStatue": {
+  "en": "Statuary are a symbol of your town's success and provide a considerable desirability bonus to nearby residences.",
+  "th": "รูปปั้นเป็นสัญลักษณ์ของความสำเร็จของเมือง และมอบโบนัสความน่าอยู่อย่างมากให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_LargeStatue_Monument": {
+  "en": "Statuary are a symbol of your town's success and provide a considerable desirability bonus to nearby residences.",
+  "th": "รูปปั้นเป็นสัญลักษณ์ของความสำเร็จของเมือง และมอบโบนัสความน่าอยู่อย่างมากให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_Library": {
+  "en": "The library generates entertainment by providing book access to the villagers. Entertained villagers are happy villagers. Books wear out over time.",
+  "th": "ห้องสมุดสร้างความบันเทิงด้วยการให้ชาวบ้านเข้าถึงหนังสือ ชาวบ้านที่มีความบันเทิงคือชาวบ้านที่มีความสุข หนังสือจะเสื่อมสภาพไปตามกาลเวลา"
+ },
+ "BuildersData_Description_LongGarden": {
+  "en": "A long and narrow garden plot that provides a desirability bonus to nearby residences.",
+  "th": "แปลงสวนยาวและแคบที่มอบโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_LongGarden_Monument": {
+  "en": "A long and narrow garden plot that provides a desirability bonus to nearby residences.",
+  "th": "แปลงสวนยาวและแคบที่มอบโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_LongGarden_Monument_Tier2": {
+  "en": "A paved, long, and narrow garden plot that provides a desirability bonus to nearby residences.",
+  "th": "แปลงสวนยาวและแคบแบบปูพื้นหินที่มอบโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_LongGarden_Tier2": {
+  "en": "A paved, long, and narrow garden plot that provides a desirability bonus to nearby residences.",
+  "th": "แปลงสวนยาวและแคบแบบปูพื้นหินที่มอบโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_MapleTree": {
+  "en": "Plant a maple tree.",
+  "th": "ปลูกต้นเมเปิล"
+ },
+ "BuildersData_Description_MarketBuilding": {
+  "en": "A building where household goods are stocked by a grocer and distributed to houses, saving time for working villagers. Markets also generate tax revenue and increase the desirability of surrounding houses.",
+  "th": "อาคารที่พ่อค้าของชำจัดเก็บของใช้ในครัวเรือนและแจกจ่ายให้บ้านเรือน ช่วยประหยัดเวลาให้ชาวบ้านที่ต้องทำงาน ตลาดยังสร้างรายได้จากภาษีและเพิ่มความน่าอยู่ของบ้านรอบข้าง"
+ },
+ "BuildersData_Description_MarketBuilding_Tier2": {
+  "en": "A building where household goods are stocked by a grocer and distributed to houses, saving time for working villagers. Markets also generate tax revenue and increase the desirability of surrounding houses.",
+  "th": "อาคารที่พ่อค้าของชำจัดเก็บของใช้ในครัวเรือนและแจกจ่ายให้บ้านเรือน ช่วยประหยัดเวลาให้ชาวบ้านที่ต้องทำงาน ตลาดยังสร้างรายได้จากภาษีและเพิ่มความน่าอยู่ของบ้านรอบข้าง"
+ },
+ "BuildersData_Description_MediumGarden": {
+  "en": "A large garden plot that provides a desirability bonus to nearby residences.",
+  "th": "แปลงสวนขนาดใหญ่ที่มอบโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_MediumGarden_Monument": {
+  "en": "A large garden plot that provides a desirability bonus to nearby residences.",
+  "th": "แปลงสวนขนาดใหญ่ที่มอบโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_MediumGarden_Monument_Tier2": {
+  "en": "A paved large garden plot that provides a desirability bonus to nearby residences.",
+  "th": "แปลงสวนขนาดใหญ่แบบปูพื้นหินที่มอบโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_MediumGarden_Tier2": {
+  "en": "A paved large garden plot that provides a desirability bonus to nearby residences.",
+  "th": "แปลงสวนขนาดใหญ่แบบปูพื้นหินที่มอบโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_MediumPlaza": {
+  "en": "A cobblestone plaza that adds a desirability bonus to nearby residences.",
+  "th": "ลานกว้างปูหินที่เพิ่มโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_MediumPlaza_Monument": {
+  "en": "A cobblestone plaza that adds a desirability bonus to nearby residences.",
+  "th": "ลานกว้างปูหินที่เพิ่มโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_MediumPlaza_Monument_Tier2": {
+  "en": "A brick plaza that adds a desirability bonus to nearby residences.",
+  "th": "ลานกว้างปูอิฐที่เพิ่มโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_MediumPlaza_Tier2": {
+  "en": "A brick plaza that adds a desirability bonus to nearby residences.",
+  "th": "ลานกว้างปูอิฐที่เพิ่มโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_MediumStatue": {
+  "en": "Statuary are a symbol of your town's success and bigger is always better. This monument provides a considerable desirability bonus to nearby residences.",
+  "th": "รูปปั้นเป็นสัญลักษณ์ของความสำเร็จของเมือง และยิ่งใหญ่ย่อมดีกว่าเสมอ อนุสาวรีย์นี้มอบโบนัสความน่าอยู่อย่างมากให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_MediumStatue_Monument": {
+  "en": "Statuary are a symbol of your town's success and bigger is always better. This monument provides a considerable desirability bonus to nearby residences.",
+  "th": "รูปปั้นเป็นสัญลักษณ์ของความสำเร็จของเมือง และยิ่งใหญ่ย่อมดีกว่าเสมอ อนุสาวรีย์นี้มอบโบนัสความน่าอยู่อย่างมากให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_MonumentCivic": {
+  "en": "A monument commemorating your settlement's civic achievements and success in the untamed frontier.",
+  "th": "อนุสาวรีย์ที่ระลึกถึงความสำเร็จด้านพลเรือนของถิ่นฐานและความสำเร็จในดินแดนชายแดนอันยังไม่ถูกพิชิต"
+ },
+ "BuildersData_Description_MonumentEconomic": {
+  "en": "A monument commemorating your settlement's economic achievements and success in the untamed frontier.",
+  "th": "อนุสาวรีย์ที่ระลึกถึงความสำเร็จด้านเศรษฐกิจของถิ่นฐานและความสำเร็จในดินแดนชายแดนอันยังไม่ถูกพิชิต"
+ },
+ "BuildersData_Description_MonumentMilitary": {
+  "en": "A monument commemorating your settlement's military achievements and success in the untamed frontier.",
+  "th": "อนุสาวรีย์ที่ระลึกถึงความสำเร็จด้านการทหารของถิ่นฐานและความสำเร็จในดินแดนชายแดนอันยังไม่ถูกพิชิต"
+ },
+ "BuildersData_Description_OakTree": {
+  "en": "Plant an oak tree.",
+  "th": "ปลูกต้นโอ๊ก"
+ },
+ "BuildersData_Description_PaperMill": {
+  "en": "At the paper mill, papermakers turn flax into paper for use in guild halls and in the production of books.",
+  "th": "ที่โรงทำกระดาษ ช่างทำกระดาษเปลี่ยนแฟลกซ์เป็นกระดาษสำหรับใช้ในหอสมาคมและใช้ผลิตหนังสือ"
+ },
+ "BuildersData_Description_PotterBuilding": {
+  "en": "A workshop where potters shape wet clay, which is then fired to make pottery.",
+  "th": "โรงงานที่ช่างปั้นขึ้นรูปดินเหนียวเปียก แล้วนำไปเผาเพื่อทำเครื่องปั้นดินเผา"
+ },
+ "BuildersData_Description_PreservistBuilding": {
+  "en": "Preservists bring fruit, berries, and root vegetables to this building to preserve and jar them in glassware. Preserved goods have a much longer shelf life than fresh.",
+  "th": "ช่างถนอมอาหารนำผลไม้ เบอร์รี และพืชหัวมาที่อาคารนี้เพื่อถนอมและบรรจุลงภาชนะแก้ว อาหารที่ถนอมแล้วมีอายุการเก็บรักษานานกว่าของสดมาก"
+ },
+ "BuildersData_Description_Pub": {
+  "en": "In the pub a publican serves beer to thirsty villagers in need of a good libation. Pubs provide entertainment and generate tax revenue based on beer sold. While beer and socialization at the pub can boost villagers happiness, very unhappy villagers who drink too much can become violent.",
+  "th": "ในผับ เจ้าของผับจะเสิร์ฟเบียร์ให้ชาวบ้านที่กระหายและต้องการเครื่องดื่มชั้นดีสักแก้ว ผับมอบความบันเทิงและสร้างรายได้จากภาษีตามปริมาณเบียร์ที่ขายได้ แม้เบียร์และการสังสรรค์ในผับจะช่วยเพิ่มความสุขของชาวบ้าน แต่ชาวบ้านที่มีความสุขต่ำมากและดื่มมากเกินไปอาจกลายเป็นคนก้าวร้าว"
+ },
+ "BuildersData_Description_Quarry": {
+  "en": "When constructed on top of a stone deposit, the quarry gives laborers a place to gather stone indefinitely.",
+  "th": "เมื่อสร้างบนแหล่งหิน เหมืองหินจะเป็นสถานที่ให้กรรมกรเก็บรวบรวมหินได้อย่างไม่จำกัด"
+ },
+ "BuildersData_Description_RatCatcherBuilding": {
+  "en": "A rat catcher helps to keep rodents under control within their assigned work area. Rat catchers are especially needed around buildings that store grain and other food items.",
+  "th": "คนดักหนูช่วยควบคุมจำนวนสัตว์ฟันแทะในพื้นที่ทำงานที่ได้รับมอบหมาย จำเป็นอย่างยิ่งที่จะมีคนดักหนูตามอาคารที่เก็บธัญพืชและอาหารอื่นๆ"
+ },
+ "BuildersData_Description_Road": {
+  "en": "Roads allow villagers to travel faster, increasing their efficiency when transporting goods and supplies form place to place.",
+  "th": "ถนนช่วยให้ชาวบ้านเดินทางได้เร็วขึ้น เพิ่มประสิทธิภาพในการขนย้ายสินค้าและเสบียงจากที่หนึ่งไปยังอีกที่หนึ่ง"
+ },
+ "BuildersData_Description_RootCellar": {
+  "en": "A partially undergound structure used to store food at a reliable temperature, reducing the rate of spoilage.",
+  "th": "สิ่งก่อสร้างกึ่งใต้ดินที่ใช้เก็บอาหารในอุณหภูมิที่คงที่ ช่วยลดอัตราการเน่าเสีย"
+ },
+ "BuildersData_Description_RootCellar_Tier2": {
+  "en": "A partially undergound brick structure used to store food at a reliable temperature, reducing the rate of spoilage.",
+  "th": "สิ่งก่อสร้างอิฐกึ่งใต้ดินที่ใช้เก็บอาหารในอุณหภูมิที่คงที่ ช่วยลดอัตราการเน่าเสีย"
+ },
+ "BuildersData_Description_RoseGarden": {
+  "en": "A large rose garden that provides a desirability bonus to nearby residences.",
+  "th": "สวนกุหลาบขนาดใหญ่ที่มอบโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_RoseGarden_Monument": {
+  "en": "A large rose garden that provides a desirability bonus to nearby residences.",
+  "th": "สวนกุหลาบขนาดใหญ่ที่มอบโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_SandPitBuilding": {
+  "en": "When constructed on top of a sand deposit, the sand pit gives laborers a place to gather sand.",
+  "th": "เมื่อสร้างบนแหล่งทราย บ่อทรายจะเป็นสถานที่ให้กรรมกรเก็บรวบรวมทราย"
+ },
+ "BuildersData_Description_SawPit": {
+  "en": "A work yard where sawyers cut logs into wood planks.",
+  "th": "ลานทำงานที่ช่างเลื่อยตัดท่อนไม้เป็นแผ่นไม้"
+ },
+ "BuildersData_Description_SawPit_Tier2": {
+  "en": "A work yard where sawyers cut logs into wood planks.",
+  "th": "ลานทำงานที่ช่างเลื่อยตัดท่อนไม้เป็นแผ่นไม้"
+ },
+ "BuildersData_Description_School": {
+  "en": "Schools provide a basic education, which boosts work rate for villagers. Some professions require educated workers.",
+  "th": "โรงเรียนให้การศึกษาขั้นพื้นฐาน ซึ่งเพิ่มอัตราการทำงานของชาวบ้าน บางอาชีพต้องใช้แรงงานที่ได้รับการศึกษา"
+ },
+ "BuildersData_Description_Shelter": {
+  "en": "A quickly constructed home that provides basic shelter from the elements but will only protect against the coldest temperatures when supplied with firewood.",
+  "th": "บ้านที่สร้างขึ้นอย่างรวดเร็ว ให้ที่พักพิงพื้นฐานจากสภาพอากาศ แต่จะป้องกันความหนาวเย็นที่สุดได้เฉพาะเมื่อมีฟืนป้อนให้เท่านั้น"
+ },
+ "BuildersData_Description_Shelter_Tier2": {
+  "en": "A well-built home that provides shelter from the elements but will only protect against the coldest temperatures when supplied with firewood.",
+  "th": "บ้านที่สร้างอย่างดี ให้ที่พักพิงจากสภาพอากาศ แต่จะป้องกันความหนาวเย็นที่สุดได้เฉพาะเมื่อมีฟืนป้อนให้เท่านั้น"
+ },
+ "BuildersData_Description_Shelter_Tier3": {
+  "en": "A fine home that provides shelter from the elements but will only protect against the coldest temperatures when supplied with firewood.",
+  "th": "บ้านหลังงามที่ให้ที่พักพิงจากสภาพอากาศ แต่จะป้องกันความหนาวเย็นที่สุดได้เฉพาะเมื่อมีฟืนป้อนให้เท่านั้น"
+ },
+ "BuildersData_Description_Shelter_Tier4": {
+  "en": "A high-end home that provides shelter from the elements but will only protect against the coldest temperatures when supplied with firewood.",
+  "th": "บ้านระดับสูงที่ให้ที่พักพิงจากสภาพอากาศ แต่จะป้องกันความหนาวเย็นที่สุดได้เฉพาะเมื่อมีฟืนป้อนให้เท่านั้น"
+ },
+ "BuildersData_Description_Shelter_Tier5": {
+  "en": "A wealthy home that provides shelter from the elements but will only protect against the coldest temperatures when supplied with firewood.",
+  "th": "บ้านหรูหราที่ให้ที่พักพิงจากสภาพอากาศ แต่จะป้องกันความหนาวเย็นที่สุดได้เฉพาะเมื่อมีฟืนป้อนให้เท่านั้น"
+ },
+ "BuildersData_Description_Shrine": {
+  "en": "A small place of worship that provides Spirituality and fulfillment for the villagers.",
+  "th": "สถานที่สักการะขนาดเล็กที่มอบจิตวิญญาณและความอิ่มเอมใจให้ชาวบ้าน"
+ },
+ "BuildersData_Description_Shrine_Tier2": {
+  "en": "A small place of worship that provides Spirituality and fulfillment for the villagers.",
+  "th": "สถานที่สักการะขนาดเล็กที่มอบจิตวิญญาณและความอิ่มเอมใจให้ชาวบ้าน"
+ },
+ "BuildersData_Description_SmallGarden": {
+  "en": "A small garden plot that adds a desirability bonus to nearby residences.",
+  "th": "แปลงสวนขนาดเล็กที่เพิ่มโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_SmallGarden_Monument": {
+  "en": "A small garden plot that adds a desirability bonus to nearby residences.",
+  "th": "แปลงสวนขนาดเล็กที่เพิ่มโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_SmallGarden_Monument_Tier2": {
+  "en": "A paved small garden plot that adds a desirability bonus to nearby residences.",
+  "th": "แปลงสวนขนาดเล็กแบบปูพื้นหินที่เพิ่มโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_SmallGarden_Tier2": {
+  "en": "A paved small garden plot that adds a desirability bonus to nearby residences.",
+  "th": "แปลงสวนขนาดเล็กแบบปูพื้นหินที่เพิ่มโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_SmallPark": {
+  "en": "A small landscaped area that provides a desirability bonus to nearby residences.",
+  "th": "พื้นที่จัดสวนขนาดเล็กที่มอบโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_SmallPark_Monument": {
+  "en": "A small landscaped area that provides a desirability bonus to nearby residences.",
+  "th": "พื้นที่จัดสวนขนาดเล็กที่มอบโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_SmallPark_Monument_Tier2": {
+  "en": "A beautiful small landscaped area that provides a desirability bonus to nearby residences.",
+  "th": "พื้นที่จัดสวนขนาดเล็กที่สวยงามซึ่งมอบโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_SmallPark_Tier2": {
+  "en": "A beautiful small landscaped area that provides a desirability bonus to nearby residences.",
+  "th": "พื้นที่จัดสวนขนาดเล็กที่สวยงามซึ่งมอบโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_SmallPlaza": {
+  "en": "A small decorative cobblestone-paved plaza.\n\nSmall plazas can be placed under roads.",
+  "th": "ลานกว้างปูหินขนาดเล็กสำหรับตกแต่ง\n\nลานกว้างขนาดเล็กสามารถวางใต้ถนนได้"
+ },
+ "BuildersData_Description_SmallPlaza_Grass": {
+  "en": "A small decorative grass clearing.",
+  "th": "พื้นที่โล่งหญ้าขนาดเล็กสำหรับตกแต่ง"
+ },
+ "BuildersData_Description_SmallPlaza_Monument": {
+  "en": "A small decorative cobblestone-paved plaza.\n\nSmall plazas can be placed under roads.",
+  "th": "ลานกว้างปูหินขนาดเล็กสำหรับตกแต่ง\n\nลานกว้างขนาดเล็กสามารถวางใต้ถนนได้"
+ },
+ "BuildersData_Description_SmallPlaza_Monument_Tier2": {
+  "en": "A small decorative brick-paved plaza.\n\nSmall plazas can be placed under roads.",
+  "th": "ลานกว้างปูอิฐขนาดเล็กสำหรับตกแต่ง\n\nลานกว้างขนาดเล็กสามารถวางใต้ถนนได้"
+ },
+ "BuildersData_Description_SmallPlaza_Tier2": {
+  "en": "A small decorative brick-paved plaza.\n\nSmall plazas can be placed under roads.",
+  "th": "ลานกว้างปูอิฐขนาดเล็กสำหรับตกแต่ง\n\nลานกว้างขนาดเล็กสามารถวางใต้ถนนได้"
+ },
+ "BuildersData_Description_SmallShrub": {
+  "en": "A small shrub that adds a desirability bonus to nearby residences.",
+  "th": "พุ่มไม้ขนาดเล็กที่เพิ่มโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_SmallShrub_Monument": {
+  "en": "A small shrub that adds a desirability bonus to nearby residences.",
+  "th": "พุ่มไม้ขนาดเล็กที่เพิ่มโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_SmallStatue": {
+  "en": "Statuary are a symbol of your town's success, and bigger is always better. This monument provides a considerable desirability bonus to nearby residences.",
+  "th": "รูปปั้นเป็นสัญลักษณ์ของความสำเร็จของเมือง และยิ่งใหญ่ย่อมดีกว่าเสมอ อนุสาวรีย์นี้มอบโบนัสความน่าอยู่อย่างมากให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_SmallStatue_Monument": {
+  "en": "Statuary are a symbol of your town's success, and bigger is always better. This monument provides a considerable desirability bonus to nearby residences.",
+  "th": "รูปปั้นเป็นสัญลักษณ์ของความสำเร็จของเมือง และยิ่งใหญ่ย่อมดีกว่าเสมอ อนุสาวรีย์นี้มอบโบนัสความน่าอยู่อย่างมากให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_SmokeHouse": {
+  "en": "The smokehouse dries and cures meat and fish, greatly extending how long these foods keep before spoiling. A constant supply of firewood is needed to keep the smokehouse operational.",
+  "th": "โรงรมควันทำให้เนื้อและปลาแห้งและถนอมไว้ ช่วยยืดระยะเวลาการเก็บรักษาอาหารเหล่านี้ก่อนเน่าเสียได้อย่างมาก ต้องมีฟืนป้อนอย่างต่อเนื่องเพื่อให้โรงรมควันทำงานได้"
+ },
+ "BuildersData_Description_SoapShop": {
+  "en": "The soap maker renders tallow and herbs into soap that villagers can use to keep clean and prevent the spread of disease.",
+  "th": "ช่างทำสบู่หลอมไขมันสัตว์และสมุนไพรเป็นสบู่ที่ชาวบ้านใช้ทำความสะอาดร่างกายและป้องกันการแพร่ระบาดของโรค"
+ },
+ "BuildersData_Description_SpruceTree": {
+  "en": "Plant a spruce tree.",
+  "th": "ปลูกต้นสปรูซ"
+ },
+ "BuildersData_Description_Stable": {
+  "en": "With a stable, horses can be raised for the training of Horsemen and Lancers. Horses must be purchased from a visiting trader at the trading post.",
+  "th": "เมื่อมีคอกม้า จะสามารถเลี้ยงม้าเพื่อฝึกพลขี่ม้าและทหารม้าหอกได้ ต้องซื้อม้าจากพ่อค้าเร่ที่มาเยือน ณ สถานีการค้า"
+ },
+ "BuildersData_Description_Stable_Tier2": {
+  "en": "With a stable, horses can be raised for the training of Horsemen and Lancers. Horses must be purchased from a visiting trader at the trading post.",
+  "th": "เมื่อมีคอกม้า จะสามารถเลี้ยงม้าเพื่อฝึกพลขี่ม้าและทหารม้าหอกได้ ต้องซื้อม้าจากพ่อค้าเร่ที่มาเยือน ณ สถานีการค้า"
+ },
+ "BuildersData_Description_Stockyard": {
+  "en": "A place for villagers to stockpile building materials such as logs, stone, and wood planks.",
+  "th": "สถานที่ให้ชาวบ้านกักตุนวัสดุก่อสร้าง เช่น ท่อนไม้ หิน และแผ่นไม้"
+ },
+ "BuildersData_Description_Stockyard_Tier2": {
+  "en": "A place for villagers to stockpile building materials such as logs, stone, and wood planks.",
+  "th": "สถานที่ให้ชาวบ้านกักตุนวัสดุก่อสร้าง เช่น ท่อนไม้ หิน และแผ่นไม้"
+ },
+ "BuildersData_Description_StorageBuilding": {
+  "en": "Serves as a place to store goods produced by the settlement.",
+  "th": "ทำหน้าที่เป็นสถานที่เก็บสินค้าที่ผลิตโดยถิ่นฐาน"
+ },
+ "BuildersData_Description_StorageDepot": {
+  "en": "A storage structure used to store all items.",
+  "th": "สิ่งก่อสร้างสำหรับเก็บของทุกชนิด"
+ },
+ "BuildersData_Description_StorageDepot_Tier2": {
+  "en": "A storage structure used to store all items.",
+  "th": "สิ่งก่อสร้างสำหรับเก็บของทุกชนิด"
+ },
+ "BuildersData_Description_Storehouse": {
+  "en": "A large storage structure used to store all items.",
+  "th": "สิ่งก่อสร้างขนาดใหญ่สำหรับเก็บของทุกชนิด"
+ },
+ "BuildersData_Description_Storehouse_Tier2": {
+  "en": "A large storage structure used to store all items.",
+  "th": "สิ่งก่อสร้างขนาดใหญ่สำหรับเก็บของทุกชนิด"
+ },
+ "BuildersData_Description_SupplyWagon": {
+  "en": "Serves as a place to store goods produced by the settlement.",
+  "th": "ทำหน้าที่เป็นสถานที่เก็บสินค้าที่ผลิตโดยถิ่นฐาน"
+ },
+ "BuildersData_Description_Tannery": {
+  "en": "Cures animal hides, acquired from hunting or slaughtering cattle, and turns them into coats that help villagers work outside and survive longer in cold weather. Coats also provide some level of protection from animal attacks.",
+  "th": "โรงฟอกหนังถนอมหนังสัตว์ที่ได้จากการล่าสัตว์หรือการฆ่าวัว และแปรรูปเป็นเสื้อหนังสัตว์ที่ช่วยให้ชาวบ้านทำงานกลางแจ้งและอยู่รอดในอากาศหนาวได้นานขึ้น เสื้อหนังสัตว์ช่วยป้องกันการโจมตีจากสัตว์ได้ในระดับหนึ่งด้วย"
+ },
+ "BuildersData_Description_Temple": {
+  "en": "The central place of worship for the settlement that provides Spirituality for the villagers. Sacred relics are stored and maintained here.",
+  "th": "สถานที่สักการะหลักของถิ่นฐานที่มอบจิตวิญญาณให้ชาวบ้าน ที่นี่ใช้เก็บรักษาและดูแลวัตถุโบราณศักดิ์สิทธิ์"
+ },
+ "BuildersData_Description_Temple_Tier2": {
+  "en": "The central place of worship for the settlement that provides Spirituality for the villagers. Sacred relics are stored and maintained here.",
+  "th": "สถานที่สักการะหลักของถิ่นฐานที่มอบจิตวิญญาณให้ชาวบ้าน ที่นี่ใช้เก็บรักษาและดูแลวัตถุโบราณศักดิ์สิทธิ์"
+ },
+ "BuildersData_Description_TemporaryShelter": {
+  "en": "A temporary shelter that can be stocked with food and supplies allowing workers that are far from their residence to work longer before returning home.",
+  "th": "ที่พักชั่วคราวที่สามารถเก็บสต็อกอาหารและเสบียงไว้ได้ ทำให้แรงงานที่อยู่ไกลจากที่พักอาศัยทำงานได้นานขึ้นก่อนกลับบ้าน"
+ },
+ "BuildersData_Description_Theater": {
+  "en": "This theater provides entertainment that your villagers desire. Entertained villagers are happy villagers.",
+  "th": "โรงละครนี้มอบความบันเทิงตามที่ชาวบ้านต้องการ ชาวบ้านที่มีความบันเทิงคือชาวบ้านที่มีความสุข"
+ },
+ "BuildersData_Description_Theater_Tier4": {
+  "en": "This grand theater provides entertainment that your villagers desire. Entertained villagers are happy villagers.",
+  "th": "โรงละครโอ่อ่านี้มอบความบันเทิงตามที่ชาวบ้านต้องการ ชาวบ้านที่มีความบันเทิงคือชาวบ้านที่มีความสุข"
+ },
+ "BuildersData_Description_TowerLookout": {
+  "en": "The lookout tower defends the surrounding area against hostile threats. It must be manned by guards, who do extra damage when attacking from this high vantage point.",
+  "th": "หอคอยตรวจการณ์ปกป้องพื้นที่โดยรอบจากภัยคุกคามของศัตรู ต้องมีทหารยามประจำการ ซึ่งจะสร้างความเสียหายเพิ่มขึ้นเมื่อโจมตีจากจุดสูงนี้"
+ },
+ "BuildersData_Description_TowerLookout_Tier2": {
+  "en": "The watch tower defends the surrounding area against hostile threats. It must be manned by guards, who do extra damage when attacking from this high vantage point.",
+  "th": "หอคอยเฝ้าระวังปกป้องพื้นที่โดยรอบจากภัยคุกคามของศัตรู ต้องมีทหารยามประจำการ ซึ่งจะสร้างความเสียหายเพิ่มขึ้นเมื่อโจมตีจากจุดสูงนี้"
+ },
+ "BuildersData_Description_TowerLookout_Tier3": {
+  "en": "The battlement tower defends the surrounding area against hostile threats. It must be manned by guards, who do extra damage when attacking from this high vantage point.",
+  "th": "หอคอยเชิงเทินปกป้องพื้นที่โดยรอบจากภัยคุกคามของศัตรู ต้องมีทหารยามประจำการ ซึ่งจะสร้างความเสียหายเพิ่มขึ้นเมื่อโจมตีจากจุดสูงนี้"
+ },
+ "BuildersData_Description_TownCenter": {
+  "en": "A hastily constructed meeting place for villagers.",
+  "th": "สถานที่พบปะที่สร้างขึ้นอย่างเร่งรีบสำหรับชาวบ้าน"
+ },
+ "BuildersData_Description_TownCenter_Tier2": {
+  "en": "A well-built meeting place for villagers.",
+  "th": "สถานที่พบปะที่สร้างอย่างดีสำหรับชาวบ้าน"
+ },
+ "BuildersData_Description_TownCenter_Tier3": {
+  "en": "A fine meeting place for villagers.",
+  "th": "สถานที่พบปะอันงดงามสำหรับชาวบ้าน"
+ },
+ "BuildersData_Description_TownCenter_Tier4": {
+  "en": "A high-end meeting place for villagers.",
+  "th": "สถานที่พบปะระดับสูงสำหรับชาวบ้าน"
+ },
+ "BuildersData_Description_TradingPost": {
+  "en": "A building where goods are stocked to sell and trade with visiting merchants.",
+  "th": "อาคารที่จัดเก็บสินค้าไว้ขายและแลกเปลี่ยนกับพ่อค้าที่มาเยือน"
+ },
+ "BuildersData_Description_TradingPost_Tier2": {
+  "en": "A building where goods are stocked to sell and trade with visiting merchants.",
+  "th": "อาคารที่จัดเก็บสินค้าไว้ขายและแลกเปลี่ยนกับพ่อค้าที่มาเยือน"
+ },
+ "BuildersData_Description_Treasury": {
+  "en": "A secure repository for the town's gold.",
+  "th": "คลังเก็บทองที่ปลอดภัยของเมือง"
+ },
+ "BuildersData_Description_WagonShop": {
+  "en": "A workshop where transport wagons are manufactured. Wagons can be used by villagers to efficiently transport goods from mines, pits, and work camps to town storage.",
+  "th": "โรงงานที่ผลิตเกวียนขนส่ง ชาวบ้านสามารถใช้เกวียนขนส่งขนย้ายสินค้าจากเหมือง บ่อขุด และค่ายงานไปยังคลังเก็บของของเมืองได้อย่างมีประสิทธิภาพ"
+ },
+ "BuildersData_Description_WallFence": {
+  "en": "A low wooden fence, great for keeping animals away from crops or predators away from livestock. Costs are per 5m length of fence.",
+  "th": "รั้วไม้เตี้ย เหมาะสำหรับกั้นสัตว์ไม่ให้เข้าใกล้พืชผลหรือกั้นนักล่าไม่ให้เข้าใกล้ปศุสัตว์ ค่าใช้จ่ายคิดตามความยาวรั้วทุก 5m"
+ },
+ "BuildersData_Description_WallFenceGate": {
+  "en": "Fence gates allows friendly forces to enter and exit the village freely but closes to keep out enemies.",
+  "th": "ประตูรั้วช่วยให้กองกำลังฝ่ายเดียวกันเข้าออกหมู่บ้านได้อย่างอิสระ แต่จะปิดเพื่อสกัดข้าศึก"
+ },
+ "BuildersData_Description_WallFieldstone": {
+  "en": "A sturdy low wall that can be used to keep animals away from crops, or predators away from livestock. Costs are per 5m length of wall.",
+  "th": "รั้วหินเตี้ยที่แข็งแรง ใช้กั้นสัตว์ไม่ให้เข้าใกล้พืชผล หรือกั้นนักล่าไม่ให้เข้าใกล้ปศุสัตว์ ค่าใช้จ่ายคิดตามความยาวรั้วทุก 5m"
+ },
+ "BuildersData_Description_WallFortified": {
+  "en": "Fortified walls obstruct the approach of enemies, making it difficult for raiders to enter your village and giving defenders time to react. They are stonger than any other wall type. Costs are per 5m length of wall.",
+  "th": "กำแพงปราการขัดขวางการเข้าใกล้ของศัตรู ทำให้โจรเข้าหมู่บ้านได้ยากและให้เวลาผู้ป้องกันได้ตอบสนอง ทนทานกว่ากำแพงชนิดอื่นทั้งหมด ค่าใช้จ่ายคิดต่อความยาวกำแพงทุก 5m"
+ },
+ "BuildersData_Description_WallFortifiedGate": {
+  "en": "The fortified gate allows friendly forces to enter and exit the village freely but closes to keep out enemies.",
+  "th": "ประตูปราการช่วยให้กองกำลังฝ่ายเดียวกันเข้าออกหมู่บ้านได้อย่างอิสระ แต่จะปิดเพื่อกันศัตรูไม่ให้เข้ามา"
+ },
+ "BuildersData_Description_WallFortifiedGateWide": {
+  "en": "The wide fortified gate allows friendly forces to enter and exit the village freely but closes to keep out enemies.",
+  "th": "ประตูปราการแบบกว้างช่วยให้กองกำลังฝ่ายเดียวกันเข้าออกหมู่บ้านได้อย่างอิสระ แต่จะปิดเพื่อกันศัตรูไม่ให้เข้ามา"
+ },
+ "BuildersData_Description_WallHedge": {
+  "en": "A hedge fence that can keep animals away from crops or predators away from livestock. Costs are per 5m length of fence.",
+  "th": "รั้วพุ่มไม้ที่ช่วยกั้นสัตว์ไม่ให้เข้าใกล้พืชผล หรือกันสัตว์นักล่าไม่ให้เข้าใกล้ปศุสัตว์ ค่าใช้จ่ายคิดต่อความยาวรั้วทุก 5m"
+ },
+ "BuildersData_Description_WallHedgeGate": {
+  "en": "A hedge gate that allows friendly forces to enter and exit the village freely but closes to keep out enemies.",
+  "th": "ประตูพุ่มไม้ที่ช่วยให้กองกำลังฝ่ายเดียวกันเข้าออกหมู่บ้านได้อย่างอิสระ แต่จะปิดเพื่อกันศัตรูไม่ให้เข้ามา"
+ },
+ "BuildersData_Description_WallIron": {
+  "en": "A wrought iron fence that can keep animals away from crops or predators away from livestock. Costs are per 5m length of fence.",
+  "th": "รั้วเหล็กดัดที่ช่วยกั้นสัตว์ไม่ให้เข้าใกล้พืชผล หรือกันสัตว์นักล่าไม่ให้เข้าใกล้ปศุสัตว์ ค่าใช้จ่ายคิดต่อความยาวรั้วทุก 5m"
+ },
+ "BuildersData_Description_WallIronGate": {
+  "en": "A wrought iron gate that allows friendly forces to enter and exit the village freely but closes to keep out enemies.",
+  "th": "ประตูเหล็กดัดที่ช่วยให้กองกำลังฝ่ายเดียวกันเข้าออกหมู่บ้านได้อย่างอิสระ แต่จะปิดเพื่อกันศัตรูไม่ให้เข้ามา"
+ },
+ "BuildersData_Description_WallPalisade": {
+  "en": "Palisade walls obstruct the approach of enemies, making it difficult for raiders to enter your village and giving defenders time to react. Costs are per 5m length of wall.",
+  "th": "กำแพงไม้ระเนียดขัดขวางการเข้าใกล้ของศัตรู ทำให้โจรเข้าหมู่บ้านได้ยากและให้เวลาผู้ป้องกันได้ตอบสนอง ค่าใช้จ่ายคิดต่อความยาวกำแพงทุก 5m"
+ },
+ "BuildersData_Description_WallPalisadeGate": {
+  "en": "The palisade gate allows friendly forces to enter and exit the village freely but closes to keep out enemies.",
+  "th": "ประตูไม้ระเนียดช่วยให้กองกำลังฝ่ายเดียวกันเข้าออกหมู่บ้านได้อย่างอิสระ แต่จะปิดเพื่อกันศัตรูไม่ให้เข้ามา"
+ },
+ "BuildersData_Description_WallPalisadeGateWide": {
+  "en": "The wide palisade gate allows friendly forces to enter and exit the village freely but closes to keep out enemies.",
+  "th": "ประตูไม้ระเนียดแบบกว้างช่วยให้กองกำลังฝ่ายเดียวกันเข้าออกหมู่บ้านได้อย่างอิสระ แต่จะปิดเพื่อกันศัตรูไม่ให้เข้ามา"
+ },
+ "BuildersData_Description_WeaverBuilding": {
+  "en": "The weaver uses flax to produces linen clothing that helps villagers work outside and survive longer in cold weather.",
+  "th": "ช่างทอใช้แฟลกซ์ผลิตเสื้อผ้าลินินที่ช่วยให้ชาวบ้านทำงานกลางแจ้งและอยู่รอดได้นานขึ้นในสภาพอากาศหนาวเย็น"
+ },
+ "BuildersData_Description_Well": {
+  "en": "Wells provide clean drinking water, which is consumed by villagers, industry and is used to put out fires. Wells replenish over time based on ground water levels. Too many wells in one spot and lack of tree cover can cause the ground to dry out.",
+  "th": "บ่อน้ำให้น้ำดื่มสะอาด ซึ่งชาวบ้านและภาคอุตสาหกรรมใช้ และยังใช้ดับไฟ บ่อน้ำจะเติมน้ำกลับเมื่อเวลาผ่านไปตามระดับน้ำใต้ดิน หากมีบ่อน้ำมากเกินไปในจุดเดียวและขาดร่มไม้ อาจทำให้พื้นดินแห้งได้"
+ },
+ "BuildersData_Description_Well_Tier2": {
+  "en": "Improved Wells have higher water replenishment rate and contribute more to the desirability of nearby housing.",
+  "th": "บ่อน้ำแบบปรับปรุงมีอัตราการเติมน้ำที่สูงขึ้นและช่วยเพิ่มความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียงได้มากกว่า"
+ },
+ "BuildersData_Description_Windmill": {
+  "en": "A wind-powered grist mill where millers grind wheat into flour to be used in baking.",
+  "th": "โรงโม่แป้งพลังลมซึ่งคนโม่บดข้าวสาลีให้เป็นแป้งเพื่อใช้ในการอบ"
+ },
+ "BuildersData_Description_WoodCutterBuilding": {
+  "en": "Produces firewood to heat homes during winter and as fuel for industry.",
+  "th": "ผลิตฟืนเพื่อให้ความอบอุ่นแก่บ้านเรือนในฤดูหนาวและใช้เป็นเชื้อเพลิงสำหรับภาคอุตสาหกรรม"
+ },
+ "BuildersData_Description_WoodCutterBuilding_Tier2": {
+  "en": "Produces firewood to heat homes during winter and as fuel for industry.",
+  "th": "ผลิตฟืนเพื่อให้ความอบอุ่นแก่บ้านเรือนในฤดูหนาวและใช้เป็นเชื้อเพลิงสำหรับภาคอุตสาหกรรม"
+ },
+ "BuildersData_Description_WoodenBridge": {
+  "en": "Bridges allow pathing over water to other landmasses. Costs are per bridge segment.",
+  "th": "สะพานช่วยให้เดินทางข้ามน้ำไปยังผืนแผ่นดินอื่นได้ ค่าใช้จ่ายคิดต่อช่วงสะพาน"
+ },
+ "BuildersData_Description_WorkCamp": {
+  "en": "Work camps are used to continously harvest wood and stone. Laborers assigned to the camp will deposit materials at the work camp where a wagon can collect it  and haul it to town much more efficiently. Temporary shelters built near remote work sites can further increase efficiency.",
+  "th": "ค่ายงานใช้ตัดไม้และเก็บหินอย่างต่อเนื่อง กรรมกรที่ได้รับมอบหมายให้ประจำค่ายจะนำวัสดุไปกองไว้ที่ค่ายงาน ซึ่งเกวียนสามารถมารวบรวมและขนส่งไปยังเมืองได้อย่างมีประสิทธิภาพกว่ามาก ที่พักชั่วคราวที่สร้างใกล้พื้นที่ทำงานห่างไกลสามารถเพิ่มประสิทธิภาพได้อีก"
+ },
+ "BuildersData_Description_WorkCamp_Tier2": {
+  "en": "Work camps are used to continously harvest wood and stone and replant trees. Laborers assigned to the camp will deposit materials at the work camp where a wagon can collect it  and haul it to town much more efficiently. Temporary shelters built near remote work sites can further increase efficiency.",
+  "th": "ค่ายงานใช้ตัดไม้และเก็บหินอย่างต่อเนื่องและปลูกต้นไม้ทดแทน กรรมกรที่ได้รับมอบหมายให้ประจำค่ายจะนำวัสดุไปกองไว้ที่ค่ายงาน ซึ่งเกวียนสามารถมารวบรวมและขนส่งไปยังเมืองได้อย่างมีประสิทธิภาพกว่ามาก ที่พักชั่วคราวที่สร้างใกล้พื้นที่ทำงานห่างไกลสามารถเพิ่มประสิทธิภาพได้อีก"
+ }
+}
