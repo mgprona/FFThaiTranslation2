@@ -1,0 +1,714 @@
+{
+ "ItemDescriptionSingular_AnimalTrap": {
+  "en": "Animal Trap",
+  "th": "กับดักสัตว์"
+ },
+ "ItemDescriptionSingular_Arrow": {
+  "en": "Arrow",
+  "th": "ลูกธนู"
+ },
+ "ItemDescriptionSingular_Barrel": {
+  "en": "Barrel",
+  "th": "ถังไม้"
+ },
+ "ItemDescriptionSingular_Basket": {
+  "en": "Basket",
+  "th": "ตะกร้า"
+ },
+ "ItemDescriptionSingular_Beans": {
+  "en": "Beans",
+  "th": "ถั่ว"
+ },
+ "ItemDescriptionSingular_Beer": {
+  "en": "Beer",
+  "th": "เบียร์"
+ },
+ "ItemDescriptionSingular_Berries": {
+  "en": "Berry",
+  "th": "เบอร์รี"
+ },
+ "ItemDescriptionSingular_BoarCarcass": {
+  "en": "Boar Carcass",
+  "th": "ซากหมูป่า"
+ },
+ "ItemDescriptionSingular_Books": {
+  "en": "Book",
+  "th": "หนังสือ"
+ },
+ "ItemDescriptionSingular_Bow": {
+  "en": "Bow",
+  "th": "ธนู"
+ },
+ "ItemDescriptionSingular_Bread": {
+  "en": "Bread",
+  "th": "ขนมปัง"
+ },
+ "ItemDescriptionSingular_Brick": {
+  "en": "Brick",
+  "th": "อิฐ"
+ },
+ "ItemDescriptionSingular_Candle": {
+  "en": "Candle",
+  "th": "เทียน"
+ },
+ "ItemDescriptionSingular_Carcass": {
+  "en": "Carcass",
+  "th": "ซากสัตว์"
+ },
+ "ItemDescriptionSingular_Cat": {
+  "en": "Cat",
+  "th": "แมว"
+ },
+ "ItemDescriptionSingular_Charcoal": {
+  "en": "Charcoal",
+  "th": "ถ่านไม้"
+ },
+ "ItemDescriptionSingular_Cheese": {
+  "en": "Cheese",
+  "th": "ชีส"
+ },
+ "ItemDescriptionSingular_Chicken": {
+  "en": "Chicken",
+  "th": "ไก่"
+ },
+ "ItemDescriptionSingular_Clay": {
+  "en": "Clay",
+  "th": "ดินเหนียว"
+ },
+ "ItemDescriptionSingular_Clover": {
+  "en": "Clover",
+  "th": "โคลเวอร์"
+ },
+ "ItemDescriptionSingular_Coal": {
+  "en": "Coal",
+  "th": "ถ่านหิน"
+ },
+ "ItemDescriptionSingular_Cow": {
+  "en": "Cow",
+  "th": "วัว"
+ },
+ "ItemDescriptionSingular_Crossbow": {
+  "en": "Crossbow",
+  "th": "หน้าไม้"
+ },
+ "ItemDescriptionSingular_DeceasedVillager": {
+  "en": "Deceased Villager",
+  "th": "ชาวบ้านที่เสียชีวิต"
+ },
+ "ItemDescriptionSingular_Dog": {
+  "en": "Dog",
+  "th": "สุนัข"
+ },
+ "ItemDescriptionSingular_Eggs": {
+  "en": "Egg",
+  "th": "ไข่"
+ },
+ "ItemDescriptionSingular_Firewood": {
+  "en": "Firewood",
+  "th": "ฟืน"
+ },
+ "ItemDescriptionSingular_Fish": {
+  "en": "Fish",
+  "th": "ปลา"
+ },
+ "ItemDescriptionSingular_Flax": {
+  "en": "Flax Fiber",
+  "th": "เส้นใยแฟลกซ์"
+ },
+ "ItemDescriptionSingular_Flour": {
+  "en": "Flour",
+  "th": "แป้ง"
+ },
+ "ItemDescriptionSingular_Fruit": {
+  "en": "Fruit",
+  "th": "ผลไม้"
+ },
+ "ItemDescriptionSingular_Furniture": {
+  "en": "Furniture",
+  "th": "เฟอร์นิเจอร์"
+ },
+ "ItemDescriptionSingular_Glass": {
+  "en": "Glassware",
+  "th": "เครื่องแก้ว"
+ },
+ "ItemDescriptionSingular_Goat": {
+  "en": "Goat",
+  "th": "แพะ"
+ },
+ "ItemDescriptionSingular_GoldIngot": {
+  "en": "Gold Ingot",
+  "th": "ทองแท่ง"
+ },
+ "ItemDescriptionSingular_GoldOre": {
+  "en": "Gold Ore",
+  "th": "แร่ทอง"
+ },
+ "ItemDescriptionSingular_Grain": {
+  "en": "Grain",
+  "th": "ธัญพืช"
+ },
+ "ItemDescriptionSingular_Greens": {
+  "en": "Greens",
+  "th": "ผักใบเขียว"
+ },
+ "ItemDescriptionSingular_Hauberk": {
+  "en": "Hauberk",
+  "th": "เสื้อเกราะโซ่"
+ },
+ "ItemDescriptionSingular_Hay": {
+  "en": "Hay",
+  "th": "หญ้าแห้ง"
+ },
+ "ItemDescriptionSingular_HealthyCarcass": {
+  "en": "Healthy Carcass",
+  "th": "ซากสัตว์แข็งแรง"
+ },
+ "ItemDescriptionSingular_HeavyTool": {
+  "en": "Heavy Tool",
+  "th": "เครื่องมือหนัก"
+ },
+ "ItemDescriptionSingular_HeavyWeapon": {
+  "en": "Heavy Weapon",
+  "th": "อาวุธหนัก"
+ },
+ "ItemDescriptionSingular_Herbs": {
+  "en": "Herb",
+  "th": "สมุนไพร"
+ },
+ "ItemDescriptionSingular_Hide": {
+  "en": "Pelt",
+  "th": "หนังสัตว์"
+ },
+ "ItemDescriptionSingular_HideCoat": {
+  "en": "Hide Coat",
+  "th": "เสื้อหนังสัตว์"
+ },
+ "ItemDescriptionSingular_Honey": {
+  "en": "Honey",
+  "th": "น้ำผึ้ง"
+ },
+ "ItemDescriptionSingular_Horse": {
+  "en": "Horse",
+  "th": "ม้า"
+ },
+ "ItemDescriptionSingular_Iron": {
+  "en": "Iron",
+  "th": "เหล็ก"
+ },
+ "ItemDescriptionSingular_IronOre": {
+  "en": "Iron Ore",
+  "th": "แร่เหล็ก"
+ },
+ "ItemDescriptionSingular_KnowledgeTome": {
+  "en": "<color=#B87333>Tome of Knowledge</color> which immediately triggers a new discovery when acquired",
+  "th": "<color=#B87333>คัมภีร์แห่งความรู้</color> ซึ่งกระตุ้นการค้นพบใหม่ทันทีเมื่อได้รับ"
+ },
+ "ItemDescriptionSingular_LinenClothes": {
+  "en": "Linen Clothes",
+  "th": "เสื้อผ้าลินิน"
+ },
+ "ItemDescriptionSingular_Logs": {
+  "en": "Log",
+  "th": "ท่อนไม้"
+ },
+ "ItemDescriptionSingular_Meat": {
+  "en": "Meat",
+  "th": "เนื้อ"
+ },
+ "ItemDescriptionSingular_Medicine": {
+  "en": "Medicine",
+  "th": "ยา"
+ },
+ "ItemDescriptionSingular_Milk": {
+  "en": "Milk",
+  "th": "นม"
+ },
+ "ItemDescriptionSingular_Mushroom": {
+  "en": "Mushroom",
+  "th": "เห็ด"
+ },
+ "ItemDescriptionSingular_Nuts": {
+  "en": "Nut",
+  "th": "ถั่วเปลือกแข็ง"
+ },
+ "ItemDescriptionSingular_Paper": {
+  "en": "Paper",
+  "th": "กระดาษ"
+ },
+ "ItemDescriptionSingular_Pastry": {
+  "en": "Pastry",
+  "th": "ขนมอบ"
+ },
+ "ItemDescriptionSingular_Planks": {
+  "en": "Wood Plank",
+  "th": "แผ่นไม้"
+ },
+ "ItemDescriptionSingular_Platemail": {
+  "en": "Platemail Armor",
+  "th": "เกราะแผ่นเหล็ก"
+ },
+ "ItemDescriptionSingular_Pottery": {
+  "en": "Pottery",
+  "th": "เครื่องปั้นดินเผา"
+ },
+ "ItemDescriptionSingular_PreservedVeg": {
+  "en": "Preserved Vegetables",
+  "th": "ผักดอง"
+ },
+ "ItemDescriptionSingular_Preserves": {
+  "en": "Preserves",
+  "th": "ผลไม้ถนอมอาหาร"
+ },
+ "ItemDescriptionSingular_RootVegetable": {
+  "en": "Root Vegetable",
+  "th": "พืชหัว"
+ },
+ "ItemDescriptionSingular_Roots": {
+  "en": "Medicinal Root",
+  "th": "รากสมุนไพร"
+ },
+ "ItemDescriptionSingular_Sand": {
+  "en": "Sand",
+  "th": "ทราย"
+ },
+ "ItemDescriptionSingular_Shield": {
+  "en": "Shield",
+  "th": "โล่"
+ },
+ "ItemDescriptionSingular_Shoes": {
+  "en": "Pair of Shoes",
+  "th": "รองเท้าหนึ่งคู่"
+ },
+ "ItemDescriptionSingular_SimpleWeapon": {
+  "en": "Crude Weapon",
+  "th": "อาวุธคุณภาพต่ำ"
+ },
+ "ItemDescriptionSingular_SmallCarcass": {
+  "en": "Small Carcass",
+  "th": "ซากสัตว์เล็ก"
+ },
+ "ItemDescriptionSingular_SmokedFish": {
+  "en": "Smoked Fish",
+  "th": "ปลารมควัน"
+ },
+ "ItemDescriptionSingular_SmokedMeat": {
+  "en": "Smoked Meat",
+  "th": "เนื้อรมควัน"
+ },
+ "ItemDescriptionSingular_Soap": {
+  "en": "Bar of Soap",
+  "th": "สบู่หนึ่งก้อน"
+ },
+ "ItemDescriptionSingular_Spice": {
+  "en": "Spice",
+  "th": "เครื่องเทศ"
+ },
+ "ItemDescriptionSingular_Stone": {
+  "en": "Stone",
+  "th": "หิน"
+ },
+ "ItemDescriptionSingular_Tallow": {
+  "en": "Tallow",
+  "th": "ไขมันสัตว์"
+ },
+ "ItemDescriptionSingular_Tool": {
+  "en": "Tool",
+  "th": "เครื่องมือ"
+ },
+ "ItemDescriptionSingular_UnhealthyCarcass": {
+  "en": "Unhealthy Carcass",
+  "th": "ซากสัตว์อ่อนแอ"
+ },
+ "ItemDescriptionSingular_Water": {
+  "en": "Water",
+  "th": "น้ำ"
+ },
+ "ItemDescriptionSingular_Wax": {
+  "en": "Wax",
+  "th": "ขี้ผึ้ง"
+ },
+ "ItemDescriptionSingular_Weapon": {
+  "en": "Weapon",
+  "th": "อาวุธ"
+ },
+ "ItemDescriptionSingular_WheatBeer": {
+  "en": "Wheat Beer",
+  "th": "เบียร์ข้าวสาลี"
+ },
+ "ItemDescriptionSingular_Willow": {
+  "en": "Willow",
+  "th": "วิลโลว์"
+ },
+ "ItemDescriptionSingular_WolfCarcass": {
+  "en": "Wolf Carcass",
+  "th": "ซากหมาป่า"
+ },
+ "ItemDescriptionSingular_Work": {
+  "en": "Work",
+  "th": "งาน"
+ },
+ "ItemDescription_AnimalTrap": {
+  "en": "Animal Traps",
+  "th": "กับดักสัตว์"
+ },
+ "ItemDescription_Arrow": {
+  "en": "Arrows",
+  "th": "ลูกธนู"
+ },
+ "ItemDescription_Barrel": {
+  "en": "Barrels",
+  "th": "ถังไม้"
+ },
+ "ItemDescription_Basket": {
+  "en": "Baskets",
+  "th": "ตะกร้า"
+ },
+ "ItemDescription_Beans": {
+  "en": "Beans",
+  "th": "ถั่ว"
+ },
+ "ItemDescription_Beer": {
+  "en": "Beer",
+  "th": "เบียร์"
+ },
+ "ItemDescription_Berries": {
+  "en": "Berries",
+  "th": "เบอร์รี"
+ },
+ "ItemDescription_BoarCarcass": {
+  "en": "Boar Carcasses",
+  "th": "ซากหมูป่า"
+ },
+ "ItemDescription_Books": {
+  "en": "Books",
+  "th": "หนังสือ"
+ },
+ "ItemDescription_Bow": {
+  "en": "Bows",
+  "th": "ธนู"
+ },
+ "ItemDescription_Bread": {
+  "en": "Bread",
+  "th": "ขนมปัง"
+ },
+ "ItemDescription_Brick": {
+  "en": "Bricks",
+  "th": "อิฐ"
+ },
+ "ItemDescription_Candle": {
+  "en": "Candles",
+  "th": "เทียน"
+ },
+ "ItemDescription_Carcass": {
+  "en": "Carcasses",
+  "th": "ซากสัตว์"
+ },
+ "ItemDescription_Cat": {
+  "en": "Cats",
+  "th": "แมว"
+ },
+ "ItemDescription_Cheese": {
+  "en": "Cheese",
+  "th": "ชีส"
+ },
+ "ItemDescription_Chicken": {
+  "en": "Chickens",
+  "th": "ไก่"
+ },
+ "ItemDescription_Clay": {
+  "en": "Clay",
+  "th": "ดินเหนียว"
+ },
+ "ItemDescription_Clover": {
+  "en": "Clover",
+  "th": "โคลเวอร์"
+ },
+ "ItemDescription_Coal": {
+  "en": "Coal",
+  "th": "ถ่านหิน"
+ },
+ "ItemDescription_Compost": {
+  "en": "Compost",
+  "th": "ปุ๋ยหมัก"
+ },
+ "ItemDescription_Cow": {
+  "en": "Cows",
+  "th": "วัว"
+ },
+ "ItemDescription_Crossbow": {
+  "en": "Crossbows",
+  "th": "หน้าไม้"
+ },
+ "ItemDescription_DeceasedVillager": {
+  "en": "Deceased Villagers",
+  "th": "ชาวบ้านที่เสียชีวิต"
+ },
+ "ItemDescription_Dog": {
+  "en": "Dogs",
+  "th": "สุนัข"
+ },
+ "ItemDescription_Eggs": {
+  "en": "Eggs",
+  "th": "ไข่"
+ },
+ "ItemDescription_Firewood": {
+  "en": "Firewood",
+  "th": "ฟืน"
+ },
+ "ItemDescription_Fish": {
+  "en": "Fish",
+  "th": "ปลา"
+ },
+ "ItemDescription_Flax": {
+  "en": "Flax Fiber",
+  "th": "เส้นใยแฟลกซ์"
+ },
+ "ItemDescription_Flour": {
+  "en": "Flour",
+  "th": "แป้ง"
+ },
+ "ItemDescription_Fruit": {
+  "en": "Fruit",
+  "th": "ผลไม้"
+ },
+ "ItemDescription_Furniture": {
+  "en": "Furniture",
+  "th": "เฟอร์นิเจอร์"
+ },
+ "ItemDescription_Glass": {
+  "en": "Glassware",
+  "th": "เครื่องแก้ว"
+ },
+ "ItemDescription_Goat": {
+  "en": "Goats",
+  "th": "แพะ"
+ },
+ "ItemDescription_GoldIngot": {
+  "en": "Gold Ingots",
+  "th": "ทองแท่ง"
+ },
+ "ItemDescription_GoldOre": {
+  "en": "Gold Ore",
+  "th": "แร่ทอง"
+ },
+ "ItemDescription_Grain": {
+  "en": "Grain",
+  "th": "ธัญพืช"
+ },
+ "ItemDescription_Greens": {
+  "en": "Greens",
+  "th": "ผักใบเขียว"
+ },
+ "ItemDescription_Hauberk": {
+  "en": "Hauberks",
+  "th": "เสื้อเกราะโซ่"
+ },
+ "ItemDescription_Hay": {
+  "en": "Hay",
+  "th": "หญ้าแห้ง"
+ },
+ "ItemDescription_HealthyCarcass": {
+  "en": "Healthy Carcass",
+  "th": "ซากสัตว์แข็งแรง"
+ },
+ "ItemDescription_HeavyTool": {
+  "en": "Heavy Tools",
+  "th": "เครื่องมือหนัก"
+ },
+ "ItemDescription_HeavyWeapon": {
+  "en": "Heavy Weapons",
+  "th": "อาวุธหนัก"
+ },
+ "ItemDescription_Herbs": {
+  "en": "Herbs",
+  "th": "สมุนไพร"
+ },
+ "ItemDescription_Hide": {
+  "en": "Pelts",
+  "th": "หนังสัตว์"
+ },
+ "ItemDescription_HideCoat": {
+  "en": "Hide Coats",
+  "th": "เสื้อหนังสัตว์"
+ },
+ "ItemDescription_Honey": {
+  "en": "Honey",
+  "th": "น้ำผึ้ง"
+ },
+ "ItemDescription_Horse": {
+  "en": "Horses",
+  "th": "ม้า"
+ },
+ "ItemDescription_Iron": {
+  "en": "Iron",
+  "th": "เหล็ก"
+ },
+ "ItemDescription_IronOre": {
+  "en": "Iron Ore",
+  "th": "แร่เหล็ก"
+ },
+ "ItemDescription_KnowledgeTome": {
+  "en": "<color=#B87333>Tome of Knowledge</color> which immediately triggers a new discovery when acquired",
+  "th": "<color=#B87333>คัมภีร์แห่งความรู้</color> ซึ่งกระตุ้นการค้นพบใหม่ทันทีเมื่อได้รับ"
+ },
+ "ItemDescription_LinenClothes": {
+  "en": "Linen Clothes",
+  "th": "เสื้อผ้าลินิน"
+ },
+ "ItemDescription_LivestockToMilk": {
+  "en": "Cow to milk",
+  "th": "วัวสำหรับรีดนม"
+ },
+ "ItemDescription_Logs": {
+  "en": "Logs",
+  "th": "ท่อนไม้"
+ },
+ "ItemDescription_Meat": {
+  "en": "Meat",
+  "th": "เนื้อ"
+ },
+ "ItemDescription_Medicine": {
+  "en": "Medicine",
+  "th": "ยา"
+ },
+ "ItemDescription_Milk": {
+  "en": "Milk",
+  "th": "นม"
+ },
+ "ItemDescription_Mushroom": {
+  "en": "Mushrooms",
+  "th": "เห็ด"
+ },
+ "ItemDescription_Nuts": {
+  "en": "Nuts",
+  "th": "ถั่วเปลือกแข็ง"
+ },
+ "ItemDescription_Paper": {
+  "en": "Paper",
+  "th": "กระดาษ"
+ },
+ "ItemDescription_Pastry": {
+  "en": "Pastries",
+  "th": "ขนมอบ"
+ },
+ "ItemDescription_Planks": {
+  "en": "Wood Planks",
+  "th": "แผ่นไม้"
+ },
+ "ItemDescription_Platemail": {
+  "en": "Platemail Armor",
+  "th": "เกราะแผ่นเหล็ก"
+ },
+ "ItemDescription_Poop": {
+  "en": "Waste",
+  "th": "ของเสีย"
+ },
+ "ItemDescription_Pottery": {
+  "en": "Pottery",
+  "th": "เครื่องปั้นดินเผา"
+ },
+ "ItemDescription_PreservedVeg": {
+  "en": "Preserved Vegetables",
+  "th": "ผักดอง"
+ },
+ "ItemDescription_Preserves": {
+  "en": "Preserves",
+  "th": "ผลไม้ถนอมอาหาร"
+ },
+ "ItemDescription_RootVegetable": {
+  "en": "Root Vegetables",
+  "th": "พืชหัว"
+ },
+ "ItemDescription_Roots": {
+  "en": "Medicinal Roots",
+  "th": "รากสมุนไพร"
+ },
+ "ItemDescription_Sand": {
+  "en": "Sand",
+  "th": "ทราย"
+ },
+ "ItemDescription_Shield": {
+  "en": "Shields",
+  "th": "โล่"
+ },
+ "ItemDescription_Shoes": {
+  "en": "Shoes",
+  "th": "รองเท้า"
+ },
+ "ItemDescription_SicklyCarcass": {
+  "en": "Sickly Carcass",
+  "th": "ซากสัตว์ป่วย"
+ },
+ "ItemDescription_SimpleWeapon": {
+  "en": "Crude Weapons",
+  "th": "อาวุธคุณภาพต่ำ"
+ },
+ "ItemDescription_SmallCarcass": {
+  "en": "Small Carcass",
+  "th": "ซากสัตว์เล็ก"
+ },
+ "ItemDescription_SmokedFish": {
+  "en": "Smoked Fish",
+  "th": "ปลารมควัน"
+ },
+ "ItemDescription_SmokedMeat": {
+  "en": "Smoked Meat",
+  "th": "เนื้อรมควัน"
+ },
+ "ItemDescription_Soap": {
+  "en": "Soap",
+  "th": "สบู่"
+ },
+ "ItemDescription_Spice": {
+  "en": "Spices",
+  "th": "เครื่องเทศ"
+ },
+ "ItemDescription_Stone": {
+  "en": "Stone",
+  "th": "หิน"
+ },
+ "ItemDescription_Tallow": {
+  "en": "Tallow",
+  "th": "ไขมันสัตว์"
+ },
+ "ItemDescription_Tool": {
+  "en": "Tools",
+  "th": "เครื่องมือ"
+ },
+ "ItemDescription_TransportWagon": {
+  "en": "Transport Wagon",
+  "th": "เกวียนขนส่ง"
+ },
+ "ItemDescription_UnhealthyCarcass": {
+  "en": "Unhealthy Carcass",
+  "th": "ซากสัตว์อ่อนแอ"
+ },
+ "ItemDescription_Water": {
+  "en": "Water",
+  "th": "น้ำ"
+ },
+ "ItemDescription_Wax": {
+  "en": "Wax",
+  "th": "ขี้ผึ้ง"
+ },
+ "ItemDescription_Weapon": {
+  "en": "Weapons",
+  "th": "อาวุธ"
+ },
+ "ItemDescription_WheatBeer": {
+  "en": "Beer",
+  "th": "เบียร์"
+ },
+ "ItemDescription_Willow": {
+  "en": "Willow",
+  "th": "วิลโลว์"
+ },
+ "ItemDescription_WolfCarcass": {
+  "en": "Wolf Carcasses",
+  "th": "ซากหมาป่า"
+ },
+ "ItemDescription_Work": {
+  "en": "Work",
+  "th": "งาน"
+ }
+}

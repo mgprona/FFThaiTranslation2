@@ -1,0 +1,502 @@
+{
+ "ControlDisplay_AddAnchor": {
+  "en": "Add Anchor:",
+  "th": "เพิ่มจุดยึด:"
+ },
+ "ControlDisplay_AttackMove": {
+  "en": "Attack Move:",
+  "th": "เคลื่อนที่โจมตี:"
+ },
+ "ControlDisplay_BeginPlacement": {
+  "en": "Begin Placement:",
+  "th": "เริ่มวาง:"
+ },
+ "ControlDisplay_Cancel": {
+  "en": "Cancel:",
+  "th": "ยกเลิก:"
+ },
+ "ControlDisplay_CancelPlacement": {
+  "en": "Cancel Placement:",
+  "th": "ยกเลิกการวาง:"
+ },
+ "ControlDisplay_ChangeVariant": {
+  "en": "Change Variant:",
+  "th": "เปลี่ยนรูปแบบ:"
+ },
+ "ControlDisplay_ConfirmPlacement": {
+  "en": "Confirm Placement:",
+  "th": "ยืนยันการวาง:"
+ },
+ "ControlDisplay_Deselect": {
+  "en": "Deselect:",
+  "th": "ยกเลิกการเลือก:"
+ },
+ "ControlDisplay_DeselectObjects": {
+  "en": "Deselect Objects:",
+  "th": "ยกเลิกการเลือกวัตถุ:"
+ },
+ "ControlDisplay_FormationEditing": {
+  "en": "Formation Editing:",
+  "th": "แก้ไขขบวนทัพ:"
+ },
+ "ControlDisplay_FormationSpacing": {
+  "en": "Formation Spacing:",
+  "th": "ระยะห่างขบวนทัพ:"
+ },
+ "ControlDisplay_Gamespeed": {
+  "en": "Game Speed:",
+  "th": "ความเร็วเกม:"
+ },
+ "ControlDisplay_HideWidgets": {
+  "en": "Hide Widgets:",
+  "th": "ซ่อนวิดเจ็ต:"
+ },
+ "ControlDisplay_MoveCamera": {
+  "en": "Move Camera:",
+  "th": "เลื่อนกล้อง:"
+ },
+ "ControlDisplay_Or": {
+  "en": "or",
+  "th": "หรือ"
+ },
+ "ControlDisplay_Pause": {
+  "en": "Pause:",
+  "th": "หยุดชั่วคราว:"
+ },
+ "ControlDisplay_PlaceTownCenter": {
+  "en": "Place Town Center:",
+  "th": "วางที่ทำการเมือง:"
+ },
+ "ControlDisplay_RotateCamera": {
+  "en": "Rotate Camera:",
+  "th": "หมุนกล้อง:"
+ },
+ "ControlDisplay_RotatePlaceable": {
+  "en": "Rotate Placeable:",
+  "th": "หมุนสิ่งที่กำลังวาง:"
+ },
+ "ControlDisplay_RotateZoomCamera": {
+  "en": "Rotate/Zoom Camera:",
+  "th": "หมุน/ซูมกล้อง:"
+ },
+ "ControlDisplay_Select": {
+  "en": "Select:",
+  "th": "เลือก:"
+ },
+ "ControlDisplay_SelectObjects": {
+  "en": "Select Objects:",
+  "th": "เลือกวัตถุ:"
+ },
+ "ControlDisplay_SetControlGroups": {
+  "en": "Set Control Groups:",
+  "th": "ตั้งกลุ่มควบคุม:"
+ },
+ "ControlDisplay_StraightenSpline": {
+  "en": "Straight Roads:",
+  "th": "ทำถนนให้ตรง:"
+ },
+ "ControlDisplay_Then": {
+  "en": "then",
+  "th": "แล้ว"
+ },
+ "ControlDisplay_ToggleFreeBuild": {
+  "en": "Toggle Build Mode:",
+  "th": "สลับโหมดสร้าง:"
+ },
+ "ControlDisplay_ToggleOverlays": {
+  "en": "Toggle Overlays:",
+  "th": "สลับโอเวอร์เลย์:"
+ },
+ "ControlDisplay_ToggleWidgets": {
+  "en": "Toggle Widgets:",
+  "th": "สลับวิดเจ็ต:"
+ },
+ "ControlDisplay_TopDownCamera": {
+  "en": "Top-down Camera:",
+  "th": "กล้องมองจากด้านบน:"
+ },
+ "ControlDisplay_ZoomCamera": {
+  "en": "Zoom Camera:",
+  "th": "ซูมกล้อง:"
+ },
+ "Hotkey_ControlGroup1": {
+  "en": "Control Group 1",
+  "th": "กลุ่มควบคุม 1"
+ },
+ "Hotkey_ControlGroup2": {
+  "en": "Control Group 2",
+  "th": "กลุ่มควบคุม 2"
+ },
+ "Hotkey_ControlGroup3": {
+  "en": "Control Group 3",
+  "th": "กลุ่มควบคุม 3"
+ },
+ "Hotkey_ControlGroup4": {
+  "en": "Control Group 4",
+  "th": "กลุ่มควบคุม 4"
+ },
+ "Hotkey_ControlGroup5": {
+  "en": "Control Group 5",
+  "th": "กลุ่มควบคุม 5"
+ },
+ "Hotkey_ControlGroup6": {
+  "en": "Control Group 6",
+  "th": "กลุ่มควบคุม 6"
+ },
+ "Hotkey_ControlGroup7": {
+  "en": "Control Group 7",
+  "th": "กลุ่มควบคุม 7"
+ },
+ "Hotkey_ControlGroup8": {
+  "en": "Control Group 8",
+  "th": "กลุ่มควบคุม 8"
+ },
+ "Hotkey_ControlGroup9": {
+  "en": "Control Group 9",
+  "th": "กลุ่มควบคุม 9"
+ },
+ "Hotkey_DefensiveStance": {
+  "en": "Defensive Stance",
+  "th": "ท่าตั้งรับ"
+ },
+ "Hotkey_DeleteBuilding": {
+  "en": "Delete Building",
+  "th": "ลบสิ่งก่อสร้าง"
+ },
+ "Hotkey_FollowVillager": {
+  "en": "Follow Villager",
+  "th": "ติดตามชาวบ้าน"
+ },
+ "Hotkey_HoldStance": {
+  "en": "Hold Position",
+  "th": "ยึดตำแหน่ง"
+ },
+ "Hotkey_MoveCameraBackward": {
+  "en": "Move Camera Backward",
+  "th": "เลื่อนกล้องถอยหลัง"
+ },
+ "Hotkey_MoveCameraForward": {
+  "en": "Move Camera Forward",
+  "th": "เลื่อนกล้องไปข้างหน้า"
+ },
+ "Hotkey_MoveCameraLeft": {
+  "en": "Move Camera Left",
+  "th": "เลื่อนกล้องไปทางซ้าย"
+ },
+ "Hotkey_MoveCameraRight": {
+  "en": "Move Camera Right",
+  "th": "เลื่อนกล้องไปทางขวา"
+ },
+ "Hotkey_None": {
+  "en": "None",
+  "th": "ไม่กำหนด"
+ },
+ "Hotkey_OffensiveStance": {
+  "en": "Offensive Stance",
+  "th": "ท่าบุก"
+ },
+ "Hotkey_PauseGame": {
+  "en": "Pause Game",
+  "th": "หยุดเกมชั่วคราว"
+ },
+ "Hotkey_RallyStance": {
+  "en": "Rally Stance",
+  "th": "ท่ารวมพล"
+ },
+ "Hotkey_RestoreCameraPosition1": {
+  "en": "Restore Camera Position 1",
+  "th": "เรียกคืนตำแหน่งกล้อง 1"
+ },
+ "Hotkey_RestoreCameraPosition2": {
+  "en": "Restore Camera Position 2",
+  "th": "เรียกคืนตำแหน่งกล้อง 2"
+ },
+ "Hotkey_RestoreCameraPosition3": {
+  "en": "Restore Camera Position 3",
+  "th": "เรียกคืนตำแหน่งกล้อง 3"
+ },
+ "Hotkey_RestoreCameraPosition4": {
+  "en": "Restore Camera Position 4",
+  "th": "เรียกคืนตำแหน่งกล้อง 4"
+ },
+ "Hotkey_RestoreCameraPosition5": {
+  "en": "Restore Camera Position 5",
+  "th": "เรียกคืนตำแหน่งกล้อง 5"
+ },
+ "Hotkey_RestoreCameraPosition6": {
+  "en": "Restore Camera Position 6",
+  "th": "เรียกคืนตำแหน่งกล้อง 6"
+ },
+ "Hotkey_RestoreCameraPosition7": {
+  "en": "Restore Camera Position 7",
+  "th": "เรียกคืนตำแหน่งกล้อง 7"
+ },
+ "Hotkey_RestoreCameraPosition8": {
+  "en": "Restore Camera Position 8",
+  "th": "เรียกคืนตำแหน่งกล้อง 8"
+ },
+ "Hotkey_RestoreCameraPosition9": {
+  "en": "Restore Camera Position 9",
+  "th": "เรียกคืนตำแหน่งกล้อง 9"
+ },
+ "Hotkey_RotateBuilding": {
+  "en": "Rotate Building",
+  "th": "หมุนสิ่งก่อสร้าง"
+ },
+ "Hotkey_RotateBuildingOpposite": {
+  "en": "Rotate Building Opposite",
+  "th": "หมุนสิ่งก่อสร้างหมุนสิ่งก่อสร้างทวนทิศ"
+ },
+ "Hotkey_RotateCameraLeft": {
+  "en": "Rotate Camera Left",
+  "th": "หมุนกล้องไปทางซ้าย"
+ },
+ "Hotkey_RotateCameraRight": {
+  "en": "Rotate Camera Right",
+  "th": "หมุนกล้องไปทางขวา"
+ },
+ "Hotkey_SaveCameraPosition1": {
+  "en": "Save Camera Position 1",
+  "th": "บันทึกตำแหน่งกล้อง 1"
+ },
+ "Hotkey_SaveCameraPosition2": {
+  "en": "Save Camera Position 2",
+  "th": "บันทึกตำแหน่งกล้อง 2"
+ },
+ "Hotkey_SaveCameraPosition3": {
+  "en": "Save Camera Position 3",
+  "th": "บันทึกตำแหน่งกล้อง 3"
+ },
+ "Hotkey_SaveCameraPosition4": {
+  "en": "Save Camera Position 4",
+  "th": "บันทึกตำแหน่งกล้อง 4"
+ },
+ "Hotkey_SaveCameraPosition5": {
+  "en": "Save Camera Position 5",
+  "th": "บันทึกตำแหน่งกล้อง 5"
+ },
+ "Hotkey_SaveCameraPosition6": {
+  "en": "Save Camera Position 6",
+  "th": "บันทึกตำแหน่งกล้อง 6"
+ },
+ "Hotkey_SaveCameraPosition7": {
+  "en": "Save Camera Position 7",
+  "th": "บันทึกตำแหน่งกล้อง 7"
+ },
+ "Hotkey_SaveCameraPosition8": {
+  "en": "Save Camera Position 8",
+  "th": "บันทึกตำแหน่งกล้อง 8"
+ },
+ "Hotkey_SaveCameraPosition9": {
+  "en": "Save Camera Position 9",
+  "th": "บันทึกตำแหน่งกล้อง 9"
+ },
+ "Hotkey_SelectAllUnits": {
+  "en": "Select All Military Units",
+  "th": "เลือกหน่วยทหารทั้งหมด"
+ },
+ "Hotkey_SelectCavalryUnits": {
+  "en": "Select Cavalry Units",
+  "th": "เลือกหน่วยทหารม้า"
+ },
+ "Hotkey_SelectInfantryUnits": {
+  "en": "Select Infantry Units",
+  "th": "เลือกหน่วยทหารราบ"
+ },
+ "Hotkey_SelectRangedUnits": {
+  "en": "Select Archer Units",
+  "th": "เลือกหน่วยนักธนู"
+ },
+ "Hotkey_SelectSupplyWagon": {
+  "en": "Select Supply Wagon",
+  "th": "เลือกเกวียนเสบียง"
+ },
+ "Hotkey_SelectTownCenter": {
+  "en": "Center Camera on Village",
+  "th": "เลื่อนกล้องไปที่หมู่บ้าน"
+ },
+ "Hotkey_SelectTransportWagon": {
+  "en": "Select Transport Wagon",
+  "th": "เลือกเกวียนขนส่ง"
+ },
+ "Hotkey_SetControlGroup1": {
+  "en": "Set Control Group 1",
+  "th": "ตั้งกลุ่มควบคุม 1"
+ },
+ "Hotkey_SetControlGroup2": {
+  "en": "Set Control Group 2",
+  "th": "ตั้งกลุ่มควบคุม 2"
+ },
+ "Hotkey_SetControlGroup3": {
+  "en": "Set Control Group 3",
+  "th": "ตั้งกลุ่มควบคุม 3"
+ },
+ "Hotkey_SetControlGroup4": {
+  "en": "Set Control Group 4",
+  "th": "ตั้งกลุ่มควบคุม 4"
+ },
+ "Hotkey_SetControlGroup5": {
+  "en": "Set Control Group 5",
+  "th": "ตั้งกลุ่มควบคุม 5"
+ },
+ "Hotkey_SetControlGroup6": {
+  "en": "Set Control Group 6",
+  "th": "ตั้งกลุ่มควบคุม 6"
+ },
+ "Hotkey_SetControlGroup7": {
+  "en": "Set Control Group 7",
+  "th": "ตั้งกลุ่มควบคุม 7"
+ },
+ "Hotkey_SetControlGroup8": {
+  "en": "Set Control Group 8",
+  "th": "ตั้งกลุ่มควบคุม 8"
+ },
+ "Hotkey_SetControlGroup9": {
+  "en": "Set Control Group 9",
+  "th": "ตั้งกลุ่มควบคุม 9"
+ },
+ "Hotkey_SetSpeed0": {
+  "en": "Set Speed 0",
+  "th": "ตั้งความเร็ว 0"
+ },
+ "Hotkey_SetSpeed1": {
+  "en": "Set Speed 1",
+  "th": "ตั้งความเร็ว 1"
+ },
+ "Hotkey_SetSpeed2": {
+  "en": "Set Speed 2",
+  "th": "ตั้งความเร็ว 2"
+ },
+ "Hotkey_SetSpeed3": {
+  "en": "Set Speed 3",
+  "th": "ตั้งความเร็ว 3"
+ },
+ "Hotkey_SetSpeedDown": {
+  "en": "Reduce Game Speed",
+  "th": "ลดความเร็วเกม"
+ },
+ "Hotkey_SetSpeedUp": {
+  "en": "Increase Game Speed",
+  "th": "เพิ่มความเร็วเกม"
+ },
+ "Hotkey_ShowDroppedResourceWidgets": {
+  "en": "Show Dropped Item Widgets",
+  "th": "แสดงวิดเจ็ตของที่ตกหล่น"
+ },
+ "Hotkey_ToggleAchievementsMenu": {
+  "en": "Toggle Achievements Menu",
+  "th": "สลับเมนูความสำเร็จ"
+ },
+ "Hotkey_ToggleAdvancedWidgets": {
+  "en": "Toggle Advanced Widgets:",
+  "th": "สลับวิดเจ็ตขั้นสูง:"
+ },
+ "Hotkey_ToggleBuildingMenu": {
+  "en": "Toggle Building Menu",
+  "th": "สลับเมนูสิ่งก่อสร้าง"
+ },
+ "Hotkey_ToggleBuildingWidgets": {
+  "en": "Toggle Building Widgets",
+  "th": "สลับวิดเจ็ตสิ่งก่อสร้าง"
+ },
+ "Hotkey_ToggleClearMode": {
+  "en": "Toggle Clear Mode",
+  "th": "สลับโหมดเคลียร์"
+ },
+ "Hotkey_ToggleCropSummaryMenu": {
+  "en": "Toggle Crop Summary",
+  "th": "สลับสรุปพืชผล"
+ },
+ "Hotkey_ToggleDesirability": {
+  "en": "Toggle Desirability",
+  "th": "สลับความน่าอยู่"
+ },
+ "Hotkey_ToggleDroppedResourceWidgets": {
+  "en": "Toggle Dropped Item Widgets",
+  "th": "สลับวิดเจ็ตของที่ตกหล่น"
+ },
+ "Hotkey_ToggleExploreFlag": {
+  "en": "Toggle Explore Flag",
+  "th": "สลับธงสำรวจ"
+ },
+ "Hotkey_ToggleFPS": {
+  "en": "Toggle FPS",
+  "th": "สลับ FPS"
+ },
+ "Hotkey_ToggleFertility": {
+  "en": "Toggle Fertility",
+  "th": "สลับความอุดมสมบูรณ์"
+ },
+ "Hotkey_ToggleFlattenMode": {
+  "en": "Toggle Flatten Mode",
+  "th": "สลับโหมดปรับพื้นเรียบ"
+ },
+ "Hotkey_ToggleFogOfWar": {
+  "en": "Toggle Fog of War",
+  "th": "สลับหมอกแห่งสงคราม"
+ },
+ "Hotkey_ToggleHarvestMode": {
+  "en": "Toggle Harvest Mode",
+  "th": "สลับโหมดเก็บเกี่ยว"
+ },
+ "Hotkey_ToggleHealthBars": {
+  "en": "Toggle Health Bars",
+  "th": "สลับแถบสุขภาพ"
+ },
+ "Hotkey_ToggleManageMode": {
+  "en": "Toggle Building Manager",
+  "th": "สลับหน้าจัดการสิ่งก่อสร้าง"
+ },
+ "Hotkey_TogglePolicyMenu": {
+  "en": "Toggle Policy Menu",
+  "th": "สลับเมนูนโยบาย"
+ },
+ "Hotkey_ToggleProfessionMenu": {
+  "en": "Toggle Profession Menu",
+  "th": "สลับเมนูอาชีพ"
+ },
+ "Hotkey_ToggleResourceWidgets": {
+  "en": "Toggle Resource Widgets",
+  "th": "สลับวิดเจ็ตทรัพยากร"
+ },
+ "Hotkey_ToggleResourcesMenu": {
+  "en": "Toggle Resources Menu",
+  "th": "สลับเมนูทรัพยากร"
+ },
+ "Hotkey_ToggleRoadMode": {
+  "en": "Toggle Road Mode",
+  "th": "สลับโหมดถนน"
+ },
+ "Hotkey_ToggleSoldierManagementMenu": {
+  "en": "Toggle Military Companies Menu",
+  "th": "สลับเมนูกองทหาร"
+ },
+ "Hotkey_ToggleTechTree": {
+  "en": "Toggle Tech Tree",
+  "th": "สลับผังเทคโนโลยี"
+ },
+ "Hotkey_ToggleUI": {
+  "en": "Toggle UI",
+  "th": "สลับ UI"
+ },
+ "Hotkey_ToggleUnitWidgets": {
+  "en": "Toggle Unit Widgets",
+  "th": "สลับวิดเจ็ตหน่วย"
+ },
+ "Hotkey_ToggleWallsMode": {
+  "en": "Toggle Walls Mode",
+  "th": "สลับโหมดกำแพง"
+ },
+ "Hotkey_ToggleWater": {
+  "en": "Toggle Water",
+  "th": "สลับน้ำ"
+ },
+ "Hotkey_ZoomCameraIn": {
+  "en": "Zoom Camera In",
+  "th": "ซูมกล้องเข้า"
+ },
+ "Hotkey_ZoomCameraOut": {
+  "en": "Zoom Camera Out",
+  "th": "ซูมกล้องออก"
+ }
+}

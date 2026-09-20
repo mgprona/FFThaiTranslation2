@@ -1,0 +1,802 @@
+{
+ "DiseaseDesc_BeeSting": {
+  "en": "On rare occasion, a bee sting can cause a villager to have an allergic reaction and go into shock. They may recover on their own but treatment by a healer will greatly improve their chance of recovery.",
+  "th": "ในบางครั้งที่พบได้ยาก ผึ้งต่อยอาจทำให้ชาวบ้านเกิดอาการแพ้และช็อกได้ อาจหายได้เอง แต่การรักษาโดยหมอจะช่วยเพิ่มโอกาสหายได้มาก"
+ },
+ "DiseaseDesc_BowelObstruction": {
+  "en": "Starving villagers, driven mad by hunger, will occasionally ingest inedible objecs, which can cause bowel obstruction. It may pass on its own but can often prove deadly unless treated by a healer.",
+  "th": "ชาวบ้านที่หิวโหยจนคลุ้มคลั่งเป็นครั้งคราวจะกินสิ่งที่ไม่ใช่อาหารเข้าไป ซึ่งอาจทำให้ลำไส้อุดตัน อาการอาจทุเลาได้เอง แต่บ่อยครั้งอาจถึงตายได้หากไม่ได้รับการรักษาจากหมอ"
+ },
+ "DiseaseDesc_BrokenBone": {
+  "en": "Villagers undertaking more hazardous jobs such as mining or labor in a work camp are prone to be injured on the job. Fractured bones can lead to improper healing and infection unless treated by a healer.",
+  "th": "ชาวบ้านที่ทำงานเสี่ยงอันตราย เช่น งานเหมืองหรือการใช้แรงงานในค่ายงาน มักได้รับบาดเจ็บจากการทำงาน กระดูกหักอาจหายผิดรูปและติดเชื้อได้หากไม่ได้รับการรักษาจากหมอ"
+ },
+ "DiseaseDesc_BrokenLeg": {
+  "en": "Broken legs incapacitate villagers for a time. A healer can help ensure broken legs don't lead to infection or long-term disability. Making sure villagers are outfit with shoes can help reduce chances of breaking a leg.",
+  "th": "ขาหักทำให้ชาวบ้านทำงานไม่ได้ชั่วระยะหนึ่ง หมอจะช่วยให้ขาหักไม่กลายเป็นการติดเชื้อหรือความพิการระยะยาว การทำให้ชาวบ้านมีรองเท้าใส่จะช่วยลดโอกาสขาหัก"
+ },
+ "DiseaseDesc_BubonicPlague": {
+  "en": "Harbored by rodents, the bubonic plague is a deadly disease that can be transmitted by fleas. If treatment fails, those afflicted may be left with permanent disability or die. To avoid plague outbreaks, limit rat populations by storing grain in granaries, improving food storage, collecting household waste and employing Rat Catchers if necessary.",
+  "th": "กาฬโรคมีหนูเป็นพาหะ เป็นโรคร้ายแรงถึงตายที่แพร่ผ่านหมัดได้ หากการรักษาล้มเหลว ผู้ป่วยอาจเหลือความพิการถาวรหรือเสียชีวิต เพื่อหลีกเลี่ยงการระบาดของกาฬโรค ควรจำกัดจำนวนหนูด้วยการเก็บธัญพืชในยุ้งฉาง ปรับปรุงการเก็บอาหาร เก็บของเสียจากบ้านเรือน และจ้างคนดักหนูหากจำเป็น"
+ },
+ "DiseaseDesc_Cholera": {
+  "en": "Cholera is an infection spread through contaminated water that causes violent vomiting and diarrhea. Recovery chances are good if the afflicted are provided with clean water. Ensure villagers have access to wells and waste is removed from houses.",
+  "th": "อหิวาตกโรคเป็นการติดเชื้อที่แพร่ผ่านน้ำปนเปื้อน ทำให้อาเจียนและท้องร่วงอย่างรุนแรง โอกาสหายป่วยมีสูงหากผู้ป่วยได้ดื่มน้ำสะอาด จัดให้ชาวบ้านเข้าถึงบ่อน้ำและเก็บของเสียออกจากบ้านเรือน"
+ },
+ "DiseaseDesc_Cold": {
+  "en": "The common cold is a mild seasonal illness that villagers can work through if provided with herbal remedies. Untreated, it has a small chance to progress to pneumonia.",
+  "th": "โรคหวัดเป็นอาการป่วยตามฤดูกาลที่ไม่รุนแรง ชาวบ้านยังทำงานได้หากมียาสมุนไพร หากไม่รักษา มีโอกาสเล็กน้อยที่จะลุกลามเป็นปอดบวม"
+ },
+ "DiseaseDesc_Consumption": {
+  "en": "Those who contract consumption are stricken with a fever, coughing and discharge from the lungs, leading to a gradual wasting and death if not treated. Converting milk into cheese will reduce infection chances.",
+  "th": "ผู้ที่ป่วยเป็นวัณโรคจะมีไข้ ไอ และมีเสมหะจากปอด นำไปสู่การผอมโซลงเรื่อย ๆ และเสียชีวิตหากไม่รักษา การแปรรูปน้ำนมเป็นชีสจะช่วยลดโอกาสติดเชื้อ"
+ },
+ "DiseaseDesc_Dehydration": {
+  "en": "Dehydration is easily managed by a ready supply of drinking water, but can be fatal if prolonged. Build shelters near fresh water or wells.",
+  "th": "ภาวะขาดน้ำจัดการได้ง่ายด้วยน้ำดื่มที่พร้อมเพียง แต่หากเป็นต่อเนื่องอาจถึงตายได้ สร้างที่พักใกล้แหล่งน้ำจืดหรือบ่อน้ำ"
+ },
+ "DiseaseDesc_DisabilitySevere": {
+  "en": "Serious injury or disease that is not successfully treated can lead to long-term chronic illness, preventing villagers from working. Treatment by a healer and good nutrition can help some chronically ill villagers recover in time.",
+  "th": "บาดแผลหรือโรคที่รุนแรงซึ่งรักษาไม่สำเร็จอาจกลายเป็นอาการป่วยเรื้อรังระยะยาว ทำให้ชาวบ้านทำงานไม่ได้ การรักษาโดยหมอและโภชนาการที่ดีจะช่วยให้ชาวบ้านที่ป่วยเรื้อรังบางคนหายทันกาล"
+ },
+ "DiseaseDesc_DisabilityTemporary": {
+  "en": "A period of incapacitation can occur when serious injury or disease is not effectively treated. These villagers cannot work and may remain at home for months trying to recover. Treatment by a healer and a good diet can greatly speed recovery.",
+  "th": "ช่วงที่ทำงานไม่ได้อาจเกิดขึ้นเมื่อบาดแผลหรือโรคร้ายแรงไม่ได้รับการรักษาอย่างมีประสิทธิผล ชาวบ้านเหล่านี้ทำงานไม่ได้และอาจต้องพักอยู่บ้านหลายเดือนเพื่อฟื้นตัว การรักษาโดยหมอและอาหารที่ดีจะช่วยให้หายเร็วขึ้นมาก"
+ },
+ "DiseaseDesc_Dysentery": {
+  "en": "Dysentery is an intestinal infection that can cause vomiting and diarrhea. Villagers left without clean water sources are susceptible to death from dehydration.",
+  "th": "โรคบิดเป็นการติดเชื้อในลำไส้ที่ทำให้อาเจียนและท้องร่วง ชาวบ้านที่ไม่มีแหล่งน้ำสะอาดเสี่ยงเสียชีวิตจากภาวะขาดน้ำ"
+ },
+ "DiseaseDesc_EagleAttack": {
+  "en": "Sometimes eagles attack. When they do, its best to have a healer treat any wounds lest they become infected.",
+  "th": "บางครั้งนกอินทรีก็โจมตี เมื่อเกิดเหตุ ควรให้หมอรักษาบาดแผลไม่ให้ติดเชื้อ"
+ },
+ "DiseaseDesc_Flu": {
+  "en": "Influenza is a moderate seasonal illness that can progress to pneumonia if left untreated. Villagers treated with herbs can continue working and have a good chance of recovery. Having open beds at a healer can help villagers recover while reducing the spread of the disease.",
+  "th": "ไข้หวัดใหญ่เป็นอาการป่วยตามฤดูกาลระดับปานกลาง ซึ่งอาจลุกลามเป็นปอดบวมหากไม่รักษา ชาวบ้านที่ได้รับการรักษาด้วยสมุนไพรยังทำงานต่อได้และมีโอกาสหายดี การมีเตียงว่างที่บ้านหมอจะช่วยให้ชาวบ้านหายป่วยพร้อมทั้งลดการแพร่กระจายของโรค"
+ },
+ "DiseaseDesc_FoodPoisoning": {
+  "en": "Food poisoning often arises from consuming raw or undercooked meat or fish. This can be avoided by providing firewood to cook with and smoking meat or fish. Food poisoning is not usually fatal but a healer can help ensure a fast recovery.",
+  "th": "อาหารเป็นพิษมักเกิดจากการกินเนื้อสัตว์หรือปลาดิบหรือปรุงไม่สุก หลีกเลี่ยงได้ด้วยการจัดหาฟืนสำหรับปรุงอาหาร และการรมควันเนื้อสัตว์หรือปลา อาหารเป็นพิษมักไม่ถึงตาย แต่หมอจะช่วยให้หายเร็วขึ้นได้"
+ },
+ "DiseaseDesc_FootWound": {
+  "en": "Foot wounds occur when villagers lack shoes and can result in tetanus if not properly treated.",
+  "th": "แผลที่เท้าเกิดเมื่อชาวบ้านไม่มีรองเท้าใส่ และอาจกลายเป็นบาดทะยักหากรักษาไม่ถูกต้อง"
+ },
+ "DiseaseDesc_Frostbite": {
+  "en": "Tissue damage caused by prolonged exposure to cold. Coats, shoes, and ensuring firewood supply can help prevent frostbite and speed recovery.",
+  "th": "เนื้อเยื่อเสียหายจากการเผชิญความหนาวเป็นเวลานาน เสื้อกันหนาว รองเท้า และการจัดหาฟืนให้เพียงพอจะช่วยป้องกันเนื้อเยื่อถูกความเย็นกัดและช่วยให้หายเร็วขึ้น"
+ },
+ "DiseaseDesc_Gangrene": {
+  "en": "Gangrene is an infection of the tissue that can occur after damage from frostbite or an open wound. Reduce frostbite by providing coats, shoes, and firewood to villagers.",
+  "th": "เนื้อตายเน่าเป็นการติดเชื้อของเนื้อเยื่อที่อาจเกิดหลังเนื้อเยื่อเสียหายจากความหนาวหรือบาดแผลเปิด ลดความเสี่ยงเนื้อเยื่อถูกความเย็นกัดได้ด้วยการจัดหาเสื้อกันหนาว รองเท้า และฟืนให้ชาวบ้าน"
+ },
+ "DiseaseDesc_Gout": {
+  "en": "Frequent beer consumption can lead to gout. Initially gout causes joint pain and stiffness but can progress to kidney failure. Happy villagers tend to drink less and a healer may help but typically gout flare ups will pass in time.",
+  "th": "การดื่มเบียร์บ่อย ๆ อาจนำไปสู่โรคเกาต์ เริ่มแรกเกาต์ทำให้ปวดและตึงตามข้อ แต่สามารถลุกลามเป็นไตวายได้ ชาวบ้านที่มีความสุขมักดื่มน้อยลง และหมออาจช่วยได้ แต่อาการกำเริบของเกาต์มักทุเลาลงเองตามเวลา"
+ },
+ "DiseaseDesc_Infection": {
+  "en": "Sepsis can occur when an open fracture or wound is left untreated and infection sets in. At this stage, it may be too late but a skilled healer can have some success in keeping the patient alive long enough for the body to fight off the infection.",
+  "th": "ภาวะติดเชื้อในกระแสเลือดอาจเกิดขึ้นเมื่อกระดูกหักแบบเปิดหรือบาดแผลเปิดไม่ได้รับการรักษาและเกิดการติดเชื้อ ในขั้นนี้แม้อาจสายเกินไป แต่หมอที่มีฝีมืออาจพอช่วยยื้อชีวิตผู้ป่วยไว้ได้นานพอที่ร่างกายจะต่อสู้กับการติดเชื้อ"
+ },
+ "DiseaseDesc_MushroomPoisoning": {
+  "en": "Many varieties of edible mushrooms have similar looking poisonous counterparts and occassionally, even an experieced forager can make a mistake. A healer with medicine can help but often mushroom poisoning is fatal.",
+  "th": "เห็ดที่กินได้หลายชนิดมีเห็ดมีพิษที่หน้าตาคล้ายกัน และบางครั้งแม้แต่คนเก็บของป่าที่มีประสบการณ์ก็อาจเข้าใจผิดได้ หมอที่มียาจะช่วยได้ แต่เห็ดเป็นพิษมักถึงตาย"
+ },
+ "DiseaseDesc_Pneumonia": {
+  "en": "An inflammatory condition of the lungs usually caused by infection with viruses or bacteria. Pneumonia can be lethal if not treated.",
+  "th": "ภาวะอักเสบของปอดที่มักเกิดจากการติดเชื้อไวรัสหรือแบคทีเรีย ปอดบวมอาจถึงตายได้หากไม่รักษา"
+ },
+ "DiseaseDesc_Rabies": {
+  "en": "A disease spread by a bite or scratch from an infected animal. Rabies, meaning \"rage\", affects the brain causing aggression, hallucinations, and eventually paralysis. It cannot be cured and is almost always fatal. Hide coats can protect villagers from bites, reducing the chance of contracting the disease.",
+  "th": "โรคที่แพร่ผ่านการกัดหรือข่วนจากสัตว์ที่ติดเชื้อ โรคพิษสุนัขบ้า ซึ่งแปลว่า \"ความบ้าคลั่ง\" ส่งผลต่อสมอง ทำให้ก้าวร้าว ประสาทหลอน และในที่สุดเป็นอัมพาต รักษาให้หายไม่ได้และเกือบทุกกรณีถึงตาย เสื้อหนังสัตว์ช่วยปกป้องชาวบ้านจากการถูกสัตว์กัด ลดโอกาสติดโรค"
+ },
+ "DiseaseDesc_RatBiteFever": {
+  "en": "As the name implies, rat bite fever is spread by rat bites, scratches, or contact with droppings, causing fever, vomiting, and muscle ache. People often recover but, without treatment, recovery may be slow. Ensure villagers have shoes and keep rat populations low by collecting waste, storing grain in granaries, stocking barrels and employing Rat Catchers.",
+  "th": "ตามชื่อ ไข้จากหนูกัดแพร่ผ่านการกัดหรือข่วนของหนู หรือการสัมผัสกับมูลหนู ทำให้มีไข้ อาเจียน และปวดกล้ามเนื้อ ผู้ป่วยมักหายได้ แต่หากไม่รักษา การฟื้นตัวอาจล่าช้า จัดให้ชาวบ้านมีรองเท้าใส่ และควบคุมจำนวนหนูด้วยการเก็บของเสีย เก็บธัญพืชในยุ้งฉาง จัดหาถังไม้ และจ้างคนดักหนู"
+ },
+ "DiseaseDesc_Scurvy": {
+  "en": "Malnutrition caused by lack of ascorbic acid. Scurvy can be prevented and cured by supplying fruits and some vegetables.",
+  "th": "ภาวะทุพโภชนาการที่เกิดจากการขาดวิตามินซี ป้องกันและรักษาโรคเลือดออกตามไรฟันได้ด้วยการจัดหาผลไม้และผักบางชนิด"
+ },
+ "DiseaseDesc_Tetanus": {
+  "en": "Infection introduced through a puncture wound. Tetanus is difficult to treat and best prevented by ensuring villagers have shoes.",
+  "th": "การติดเชื้อที่เข้าทางบาดแผลถูกแทง บาดทะยักรักษาได้ยากและป้องกันได้ดีที่สุดด้วยการทำให้ชาวบ้านมีรองเท้าใส่"
+ },
+ "DiseaseDesc_Worms": {
+  "en": "An infection with parasitic worms can lead to various symptoms including stomach pain, vomiting, fever, rashes, etc. Worms are spread by close contact or through bare feet. Ensure villagers have shoes, soap, clean water, and that waste is removed from houses. ",
+  "th": "การติดเชื้อพยาธิอาจทำให้เกิดอาการต่าง ๆ เช่น ปวดท้อง อาเจียน มีไข้ ผื่นขึ้น เป็นต้น พยาธิแพร่ผ่านการสัมผัสใกล้ชิดหรือการเดินเท้าเปล่า จัดให้ชาวบ้านมีรองเท้า สบู่ น้ำสะอาด และเก็บของเสียออกจากบ้านเรือน "
+ },
+ "DiseaseDesc_Wound": {
+  "en": "Wounds received in combat or in certain professions may become infected and require treatment from a healer. Without a healer, herbs can help but the outcome may prove fatal. ",
+  "th": "บาดแผลที่ได้รับจากการต่อสู้หรือจากบางอาชีพอาจติดเชื้อและต้องได้รับการรักษาจากหมอ หากไม่มีหมอ สมุนไพรอาจช่วยได้ แต่อาจถึงขั้นเสียชีวิต "
+ },
+ "DiseaseDescription_Rabies": {
+  "en": "A deadly virus spread from the saliva of infected animals. Hide coats will help protect your villagers from animal bites. Destroying animal dens outside town can help keep predator populations in check.",
+  "th": "ไวรัสร้ายแรงที่แพร่จากน้ำลายของสัตว์ที่ติดเชื้อ เสื้อหนังสัตว์จะช่วยปกป้องชาวบ้านจากการถูกสัตว์กัด การทำลายรังสัตว์นอกเมืองจะช่วยควบคุมจำนวนสัตว์นักล่า"
+ },
+ "DiseaseDescription_SmallPox": {
+  "en": "Small pox is a highly infectious disease that begins with fever, malaise and vomiting, then lesions cover the skin. Death rate is high. A healer can help contain the spread by isolating the infected.",
+  "th": "ไข้ทรพิษเป็นโรคติดต่อรุนแรงที่เริ่มจากไข้ อ่อนเพลีย และอาเจียน จากนั้นผิวหนังจะเต็มไปด้วยตุ่มหนอง อัตราการเสียชีวิตสูง หมอสามารถช่วยจำกัดการแพร่ระบาดได้ด้วยการแยกผู้ติดเชื้อ"
+ },
+ "DiseaseDescription_Typhoid": {
+  "en": "An infection that arises from uncleanliness and can then be spread among villagers. Typhoid causes vomiting, rash, fever, and can sometimes be fatal. Ensuring waste is collected from houses, houses are stocked with soap, and rat populations are kept low will reduce chances of a Typhoid outbreak.",
+  "th": "การติดเชื้อที่เกิดจากความสกปรกและแพร่ระหว่างชาวบ้านได้ ไข้ไทฟอยด์ทำให้อาเจียน ผื่นขึ้น มีไข้ และบางครั้งอาจถึงตาย การเก็บของเสียออกจากบ้านเรือน จัดเตรียมสบู่ไว้ในบ้าน และควบคุมจำนวนหนูให้ต่ำ จะช่วยลดโอกาสเกิดการระบาดของไข้ไทฟอยด์"
+ },
+ "DiseaseName_BeeSting": {
+  "en": "Bee Sting",
+  "th": "ผึ้งต่อย"
+ },
+ "DiseaseName_BowelObstruction": {
+  "en": "Bowel Obstruction",
+  "th": "ลำไส้อุดตัน"
+ },
+ "DiseaseName_BrokenBone": {
+  "en": "Fractured Bone",
+  "th": "กระดูกหัก"
+ },
+ "DiseaseName_BrokenLeg": {
+  "en": "Broken Leg",
+  "th": "ขาหัก"
+ },
+ "DiseaseName_BubonicPlague": {
+  "en": "Bubonic Plague",
+  "th": "กาฬโรค"
+ },
+ "DiseaseName_Cholera": {
+  "en": "Cholera",
+  "th": "อหิวาตกโรค"
+ },
+ "DiseaseName_Cold": {
+  "en": "Common Cold",
+  "th": "โรคหวัด"
+ },
+ "DiseaseName_Consumption": {
+  "en": "Consumption",
+  "th": "วัณโรค"
+ },
+ "DiseaseName_Dehydration": {
+  "en": "Dehydration",
+  "th": "ภาวะขาดน้ำ"
+ },
+ "DiseaseName_DisabilitySevere": {
+  "en": "Chronic Illness",
+  "th": "อาการป่วยเรื้อรัง"
+ },
+ "DiseaseName_DisabilityTemporary": {
+  "en": "Incapacitated",
+  "th": "ทำงานไม่ได้"
+ },
+ "DiseaseName_Dysentery": {
+  "en": "Dysentery",
+  "th": "โรคบิด"
+ },
+ "DiseaseName_EagleAttack": {
+  "en": "Eagle Attack",
+  "th": "นกอินทรีโจมตี"
+ },
+ "DiseaseName_Flu": {
+  "en": "Influenza",
+  "th": "ไข้หวัดใหญ่"
+ },
+ "DiseaseName_FoodPoisoning": {
+  "en": "Food Poisoning",
+  "th": "อาหารเป็นพิษ"
+ },
+ "DiseaseName_FootWound": {
+  "en": "Foot Wound",
+  "th": "แผลที่เท้า"
+ },
+ "DiseaseName_Frostbite": {
+  "en": "Frostbite",
+  "th": "เนื้อเยื่อถูกความเย็นกัด"
+ },
+ "DiseaseName_Gangrene": {
+  "en": "Gangrene",
+  "th": "เนื้อตายเน่า"
+ },
+ "DiseaseName_Gout": {
+  "en": "Gout",
+  "th": "โรคเกาต์"
+ },
+ "DiseaseName_Infection": {
+  "en": "Sepsis",
+  "th": "ภาวะติดเชื้อในกระแสเลือด"
+ },
+ "DiseaseName_MushroomPoisoning": {
+  "en": "Mushroom Poisoning",
+  "th": "เห็ดเป็นพิษ"
+ },
+ "DiseaseName_Pneumonia": {
+  "en": "Pneumonia",
+  "th": "ปอดบวม"
+ },
+ "DiseaseName_Rabies": {
+  "en": "Rabies",
+  "th": "โรคพิษสุนัขบ้า"
+ },
+ "DiseaseName_RatBiteFever": {
+  "en": "Rat-Bite Fever",
+  "th": "ไข้จากหนูกัด"
+ },
+ "DiseaseName_Scurvy": {
+  "en": "Scurvy",
+  "th": "เลือดออกตามไรฟัน"
+ },
+ "DiseaseName_SmallPox": {
+  "en": "Small Pox",
+  "th": "ไข้ทรพิษ"
+ },
+ "DiseaseName_SprainedAnkle": {
+  "en": "Sprained Ankle",
+  "th": "ข้อเท้าแพลง"
+ },
+ "DiseaseName_Tetanus": {
+  "en": "Tetanus",
+  "th": "บาดทะยัก"
+ },
+ "DiseaseName_Typhoid": {
+  "en": "Typhoid",
+  "th": "ไข้ไทฟอยด์"
+ },
+ "DiseaseName_Worms": {
+  "en": "Worms",
+  "th": "พยาธิ"
+ },
+ "DiseaseName_Wound": {
+  "en": "Festering Wounds",
+  "th": "แผลเน่าเป็นหนอง"
+ },
+ "DiseaseTooltip_AilmentType": {
+  "en": "Ailment Type:",
+  "th": "ประเภทอาการป่วย:"
+ },
+ "DiseaseTooltip_CurrentAilments": {
+  "en": "Current Ailments:",
+  "th": "อาการป่วยปัจจุบัน:"
+ },
+ "DiseaseTooltip_SpreadRate": {
+  "en": "Spread Rate:",
+  "th": "อัตราการแพร่กระจาย:"
+ },
+ "Event_BuildingAttacked": {
+  "en": "A building is under attack!",
+  "th": "สิ่งก่อสร้างถูกโจมตี!"
+ },
+ "Event_BuildingBuilt": {
+  "en": "A {0} has finished being built.",
+  "th": "สร้าง {0} เสร็จแล้ว"
+ },
+ "Event_CropDeathByFrost": {
+  "en": "{0}% of crops were lost due to frost.",
+  "th": "พืชผล {0}% สูญเสียไปเพราะน้ำค้างแข็ง"
+ },
+ "Event_CropFieldTilled": {
+  "en": "A crop field has finished being tilled.",
+  "th": "ไถแปลงเพาะปลูกเสร็จแล้ว"
+ },
+ "Event_EnemySpotted": {
+  "en": "An enemy has been spotted!",
+  "th": "พบศัตรู!"
+ },
+ "Event_ItemStolen": {
+  "en": "A thief has stolen {0} {1} from a {2}",
+  "th": "มีขโมยลัก {0} {1} ไปจาก {2}"
+ },
+ "Event_NewYear": {
+  "en": "Year {0} has begun!",
+  "th": "ปีที่ {0} เริ่มต้นแล้ว!"
+ },
+ "Event_SpoilageDegradation": {
+  "en": "{0:N0} items lost to spoilage!",
+  "th": "สิ่งของ {0:N0} รายการสูญเสียจากการเน่าเสีย!"
+ },
+ "Event_VillagerAttacked": {
+  "en": "A villager is under attack!",
+  "th": "ชาวบ้านถูกโจมตี!"
+ },
+ "Event_VillagerBorn": {
+  "en": "A baby named {0} was born.",
+  "th": "มีทารกถือกำเนิดชื่อ {0}"
+ },
+ "Event_VillagerCured": {
+  "en": "{0} is feeling better and is no longer afflicted by {1}.",
+  "th": "{0} รู้สึกดีขึ้นและหายจาก{1}แล้ว"
+ },
+ "Event_VillagerDeath_01": {
+  "en": "A {0} named {1} has died from {2}.",
+  "th": "{0}ชื่อ {1} เสียชีวิตจาก{2}"
+ },
+ "Event_VillagerDeath_02A": {
+  "en": "{0} had a residence with {1} firewood, {2} food, and was inside the residence at the time of death.",
+  "th": "{0} มีที่อยู่อาศัยที่มีฟืน {1} และอาหาร {2} และอยู่ในที่อยู่อาศัยขณะเสียชีวิต"
+ },
+ "Event_VillagerDeath_02B": {
+  "en": "{0} had a residence with {1} firewood, {2} food, and was not inside the residence at the time of death.",
+  "th": "{0} มีที่อยู่อาศัยที่มีฟืน {1} และอาหาร {2} และไม่ได้อยู่ในที่อยู่อาศัยขณะเสียชีวิต"
+ },
+ "Event_VillagerDeath_02C": {
+  "en": "{0} did not have a residence.",
+  "th": "{0} ไม่มีที่อยู่อาศัย"
+ },
+ "Event_VillagerDeath_03A": {
+  "en": "{0} was garrisoned at the time.",
+  "th": "{0} ประจำการอยู่ในกองทหารรักษาการณ์ขณะนั้น"
+ },
+ "Event_VillagerDeath_03B": {
+  "en": "{0} was not garrisoned at the time.",
+  "th": "{0} ไม่ได้ประจำการอยู่ในกองทหารรักษาการณ์ขณะนั้น"
+ },
+ "Event_VillagerGetsItem": {
+  "en": "The {0} named {1} just got {2} {3}.",
+  "th": "{0}ชื่อ {1} เพิ่งได้รับ {2} {3}"
+ },
+ "Event_VillagerGroupDesertion": {
+  "en": "{0} unhappy villagers have deserted the settlement.",
+  "th": "ชาวบ้านที่ไม่มีความสุข {0} คนทิ้งถิ่นฐานไป"
+ },
+ "Event_VillagerGroupDesertionSingular": {
+  "en": "An unhappy villager has deserted the settlement.",
+  "th": "ชาวบ้านที่ไม่มีความสุขทิ้งถิ่นฐานไป"
+ },
+ "Event_VillagerImmigrated": {
+  "en": "A villager named {0} immigrated to the settlement.",
+  "th": "ชาวบ้านชื่อ {0} อพยพเข้าสู่ถิ่นฐาน"
+ },
+ "Event_VillagerSick": {
+  "en": "{0} is suffering from {1}",
+  "th": "{0} ล้มป่วยด้วย{1}"
+ },
+ "Event_VillagerUncured": {
+  "en": "Despite treatment, {0}'s {1} has progressed to {2}.",
+  "th": "แม้ได้รับการรักษาแล้ว {1}ของ{0} ลุกลามกลายเป็น{2}"
+ },
+ "Event_VillagerUncured_NoTreatment": {
+  "en": "Left untreated, {0}'s {1} has progressed to {2}.",
+  "th": "เมื่อไม่ได้รับการรักษา {1}ของ{0} ลุกลามกลายเป็น{2}"
+ },
+ "Event_WearDegradation": {
+  "en": "{0} lost to wear!",
+  "th": "{0} สูญเสียไปจากการสึกหรอ!"
+ },
+ "Objectives_SideTask01_Name": {
+  "en": "Storehouse",
+  "th": "โรงเก็บของ"
+ },
+ "Objectives_SideTask02_Name": {
+  "en": "Production Limits",
+  "th": "ขีดจำกัดการผลิต"
+ },
+ "Objectives_SideTask03_Name": {
+  "en": "Knowledge is Power!",
+  "th": "ความรู้คือพลัง!"
+ },
+ "Objectives_SideTask04_Name": {
+  "en": "Crop Rotations",
+  "th": "การหมุนเวียนพืชผล"
+ },
+ "Objectives_SideTask05_Name": {
+  "en": "Job Management",
+  "th": "การจัดการอาชีพ"
+ },
+ "Objectives_SideTask06_Name": {
+  "en": "Waste Management",
+  "th": "การจัดการของเสีย"
+ },
+ "Objectives_SideTask07_Name": {
+  "en": "Bring Out Your Dead",
+  "th": "นำผู้เสียชีวิตออกไป"
+ },
+ "Objectives_SideTask08_Name": {
+  "en": "Population Cap!",
+  "th": "เพดานประชากร!"
+ },
+ "Objectives_SubTask_Build": {
+  "en": "Construct {0}",
+  "th": "สร้าง {0}"
+ },
+ "Objectives_SubTask_Gather": {
+  "en": "Gather {0}",
+  "th": "เก็บรวบรวม {0}"
+ },
+ "Objectives_SubTask_HarvestTool": {
+  "en": "Use the Harvest Tool ({0}) to mark resources",
+  "th": "ใช้เครื่องมือเก็บเกี่ยว ({0}) เพื่อทำเครื่องหมายทรัพยากร"
+ },
+ "Objectives_SubTask_PopCap_Settings": {
+  "en": "Review population cap setting under options",
+  "th": "ตรวจสอบการตั้งค่าเพดานประชากรในเมนูตัวเลือก"
+ },
+ "Objectives_SubTask_StoreFood": {
+  "en": "Store {0} Months of Food",
+  "th": "สำรองอาหาร {0} เดือน"
+ },
+ "Objectives_SubTask_StoreResource": {
+  "en": "Store {0}",
+  "th": "สำรอง {0}"
+ },
+ "Objectives_SubTask_Upgrade": {
+  "en": "Upgrade {0}",
+  "th": "อัปเกรด {0}"
+ },
+ "Objectives_Task01_Name": {
+  "en": "Breaking Ground",
+  "th": "เริ่มวางรากฐาน"
+ },
+ "Objectives_Task02_Name": {
+  "en": "Construction",
+  "th": "การก่อสร้าง"
+ },
+ "Objectives_Task03_Name": {
+  "en": "A Source of Food",
+  "th": "แหล่งอาหาร"
+ },
+ "Objectives_Task04_Name": {
+  "en": "Prepare for the Cold",
+  "th": "เตรียมรับความหนาว"
+ },
+ "Objectives_Task05_Name": {
+  "en": "Stockyard",
+  "th": "ลานเก็บของ"
+ },
+ "Objectives_Task06_Name": {
+  "en": "Shelter",
+  "th": "ที่พัก"
+ },
+ "Objectives_Task07_Name": {
+  "en": "Wells",
+  "th": "บ่อน้ำ"
+ },
+ "Objectives_Task08_Name": {
+  "en": "Stockpile for Winter",
+  "th": "กักตุนสำหรับฤดูหนาว"
+ },
+ "Objectives_Task09_Name": {
+  "en": "Tame the Land",
+  "th": "บุกเบิกผืนดิน"
+ },
+ "Objectives_Task10_Name": {
+  "en": "Expand and Grow",
+  "th": "ขยายและเติบโต"
+ },
+ "Objectives_Task11_Name": {
+  "en": "Establish a Foothold",
+  "th": "ตั้งหลักปักฐาน"
+ },
+ "Objectives_Task_Any_Combination_Of_Two": {
+  "en": "Any combination of <color=green>two</color>:",
+  "th": "รวมกัน <color=green>สอง</color> อย่างใดก็ได้:"
+ },
+ "Objectives_Task_Any_One_Of": {
+  "en": "Any <color=green>one</color> of:",
+  "th": "<color=green>หนึ่ง</color> อย่างใดก็ได้:"
+ },
+ "Objectives_Task_Count": {
+  "en": "({0}/{1})",
+  "th": "({0}/{1})"
+ },
+ "Objectives_Task_OR": {
+  "en": "OR",
+  "th": "หรือ"
+ },
+ "Report_GroupLabel_CropRecords": {
+  "en": "Crop Records",
+  "th": "บันทึกพืชผล"
+ },
+ "Report_GroupLabel_FoodRecords": {
+  "en": "Food Records",
+  "th": "บันทึกอาหาร"
+ },
+ "Report_GroupLabel_VillagerHealthRecords": {
+  "en": "Villager Health Records",
+  "th": "บันทึกสุขภาพชาวบ้าน"
+ },
+ "Report_GroupLabel_VitalRecords": {
+  "en": "Vital Records",
+  "th": "บันทึกการเกิดและเสียชีวิต"
+ },
+ "Report_Group_AverageVillagerStats": {
+  "en": "Average Villager Stats",
+  "th": "สถิติเฉลี่ยของชาวบ้าน"
+ },
+ "Report_Group_CropLosses": {
+  "en": "Crop Losses",
+  "th": "พืชผลที่สูญเสีย"
+ },
+ "Report_Group_DeceasedVillagers": {
+  "en": "Deceased Villagers",
+  "th": "ชาวบ้านที่เสียชีวิต"
+ },
+ "Report_Group_FoodLosses": {
+  "en": "Food Losses",
+  "th": "อาหารที่สูญเสีย"
+ },
+ "Report_Group_NewVillagers": {
+  "en": "New Villagers",
+  "th": "ชาวบ้านใหม่"
+ },
+ "Report_Item_BeansConsumed": {
+  "en": "Beans Consumed",
+  "th": "ถั่วที่บริโภค"
+ },
+ "Report_Item_BeansHarvested": {
+  "en": "Beans Harvested",
+  "th": "ถั่วที่เก็บเกี่ยว"
+ },
+ "Report_Item_BeansLostToSpoilage": {
+  "en": "Beans Lost To Spoilage",
+  "th": "ถั่วที่สูญเสียจากการเน่าเสีย"
+ },
+ "Report_Item_BerriesConsumed": {
+  "en": "Berries Consumed",
+  "th": "เบอร์รีที่บริโภค"
+ },
+ "Report_Item_BerriesLostToSpoilage": {
+  "en": "Berries Lost To Spoilage",
+  "th": "เบอร์รีที่สูญเสียจากการเน่าเสีย"
+ },
+ "Report_Item_BerriesPicked": {
+  "en": "Berries Picked",
+  "th": "เบอร์รีที่เก็บ"
+ },
+ "Report_Item_Births": {
+  "en": "Births",
+  "th": "การเกิด"
+ },
+ "Report_Item_BreadBaked": {
+  "en": "Bread Baked",
+  "th": "ขนมปังที่อบ"
+ },
+ "Report_Item_BreadConsumed": {
+  "en": "Bread Consumed",
+  "th": "ขนมปังที่บริโภค"
+ },
+ "Report_Item_BreadLostToSpoilage": {
+  "en": "Bread Lost To Spoilage",
+  "th": "ขนมปังที่สูญเสียจากการเน่าเสีย"
+ },
+ "Report_Item_EggsEaten": {
+  "en": "Eggs Eaten",
+  "th": "ไข่ที่รับประทาน"
+ },
+ "Report_Item_EggsForaged": {
+  "en": "Eggs Foraged",
+  "th": "ไข่ที่เก็บรวบรวม"
+ },
+ "Report_Item_EggsLostToSpoilage": {
+  "en": "Eggs Lost To Spoilage",
+  "th": "ไข่ที่สูญเสียจากการเน่าเสีย"
+ },
+ "Report_Item_FishCaught": {
+  "en": "Fish Caught",
+  "th": "ปลาที่จับ"
+ },
+ "Report_Item_FishConsumed": {
+  "en": "Fish Consumed",
+  "th": "ปลาที่บริโภค"
+ },
+ "Report_Item_FishLostToSpoilage": {
+  "en": "Fish Lost To Spoilage",
+  "th": "ปลาที่สูญเสียจากการเน่าเสีย"
+ },
+ "Report_Item_HerbsEaten": {
+  "en": "Herbs Consumed",
+  "th": "สมุนไพรที่บริโภค"
+ },
+ "Report_Item_HerbsForaged": {
+  "en": "Herbs Foraged",
+  "th": "สมุนไพรที่เก็บรวบรวม"
+ },
+ "Report_Item_Immigrations": {
+  "en": "Immigrations",
+  "th": "การอพยพเข้า"
+ },
+ "Report_Item_LostToDisease": {
+  "en": "Lost to Disease",
+  "th": "สูญเสียจากโรค"
+ },
+ "Report_Item_LostToFrost": {
+  "en": "Lost to Frost",
+  "th": "สูญเสียจากน้ำค้างแข็ง"
+ },
+ "Report_Item_LostToSpoilage": {
+  "en": "Lost to Spoilage",
+  "th": "สูญเสียจากการเน่าเสีย"
+ },
+ "Report_Item_LostToWildlife": {
+  "en": "Lost to Wildlife",
+  "th": "สูญเสียจากสัตว์ป่า"
+ },
+ "Report_Item_MeatButchered": {
+  "en": "Meat Butchered",
+  "th": "เนื้อสัตว์ที่ชำแหละ"
+ },
+ "Report_Item_MeatConsumed": {
+  "en": "Meat Consumed",
+  "th": "เนื้อสัตว์ที่บริโภค"
+ },
+ "Report_Item_MeatLostToSpoilage": {
+  "en": "Meat Lost To Spoilage",
+  "th": "เนื้อสัตว์ที่สูญเสียจากการเน่าเสีย"
+ },
+ "Report_Item_MushroomLostToSpoilage": {
+  "en": "Mushrooms Lost To Spoilage",
+  "th": "เห็ดที่สูญเสียจากการเน่าเสีย"
+ },
+ "Report_Item_MushroomsConsumed": {
+  "en": "Mushrooms Consumed",
+  "th": "เห็ดที่บริโภค"
+ },
+ "Report_Item_MushroomsForaged": {
+  "en": "Mushrooms Foraged",
+  "th": "เห็ดที่เก็บรวบรวม"
+ },
+ "Report_Item_NutsConsumed": {
+  "en": "Nuts Consumed",
+  "th": "ถั่วเปลือกแข็งที่บริโภค"
+ },
+ "Report_Item_NutsForaged": {
+  "en": "Nuts Foraged",
+  "th": "ถั่วเปลือกแข็งที่เก็บรวบรวม"
+ },
+ "Report_Item_NutsLostToSpoilage": {
+  "en": "Nuts Lost To Spoilage",
+  "th": "ถั่วเปลือกแข็งที่สูญเสียจากการเน่าเสีย"
+ },
+ "Report_Item_RootVegetablesConsumed": {
+  "en": "Root Vegetables Consumed",
+  "th": "พืชหัวที่บริโภค"
+ },
+ "Report_Item_RootVegetablesHarvested": {
+  "en": "Root Vegetables Harvested",
+  "th": "พืชหัวที่เก็บเกี่ยว"
+ },
+ "Report_Item_RootVegetablesLostToSpoilage": {
+  "en": "Root Vegetables Lost To Spoilage",
+  "th": "พืชหัวที่สูญเสียจากการเน่าเสีย"
+ },
+ "Report_Item_RootsConsumed": {
+  "en": "Medicinal Roots Consumed",
+  "th": "รากสมุนไพรที่บริโภค"
+ },
+ "Report_Item_RootsForaged": {
+  "en": "Medicinal Roots Foraged",
+  "th": "รากสมุนไพรที่เก็บรวบรวม"
+ },
+ "Report_Item_RootsLostToSpoilage": {
+  "en": "Medicinal Roots Lost To Spoilage",
+  "th": "รากสมุนไพรที่สูญเสียจากการเน่าเสีย"
+ },
+ "Report_Item_SFishLostToSpoilage": {
+  "en": "Smoked Fish Lost To Spoilage",
+  "th": "ปลารมควันที่สูญเสียจากการเน่าเสีย"
+ },
+ "Report_Item_SMeatLostToSpoilage": {
+  "en": "Smoked Meat Lost To Spoilage",
+  "th": "เนื้อรมควันที่สูญเสียจากการเน่าเสีย"
+ },
+ "TTE_AcademyResearchSpeedModify": {
+  "en": "+{0}% research speed at the Academy",
+  "th": "+{0}% ความเร็วการวิจัยที่สถาบัน"
+ },
+ "TTE_AddArmorTypeToSoldierTypeData_Archer_Hauberk": {
+  "en": "Archers can equip Hauberks",
+  "th": "พลธนูสามารถสวมเสื้อเกราะโซ่ได้"
+ },
+ "TTE_ApiaryProductionModify": {
+  "en": "+{0}% honey and wax production in Apiaries",
+  "th": "+{0}% การผลิตน้ำผึ้งและขี้ผึ้งในโรงเลี้ยงผึ้ง"
+ },
+ "TTE_BarrelSpoilagePreventionModify": {
+  "en": "+{0}% spoilage reduction bonus from Barrels",
+  "th": "+{0}% โบนัสลดการเน่าเสียจากถังไม้"
+ },
+ "TTE_BirthRateModify": {
+  "en": "+{0}% birth rate for Villagers",
+  "th": "+{0}% อัตราการเกิดของชาวบ้าน"
+ },
+ "TTE_BuildingAttackSpeedModify_MarksmanTraining": {
+  "en": "+{0}% attack rate for Lookout Towers\n+{0}% attack rate for the Town Center",
+  "th": "+{0}% อัตราการโจมตีของหอคอยสังเกตการณ์\n+{0}% อัตราการโจมตีของที่ทำการเมือง"
+ },
+ "TTE_BuildingMaterialsQtyModify_Brick": {
+  "en": "-{0}% reduced brick cost for buildings",
+  "th": "-{0}% ค่าอิฐสำหรับสิ่งก่อสร้าง"
+ },
+ "TTE_BuildingStatsModify_DesirabilityBonus_Beautification": {
+  "en": "+{0}% desirability for Parks\n+{0}% desirability for Shrines",
+  "th": "+{0}% ความน่าอยู่ของสวนสาธารณะ\n+{0}% ความน่าอยู่ของศาล"
+ },
+ "TTE_BuildingStatsModify_FowRange_Spotters": {
+  "en": "+{0}% view distance for Lookout Towers\n+{0}% view distance for the Town Center",
+  "th": "+{0}% ระยะมองเห็นของหอคอยสังเกตการณ์\n+{0}% ระยะมองเห็นของที่ทำการเมือง"
+ },
+ "TTE_BuildingStatsModify_MaxLife_DefensiveBarricades": {
+  "en": "+{0}% health for Stockyards\n+{0}% health for Storehouses\n+{0}% health for the Town Center",
+  "th": "+{0}% สุขภาพของลานเก็บของ\n+{0}% สุขภาพของโรงเก็บของ\n+{0}% สุขภาพของที่ทำการเมือง"
+ },
+ "TTE_BuildingStatsModify_MaxLife_FortificationEngineering": {
+  "en": "+{0}% health for Barracks\n+{0}% health for Lookout Towers\n+{0}% health for Walls and Gates",
+  "th": "+{0}% สุขภาพของค่ายทหาร\n+{0}% สุขภาพของหอคอยสังเกตการณ์\n+{0}% สุขภาพของกำแพงและประตู"
+ },
+ "TTE_BuildingStatsModify_MaxLife_MortarReinforcedPalisades": {
+  "en": "+{0}% health for Palisade Walls and Gates",
+  "th": "+{0}% สุขภาพของกำแพงและประตูไม้ระเนียด"
+ },
+ "TTE_BuildingStatsModify_MaxLife_StructuralEngineering": {
+  "en": "+{0}% health for All Buildings",
+  "th": "+{0}% สุขภาพของสิ่งก่อสร้างทั้งหมด"
+ },
+ "TTE_CombatModify_Attack_Soldier": {
+  "en": "+{0}% damage for Soldiers",
+  "th": "+{0}% ความเสียหายของทหาร"
+ },
+ "TTE_CombatModify_Attack_Villager": {
+  "en": "+{0}% damage for Villagers",
+  "th": "+{0}% ความเสียหายของชาวบ้าน"
+ },
+ "TTE_CombatModify_Defense_Soldier": {
+  "en": "+{0}% armor for Soldiers",
+  "th": "+{0}% เกราะของทหาร"
+ },
+ "TTE_CombatModify_Defense_Villager": {
+  "en": "+{0} armor for Villagers",
+  "th": "+{0} เกราะของชาวบ้าน"
+ },
+ "TTE_CropDiseaseResistanceModify": {
+  "en": "+{0}% increased disease resistance of all crops",
+  "th": "+{0}% ความต้านทานโรคของพืชผลทั้งหมด"
+ },
+ "TTE_CropFertilityModify": {
+  "en": "{0}% fertility loss from planted crops",
+  "th": "{0}% ความอุดมสมบูรณ์ที่สูญเสียไปจากพืชผลที่ปลูก"
+ },
+ "TTE_CropHeatAndDroughtResistanceModify_Grains": {
+  "en": "+{0}% resistance to heat and drought for grain crops",
+  "th": "+{0}% ความต้านทานความร้อนและภัยแล้งของธัญพืช"
+ },
+ "TTE_DiseaseChanceAndSpreadModify_Hygiene": {
+  "en": "-{0}% reduced chance and spread of Cholera, Dysentery, and Typhoid outbreaks",
+  "th": "-{0}% โอกาสและการแพร่กระจายของอหิวาตกโรค โรคบิด และไข้ไทฟอยด์"
+ },
+ "TTE_DiseaseChanceAndSpreadModify_Variolation": {
+  "en": "-{0}% reduced chance and spread of Small Pox outbreaks",
+  "th": "-{0}% โอกาสและการแพร่กระจายของไข้ทรพิษ"
+ },
+ "TTE_DiseaseCureChanceGlobalModify": {
+  "en": "+{0}% faster treatment at Healer's Houses and Hospitals",
+  "th": "+{0}% ความเร็วการรักษาที่บ้านหมอและโรงพยาบาล"
+ },
+ "TTE_DiseaseCureChanceModify_SteelSurgicalTools": {
+  "en": "+{0}% recovery rate from Festering Wounds",
+  "th": "+{0}% อัตราการหายจากแผลเน่าเป็นหนอง"
+ },
+ "TTE_DiseaseFinalCureChanceModify_PermanentBedridden": {
+  "en": "+{0}% recovery rate from Bedridden state",
+  "th": "+{0}% อัตราการหายจากภาวะติดเตียง"
+ },
+ "TTE_ExpenseTypeAmountModify_GuardTraining": {
+  "en": "{0}% reduced upkeep costs for guards",
+  "th": "ค่าดูแลทหารยามลดลง {0}%"
+ },
+ "TTE_ExpenseTypeAmountModify_SoldierTraining": {
+  "en": "{0}% reduced upkeep costs for soldiers",
+  "th": "ค่าดูแลทหารลดลง {0}%"
+ },
+ "TTE_FishReplenishRateModify": {
+  "en": "+{0}% fish replenishment",
+  "th": "+{0}% การฟื้นคืนจำนวนปลา"
+ },
+ "TTE_ForagingRadiusModify": {
+  "en": "+{0}% Forager work radius",
+  "th": "+{0}% รัศมีการทำงานของคนเก็บของป่า"
+ },
+ "TTE_ForesterTreeGrowthRateModify": {
+  "en": "+{0}% Tree regrowth rate at Forester Camps",
+  "th": "+{0}% อัตราการเติบโตใหม่ของต้นไม้ที่ค่ายป่าไม้"
+ },
+ "TTE_GlobalKnowledgePointResearchSpeedModify": {
+  "en": "+{0}% base Knowledge generation",
+  "th": "+{0}% การสร้างแต้มความรู้พื้นฐาน"
+ }
+}
