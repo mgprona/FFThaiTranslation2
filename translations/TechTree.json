@@ -1,0 +1,718 @@
+{
+ "TechTreeManagement_Title": {
+  "en": "Technology",
+  "th": "เทคโนโลยี"
+ },
+ "TechTree_Active": {
+  "en": "[This technology is active]",
+  "th": "[เทคโนโลยีนี้เปิดใช้งานอยู่]"
+ },
+ "TechTree_ClickToResearch": {
+  "en": "[Left-click to research this technology]",
+  "th": "[คลิกซ้ายเพื่อวิจัยเทคโนโลยีนี้]"
+ },
+ "TechTree_ConfirmUnsavedChanges_Confirm": {
+  "en": "Confirm",
+  "th": "ยืนยัน"
+ },
+ "TechTree_ConfirmUnsavedChanges_Text": {
+  "en": "You have unsaved changes in the Tech Tree. Confirm?",
+  "th": "มีการเปลี่ยนแปลงที่ยังไม่ได้บันทึกในผังเทคโนโลยี ยืนยันหรือไม่"
+ },
+ "TechTree_ConfirmUnsavedChanges_Title": {
+  "en": "Unsaved Tech Tree Changes",
+  "th": "การเปลี่ยนแปลงผังเทคโนโลยีที่ยังไม่ได้บันทึก"
+ },
+ "TechTree_ConfirmUnsavedChanges_Undo": {
+  "en": "Undo",
+  "th": "ย้อนกลับ"
+ },
+ "TechTree_DescriptionOverride_037": {
+  "en": "Unlock Barn\nUnlock Chicken Coop\nUnlock Goat Barn\nUnlock Hay Crop",
+  "th": "ปลดล็อกโรงวัว\nปลดล็อกเล้าไก่\nปลดล็อกโรงแพะ\nปลดล็อกหญ้าแห้ง"
+ },
+ "TechTree_DescriptionOverride_041": {
+  "en": "+{0}% mining speed at Deep Mines\n+{0}% mining speed at Mines",
+  "th": "+{0}% ความเร็วการขุดที่เหมืองลึก\n+{0}% ความเร็วการขุดที่เหมือง"
+ },
+ "TechTree_DescriptionOverride_062": {
+  "en": "+{0}% mining speed at Deep Mines",
+  "th": "+{0}% ความเร็วการขุดที่เหมืองลึก"
+ },
+ "TechTree_DescriptionOverride_064": {
+  "en": "+{0}% Melee Weapon damage\n+{1} armor for Hauberks\n+{1} armor for Platemail",
+  "th": "+{0}% ความเสียหายอาวุธระยะประชิด\n+{1} เกราะสำหรับเสื้อเกราะโซ่\n+{1} เกราะสำหรับเกราะแผ่นเหล็ก"
+ },
+ "TechTree_DescriptionOverride_074": {
+  "en": "Unlock Economic Monument",
+  "th": "ปลดล็อกอนุสาวรีย์เศรษฐกิจ"
+ },
+ "TechTree_DescriptionOverride_075": {
+  "en": "Unlock Civic Monument",
+  "th": "ปลดล็อกอนุสาวรีย์พลเรือน"
+ },
+ "TechTree_DescriptionOverride_076": {
+  "en": "Unlock Military Monument",
+  "th": "ปลดล็อกอนุสาวรีย์การทหาร"
+ },
+ "TechTree_DescriptionOverride_077": {
+  "en": "Unlock Guild Hall",
+  "th": "ปลดล็อกหอสมาคม"
+ },
+ "TechTree_DescriptionOverride_078": {
+  "en": "Unlock Apothecary",
+  "th": "ปลดล็อกร้านขายยา"
+ },
+ "TechTree_DescriptionOverride_079": {
+  "en": "Barracks can upgrade to Fort",
+  "th": "ค่ายทหารอัปเกรดเป็นป้อมปราการได้"
+ },
+ "TechTree_DescriptionOverride_080": {
+  "en": "Unlock Deep Mines",
+  "th": "ปลดล็อกเหมืองลึก"
+ },
+ "TechTree_DescriptionOverride_081": {
+  "en": "Unlock Preservist Building",
+  "th": "ปลดล็อกอาคารช่างถนอมอาหาร"
+ },
+ "TechTree_DescriptionOverride_082": {
+  "en": "Foundry can upgrade to Smeltery",
+  "th": "โรงหลอมอัปเกรดเป็นโรงถลุงได้"
+ },
+ "TechTree_DescriptionOverride_083": {
+  "en": "Unlock Quarry",
+  "th": "ปลดล็อกเหมืองหิน"
+ },
+ "TechTree_DescriptionOverride_084": {
+  "en": "Firewood Splitter can upgrade to Firewood Splitter Workshop\nSaw Pit can upgrade to Saw Mill",
+  "th": "โรงผ่าฟืนอัปเกรดเป็นโรงงานผ่าฟืนได้\nหลุมเลื่อยอัปเกรดเป็นโรงเลื่อยได้"
+ },
+ "TechTree_DescriptionOverride_085": {
+  "en": "Unlock Cheesemaker",
+  "th": "ปลดล็อกโรงทำชีส"
+ },
+ "TechTree_DescriptionOverride_087": {
+  "en": "Unlock Brewery",
+  "th": "ปลดล็อกโรงต้มเบียร์"
+ },
+ "TechTree_DescriptionOverride_088": {
+  "en": "Unlock Cooper",
+  "th": "ปลดล็อกโรงทำถังไม้"
+ },
+ "TechTree_DescriptionOverride_089": {
+  "en": "Trading Post can upgrade to Trading Center",
+  "th": "สถานีการค้าอัปเกรดเป็นศูนย์การค้าได้"
+ },
+ "TechTree_DescriptionOverride_090": {
+  "en": "Unlock Book Binder",
+  "th": "ปลดล็อกโรงเย็บเล่มหนังสือ"
+ },
+ "TechTree_DescriptionOverride_091": {
+  "en": "Healer's House can upgrade to Hospital",
+  "th": "บ้านหมออัปเกรดเป็นโรงพยาบาลได้"
+ },
+ "TechTree_DescriptionOverride_092": {
+  "en": "Academy can upgrade to Grand Academy",
+  "th": "สถาบันอัปเกรดเป็นมหาสถาบันได้"
+ },
+ "TechTree_DescriptionOverride_093": {
+  "en": "Unlock Cavalry Stable\nUnlock Stable",
+  "th": "ปลดล็อกคอกม้าทหาร\nปลดล็อกคอกม้า"
+ },
+ "TechTree_DescriptionOverride_094": {
+  "en": "Armory can upgrade to Arsenal",
+  "th": "คลังอาวุธอัปเกรดเป็นคลังแสงได้"
+ },
+ "TechTree_DescriptionOverride_095": {
+  "en": "Blacksmith Forge can upgrade to Blacksmith Workshop",
+  "th": "โรงตีเหล็กอัปเกรดเป็นโรงงานตีเหล็กได้"
+ },
+ "TechTree_DescriptionOverride_096": {
+  "en": "Unlock Glassmaker",
+  "th": "ปลดล็อกโรงทำแก้ว"
+ },
+ "TechTree_DescriptionOverride_097": {
+  "en": "Unlock Grain Crops\nUnlock Granary\nUnlock Windmill",
+  "th": "ปลดล็อกธัญพืช\nปลดล็อกยุ้งฉาง\nปลดล็อกโรงโม่แป้ง"
+ },
+ "TechTree_DescriptionOverride_098": {
+  "en": "Lookout Tower can upgrade to Watch Tower",
+  "th": "หอคอยสังเกตการณ์อัปเกรดเป็นหอคอยเฝ้าระวังได้"
+ },
+ "TechTree_DescriptionOverride_099": {
+  "en": "Unlock Armory",
+  "th": "ปลดล็อกคลังอาวุธ"
+ },
+ "TechTree_DescriptionOverride_100": {
+  "en": "Unlock Blacksmith Forge",
+  "th": "ปลดล็อกโรงตีเหล็ก"
+ },
+ "TechTree_DescriptionOverride_101": {
+  "en": "Unlock Foundry",
+  "th": "ปลดล็อกโรงหลอม"
+ },
+ "TechTree_DescriptionOverride_103": {
+  "en": "Market can upgrade to Market Square",
+  "th": "ตลาดอัปเกรดเป็นลานตลาดได้"
+ },
+ "TechTree_DescriptionOverride_104": {
+  "en": "Unlock Paper Mill",
+  "th": "ปลดล็อกโรงทำกระดาษ"
+ },
+ "TechTree_DescriptionOverride_105": {
+  "en": "Unlock Healer's House",
+  "th": "ปลดล็อกบ้านหมอ"
+ },
+ "TechTree_DescriptionOverride_106": {
+  "en": "Unlock Fortified Gate\nUnlock Fortified Wall\nPalisade Gates and Walls can upgrade to Fortified",
+  "th": "ปลดล็อกประตูปราการ\nปลดล็อกกำแพงปราการ\nประตูไม้ระเนียดและกำแพงไม้ระเนียดอัปเกรดเป็นแบบปราการได้"
+ },
+ "TechTree_DescriptionOverride_109": {
+  "en": "Unlock Mines",
+  "th": "ปลดล็อกเหมือง"
+ },
+ "TechTree_DescriptionOverride_110": {
+  "en": "Work Camp can upgrade to Forester Camp",
+  "th": "ค่ายงานอัปเกรดเป็นค่ายป่าไม้ได้"
+ },
+ "TechTree_DescriptionOverride_114": {
+  "en": "Watch Tower can upgrade to Battlement Tower",
+  "th": "หอคอยเฝ้าระวังอัปเกรดเป็นหอคอยเชิงเทินได้"
+ },
+ "TechTree_KnowledgeNeeded": {
+  "en": "Additional Knowledge is required to research this technology",
+  "th": "ต้องใช้แต้มความรู้เพิ่มเติมเพื่อวิจัยเทคโนโลยีนี้"
+ },
+ "TechTree_KnowledgePoints": {
+  "en": "Knowledge",
+  "th": "แต้มความรู้"
+ },
+ "TechTree_KnowledgePointsAvailable": {
+  "en": "Knowledge Available",
+  "th": "แต้มความรู้ที่มี"
+ },
+ "TechTree_KnowledgePointsHelp": {
+  "en": "Each available tech can be activated by spending 1 Knowledge. Knowledge can be earned two ways:\n\n<b>Academy\n</b>\n\nEach worker in an Academy contributes to knowledge generation. Each subsequent point takes more time to generate.\n\n<b>Milestone Buildings</b>\n\nConstruct these buildings and upgrades to generate Knowledge:",
+  "th": "แต่ละเทคโนโลยีที่ใช้ได้เปิดใช้งานได้โดยใช้ 1 แต้มความรู้ แต้มความรู้ได้มาสองวิธี:\n\n<b>สถาบัน\n</b>\n\nแรงงานแต่ละคนในสถาบันมีส่วนช่วยสร้างแต้มความรู้ แต่ละแต้มถัดไปใช้เวลาสร้างนานขึ้น\n\n<b>อาคารที่ปลดล็อกจากหมุดหมาย</b>\n\nสร้างอาคารและการอัปเกรดเหล่านี้เพื่อสร้างแต้มความรู้:"
+ },
+ "TechTree_KnowledgePointsUsed": {
+  "en": "Total Knowledge Invested",
+  "th": "แต้มความรู้ที่ลงทุนทั้งหมด"
+ },
+ "TechTree_NavHelpMove_Text": {
+  "en": "Move/Pan:",
+  "th": "เลื่อน/แพน:"
+ },
+ "TechTree_NavHelpZoom_Text": {
+  "en": "Zoom in/out:",
+  "th": "ซูมเข้า/ออก:"
+ },
+ "TechTree_NextRank": {
+  "en": "Next Rank:",
+  "th": "ระดับถัดไป:"
+ },
+ "TechTree_NoPrereqs": {
+  "en": "Researching this technology requires a Tier {0} {1} OR {2} Knowledge Invested.",
+  "th": "การวิจัยเทคโนโลยีนี้ต้องมี{1}ระดับ {0} หรือลงทุนแต้มความรู้ {2}"
+ },
+ "TechTree_NoPrereqsTier0": {
+  "en": "Researching this technology requires a Tier {0} {1}.",
+  "th": "การวิจัยเทคโนโลยีนี้ต้องมี{1}ระดับ {0}"
+ },
+ "TechTree_Prereqs": {
+  "en": "Researching this technology requires a Tier {0} {1} OR {2} Knowledge Invested, and the following prerequisites:",
+  "th": "การวิจัยเทคโนโลยีนี้ต้องมี{1}ระดับ {0} หรือลงทุนแต้มความรู้ {2} และมีเงื่อนไขเบื้องต้นดังนี้:"
+ },
+ "TechTree_PrereqsOnly": {
+  "en": "Researching this technology requires the following prerequisites:",
+  "th": "การวิจัยเทคโนโลยีนี้ต้องมีเงื่อนไขเบื้องต้นดังนี้:"
+ },
+ "TechTree_PrereqsTier0": {
+  "en": "Researching this technology requires a Tier {0} {1} and the following prerequisites:",
+  "th": "การวิจัยเทคโนโลยีนี้ต้องมี{1}ระดับ {0} และมีเงื่อนไขเบื้องต้นดังนี้:"
+ },
+ "TechTree_ResearchTechPrompt": {
+  "en": "Research this technology via the Tech Tree.",
+  "th": "วิจัยเทคโนโลยีนี้ผ่านผังเทคโนโลยี"
+ },
+ "TechTree_SearchPrompt": {
+  "en": "Enter search text...",
+  "th": "ป้อนข้อความค้นหา..."
+ },
+ "TechTree_Tech001": {
+  "en": "Sheet Composting",
+  "th": "การหมักปุ๋ยแบบชั้น"
+ },
+ "TechTree_Tech002": {
+  "en": "Woodlore",
+  "th": "ความรู้เรื่องป่า"
+ },
+ "TechTree_Tech003": {
+  "en": "Stonecutting",
+  "th": "การตัดหิน"
+ },
+ "TechTree_Tech004": {
+  "en": "Venting Chambers",
+  "th": "ห้องระบายอากาศ"
+ },
+ "TechTree_Tech005": {
+  "en": "Sustainable Fishing",
+  "th": "การประมงยั่งยืน"
+ },
+ "TechTree_Tech006": {
+  "en": "Silviculture",
+  "th": "วนวัฒนวิทยา"
+ },
+ "TechTree_Tech007": {
+  "en": "Natural Philosophy",
+  "th": "ปรัชญาธรรมชาติ"
+ },
+ "TechTree_Tech008": {
+  "en": "Militia",
+  "th": "กองทหารอาสา"
+ },
+ "TechTree_Tech009": {
+  "en": "Defensive Barricades",
+  "th": "แนวกั้นป้องกัน"
+ },
+ "TechTree_Tech010": {
+  "en": "Spotters",
+  "th": "พลสังเกตการณ์"
+ },
+ "TechTree_Tech011": {
+  "en": "Hygiene",
+  "th": "สุขอนามัย"
+ },
+ "TechTree_Tech012": {
+  "en": "Trailblazing",
+  "th": "การเบิกทาง"
+ },
+ "TechTree_Tech013": {
+  "en": "Reinforced Palisades",
+  "th": "ไม้ระเนียดเสริมกำลัง"
+ },
+ "TechTree_Tech014": {
+  "en": "Artificial Selection",
+  "th": "การคัดเลือกเทียม"
+ },
+ "TechTree_Tech015": {
+  "en": "Disease Resistance",
+  "th": "ความต้านทานโรค"
+ },
+ "TechTree_Tech016": {
+  "en": "Double-Walled Hives",
+  "th": "รังผึ้งผนังคู่"
+ },
+ "TechTree_Tech017": {
+  "en": "Foothold Traps",
+  "th": "กับดักแบบหนีบ"
+ },
+ "TechTree_Tech018": {
+  "en": "Heavy Freight Wagons",
+  "th": "เกวียนขนส่งหนัก"
+ },
+ "TechTree_Tech019": {
+  "en": "Stiff-Blade Saw",
+  "th": "เลื่อยใบแข็ง"
+ },
+ "TechTree_Tech020": {
+  "en": "Wax-Sealed Barrels",
+  "th": "ถังไม้ปิดผนึกขี้ผึ้ง"
+ },
+ "TechTree_Tech021": {
+  "en": "Spindlewick Production",
+  "th": "การผลิตสปินเดิลวิก"
+ },
+ "TechTree_Tech022": {
+  "en": "Production Logistics",
+  "th": "โลจิสติกส์การผลิต"
+ },
+ "TechTree_Tech023": {
+  "en": "Adjustable Shoe Lasts",
+  "th": "แบบรองเท้าปรับได้"
+ },
+ "TechTree_Tech024": {
+  "en": "Cast-Iron Axe Blades",
+  "th": "ใบขวานเหล็กหล่อ"
+ },
+ "TechTree_Tech025": {
+  "en": "Scientific Method",
+  "th": "วิธีการทางวิทยาศาสตร์"
+ },
+ "TechTree_Tech026": {
+  "en": "Tower Shields",
+  "th": "โล่ใหญ่"
+ },
+ "TechTree_Tech027": {
+  "en": "Soldier Training",
+  "th": "การฝึกทหาร"
+ },
+ "TechTree_Tech028": {
+  "en": "Fortification Engineering",
+  "th": "วิศวกรรมป้อมปราการ"
+ },
+ "TechTree_Tech029": {
+  "en": "Architecture",
+  "th": "สถาปัตยกรรม"
+ },
+ "TechTree_Tech030": {
+  "en": "Deep Wells",
+  "th": "บ่อน้ำลึก"
+ },
+ "TechTree_Tech031": {
+  "en": "Ratting Dogs",
+  "th": "สุนัขดักหนู"
+ },
+ "TechTree_Tech032": {
+  "en": "Midwives",
+  "th": "หมอตำแย"
+ },
+ "TechTree_Tech033": {
+  "en": "Drought Tolerance",
+  "th": "ความทนแล้ง"
+ },
+ "TechTree_Tech034": {
+  "en": "Metallurgy",
+  "th": "โลหวิทยา"
+ },
+ "TechTree_Tech035": {
+  "en": "Steel Surgical Tools",
+  "th": "เครื่องมือผ่าตัดเหล็กกล้า"
+ },
+ "TechTree_Tech036": {
+  "en": "Rodent-Proofing",
+  "th": "การกันหนู"
+ },
+ "TechTree_Tech037": {
+  "en": "Animal Husbandry",
+  "th": "การเลี้ยงสัตว์"
+ },
+ "TechTree_Tech038": {
+  "en": "Selective Breeding: Non-Grain",
+  "th": "การผสมพันธุ์คัดเลือก: พืชที่ไม่ใช่ธัญพืช"
+ },
+ "TechTree_Tech039": {
+  "en": "Selective Breeding: Grains",
+  "th": "การผสมพันธุ์คัดเลือก: ธัญพืช"
+ },
+ "TechTree_Tech040": {
+  "en": "Iron-Rimmed Wheels",
+  "th": "ล้อขอบเหล็ก"
+ },
+ "TechTree_Tech041": {
+  "en": "Treadwheel Crane",
+  "th": "เครนล้อเหยียบ"
+ },
+ "TechTree_Tech042": {
+  "en": "Sustainable Forestry",
+  "th": "การป่าไม้ยั่งยืน"
+ },
+ "TechTree_Tech043": {
+  "en": "Spring Pole Lathe",
+  "th": "เครื่องกลึงไม้แบบคันชัก"
+ },
+ "TechTree_Tech044": {
+  "en": "Fire Assaying",
+  "th": "การวิเคราะห์แร่ด้วยไฟ"
+ },
+ "TechTree_Tech045": {
+  "en": "Advanced Metal-Casting",
+  "th": "การหล่อโลหะขั้นสูง"
+ },
+ "TechTree_Tech046": {
+  "en": "Printing Press",
+  "th": "แท่นพิมพ์"
+ },
+ "TechTree_Tech047": {
+  "en": "Scientific Discovery",
+  "th": "การค้นพบทางวิทยาศาสตร์"
+ },
+ "TechTree_Tech048": {
+  "en": "Wheel-Lock Crossbow",
+  "th": "หน้าไม้กลไกล้อ"
+ },
+ "TechTree_Tech049": {
+  "en": "Horse Barding",
+  "th": "เกราะม้า"
+ },
+ "TechTree_Tech050": {
+  "en": "Military Logistics",
+  "th": "โลจิสติกส์ทหาร"
+ },
+ "TechTree_Tech051": {
+  "en": "Civic Inspections",
+  "th": "การตรวจสอบสาธารณะ"
+ },
+ "TechTree_Tech052": {
+  "en": "Masonry",
+  "th": "การก่ออิฐ"
+ },
+ "TechTree_Tech053": {
+  "en": "Commerce Negotiations",
+  "th": "การเจรจาการค้า"
+ },
+ "TechTree_Tech054": {
+  "en": "Beautification",
+  "th": "การทำให้สวยงาม"
+ },
+ "TechTree_Tech055": {
+  "en": "Coal-Fired Stoves",
+  "th": "เตาถ่านหิน"
+ },
+ "TechTree_Tech056": {
+  "en": "Alcohol Sterilization",
+  "th": "การฆ่าเชื้อด้วยแอลกอฮอล์"
+ },
+ "TechTree_Tech057": {
+  "en": "Variolation",
+  "th": "การปลูกฝี"
+ },
+ "TechTree_Tech058": {
+  "en": "Steel Tools",
+  "th": "เครื่องมือเหล็กกล้า"
+ },
+ "TechTree_Tech059": {
+  "en": "Favored Nation",
+  "th": "ชาติโปรดปราน"
+ },
+ "TechTree_Tech060": {
+  "en": "Pharmaceutical Study",
+  "th": "การศึกษายา"
+ },
+ "TechTree_Tech061": {
+  "en": "Intensive Animal Farming",
+  "th": "การเลี้ยงสัตว์แบบเข้มข้น"
+ },
+ "TechTree_Tech062": {
+  "en": "Deep Mine Ventilation",
+  "th": "การระบายอากาศเหมืองลึก"
+ },
+ "TechTree_Tech063": {
+  "en": "Heat-Treated Halberds",
+  "th": "ง้าวชุบแข็ง"
+ },
+ "TechTree_Tech064": {
+  "en": "Steel Armaments",
+  "th": "ยุทโธปกรณ์เหล็กกล้า"
+ },
+ "TechTree_Tech065": {
+  "en": "Siege Warfare",
+  "th": "การสงครามปิดล้อม"
+ },
+ "TechTree_Tech066": {
+  "en": "Conscription",
+  "th": "การเกณฑ์ทหาร"
+ },
+ "TechTree_Tech067": {
+  "en": "Glass Recycling",
+  "th": "การรีไซเคิลแก้ว"
+ },
+ "TechTree_Tech068": {
+  "en": "Border Policies",
+  "th": "นโยบายชายแดน"
+ },
+ "TechTree_Tech069": {
+  "en": "Convenience Tax",
+  "th": "ภาษีอำนวยความสะดวก"
+ },
+ "TechTree_Tech070": {
+  "en": "Prohibition",
+  "th": "การห้ามสุรา"
+ },
+ "TechTree_Tech071": {
+  "en": "Rehabilitation",
+  "th": "การฟื้นฟู"
+ },
+ "TechTree_Tech072": {
+  "en": "Wonders of the Frontier",
+  "th": "สิ่งมหัศจรรย์แห่งชายแดน"
+ },
+ "TechTree_Tech073": {
+  "en": "Brigandine Armor",
+  "th": "เกราะบริกันดีน"
+ },
+ "TechTree_Tech074": {
+  "en": "Economic Power",
+  "th": "อำนาจเศรษฐกิจ"
+ },
+ "TechTree_Tech075": {
+  "en": "Beacon of Culture",
+  "th": "ประภาคารวัฒนธรรม"
+ },
+ "TechTree_Tech076": {
+  "en": "Gates of Valor",
+  "th": "ประตูแห่งความกล้าหาญ"
+ },
+ "TechTree_Tech077": {
+  "en": "Guilds",
+  "th": "สมาคม"
+ },
+ "TechTree_Tech078": {
+  "en": "Pharmacy",
+  "th": "เภสัชกรรม"
+ },
+ "TechTree_Tech079": {
+  "en": "Citadels",
+  "th": "ป้อมปราการใหญ่"
+ },
+ "TechTree_Tech080": {
+  "en": "Deep Mines",
+  "th": "เหมืองลึก"
+ },
+ "TechTree_Tech081": {
+  "en": "Canning",
+  "th": "การทำอาหารกระป๋อง"
+ },
+ "TechTree_Tech082": {
+  "en": "Blast Furnace",
+  "th": "เตาหลอมเหล็ก"
+ },
+ "TechTree_Tech083": {
+  "en": "Quarry",
+  "th": "เหมืองหิน"
+ },
+ "TechTree_Tech084": {
+  "en": "Woodworking",
+  "th": "งานไม้"
+ },
+ "TechTree_Tech085": {
+  "en": "Caseiculture",
+  "th": "การทำชีส"
+ },
+ "TechTree_Tech086": {
+  "en": "Animal Rearing",
+  "th": "การเพาะเลี้ยงสัตว์"
+ },
+ "TechTree_Tech087": {
+  "en": "Brewing",
+  "th": "การต้มเบียร์"
+ },
+ "TechTree_Tech088": {
+  "en": "Barrel-Making",
+  "th": "การทำถังไม้"
+ },
+ "TechTree_Tech089": {
+  "en": "Trade Center",
+  "th": "ศูนย์การค้า"
+ },
+ "TechTree_Tech090": {
+  "en": "Bookbinding",
+  "th": "การเย็บเล่มหนังสือ"
+ },
+ "TechTree_Tech091": {
+  "en": "Hospitalization",
+  "th": "การรักษาในโรงพยาบาล"
+ },
+ "TechTree_Tech092": {
+  "en": "School of Thought",
+  "th": "สำนักความคิด"
+ },
+ "TechTree_Tech093": {
+  "en": "Cavalry",
+  "th": "ทหารม้า"
+ },
+ "TechTree_Tech094": {
+  "en": "Reinforced Plating",
+  "th": "แผ่นเกราะเสริม"
+ },
+ "TechTree_Tech095": {
+  "en": "Tools of War",
+  "th": "เครื่องมือสงคราม"
+ },
+ "TechTree_Tech096": {
+  "en": "Glass Blowing",
+  "th": "การเป่าแก้ว"
+ },
+ "TechTree_Tech097": {
+  "en": "Grain Crops",
+  "th": "ธัญพืช"
+ },
+ "TechTree_Tech098": {
+  "en": "Arrow Loops",
+  "th": "ช่องยิงธนู"
+ },
+ "TechTree_Tech099": {
+  "en": "Arms Production",
+  "th": "การผลิตอาวุธ"
+ },
+ "TechTree_Tech100": {
+  "en": "Smithing",
+  "th": "การตีเหล็ก"
+ },
+ "TechTree_Tech101": {
+  "en": "Forging",
+  "th": "การตีขึ้นรูป"
+ },
+ "TechTree_Tech102": {
+  "en": "Structural Engineering",
+  "th": "วิศวกรรมโครงสร้าง"
+ },
+ "TechTree_Tech103": {
+  "en": "Market Forces",
+  "th": "กลไกตลาด"
+ },
+ "TechTree_Tech104": {
+  "en": "Paper Press",
+  "th": "การอัดกระดาษ"
+ },
+ "TechTree_Tech105": {
+  "en": "Nursing",
+  "th": "การพยาบาล"
+ },
+ "TechTree_Tech106": {
+  "en": "Stone Battlements",
+  "th": "เชิงเทินหิน"
+ },
+ "TechTree_Tech107": {
+  "en": "Marksman Training",
+  "th": "การฝึกพลแม่นธนู"
+ },
+ "TechTree_Tech108": {
+  "en": "Production Management",
+  "th": "การจัดการการผลิต"
+ },
+ "TechTree_Tech109": {
+  "en": "Mining",
+  "th": "การทำเหมือง"
+ },
+ "TechTree_Tech110": {
+  "en": "Forestry",
+  "th": "การป่าไม้"
+ },
+ "TechTree_Tech111": {
+  "en": "Taxation",
+  "th": "การจัดเก็บภาษี"
+ },
+ "TechTree_Tech112": {
+  "en": "Commerce Negotiations",
+  "th": "การเจรจาการค้า"
+ },
+ "TechTree_Tech113": {
+  "en": "Sustainable Farming",
+  "th": "การเกษตรยั่งยืน"
+ },
+ "TechTree_Tech114": {
+  "en": "Battlement Fortifications",
+  "th": "ป้อมเชิงเทิน"
+ },
+ "TechTree_Tech116": {
+  "en": "Iron Shares",
+  "th": "ผาลเหล็ก"
+ },
+ "TechTree_Tech117": {
+  "en": "Command Structure",
+  "th": "โครงสร้างการบังคับบัญชา"
+ },
+ "TechTree_Tech118": {
+  "en": "Vermicast",
+  "th": "ปุ๋ยมูลไส้เดือน"
+ },
+ "TechTree_TopBar_MonthsTilNextDiscovery": {
+  "en": "Months Until Next Discovery:",
+  "th": "จำนวนเดือนถึงการค้นพบครั้งถัดไป:"
+ },
+ "TechTree_TopBar_UnusedKnowledge": {
+  "en": "Unused Knowledge:",
+  "th": "แต้มความรู้ที่ยังไม่ได้ใช้:"
+ }
+}

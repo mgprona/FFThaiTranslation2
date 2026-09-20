@@ -798,5 +798,293 @@
  "TTE_GlobalKnowledgePointResearchSpeedModify": {
   "en": "+{0}% base Knowledge generation",
   "th": "+{0}% การสร้างแต้มความรู้พื้นฐาน"
+ },
+ "TTE_HealerHouseHealRateModify": {
+  "en": "+{0}% improved recovery rate from injury and disease at Healer's Houses and Hospitals",
+  "th": "+{0}% อัตราการหายจากอาการบาดเจ็บและโรค ณ บ้านหมอและโรงพยาบาล"
+ },
+ "TTE_HeavyToolBonusModify": {
+  "en": "+{0}% production speed at buildings that use Heavy Tools",
+  "th": "+{0}% ความเร็วการผลิตของสิ่งก่อสร้างที่ใช้เครื่องมือหนัก"
+ },
+ "TTE_HerdBirthRateModify_Chickens_T1": {
+  "en": "+{0}% Chicken birth rate",
+  "th": "+{0}% อัตราการเกิดของไก่"
+ },
+ "TTE_HerdBirthRateModify_Cows_T1": {
+  "en": "+{0}% Cow birth rate",
+  "th": "+{0}% อัตราการเกิดของวัว"
+ },
+ "TTE_HerdBirthRateModify_Goats_T1": {
+  "en": "+{0}% Goat birth rate",
+  "th": "+{0}% อัตราการเกิดของแพะ"
+ },
+ "TTE_HerdBirthRateModify_Horses_T1": {
+  "en": "+{0}% Horse birth rate",
+  "th": "+{0}% อัตราการเกิดของม้า"
+ },
+ "TTE_ImmigrationGroupSizeModify": {
+  "en": "+{0}% immigration",
+  "th": "+{0}% ขนาดกลุ่มการอพยพเข้า"
+ },
+ "TTE_IncreaseForageableResourceYield": {
+  "en": "+{0} more resources gathered per forage source",
+  "th": "+{0} ทรัพยากรที่เก็บได้มากขึ้นต่อแหล่งเก็บของป่า"
+ },
+ "TTE_IncreaseOccupancy_CompostYard": {
+  "en": "+{0} occupancy at Compost Yards",
+  "th": "+{0} ตำแหน่งแรงงานที่ลานปุ๋ยหมัก"
+ },
+ "TTE_ItemQtyModify_HealthyCarcass": {
+  "en": "+{0}% meat from Cows",
+  "th": "+{0}% เนื้อจากวัว"
+ },
+ "TTE_ItemWear_HeavyTool": {
+  "en": "+{0}% durability for Heavy Tools",
+  "th": "+{0}% ความทนทานของเครื่องมือหนัก"
+ },
+ "TTE_ItemWear_Medicine": {
+  "en": "+{0}% shelf life for Medicine",
+  "th": "+{0}% อายุการเก็บรักษาของยา"
+ },
+ "TTE_ItemWear_Tool": {
+  "en": "+{0}% durability for Tools",
+  "th": "+{0}% ความทนทานของเครื่องมือ"
+ },
+ "TTE_ItemWorkModify_Stone": {
+  "en": "{0}% work to mine Stone Deposits",
+  "th": "{0}% งานที่ใช้ขุดแหล่งหิน"
+ },
+ "TTE_LivestockBldgMilkAndNonMeatModify": {
+  "en": "+{0}% non-meat yields from Barns\n+{0}% non-meat yields from Goat Barns\n+{0}% non-meat yields from Chicken Coops",
+  "th": "+{0}% ผลผลิตที่ไม่ใช่เนื้อจากโรงวัว\n+{0}% ผลผลิตที่ไม่ใช่เนื้อจากโรงแพะ\n+{0}% ผลผลิตที่ไม่ใช่เนื้อจากเล้าไก่"
+ },
+ "TTE_ManufacturingSourceItemModify_Barrels": {
+  "en": "Barrel production now costs {0} wax",
+  "th": "การผลิตถังไม้ตอนนี้ต้องใช้ขี้ผึ้ง {0}"
+ },
+ "TTE_ManufacturingWorkModify_ApothecaryShop_Medicine": {
+  "en": "{0}% work to produce Medicine",
+  "th": "{0}% งานที่ใช้ผลิตยา"
+ },
+ "TTE_ManufacturingWorkModify_Bookbinder_Books": {
+  "en": "{0}% work to produce Books",
+  "th": "{0}% งานที่ใช้ผลิตหนังสือ"
+ },
+ "TTE_ManufacturingWorkModify_CandleMaker_Candles": {
+  "en": "{0}% work to produce Candles",
+  "th": "{0}% งานที่ใช้ผลิตเทียน"
+ },
+ "TTE_ManufacturingWorkModify_Cobbler_Shoes": {
+  "en": "{0}% work to produce Shoes",
+  "th": "{0}% งานที่ใช้ผลิตรองเท้า"
+ },
+ "TTE_ManufacturingWorkModify_CompostYard_Compost": {
+  "en": "{0}% work to produce Compost",
+  "th": "{0}% งานที่ใช้ผลิตปุ๋ยหมัก"
+ },
+ "TTE_ManufacturingWorkModify_Foundry_GoldIngots": {
+  "en": "{0}% work to produce Gold Ingots",
+  "th": "{0}% งานที่ใช้ผลิตทองแท่ง"
+ },
+ "TTE_ManufacturingWorkModify_Foundry_Iron": {
+  "en": "{0}% work to produce Iron",
+  "th": "{0}% งานที่ใช้ผลิตเหล็ก"
+ },
+ "TTE_ManufacturingWorkModify_FurnitureWorkshop_Furniture": {
+  "en": "{0}% work to produce Furniture",
+  "th": "{0}% งานที่ใช้ผลิตเฟอร์นิเจอร์"
+ },
+ "TTE_ManufacturingWorkModify_PotteryShop_Pottery": {
+  "en": "{0}% work to produce Pottery",
+  "th": "{0}% งานที่ใช้ผลิตเครื่องปั้นดินเผา"
+ },
+ "TTE_ManufacturingWorkModify_Sawmill_Planks": {
+  "en": "{0}% work to produce Planks",
+  "th": "{0}% งานที่ใช้ผลิตแผ่นไม้"
+ },
+ "TTE_ManufacturingWorkModify_Smokehouse_SmokedFish": {
+  "en": "{0}% work to produce Smoked Fish",
+  "th": "{0}% งานที่ใช้ผลิตปลารมควัน"
+ },
+ "TTE_ManufacturingWorkModify_Smokehouse_SmokedMeat": {
+  "en": "{0}% work to produce Smoked meat",
+  "th": "{0}% งานที่ใช้ผลิตเนื้อรมควัน"
+ },
+ "TTE_ManufacturingWorkModify_SoapShop_Soap": {
+  "en": "{0}% work to produce Soap",
+  "th": "{0}% งานที่ใช้ผลิตสบู่"
+ },
+ "TTE_ManufacturingWorkModify_Weaver_LinenClothes": {
+  "en": "{0}% work to produce Linen Clothes",
+  "th": "{0}% งานที่ใช้ผลิตเสื้อผ้าลินิน"
+ },
+ "TTE_ManufacturingWorkModify_WoodcutterBuilding_Firewood": {
+  "en": "{0}% work to produce Firewood",
+  "th": "{0}% งานที่ใช้ผลิตฟืน"
+ },
+ "TTE_ManufacturingYieldModification_CandleMaker_Candles": {
+  "en": "+{0}% yield from Candle production",
+  "th": "+{0}% ผลผลิตจากการผลิตเทียน"
+ },
+ "TTE_ManufacturingYieldModification_Cobbler_Shoes": {
+  "en": "+{0}% yield from Shoes production",
+  "th": "+{0}% ผลผลิตจากการผลิตรองเท้า"
+ },
+ "TTE_ManufacturingYieldModification_CompostYard_Compost": {
+  "en": "+{0}% yield from Compost production",
+  "th": "+{0}% ผลผลิตจากการผลิตปุ๋ยหมัก"
+ },
+ "TTE_ManufacturingYieldModification_Foundry_GoldIngots": {
+  "en": "+{0}% yield from Gold Ingot production",
+  "th": "+{0}% ผลผลิตจากการผลิตทองแท่ง"
+ },
+ "TTE_ManufacturingYieldModification_PotteryShop_Pottery": {
+  "en": "+{0}% yield from Pottery production",
+  "th": "+{0}% ผลผลิตจากการผลิตเครื่องปั้นดินเผา"
+ },
+ "TTE_ManufacturingYieldModification_Sawmill_Planks": {
+  "en": "+{0}% yield from Planks production",
+  "th": "+{0}% ผลผลิตจากการผลิตแผ่นไม้"
+ },
+ "TTE_ManufacturingYieldModification_SmallCarcass_Hide": {
+  "en": "+{0}% Fur yields from Hunter Lodge Traps",
+  "th": "+{0}% ผลผลิตขนสัตว์จากกับดักของบ้านพักนายพราน"
+ },
+ "TTE_ManufacturingYieldModification_SmallCarcass_Meat": {
+  "en": "+{0}% Meat yields from Hunter Lodge Traps",
+  "th": "+{0}% ผลผลิตเนื้อจากกับดักของบ้านพักนายพราน"
+ },
+ "TTE_ManufacturingYieldModification_Weaver_LinenClothes": {
+  "en": "+{0}% yield from Linen Clothes production",
+  "th": "+{0}% ผลผลิตจากการผลิตเสื้อผ้าลินิน"
+ },
+ "TTE_ManufacturingYieldModification_WoodcutterBuilding_Firewood": {
+  "en": "+{0}% yield from Firewood production",
+  "th": "+{0}% ผลผลิตจากการผลิตฟืน"
+ },
+ "TTE_MarketTaxesPerShelterBonus": {
+  "en": "+{0} tax generated per home within range of Markets",
+  "th": "+{0} ภาษีที่เกิดขึ้นต่อบ้านแต่ละหลังในรัศมีของตลาด"
+ },
+ "TTE_MineProductionModify_AllStone": {
+  "en": "+{0}% mining speed at Quarries",
+  "th": "+{0}% ความเร็วการขุดที่เหมืองหิน"
+ },
+ "TTE_NavMeshAgentSpeedModify_Wagons": {
+  "en": "+{0}% speed for Wagons",
+  "th": "+{0}% ความเร็วของเกวียน"
+ },
+ "TTE_OccupationOffroadSpeedModify_Forager": {
+  "en": "+{0}% speed for Foragers while off-road",
+  "th": "+{0}% ความเร็วของคนเก็บของป่าเมื่ออยู่นอกถนน"
+ },
+ "TTE_OccupationOffroadSpeedModify_Hunter": {
+  "en": "+{0}% speed for Hunters while off-road",
+  "th": "+{0}% ความเร็วของนายพรานเมื่ออยู่นอกถนน"
+ },
+ "TTE_OccupationWorkRate_Builder": {
+  "en": "+{0}% construction speed",
+  "th": "+{0}% ความเร็วการก่อสร้าง"
+ },
+ "TTE_OccupationWorkRate_Farmer": {
+  "en": "+{0}% speed of farmer Field Work",
+  "th": "+{0}% ความเร็วงานในแปลงของเกษตรกร"
+ },
+ "TTE_RangedWeaponAttackSpeedModify_Crossbow": {
+  "en": "+{0}% attack speed with Crossbows",
+  "th": "+{0}% ความเร็วการโจมตีด้วยหน้าไม้"
+ },
+ "TTE_RatcatcherEffectivenessAndRadiusModify": {
+  "en": "+{0}% work area and effectiveness of Rat Catchers",
+  "th": "+{0}% พื้นที่ทำงานและประสิทธิภาพของคนดักหนู"
+ },
+ "TTE_RateOfPuttingOutFiresModify": {
+  "en": "{0}% work to put out fires",
+  "th": "{0}% งานที่ใช้ดับไฟ"
+ },
+ "TTE_RefundItemOnFoodConsumptionChance_PreservedVeg_Glass_1": {
+  "en": "+{0}% chance to recover Glass from consumed Preserved Vegetables",
+  "th": "+{0}% โอกาสได้รับแก้วคืนจากผักดองที่บริโภค"
+ },
+ "TTE_RefundItemOnFoodConsumptionChance_Preserves_Glass_1": {
+  "en": "+{0}% chance to recover Glass from consumed Preserves",
+  "th": "+{0}% โอกาสได้รับแก้วคืนจากผลไม้ถนอมอาหารที่บริโภค"
+ },
+ "TTE_RiskOfFireModify": {
+  "en": "{0}% risk of fire",
+  "th": "{0}% ความเสี่ยงไฟไหม้"
+ },
+ "TTE_ShieldBlockModify": {
+  "en": "+{0}% block chance for Shields",
+  "th": "+{0}% โอกาสบล็อกของโล่"
+ },
+ "TTE_SoldierDamageVsModify_Pikeman_vs_Calvary": {
+  "en": "+{0}% bonus damage versus Mounted units for Pikemen",
+  "th": "+{0}% โบนัสความเสียหายของพลหอกต่อหน่วยขี่ม้า"
+ },
+ "TTE_SoldierHealthModify_Mounted": {
+  "en": "+{0}% health for Mounted Soldiers",
+  "th": "+{0}% สุขภาพของทหารขี่ม้า"
+ },
+ "TTE_SoldierSpeedModify_Mounted": {
+  "en": "{0}% speed penalty for Mounted Soldiers",
+  "th": "{0}% โทษความเร็วของทหารขี่ม้า"
+ },
+ "TTE_SoldierVeterancy": {
+  "en": "+{0}% veterancy rate for Soldiers",
+  "th": "+{0}% อัตราความชำนาญของทหาร"
+ },
+ "TTE_Spotters_RaidIndicators": {
+  "en": "Incoming raiders are now marked on the minimap",
+  "th": "ตอนนี้โจรที่กำลังจะมาถึงจะถูกทำเครื่องหมายบนแผนที่ย่อ"
+ },
+ "TTE_TradingPostPriceModify": {
+  "en": "-{0}% merchant sell prices at the Trading Post",
+  "th": "-{0}% ราคาขายของพ่อค้าที่สถานีการค้า"
+ },
+ "TTE_TransportWagonCapacityModify": {
+  "en": "+{0}% carry capacity for Wagons",
+  "th": "+{0}% ความจุในการบรรทุกของเกวียน"
+ },
+ "TTE_TreeFellingSpeedModify": {
+  "en": "+{0}% Tree felling speed",
+  "th": "+{0}% ความเร็วการตัดต้นไม้"
+ },
+ "TTE_UnlockPolicy": {
+  "en": "Unlock Policy: {0}",
+  "th": "ปลดล็อกนโยบาย: {0}"
+ },
+ "TTE_UnlockPolicy_CoalFiredStoves": {
+  "en": "Unlock Policy: Coal Fired Stoves",
+  "th": "ปลดล็อกนโยบาย: เตาถ่านหิน"
+ },
+ "TTE_UnlockPolicy_CommerceNegotiations": {
+  "en": "Unlock Policy: Commerce Negotiations",
+  "th": "ปลดล็อกนโยบาย: การเจรจาการค้า"
+ },
+ "TTE_UnlockPolicy_Conscription": {
+  "en": "Unlock Policy: Conscription",
+  "th": "ปลดล็อกนโยบาย: การเกณฑ์ทหาร"
+ },
+ "TTE_UnlockPolicy_ConvenienceTax": {
+  "en": "Unlock Policy: Convenience Tax",
+  "th": "ปลดล็อกนโยบาย: ภาษีอำนวยความสะดวก"
+ },
+ "TTE_UnlockPolicy_IntensiveAnimalFarming": {
+  "en": "Unlock Policy: Intensive Animal Farming",
+  "th": "ปลดล็อกนโยบาย: การเลี้ยงสัตว์แบบเข้มข้น"
+ },
+ "TTE_UnlockPolicy_PolicyTip": {
+  "en": "Enable in Policy window to utilize",
+  "th": "เปิดในหน้าต่างนโยบายเพื่อใช้งาน"
+ },
+ "TTE_UnlockPolicy_Prohibition": {
+  "en": "Unlock Policy: Prohibition",
+  "th": "ปลดล็อกนโยบาย: การห้ามสุรา"
+ },
+ "TTE_WellRefillRateModify": {
+  "en": "+{0}% fill rate for Wells",
+  "th": "+{0}% อัตราการเติมน้ำของบ่อน้ำ"
  }
 }

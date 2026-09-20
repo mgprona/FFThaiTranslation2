@@ -1,0 +1,482 @@
+{
+ "DF_PlayerTip_Age": {
+  "en": "The young and elderly are more susceptible to disease.",
+  "th": "เด็กและผู้สูงอายุเสี่ยงต่อโรคมากกว่า"
+ },
+ "DF_PlayerTip_BubonicPlague_BreadStocked": {
+  "en": "Large amounts of bread attract rodents and can increase the risk of plague outbreaks.",
+  "th": "ขนมปังจำนวนมากดึงดูดสัตว์ฟันแทะและอาจเพิ่มความเสี่ยงต่อการระบาดของกาฬโรค"
+ },
+ "DF_PlayerTip_BubonicPlague_RodentPopulation": {
+  "en": "Large amounts of rodents increase the risk of plague outbreaks.",
+  "th": "สัตว์ฟันแทะจำนวนมากเพิ่มความเสี่ยงต่อการระบาดของกาฬโรค"
+ },
+ "DF_PlayerTip_DamageTaken": {
+  "en": "Taking damage without armor can increase the risk of suffering a festering wound.",
+  "th": "การได้รับบาดเจ็บโดยไม่มีเกราะอาจเพิ่มความเสี่ยงต่อการเกิดบาดแผลอักเสบเป็นหนอง"
+ },
+ "DF_PlayerTip_Diet": {
+  "en": "Poor diet can cause many health issues.",
+  "th": "อาหารการกินที่ไม่ดีอาจทำให้เกิดปัญหาสุขภาพได้หลายอย่าง"
+ },
+ "DF_PlayerTip_Diet_05": {
+  "en": "Starving villagers, driven mad by hunger, will occasionally ingest inedible objecs, which can cause bowel obstruction. It may pass on its own but can often prove deadly unless treated by a healer.",
+  "th": "ชาวบ้านที่หิวโหยจนเสียสติอาจเผลอกลืนสิ่งที่ไม่ใช่อาหาร ซึ่งอาจทำให้ลำไส้อุดตัน อาการนี้อาจหลุดออกได้เอง แต่ก็มักเป็นอันตรายถึงชีวิตหากไม่ได้รับการรักษาจากหมอ"
+ },
+ "DF_PlayerTip_Exposure": {
+  "en": "Villagers are suffering exposure to the elements and could experience frostbite or even death. Be sure to supply coats and firewood.",
+  "th": "ชาวบ้านกำลังเผชิญภาวะหนาวเกินและอาจเกิดโรคน้ำแข็งกัดหรือถึงขั้นเสียชีวิต อย่าลืมจัดหาเสื้อกันหนาวและฟืนให้เพียงพอ"
+ },
+ "DF_PlayerTip_FirewoodCooking": {
+  "en": "When firewood runs out, villagers are forced to eat raw food, increasing the chance of foodborne illnesses like Typhoid.",
+  "th": "เมื่อฟืนหมด ชาวบ้านต้องกินอาหารดิบ ซึ่งเพิ่มโอกาสเกิดโรคจากอาหาร เช่น โรคไทฟอยด์"
+ },
+ "DF_PlayerTip_Flu_Age": {
+  "en": "Eldery and children are more susceptible to the flu.",
+  "th": "ผู้สูงอายุและเด็กเสี่ยงต่อไข้หวัดใหญ่ได้ง่ายกว่า"
+ },
+ "DF_PlayerTip_Flu_Season": {
+  "en": "Flu is more common in the winter months.",
+  "th": "ไข้หวัดใหญ่มักพบได้บ่อยในช่วงฤดูหนาว"
+ },
+ "DF_PlayerTip_FreshWater": {
+  "en": "Your villagers lack access to a well and must risk drinking potentially contaminated surface water that could expose them to dysentery or cholera.",
+  "th": "ชาวบ้านไม่มีบ่อน้ำใช้ จึงต้องเสี่ยงดื่มน้ำผิวดินที่อาจปนเปื้อน ซึ่งทำให้เกิดโรคบิดหรืออหิวาตกโรค"
+ },
+ "DF_PlayerTip_HasArmor": {
+  "en": "Some of your soldiers lack armor. Superior armor reduces the risk of festering wounds and rabies infections.",
+  "th": "ทหารบางนายไม่มีเกราะ เกราะที่ดีกว่าช่วยลดความเสี่ยงของบาดแผลอักเสบเป็นหนองและการติดเชื้อโรคพิษสุนัขบ้า"
+ },
+ "DF_PlayerTip_HasCoat": {
+  "en": "Some of your villagers lack hide coats. Coats drastically improve survival in cold temperatures and reduce the risk of frostbite and rabies infections.",
+  "th": "ชาวบ้านบางคนไม่มีเสื้อหนังสัตว์ เสื้อกันหนาวช่วยเพิ่มโอกาสรอดชีวิตในอุณหภูมิหนาวเย็นอย่างมาก และลดความเสี่ยงของโรคน้ำแข็งกัดและการติดเชื้อโรคพิษสุนัขบ้า"
+ },
+ "DF_PlayerTip_Occupation_Forager": {
+  "en": "Sometimes eagles attack. When they do, its best to have a healer treat any wounds lest they become infected.",
+  "th": "บางครั้งนกอินทรีก็โจมตี เมื่อเกิดขึ้น ควรให้หมอรักษาบาดแผลทันทีเพื่อไม่ให้ติดเชื้อ"
+ },
+ "DF_PlayerTip_Occupation_GettingStung": {
+  "en": "On rare occasion, a bee sting can cause a villager to have an allergic reaction and go into shock. They may recover on their own but treatment by a healer will greatly improve their chance of recovery.",
+  "th": "ในบางโอกาสที่หายาก การถูกผึ้งต่อยอาจทำให้ชาวบ้านเกิดอาการแพ้และช็อกได้ อาจหายได้เอง แต่การรักษาจากหมอจะเพิ่มโอกาสหายอย่างมาก"
+ },
+ "DF_PlayerTip_Occupation_HazardousJobs": {
+  "en": "Villagers undertaking more hazardous jobs such as mining or labor in a work camp are prone to be injured on the job. Fractured bones can lead to improper healing and infection unless treated by a healer.",
+  "th": "ชาวบ้านที่ทำงานเสี่ยงอันตราย เช่น งานเหมืองหรือใช้แรงงานในค่ายงาน มีแนวโน้มได้รับบาดเจ็บจากการทำงาน กระดูกหักอาจรักษาไม่ถูกวิธีและติดเชื้อได้หากไม่ได้รับการรักษาจากหมอ"
+ },
+ "DF_PlayerTip_Poop": {
+  "en": "Your village is disgusting and rats are multiplying. Build a compost yard to dispose of household waste before there is an outbreak of typhoid or worse.",
+  "th": "หมู่บ้านสกปรกน่ารังเกียจและหนูเพิ่มจำนวนขึ้นเรื่อย ๆ สร้างลานปุ๋ยหมักเพื่อกำจัดของเสียจากครัวเรือนก่อนจะเกิดการระบาดของโรคไทฟอยด์หรือร้ายกว่านั้น"
+ },
+ "DF_PlayerTip_Population": {
+  "en": "High population can increase the risk of diseases.",
+  "th": "จำนวนประชากรมากอาจเพิ่มความเสี่ยงต่อการเกิดโรค"
+ },
+ "DF_PlayerTip_PopulationDensity": {
+  "en": "Living quarters are congested, consider building more housing.",
+  "th": "ที่พักอาศัยแออัด ควรพิจารณาสร้างที่อยู่อาศัยเพิ่ม"
+ },
+ "DF_PlayerTip_RecentlyConsumed_Beer": {
+  "en": "Frequent beer consumption can lead to gout. Initially gout causes joint pain and stiffness but can progress to kidney failure. Happy villagers tend to drink less and a healer may help but typically gout flare ups will pass in time.",
+  "th": "การดื่มเบียร์บ่อย ๆ อาจนำไปสู่โรคเกาต์ เริ่มแรกเกาต์ทำให้ข้อปวดและแข็ง แต่สามารถลุกลามถึงไตวายได้ ชาวบ้านที่มีความสุขมักดื่มน้อยลง และหมออาจช่วยได้ แต่อาการกำเริบของเกาต์มักจะบรรเทาลงเองตามเวลา"
+ },
+ "DF_PlayerTip_RecentlyConsumed_Mushroom": {
+  "en": "Many varieties of edible mushrooms have similar looking poisonous counterparts and occassionally, even an experieced forager can make a mistake. A healer with medicine can help but often mushroom poisoning is fatal.",
+  "th": "เห็ดที่กินได้หลายชนิดมีเห็ดพิษหน้าตาคล้ายกัน และบางครั้งแม้แต่คนเก็บของป่าที่มากประสบการณ์ก็พลาดได้ หมอที่มียาสามารถช่วยได้ แต่บ่อยครั้งพิษเห็ดก็เป็นอันตรายถึงชีวิต"
+ },
+ "DF_PlayerTip_RecentlyConsumed_RawMeat": {
+  "en": "Food poisoning often arises from consuming raw or undercooked meat or fish. This can be avoided by providing firewood to cook with and smoking meat or fish. Food poisoning is not usually fatal but a healer can help ensure a fast recovery.",
+  "th": "อาหารเป็นพิษมักเกิดจากการกินเนื้อหรือปลาดิบหรือปรุงไม่สุก สามารถหลีกเลี่ยงได้โดยจัดหาฟืนสำหรับทำอาหารและรมควันเนื้อหรือปลา อาหารเป็นพิษมักไม่ถึงตาย แต่หมอสามารถช่วยให้หายเร็วขึ้นได้"
+ },
+ "DF_PlayerTip_Scurvy_FoodStocked": {
+  "en": "Try stocking fruits, nuts, and vegetables.",
+  "th": "ลองกักตุนผลไม้ ถั่วเปลือกแข็ง และผักไว้"
+ },
+ "DF_PlayerTip_Shoes": {
+  "en": "Some of your villagers are barefoot and at increased risk of injury or infection by tetanus and parasitic worms.",
+  "th": "ชาวบ้านบางคนเดินเท้าเปล่าและมีความเสี่ยงสูงขึ้นที่จะบาดเจ็บหรือติดเชื้อบาดทะยักและพยาธิ"
+ },
+ "DF_PlayerTip_SprainedAnkle_Occupation": {
+  "en": "Villagers working as laborers are prone to injuries like ankle sprains.",
+  "th": "ชาวบ้านที่ทำงานเป็นกรรมกรมีแนวโน้มบาดเจ็บ เช่น ข้อเท้าแพลง"
+ },
+ "DF_PlayerTip_StockedSoap": {
+  "en": "Your villagers face filthy, unsanitary conditions. Providing houses with soap will reduce risk of diseases like typhoid and dysentery.",
+  "th": "ชาวบ้านต้องเผชิญสภาพสกปรกและไม่ถูกสุขลักษณะ การจัดหาสบู่ให้บ้านเรือนจะลดความเสี่ยงของโรค เช่น ไทฟอยด์และโรคบิด"
+ },
+ "DF_PlayerTip_Thirst": {
+  "en": "Build wells next to shelters that aren't near a fresh body of water.",
+  "th": "สร้างบ่อน้ำข้างที่พักที่อยู่ไกลจากแหล่งน้ำจืด"
+ },
+ "LoadingTips/LT_001": {
+  "en": "Ensuring all grain and flour is stored in granaries will help limit rodent populations.",
+  "th": "การเก็บธัญพืชและแป้งทั้งหมดไว้ในยุ้งฉางจะช่วยจำกัดจำนวนสัตว์ฟันแทะ"
+ },
+ "LoadingTips/LT_002": {
+  "en": "Soldiers can be deployed from the barracks to destroy wolf dens.",
+  "th": "สามารถส่งทหารจากค่ายทหารไปทำลายรังหมาป่าได้"
+ },
+ "LoadingTips/LT_003": {
+  "en": "Grain and flour can be preserved in a granary for years but flour spoils faster than grain. Bread spoils quickly.",
+  "th": "ธัญพืชและแป้งเก็บในยุ้งฉางได้นานหลายปี แต่แป้งเน่าเสียเร็วกว่าธัญพืช ขนมปังเน่าเสียเร็ว"
+ },
+ "LoadingTips/LT_004": {
+  "en": "Fresh fish and meat will spoil quickly but can keep for long periods once cured in a smokehouse.",
+  "th": "ปลาและเนื้อสดเน่าเสียเร็ว แต่จะเก็บได้นานเมื่อรมควันในโรงรมควัน"
+ },
+ "LoadingTips/LT_005": {
+  "en": "Cabbage and leeks produce more food than beans and peas but do not keep as long in storage.",
+  "th": "กะหล่ำปลีและกระเทียมต้นให้อาหารมากกว่าถั่วและถั่วลันเตา แต่เก็บในคลังได้ไม่นานเท่า"
+ },
+ "LoadingTips/LT_006": {
+  "en": "Waste build-up in houses leads to increased rat populations and disease.",
+  "th": "ของเสียสะสมในบ้านทำให้จำนวนหนูเพิ่มขึ้นและเกิดโรค"
+ },
+ "LoadingTips/LT_007": {
+  "en": "Use the Trading Post to acquire resources your town is lacking.",
+  "th": "ใช้สถานีการค้าเพื่อหาทรัพยากรที่เมืองขาดแคลน"
+ },
+ "LoadingTips/LT_008": {
+  "en": "Profit can be made by purchasing raw materials at the Trading Post and turning them into more expensive products.",
+  "th": "สามารถทำกำไรได้โดยซื้อวัตถุดิบจากสถานีการค้าแล้วแปรรูปเป็นสินค้าที่มีราคาสูงขึ้น"
+ },
+ "LoadingTips/LT_009": {
+  "en": "Build extra housing, stockpile a good supply of food, and keep your villagers happy to encourage immigration and births.",
+  "th": "สร้างที่อยู่อาศัยเพิ่ม กักตุนอาหารไว้ให้เพียงพอ และรักษาความสุขของชาวบ้านเพื่อส่งเสริมการอพยพเข้าและการเกิด"
+ },
+ "LoadingTips/LT_010": {
+  "en": "Berries are a good way to supplement your food supply early on, but they spoil quickly and collection is labor intensive.",
+  "th": "เบอร์รีเป็นวิธีที่ดีในการเสริมอาหารในช่วงแรก แต่เน่าเสียง่ายและการเก็บต้องใช้แรงงานมาก"
+ },
+ "LoadingTips/LT_011": {
+  "en": "Guard towers can help protect work sites outside of town from animal attacks.",
+  "th": "หอคอยเฝ้าระวังช่วยปกป้องพื้นที่ทำงานนอกเมืองจากการโจมตีของสัตว์ได้"
+ },
+ "LoadingTips/LT_012": {
+  "en": "Villagers, especially hunters, outfitted with hide coats stand a better chance of surviving animal attacks unscathed.",
+  "th": "ชาวบ้านโดยเฉพาะนายพรานที่สวมเสื้อหนังสัตว์มีโอกาสรอดจากการโจมตีของสัตว์โดยไม่บาดเจ็บมากกว่า"
+ },
+ "LoadingTips/LT_013": {
+  "en": "When hunting can no longer support your needs for meat, hides, and tallow, it may be time to start raising livestock.",
+  "th": "เมื่อการล่าสัตว์ไม่เพียงพอต่อความต้องการเนื้อ หนังสัตว์ และไขมันสัตว์อีกต่อไป ถึงเวลาเริ่มเลี้ยงปศุสัตว์"
+ },
+ "LoadingTips/LT_014": {
+  "en": "Crops will produce higher yields if planted in their preferred soil type.",
+  "th": "พืชผลจะให้ผลผลิตสูงขึ้นหากปลูกในชนิดดินที่เหมาะสม"
+ },
+ "LoadingTips/LT_015": {
+  "en": "Build a temporary shelter near remote mining and work camps to reduce travel time for workers.",
+  "th": "สร้างที่พักชั่วคราวใกล้เหมืองและค่ายงานที่อยู่ไกล เพื่อลดเวลาเดินทางของแรงงาน"
+ },
+ "LoadingTips/LT_016": {
+  "en": "Towers can be an effective defense against smaller early raids but soldiers are needed to take out more armored enemies.",
+  "th": "หอคอยเป็นปราการที่มีประสิทธิภาพต่อการปล้นครั้งเล็ก ๆ ในช่วงแรก แต่ต้องใช้ทหารเพื่อกำจัดศัตรูที่สวมเกราะมากกว่า"
+ },
+ "LoadingTips/LT_017": {
+  "en": "Heavy weapons will help soldiers more quickly dispatch armored opponents.",
+  "th": "อาวุธหนักช่วยให้ทหารกำจัดศัตรูที่สวมเกราะได้เร็วขึ้น"
+ },
+ "LoadingTips/LT_018": {
+  "en": "Fruit trees planted by arborists are a good way to utilize less fertile land but fruit spoils quickly unless preserved.",
+  "th": "ไม้ผลที่ปลูกโดยผู้ดูแลไม้ผลเป็นวิธีที่ดีในการใช้ที่ดินที่มีความอุดมสมบูรณ์ต่ำ แต่ผลไม้เน่าเสียง่ายหากไม่ถนอมอาหารไว้"
+ },
+ "LoadingTips/LT_019": {
+  "en": "Providing higher tier houses with luxury goods will help increase your tax income.",
+  "th": "การจัดหาของหรูหราให้บ้านระดับสูงจะช่วยเพิ่มรายได้จากภาษี"
+ },
+ "LoadingTips/LT_020": {
+  "en": "Villagers who are very unhappy will drink more at pubs and can become violent when intoxicated.",
+  "th": "ชาวบ้านที่มีความสุขน้อยมากจะดื่มที่ผับมากขึ้นและอาจใช้ความรุนแรงเมื่อมึนเมา"
+ },
+ "LoadingTips/LT_021": {
+  "en": "Crude weapons sold by merchants are better than nothing when you're starting out.",
+  "th": "อาวุธหยาบ ๆ ที่พ่อค้าขายยังดีกว่าไม่มีเลยในช่วงเริ่มต้น"
+ },
+ "LoadingTips/LT_022": {
+  "en": "You can select villagers to directly control them, which can be useful when responding to animal attacks early on.",
+  "th": "สามารถเลือกชาวบ้านเพื่อควบคุมโดยตรง ซึ่งมีประโยชน์เมื่อรับมือการโจมตีของสัตว์ในช่วงแรก"
+ },
+ "LoadingTips/LT_023": {
+  "en": "Transport wagons can help you efficiently harvest and haul resources from distant work camps and mines.",
+  "th": "เกวียนขนส่งช่วยให้เก็บเกี่ยวและขนย้ายทรัพยากรจากค่ายงานและเหมืองที่อยู่ไกลได้อย่างมีประสิทธิภาพ"
+ },
+ "LoadingTips/LT_024": {
+  "en": "Milk spoils quickly but cheese can be stored for a very long time without spoiling.",
+  "th": "นมเน่าเสียเร็ว แต่ชีสเก็บได้นานมากโดยไม่เน่าเสีย"
+ },
+ "LoadingTips/LT_025": {
+  "en": "Hunters won't attack wild boar by themselves, but you can directly control multiple hunters and / or villagers to take down a boar.",
+  "th": "นายพรานจะไม่โจมตีหมูป่าด้วยตัวเอง แต่สามารถควบคุมนายพรานหลายคนและ/หรือชาวบ้านเพื่อล้มหมูป่าได้"
+ },
+ "TutorialScreen_Arborist_01": {
+  "en": "     In order to gather fruit, an Arborist needs fruit trees to be planted within its work area. To get started, select a fruit to plant from the Arborist window and begin placing trees.\n     Note that trees grown at an Arborist have different growing requirements from crops and have their own fertility overlay that is automatically shown when planting fruit trees or placing an Arborist building. Planting your trees in the most fertile area(s) will ensure a larger harvest.",
+  "th": "     ในการเก็บผลไม้ ผู้ดูแลไม้ผลต้องมีไม้ผลปลูกอยู่ในพื้นที่ทำงานของอาคาร เริ่มต้นโดยเลือกผลไม้ที่จะปลูกจากหน้าต่างผู้ดูแลไม้ผลแล้วเริ่มวางต้นไม้\n     โปรดทราบว่าต้นไม้ที่ปลูกโดยผู้ดูแลไม้ผลมีข้อกำหนดการเติบโตต่างจากพืชผล และมีความอุดมสมบูรณ์เฉพาะของตัวเองซึ่งจะแสดงอัตโนมัติเมื่อปลูกไม้ผลหรือวางอาคารผู้ดูแลไม้ผล การปลูกต้นไม้ในพื้นที่ที่มีความอุดมสมบูรณ์สูงสุดจะช่วยให้เก็บเกี่ยวได้มากขึ้น"
+ },
+ "TutorialScreen_Arborist_Title": {
+  "en": "Orchards and Arborists",
+  "th": "สวนผลไม้และผู้ดูแลไม้ผล"
+ },
+ "TutorialScreen_BuilderShortage_01": {
+  "en": "     As your settlement grows, you will find that the starting number of builders is insufficient to keep up with building maintenance and new construction tasks.",
+  "th": "     เมื่อถิ่นฐานเติบโตขึ้น จะพบว่าจำนวนช่างก่อสร้างเริ่มต้นไม่เพียงพอต่อการดูแลรักษาสิ่งก่อสร้างและงานก่อสร้างใหม่"
+ },
+ "TutorialScreen_BuilderShortage_02": {
+  "en": "     The profession window is a useful tool to control the number of villagers you have in each occupation. Builders are automatically grabbed from the laborer pool based on your settlement's current needs, but you can set the maximum number of builders allowed.\n     Note that if the number of builders is red, then your town may not have a sufficiently large builder pool to handle future building maintenance and construction needs. If builders cannot keep up with maintenance, then buildings may start to become condemned and cease to function.",
+  "th": "     หน้าต่างอาชีพเป็นเครื่องมือที่มีประโยชน์ในการควบคุมจำนวนชาวบ้านในแต่ละอาชีพ ช่างก่อสร้างจะถูกดึงจากกลุ่มกรรมกรโดยอัตโนมัติตามความต้องการปัจจุบันของถิ่นฐาน แต่สามารถกำหนดจำนวนช่างก่อสร้างสูงสุดที่อนุญาตได้\n     โปรดทราบว่าหากจำนวนช่างก่อสร้างเป็นสีแดง เมืองอาจมีช่างก่อสร้างไม่เพียงพอต่อการดูแลรักษาสิ่งก่อสร้างและงานก่อสร้างในอนาคต หากช่างก่อสร้างตามการดูแลรักษาไม่ทัน สิ่งก่อสร้างอาจเริ่มถูกประเมินว่าชำรุดและหยุดทำงาน"
+ },
+ "TutorialScreen_BuilderShortage_Title": {
+  "en": "Builders",
+  "th": "ช่างก่อสร้าง"
+ },
+ "TutorialScreen_Combat_01": {
+  "en": "     While villagers are ready to defend themselves, there may come a time when you need to coordinate the defense efforts more directly. This is possible with drag selecting villagers by holding and then releasing Left-click.\n     This method of control also works with guards and soldiers recruited at towers or at a barracks, respectively. Unlike villagers, who may retreat after their initial target is slain, soldiers will seek out new threats nearby.",
+  "th": "     แม้ชาวบ้านพร้อมที่จะป้องกันตัวเอง แต่บางครั้งอาจจำเป็นต้องประสานงานการป้องกันโดยตรงมากขึ้น ซึ่งทำได้โดยการลากเลือกชาวบ้านด้วยการกดปุ่มซ้ายค้างแล้วปล่อย\n     วิธีควบคุมนี้ยังใช้ได้กับทหารยามและทหารที่เกณฑ์จากหอคอยหรือค่ายทหารตามลำดับ ต่างจากชาวบ้านที่อาจล่าถอยเมื่อสังหารเป้าหมายแรกได้ ทหารจะออกค้นหาภัยคุกคามใหม่ในบริเวณใกล้เคียง"
+ },
+ "TutorialScreen_Combat_02": {
+  "en": "     By pressing the Flag Combat Area button in the Barracks UI, you can quickly send all of your soldiers to defend an area.\n     Soldiers will remain there until the rally point has been moved, or they are sent back to the Barracks by selecting the rally point and issuing the command.\n     Each Barracks has its own rally point, so you can send your forces to different locations using this method if you have more than one Barracks.\n\n     Note that soldiers will loyally remain in the designated location even if their needs are not met, so they can and will inevitably starve if left on duty for too long.",
+  "th": "     การกดปุ่มปักธงพื้นที่ต่อสู้ใน UI ค่ายทหาร จะส่งทหารทั้งหมดไปป้องกันพื้นที่ได้อย่างรวดเร็ว\n     ทหารจะอยู่ที่นั่นจนกว่าจุดรวมพลจะถูกย้าย หรือถูกส่งกลับค่ายทหารโดยเลือกจุดรวมพลและออกคำสั่ง\n     ค่ายทหารแต่ละแห่งมีจุดรวมพลของตัวเอง จึงสามารถส่งกำลังไปยังตำแหน่งต่าง ๆ ด้วยวิธีนี้ได้หากมีค่ายทหารมากกว่าหนึ่งแห่ง\n\n     โปรดทราบว่าทหารจะยังคงอยู่ในตำแหน่งที่กำหนดอย่างภักดีแม้ความต้องการจะไม่ได้รับการตอบสนอง ดังนั้นหากปล่อยให้ปฏิบัติหน้าที่นานเกินไปก็จะอดอาหารอย่างหลีกเลี่ยงไม่ได้"
+ },
+ "TutorialScreen_Combat_Title": {
+  "en": "Combat Controls",
+  "th": "การควบคุมการต่อสู้"
+ },
+ "TutorialScreen_Desirability_01": {
+  "en": "     Desirability is a measure of how appealing an area is to live in. As such, this mechanic only impacts shelters. A high desirability is a prerequisite for shelters to upgrade to higher tiers. As higher tier homes generate tax revenue, have increased occupancy, and are required for Town Center upgrades, this is very…desirable.",
+  "th": "     ความน่าอยู่คือค่าที่วัดว่าพื้นที่หนึ่งน่าอยู่อาศัยเพียงใด กลไกนี้จึงส่งผลต่อที่พักเท่านั้น ความน่าอยู่ที่สูงเป็นเงื่อนไขเบื้องต้นสำหรับที่พักในการอัปเกรดเป็นระดับที่สูงขึ้น เนื่องจากบ้านระดับสูงสร้างรายได้จากภาษี มีจำนวนผู้อยู่อาศัยมากขึ้น และจำเป็นสำหรับการอัปเกรดที่ทำการเมือง จึงเป็นสิ่งที่…น่าอยู่เป็นอย่างยิ่ง"
+ },
+ "TutorialScreen_Desirability_02": {
+  "en": "     When selecting a building for placement from the Build UI, you can see whether it impacts desirability based on the chevrons next to its name. A green chevron means that the building will have a positive effect, while a red chevron indicates a negative effect. A yellow chevron indicates that the structure has no effect on desirability.",
+  "th": "     เมื่อเลือกสิ่งก่อสร้างที่จะวางจาก UI การสร้าง จะเห็นว่าสิ่งก่อสร้างนั้นส่งผลต่อความน่าอยู่หรือไม่จากสัญลักษณ์ลูกศรข้างชื่อ สัญลักษณ์สีเขียวหมายถึงสิ่งก่อสร้างจะส่งผลเชิงบวก ขณะที่สัญลักษณ์สีแดงบ่งชี้ผลเชิงลบ และสัญลักษณ์สีเหลืองบ่งชี้ว่าสิ่งก่อสร้างไม่มีผลต่อความน่าอยู่"
+ },
+ "TutorialScreen_Desirability_03": {
+  "en": "     Once you are ready to place the building, moving the placement preview around the town will show the impact it will have on the desirability of nearby homes.\n\n     Lowering a home’s desirability too much can cause it to become abandoned as the area no longer fulfills its desirability requirements.",
+  "th": "     เมื่อพร้อมวางสิ่งก่อสร้าง การเลื่อนตัวอย่างการวางไปรอบเมืองจะแสดงผลที่จะเกิดขึ้นต่อความน่าอยู่ของบ้านใกล้เคียง\n\n     การลดความน่าอยู่ของบ้านมากเกินไปอาจทำให้บ้านถูกทิ้งร้าง เนื่องจากพื้นที่นั้นไม่ตอบสนองความต้องการด้านความน่าอยู่อีกต่อไป"
+ },
+ "TutorialScreen_Desirability_Title": {
+  "en": "Desirability",
+  "th": "ความน่าอยู่"
+ },
+ "TutorialScreen_Exposure_01": {
+  "en": "Your villagers have succumbed to the bitter cold due to lack of shelter or sufficient warmth. Ensure that your settlement has enough Firewood production so that all homes are stocked in time for Winter.",
+  "th": "ชาวบ้านเสียชีวิตจากความหนาวจัดเนื่องจากขาดที่พักหรือความอบอุ่นไม่เพียงพอ ตรวจสอบให้ถิ่นฐานมีการผลิตฟืนเพียงพอ เพื่อให้บ้านทุกหลังมีฟืนสำรองทันฤดูหนาว"
+ },
+ "TutorialScreen_Exposure_02": {
+  "en": "Villagers that have to travel long distances for their jobs, such as in Mines or Work Camps, or to acquire resources to stock their shelters can also perish from extended exposure to the elements. Strategically constructing Temporary Shelters and Markets can alleviate this.",
+  "th": "ชาวบ้านที่ต้องเดินทางไกลเพื่อทำงาน เช่น ในเหมืองหรือค่ายงาน หรือเพื่อหาทรัพยากรไปเก็บสำรองไว้ที่พัก ก็อาจเสียชีวิตจากภาวะหนาวเกินเป็นเวลานานได้ การสร้างที่พักชั่วคราวและตลาดอย่างมีกลยุทธ์ช่วยบรรเทาปัญหานี้ได้"
+ },
+ "TutorialScreen_Exposure_Title": {
+  "en": "Exposure",
+  "th": "ภาวะหนาวเกิน"
+ },
+ "TutorialScreen_Fertility_01": {
+  "en": "     Crop field fertility has a major effect on crop harvests. If fertility gets too low, crops will produce very little food, which can lead to starvation.\n     Each crop planted will usually decrease the ground's fertility, but crops such as Peas and Clover can actually restore fertility to the soil. It is important to balance crop rotations so that fertility can be maintained.\n     Compost Yards are another useful tool for maintaining soil fertility, by applying the compost they generate to crop fields. Allowing cattle to graze on fields is another option, but note that the cows will eat any crops you plant.\n     Note that the environment fertility factor will reduce how effective crops and compost are at improving soil fertility.",
+  "th": "     ความอุดมสมบูรณ์ของแปลงเพาะปลูกมีผลอย่างมากต่อการเก็บเกี่ยวพืชผล หากความอุดมสมบูรณ์ต่ำเกินไป พืชผลจะให้อาหารน้อยมาก ซึ่งอาจนำไปสู่การอดอาหาร\n     พืชผลที่ปลูกมักลดความอุดมสมบูรณ์ของดิน แต่พืชอย่างถั่วลันเตาและโคลเวอร์สามารถฟื้นฟูความอุดมสมบูรณ์ของดินได้จริง สิ่งสำคัญคือการหมุนเวียนพืชผลให้สมดุลเพื่อรักษาความอุดมสมบูรณ์\n     ลานปุ๋ยหมักเป็นอีกเครื่องมือที่มีประโยชน์ในการรักษาความอุดมสมบูรณ์ของดิน โดยนำปุ๋ยหมักที่ผลิตได้ไปใส่ในแปลงเพาะปลูก การปล่อยวัวให้เล็มหญ้าในแปลงก็เป็นอีกทางเลือก แต่โปรดทราบว่าวัวจะกินพืชผลที่ปลูกไว้\n     โปรดทราบว่าปัจจัยความอุดมสมบูรณ์จากสภาพแวดล้อมจะลดประสิทธิภาพของพืชผลและปุ๋ยหมักในการปรับปรุงความอุดมสมบูรณ์ของดิน"
+ },
+ "TutorialScreen_Fertility_Title": {
+  "en": "Soil Fertility",
+  "th": "ความอุดมสมบูรณ์ของดิน"
+ },
+ "TutorialScreen_Firewood_01": {
+  "en": "Firewood is a critical resource for your settlement's continued survival. Stockpiling enough Firewood ahead of winter will ensure that villagers have a warm shelter to return to in the cold months.",
+  "th": "ฟืนเป็นทรัพยากรสำคัญต่อการอยู่รอดของถิ่นฐาน การกักตุนฟืนให้เพียงพอก่อนฤดูหนาวจะช่วยให้ชาวบ้านมีที่พักที่อบอุ่นให้กลับไปในช่วงเดือนหนาวเย็น"
+ },
+ "TutorialScreen_Firewood_02": {
+  "en": "Use Firewood Splitters to turn Logs into Firewood. A steady supply of Logs will ensure that your Firewood Splitters are working efficiently and produce a sufficient stockpile. Shelters that do not have Firewood will leave their inhabitants at the mercy of the elements and could cause them to develop frost bite or even perish from exposure.",
+  "th": "ใช้โรงผ่าฟืนเพื่อเปลี่ยนท่อนไม้เป็นฟืน การจัดหาท่อนไม้อย่างสม่ำเสมอจะช่วยให้โรงผ่าฟืนทำงานอย่างมีประสิทธิภาพและผลิตฟืนได้เพียงพอ ที่พักที่ไม่มีฟืนจะทำให้ผู้อยู่อาศัยต้องเผชิญกับสภาพอากาศโดยไม่มีอะไรป้องกัน และอาจทำให้เกิดโรคน้ำแข็งกัดหรือถึงขั้นเสียชีวิตจากความหนาว"
+ },
+ "TutorialScreen_Firewood_03": {
+  "en": "In large towns, villagers may need to travel long distances in the cold to reach available Firewood, which could result in exposure deaths. Markets can help alleviate these distances by stockpiling resources nearby and even performing deliveries to nearby shelters.",
+  "th": "ในเมืองขนาดใหญ่ ชาวบ้านอาจต้องเดินทางไกลท่ามกลางความหนาวเย็นเพื่อไปเอาฟืน ซึ่งอาจทำให้เสียชีวิตจากความหนาวได้ ตลาดช่วยบรรเทาระยะทางเหล่านี้ได้โดยกักตุนทรัพยากรไว้ใกล้ ๆ และยังจัดส่งถึงที่พักใกล้เคียงอีกด้วย"
+ },
+ "TutorialScreen_Firewood_Title": {
+  "en": "Firewood",
+  "th": "ฟืน"
+ },
+ "TutorialScreen_Food_01": {
+  "en": "Food is essential to your settlement's survival. Villagers that go hungry will rapidly perish of starvation and suffer reduced happiness, which in turn impacts their productivity and birth rates.",
+  "th": "อาหารจำเป็นต่อการอยู่รอดของถิ่นฐาน ชาวบ้านที่หิวโหยจะเสียชีวิตจากการอดอาหารอย่างรวดเร็วและมีความสุขลดลง ซึ่งส่งผลต่อผลิตภาพและอัตราการเกิด"
+ },
+ "TutorialScreen_Food_02": {
+  "en": "All food eventually spoils, so it is not enough to overproduce and expect your stockpiles to last forever. Manage your village's food supplies by building a combination of Crop Fields, Fishing Shacks, Forager Shacks, and Hunter Cabins, then progress to Arborists, Barns, and Chicken Coops.",
+  "th": "อาหารทั้งหมดย่อมเน่าเสียในที่สุด จึงไม่พอที่จะผลิตเกินความจำเป็นและหวังให้คลังสำรองอยู่ได้ตลอดไป จัดการอาหารของหมู่บ้านโดยสร้างแปลงเพาะปลูก กระท่อมตกปลา กระท่อมเก็บของป่า และกระท่อมนายพรานรวมกัน จากนั้นพัฒนาต่อไปสู่ผู้ดูแลไม้ผล โรงวัว และเล้าไก่"
+ },
+ "TutorialScreen_Food_03": {
+  "en": "A balanced diet with a variety of foods is required for your villagers to upgrade their shelters, which in turn allows you to upgrade your settlement to higher tiers. Building a Market close to your shelters will help speed up deliveries and ensure all shelters are stocked.",
+  "th": "อาหารที่สมดุลและหลากหลายจำเป็นสำหรับให้ชาวบ้านอัปเกรดที่พัก ซึ่งจะช่วยให้อัปเกรดถิ่นฐานไปสู่ระดับที่สูงขึ้นได้ การสร้างตลาดใกล้ที่พักจะช่วยให้การจัดส่งเร็วขึ้นและทำให้ที่พักทุกแห่งมีของสำรองครบถ้วน"
+ },
+ "TutorialScreen_Food_Title": {
+  "en": "Food",
+  "th": "อาหาร"
+ },
+ "TutorialScreen_Graveyard_01": {
+  "en": "Dead villagers left out to rot will attract vermin and disease.",
+  "th": "ชาวบ้านที่เสียชีวิตและถูกปล่อยทิ้งไว้ให้เน่าเปื่อยจะดึงดูดสัตว์รบกวนและโรค"
+ },
+ "TutorialScreen_Graveyard_02": {
+  "en": "Designate area to be used as graveyards to bury the dead and keep villagers happy and healthy.",
+  "th": "กำหนดพื้นที่ให้ใช้เป็นสุสานเพื่อฝังผู้เสียชีวิตและรักษาความสุขและสุขภาพของชาวบ้าน"
+ },
+ "TutorialScreen_Graveyard_Title": {
+  "en": "Graveyards",
+  "th": "สุสาน"
+ },
+ "TutorialScreen_HarvestResources_01": {
+  "en": "Resources like logs or stone must be marked for harvest before laborers will collect them. The harvest menu can be enabled by toggling the harvest button on the bottom right toolbar, or by pressing the '{0}' key.",
+  "th": "ทรัพยากรอย่างท่อนไม้หรือหินต้องถูกทำเครื่องหมายเพื่อเก็บเกี่ยวก่อนที่กรรมกรจะไปเก็บ สามารถเปิดเมนูเก็บเกี่ยวได้โดยกดปุ่มเก็บเกี่ยวเพื่อเปิด-ปิดบนแถบเครื่องมือด้านล่างขวา หรือกดปุ่ม '{0}'"
+ },
+ "TutorialScreen_HarvestResources_02": {
+  "en": "Once the menu is open, click and drag to select resources for harvest. Hold 'SHIFT' while clicking and dragging to deselect resources for harvest.",
+  "th": "เมื่อเมนูเปิดขึ้น คลิกและลากเพื่อเลือกทรัพยากรที่จะเก็บ กด 'SHIFT' ค้างไว้ขณะคลิกและลากเพื่อยกเลิกการเลือกทรัพยากรที่จะเก็บ"
+ },
+ "TutorialScreen_HarvestResources_Title": {
+  "en": "Harvesting Resources",
+  "th": "การเก็บเกี่ยวทรัพยากร"
+ },
+ "TutorialScreen_Knowledge_01": {
+  "en": "As your people adapt to their surroundings, they will also innovate new discoveries to help make their lives easier. Invest your newfound Knowledge in the Technology Tree to improve means of production, unlock new buildings, and enhance the capabilities of your military.\n\nNote that each discovery becomes harder to achieve than the last, so plan ahead for what your settlement will need most in the near future.",
+  "th": "เมื่อผู้คนปรับตัวเข้ากับสิ่งแวดล้อม ก็จะคิดค้นสิ่งใหม่ ๆ เพื่อให้ชีวิตง่ายขึ้น นำความรู้ที่ค้นพบใหม่ไปลงทุนในผังเทคโนโลยีเพื่อปรับปรุงวิธีการผลิต ปลดล็อกสิ่งก่อสร้างใหม่ และเสริมขีดความสามารถของกองทัพ\n\nโปรดทราบว่าการค้นพบแต่ละครั้งจะยากขึ้นเรื่อย ๆ จึงควรวางแผนล่วงหน้าว่าถิ่นฐานจะต้องการอะไรมากที่สุดในอนาคตอันใกล้"
+ },
+ "TutorialScreen_Knowledge_02": {
+  "en": "The Town Center generates Knowledge every month, but further advances will eventually require an Academy to perform research at a reasonable pace. The Academy is the center for scientific pursuits and tremendously accelerates the rate of new discoveries.\n\nScholars will perform research even without supplies, but providing them with a steady supply of paper will speed up their work.",
+  "th": "ที่ทำการเมืองสร้างความรู้ทุกเดือน แต่ความก้าวหน้าต่อไปในที่สุดจะต้องมีสถาบันเพื่อทำการวิจัยในอัตราที่เหมาะสม สถาบันเป็นศูนย์กลางของการศึกษาวิทยาศาสตร์และเร่งอัตราการค้นพบใหม่ได้อย่างมหาศาล\n\nนักปราชญ์จะทำการวิจัยแม้ไม่มีวัสดุ แต่การจัดหากระดาษอย่างสม่ำเสมอจะทำให้งานเร็วขึ้น"
+ },
+ "TutorialScreen_Knowledge_03": {
+  "en": "Certain structures also grant you Knowledge immediately upon being constructed for the first time within your settlement (ex. a School). These are denoted in the build menu to help identify them.",
+  "th": "สิ่งก่อสร้างบางอย่างยังให้ความรู้ทันทีเมื่อสร้างครั้งแรกในถิ่นฐาน (เช่น โรงเรียน) สิ่งเหล่านี้จะถูกระบุไว้ในเมนูการสร้างเพื่อช่วยให้สังเกตได้ง่าย"
+ },
+ "TutorialScreen_Knowledge_04": {
+  "en": "As your people explore their surroundings and scavenge through salvage sites and vanquish raider camps, they may stumble across Tomes of Knowledge. When acquired, this resource immediately grants the settlement Knowledge. Traveling merchants may sometimes also carry these valuable texts for sale in their wares at the Trading Post.",
+  "th": "เมื่อผู้คนสำรวจสภาพแวดล้อม เก็บกวาดแหล่งซากปรักหักพัง และปราบค่ายโจร อาจพบคัมภีร์แห่งความรู้ เมื่อได้มา ทรัพยากรนี้จะให้ความรู้แก่ถิ่นฐานทันที พ่อค้าเร่บางครั้งอาจนำตำราล้ำค่าเหล่านี้มาขายในสินค้าที่สถานีการค้าด้วย"
+ },
+ "TutorialScreen_Knowledge_Title": {
+  "en": "Technology Tree",
+  "th": "ผังเทคโนโลยี"
+ },
+ "TutorialScreen_LaborShortage_01": {
+  "en": "     As your settlement grows and villagers begin to branch out into more specific professions, you may find yourself with a shortage of laborers to perform common tasks such as harvesting resources or clearing build sites.",
+  "th": "     เมื่อถิ่นฐานเติบโตขึ้นและชาวบ้านเริ่มกระจายไปสู่อาชีพเฉพาะทางมากขึ้น อาจพบว่ากรรมกรไม่พอสำหรับงานทั่วไป เช่น การเก็บเกี่ยวทรัพยากรหรือการการปรับพื้นที่ก่อสร้าง"
+ },
+ "TutorialScreen_LaborShortage_02": {
+  "en": "     The profession window is a useful tool to control the number of villagers you have in each occupation. You can increase the size of your labor pool by lowering the number of villagers you have in other professions.\n     Note that if the number of laborers is red, then your town may not have enough laborers to perform all the necessary tasks.",
+  "th": "     หน้าต่างอาชีพเป็นเครื่องมือที่มีประโยชน์ในการควบคุมจำนวนชาวบ้านในแต่ละอาชีพ สามารถเพิ่มขนาดกลุ่มกรรมกรได้โดยลดจำนวนชาวบ้านในอาชีพอื่น\n     โปรดทราบว่าหากจำนวนกรรมกรเป็นสีแดง เมืองอาจมีกรรมกรไม่พอสำหรับงานที่จำเป็นทั้งหมด"
+ },
+ "TutorialScreen_LaborShortage_Title": {
+  "en": "Laborers",
+  "th": "กรรมกร"
+ },
+ "TutorialScreen_LuxuryTax_01": {
+  "en": "Luxury goods do not just increase the happiness of your villagers and fulfill upgrade requirements for their shelters, they also generate tax revenue for your settlement.",
+  "th": "ของหรูหราไม่เพียงเพิ่มความสุขของชาวบ้านและตอบสนองเงื่อนไขการอัปเกรดที่พัก แต่ยังสร้างรายได้จากภาษีให้ถิ่นฐานด้วย"
+ },
+ "TutorialScreen_LuxuryTax_02": {
+  "en": "Villagers will automatically stock their shelters with available luxury goods, but a Market will expedite deliveries, leaving your villagers with more time to perform their other duties. Which luxury goods can be stocked within a shelter depends on its tier, with higher tier shelters being capable of stocking more expensive luxury items.",
+  "th": "ชาวบ้านจะกักตุนของหรูหราที่มีไว้ในที่พักโดยอัตโนมัติ แต่ตลาดจะช่วยให้การจัดส่งเร็วขึ้น ทำให้ชาวบ้านมีเวลาไปทำงานอื่นมากขึ้น ของหรูหราที่กักตุนในที่พักได้นั้นขึ้นอยู่กับระดับ โดยที่พักระดับสูงสามารถกักตุนของหรูหราราคาแพงกว่าได้"
+ },
+ "TutorialScreen_LuxuryTax_Title": {
+  "en": "Luxury Taxes",
+  "th": "ภาษีสินค้าหรูหรา"
+ },
+ "TutorialScreen_MaxPopulation_01": {
+  "en": "Villagers require homes to be happy and healthy, and to provide shelter from the elements. As villagers immigrate to your town, you will need to construct more houses to meet the demand.  Villagers will automatically inhabit any available living space.",
+  "th": "ชาวบ้านต้องการบ้านเพื่อความสุขและสุขภาพ รวมทั้งเป็นที่กำบังจากสภาพอากาศ เมื่อชาวบ้านอพยพเข้าสู่เมือง จำเป็นต้องสร้างบ้านเพิ่มเพื่อรองรับความต้องการ ชาวบ้านจะเข้าอยู่อาศัยในพื้นที่อยู่อาศัยว่างที่มีอยู่โดยอัตโนมัติ"
+ },
+ "TutorialScreen_MaxPopulation_02": {
+  "en": "If there is no housing available, villagers will be exposed to the elements, and risk damage or even death from the cold.",
+  "th": "หากไม่มีที่อยู่อาศัยว่าง ชาวบ้านจะต้องเผชิญกับสภาพอากาศและเสี่ยงต่อการบาดเจ็บหรือถึงขั้นเสียชีวิตจากความหนาว"
+ },
+ "TutorialScreen_MaxPopulation_03": {
+  "en": "As your settlement develops, you will need to continue to provide goods for villagers to stock in their homes, as well as construction materials for upgrading homes to higher tiers.",
+  "th": "เมื่อถิ่นฐานพัฒนาขึ้น จำเป็นต้องจัดหาสินค้าให้ชาวบ้านกักตุนในบ้านเรือนต่อไป รวมทั้งวัสดุก่อสร้างสำหรับอัปเกรดบ้านเป็นระดับที่สูงขึ้น"
+ },
+ "TutorialScreen_MaxPopulation_Title": {
+  "en": "Housing",
+  "th": "ที่อยู่อาศัย"
+ },
+ "TutorialScreen_Policies_01": {
+  "en": "Through the Town Center, you have the means to enact policies. With policies, you can fine tune various aspects of your settlement's production, defenses, and even happiness.",
+  "th": "ผ่านที่ทำการเมือง มีเครื่องมือในการประกาศนโยบาย ด้วยนโยบายสามารถปรับแต่งด้านต่าง ๆ ของถิ่นฐานได้ ทั้งการผลิต การป้องกัน และแม้กระทั่งความสุข"
+ },
+ "TutorialScreen_Policies_02": {
+  "en": "All policies have positive benefits, but many also come with trade-offs that may not be suitable for your villagers. Mix and match policies to achieve the best results for your settlement.\n\nNote that each policy can be toggled every 12 months.",
+  "th": "นโยบายทุกข้อมีประโยชน์ แต่หลายข้อก็มีข้อแลกเปลี่ยนที่อาจไม่เหมาะกับชาวบ้าน ผสมและจับคู่นโยบายเพื่อให้ได้ผลลัพธ์ที่ดีที่สุดสำหรับถิ่นฐาน\n\nโปรดทราบว่านโยบายแต่ละข้อสามารถเปิด-ปิดได้ทุก 12 เดือน"
+ },
+ "TutorialScreen_Policies_Title": {
+  "en": "Policies",
+  "th": "นโยบาย"
+ },
+ "TutorialScreen_RallyFlags_01": {
+  "en": "     By pressing the Flag Combat Area button in the Barracks UI, you can quickly send all of your soldiers to defend an area.\n     Soldiers will remain there until the rally point has been moved, or they are sent back to the Barracks by selecting the rally point and issuing the command.\n     Each Barracks has its own rally point, so you can send your forces to different locations using this method if you have more than one Barracks.\n\n     Note that soldiers will loyally remain in the designated location even if their needs are not met, so they can and will inevitably starve if left on duty for too long.",
+  "th": "     การกดปุ่มปักธงพื้นที่ต่อสู้ใน UI ค่ายทหาร จะส่งทหารทั้งหมดไปป้องกันพื้นที่ได้อย่างรวดเร็ว\n     ทหารจะอยู่ที่นั่นจนกว่าจุดรวมพลจะถูกย้าย หรือถูกส่งกลับค่ายทหารโดยเลือกจุดรวมพลและออกคำสั่ง\n     ค่ายทหารแต่ละแห่งมีจุดรวมพลของตัวเอง จึงสามารถส่งกำลังไปยังตำแหน่งต่าง ๆ ด้วยวิธีนี้ได้หากมีค่ายทหารมากกว่าหนึ่งแห่ง\n\n     โปรดทราบว่าทหารจะยังคงอยู่ในตำแหน่งที่กำหนดอย่างภักดีแม้ความต้องการจะไม่ได้รับการตอบสนอง ดังนั้นหากปล่อยให้ปฏิบัติหน้าที่นานเกินไปก็จะอดอาหารอย่างหลีกเลี่ยงไม่ได้"
+ },
+ "TutorialScreen_RallyFlags_Title": {
+  "en": "Rallying the Troops",
+  "th": "การรวมพลทหาร"
+ },
+ "TutorialScreen_StorageBuilding_01": {
+  "en": "Stockyards are used to store large amounts of raw materials.",
+  "th": "ลานเก็บของใช้สำหรับเก็บวัตถุดิบจำนวนมาก"
+ },
+ "TutorialScreen_StorageBuilding_02": {
+  "en": "Storehouses can store a variety of goods, including food, but are not well-equipped for preserving perishables over longer periods.",
+  "th": "โรงเก็บของสามารถเก็บสินค้าหลายชนิดรวมทั้งอาหาร แต่ไม่เหมาะกับการถนอมอาหารเน่าเสียง่ายในระยะยาว"
+ },
+ "TutorialScreen_StorageBuilding_03": {
+  "en": "Root Cellars are for storing food items, keeping them fresh for a much longer period of time.",
+  "th": "ห้องเก็บของใต้ดินใช้สำหรับเก็บอาหาร ทำให้คงความสดได้นานขึ้นมาก"
+ },
+ "TutorialScreen_StorageBuilding_Title": {
+  "en": "Storage Buildings",
+  "th": "อาคารเก็บของ"
+ },
+ "TutorialScreen_StructuralIntegrity_01": {
+  "en": "     Building materials wear out over time and must be replaced. When the structural integrity of a building becomes dangerously low, maintenance must be performed. This process requires some of the same resources required to construct the building in the first place.\n     Once materials are supplied, builders automatically take care of maintenance requests. Increasing the number of builders can speed up this process if your settlement has a high number of damaged buildings. It is a good idea to gradually increase your builder allotment as your population grows.\n     If structural integrity is allowed to get too low, either because no builders or resources are available to perform repairs, the building will become condemned and will no longer function. In time, a condemned structure will collapse and become rubble that must be rebuilt in order for the building to function again.",
+  "th": "     วัสดุก่อสร้างเสื่อมสภาพตามกาลเวลาและต้องเปลี่ยนใหม่ เมื่อความสมบูรณ์ของโครงสร้างสิ่งก่อสร้างลดต่ำลงจนอยู่ในระดับอันตราย จำเป็นต้องซ่อมบำรุง ซึ่งต้องใช้ทรัพยากรบางอย่างเช่นเดียวกับที่ใช้ในการก่อสร้างเริ่มแรก\n     เมื่อจัดหาวัสดุแล้ว ช่างก่อสร้างจะดูแลการซ่อมบำรุงโดยอัตโนมัติ การเพิ่มจำนวนช่างก่อสร้างจะช่วยให้กระบวนการเร็วขึ้นหากถิ่นฐานมีสิ่งก่อสร้างชำรุดจำนวนมาก ควรเพิ่มโควตาช่างก่อสร้างอย่างค่อยเป็นค่อยไปเมื่อประชากรเติบโต\n     หากปล่อยให้ความสมบูรณ์ของโครงสร้างต่ำเกินไป ไม่ว่าจะเพราะไม่มีช่างก่อสร้างหรือทรัพยากรสำหรับซ่อม สิ่งก่อสร้างจะถูกประเมินว่าชำรุดและหยุดทำงาน ในที่สุดสิ่งก่อสร้างที่ชำรุดจะถล่มลงกลายเป็นซากปรักหักพังที่ต้องสร้างใหม่เพื่อให้กลับมาใช้งานได้อีกครั้ง"
+ },
+ "TutorialScreen_StructuralIntegrity_Title": {
+  "en": "Structural Integrity",
+  "th": "ความสมบูรณ์ของโครงสร้าง"
+ },
+ "TutorialScreen_Tools_01": {
+  "en": "Tools are a valuable resource that helps speed up the production of many jobs in your settlement. Villagers that do not have tools will work more slowly, which could bottleneck production lines or cause your settlement to have insufficient critical resources.",
+  "th": "เครื่องมือเป็นทรัพยากรที่มีค่า ช่วยให้การผลิตในงานหลายอย่างของถิ่นฐานเร็วขึ้น ชาวบ้านที่ไม่มีเครื่องมือจะทำงานช้าลง ซึ่งอาจทำให้สายการผลิตติดขัดหรือทำให้ถิ่นฐานขาดแคลนทรัพยากรสำคัญ"
+ },
+ "TutorialScreen_Tools_02": {
+  "en": "Ensure that your settlement has enough Tools for all villagers by purchasing them from the Trading Post or producing your own at the Blacksmith Forge.",
+  "th": "ตรวจสอบให้ถิ่นฐานมีเครื่องมือเพียงพอสำหรับชาวบ้านทุกคน โดยซื้อจากสถานีการค้าหรือผลิตเองที่โรงตีเหล็ก"
+ },
+ "TutorialScreen_Tools_Title": {
+  "en": "Tools",
+  "th": "เครื่องมือ"
+ },
+ "TutorialScreen_TownBell_01": {
+  "en": "     More than just the heart of the town, the Town Center acts as a formidable defense on its own. When there is an attack, you can press the bell button to rally the villagers to garrison inside.\n     While there is not room for all, those that are inside will fire arrows at nearby enemies. This can often be enough to take down lesser threats, such as wolves or a bear, but a Town Center cannot take on entire raids on its own.\n     Alternatively, you can issue the Shelter Inside command to have the entire settlement also seek shelter during a raid, but this will put a pause to all activity while the bell is ringing.",
+  "th": "     ที่ทำการเมืองไม่ได้เป็นแค่หัวใจของเมือง แต่ยังทำหน้าที่เป็นปราการที่แข็งแกร่งในตัวเอง เมื่อเกิดการโจมตี สามารถกดปุ่มระฆังเพื่อรวมชาวบ้านเข้ามารักษาการณ์ภายในได้\n     แม้จะมีที่ว่างไม่พอสำหรับทุกคน แต่ผู้ที่อยู่ข้างในจะยิงธนูใส่ศัตรูที่อยู่ใกล้ ซึ่งมักเพียงพอที่จะกำจัดภัยคุกคามเล็ก ๆ อย่างหมาป่าหรือหมี แต่ที่ทำการเมืองไม่สามารถรับมือการปล้นทั้งหมดได้ด้วยตัวเอง\n     อีกทางเลือกหนึ่ง สามารถออกคำสั่ง 'หลบภัยภายใน' เพื่อให้ทั้งถิ่นฐานหาที่กำบังระหว่างการปล้นได้ แต่กิจกรรมทั้งหมดจะหยุดชั่วคราวขณะระฆังดัง"
+ },
+ "TutorialScreen_TownBell_Title": {
+  "en": "Town Center Bell",
+  "th": "ระฆังที่ทำการเมือง"
+ },
+ "TutorialScreen_WorkAreas_01": {
+  "en": "     Some buildings have a work area in order to function. This circle defines where villagers will seek resources in the world. For example, a Hunter Cabin’s work area defines where a hunter will go to seek out game to hunt. A Fishing Shack’s work area defines what coastline a fisherman will fish from.\n     By default, a work area is centered on the structure, but that is likely not the best setup. To relocate a work area, Left-Click the Work Area button and then move the cursor to the desired location. The tooltip will give you insight into the resources within the work area before you confirm placement.\n     Setting work areas properly can help improve the efficiency of a building.",
+  "th": "     สิ่งก่อสร้างบางอย่างมีพื้นที่ทำงานจึงจะทำงานได้ วงกลมนี้กำหนดว่าชาวบ้านจะไปหาทรัพยากรที่ใด ตัวอย่างเช่น พื้นที่ทำงานของกระท่อมนายพรานกำหนดว่านายพรานจะไปล่าสัตว์ที่ใด พื้นที่ทำงานของกระท่อมตกปลากำหนดว่าชาวประมงจะตกปลาจากชายฝั่งใด\n     โดยค่าเริ่มต้น พื้นที่ทำงานจะอยู่กึ่งกลางสิ่งก่อสร้าง แต่นั่นมักไม่ใช่ตำแหน่งที่ดีที่สุด การย้ายพื้นที่ทำงานให้คลิกซ้ายที่ปุ่มพื้นที่ทำงานแล้วเลื่อนเคอร์เซอร์ไปยังตำแหน่งที่ต้องการ คำอธิบายป๊อปอัปจะให้ข้อมูลเกี่ยวกับทรัพยากรภายในพื้นที่ทำงานก่อนยืนยันการวาง\n     การกำหนดพื้นที่ทำงานอย่างเหมาะสมช่วยเพิ่มประสิทธิภาพของสิ่งก่อสร้างได้"
+ },
+ "TutorialScreen_WorkAreas_Title": {
+  "en": "Work Areas",
+  "th": "พื้นที่ทำงาน"
+ },
+ "TutorialScreen_Wounded_01": {
+  "en": "When engaging in combat, villagers can sometimes be mortally wounded. If left without treatment, they will succumb to their injuries.",
+  "th": "เมื่อเข้าร่วมการต่อสู้ ชาวบ้านบางครั้งอาจได้รับบาดเจ็บสาหัส หากไม่ได้รับการรักษาจะเสียชีวิตจากบาดแผล"
+ },
+ "TutorialScreen_Wounded_02": {
+  "en": "If a healer is available, other villagers will automatically take any wounded villager(s) back to the Healer's House for emergency treatment.",
+  "th": "หากมีหมออยู่ ชาวบ้านคนอื่นจะพาผู้บาดเจ็บกลับไปที่บ้านหมอเพื่อรับการรักษาฉุกเฉินโดยอัตโนมัติ"
+ },
+ "TutorialScreen_Wounded_03": {
+  "en": "In order to heal a villager wounded in combat, you need a Healer's House with an employed healer.",
+  "th": "การรักษาชาวบ้านที่บาดเจ็บจากการต่อสู้ ต้องมีบ้านหมอที่มีหมอประจำอยู่"
+ },
+ "TutorialScreen_Wounded_Title": {
+  "en": "Wounded In Combat",
+  "th": "บาดเจ็บจากการต่อสู้"
+ }
+}

@@ -798,5 +798,517 @@
  "ResourceInfo_Title_CedarTree": {
   "en": "Juniper Bush",
   "th": "พุ่มจูนิเปอร์"
+ },
+ "ResourceInfo_Title_Cheese": {
+  "en": "Cheese",
+  "th": "ชีส"
+ },
+ "ResourceInfo_Title_Chicken": {
+  "en": "Chicken",
+  "th": "ไก่"
+ },
+ "ResourceInfo_Title_Clay": {
+  "en": "Clay",
+  "th": "ดินเหนียว"
+ },
+ "ResourceInfo_Title_Clover": {
+  "en": "Clover",
+  "th": "โคลเวอร์"
+ },
+ "ResourceInfo_Title_Coal": {
+  "en": "Coal",
+  "th": "ถ่านหิน"
+ },
+ "ResourceInfo_Title_CombatFlag": {
+  "en": "Combat Flag",
+  "th": "ธงรบ"
+ },
+ "ResourceInfo_Title_Compost": {
+  "en": "Compost",
+  "th": "ปุ๋ยหมัก"
+ },
+ "ResourceInfo_Title_ConcentrationofEdibleRoots": {
+  "en": "Medicinal Roots",
+  "th": "รากสมุนไพร"
+ },
+ "ResourceInfo_Title_Cow": {
+  "en": "Cow",
+  "th": "วัว"
+ },
+ "ResourceInfo_Title_Crossbow": {
+  "en": "Crossbow",
+  "th": "หน้าไม้"
+ },
+ "ResourceInfo_Title_DeadMapleTree": {
+  "en": "Dead Maple Tree",
+  "th": "ต้นเมเปิลตาย"
+ },
+ "ResourceInfo_Title_DeadOakTree": {
+  "en": "Dead Oak Tree",
+  "th": "ต้นโอ๊กตาย"
+ },
+ "ResourceInfo_Title_DeadPineTree": {
+  "en": "Dead Pine Tree",
+  "th": "ต้นสนตาย"
+ },
+ "ResourceInfo_Title_DeepCoal": {
+  "en": "Deep Coal Deposit",
+  "th": "แหล่งถ่านหินลึก"
+ },
+ "ResourceInfo_Title_DeepGold": {
+  "en": "Deep Gold Deposit",
+  "th": "แหล่งทองลึก"
+ },
+ "ResourceInfo_Title_DeepIron": {
+  "en": "Deep Iron Deposit",
+  "th": "แหล่งเหล็กลึก"
+ },
+ "ResourceInfo_Title_DireWolf": {
+  "en": "Dire Wolf",
+  "th": "หมาป่าดุร้าย"
+ },
+ "ResourceInfo_Title_Dog": {
+  "en": "Dog",
+  "th": "สุนัข"
+ },
+ "ResourceInfo_Title_EdiblePatchofGreens": {
+  "en": "Greens",
+  "th": "ผักใบเขียว"
+ },
+ "ResourceInfo_Title_Eggs": {
+  "en": "Eggs",
+  "th": "ไข่"
+ },
+ "ResourceInfo_Title_Excavation": {
+  "en": "Excavation Site",
+  "th": "แหล่งขุดค้น"
+ },
+ "ResourceInfo_Title_ExploreFlag": {
+  "en": "Explore Flag",
+  "th": "ธงสำรวจ"
+ },
+ "ResourceInfo_Title_FemaleDeer": {
+  "en": "Doe",
+  "th": "กวางตัวเมีย"
+ },
+ "ResourceInfo_Title_Firewood": {
+  "en": "Firewood",
+  "th": "ฟืน"
+ },
+ "ResourceInfo_Title_Fish": {
+  "en": "Fish",
+  "th": "ปลา"
+ },
+ "ResourceInfo_Title_FishSchool": {
+  "en": "Shoal of Fish",
+  "th": "ฝูงปลา"
+ },
+ "ResourceInfo_Title_Flax": {
+  "en": "Flax Fiber",
+  "th": "เส้นใยแฟลกซ์"
+ },
+ "ResourceInfo_Title_Flour": {
+  "en": "Flour",
+  "th": "แป้ง"
+ },
+ "ResourceInfo_Title_Fox": {
+  "en": "Fox",
+  "th": "จิ้งจอก"
+ },
+ "ResourceInfo_Title_Fruit": {
+  "en": "Fruit",
+  "th": "ผลไม้"
+ },
+ "ResourceInfo_Title_FruitTreeApple": {
+  "en": "Apple Tree",
+  "th": "ต้นแอปเปิล"
+ },
+ "ResourceInfo_Title_FruitTreePeach": {
+  "en": "Peach Tree",
+  "th": "ต้นท้อ"
+ },
+ "ResourceInfo_Title_FruitTreePear": {
+  "en": "Pear Tree",
+  "th": "ต้นแพร์"
+ },
+ "ResourceInfo_Title_Furniture": {
+  "en": "Furniture",
+  "th": "เฟอร์นิเจอร์"
+ },
+ "ResourceInfo_Title_Glass": {
+  "en": "Glass",
+  "th": "แก้ว"
+ },
+ "ResourceInfo_Title_Goat": {
+  "en": "Goat",
+  "th": "แพะ"
+ },
+ "ResourceInfo_Title_GoldIngot": {
+  "en": "Gold Ingot",
+  "th": "ทองแท่ง"
+ },
+ "ResourceInfo_Title_GoldOre": {
+  "en": "Gold Ore",
+  "th": "แร่ทอง"
+ },
+ "ResourceInfo_Title_Grain": {
+  "en": "Grain",
+  "th": "ธัญพืช"
+ },
+ "ResourceInfo_Title_Greens": {
+  "en": "Greens",
+  "th": "ผักใบเขียว"
+ },
+ "ResourceInfo_Title_Groundhog": {
+  "en": "Groundhog",
+  "th": "มาร์มอต"
+ },
+ "ResourceInfo_Title_Hauberk": {
+  "en": "Hauberks",
+  "th": "เสื้อเกราะโซ่"
+ },
+ "ResourceInfo_Title_HawthornTree": {
+  "en": "Hawthorn",
+  "th": "ต้นฮอว์ธอร์น"
+ },
+ "ResourceInfo_Title_Hay": {
+  "en": "Hay",
+  "th": "หญ้าแห้ง"
+ },
+ "ResourceInfo_Title_HazelnutBush": {
+  "en": "Hazelnut Bush",
+  "th": "พุ่มเฮเซลนัท"
+ },
+ "ResourceInfo_Title_HeavyTool": {
+  "en": "Heavy Tools",
+  "th": "เครื่องมือหนัก"
+ },
+ "ResourceInfo_Title_HeavyWeapon": {
+  "en": "Heavy Weapons",
+  "th": "อาวุธหนัก"
+ },
+ "ResourceInfo_Title_Herbs": {
+  "en": "Herbs",
+  "th": "สมุนไพร"
+ },
+ "ResourceInfo_Title_Hide": {
+  "en": "Hide",
+  "th": "หนังสัตว์"
+ },
+ "ResourceInfo_Title_HideCoat": {
+  "en": "Hide Coat",
+  "th": "เสื้อหนังสัตว์"
+ },
+ "ResourceInfo_Title_Honey": {
+  "en": "Honey",
+  "th": "น้ำผึ้ง"
+ },
+ "ResourceInfo_Title_Horse": {
+  "en": "Horse",
+  "th": "ม้า"
+ },
+ "ResourceInfo_Title_Human": {
+  "en": "Human",
+  "th": "มนุษย์"
+ },
+ "ResourceInfo_Title_Iron": {
+  "en": "Iron",
+  "th": "เหล็ก"
+ },
+ "ResourceInfo_Title_IronOre": {
+  "en": "Iron Ore",
+  "th": "แร่เหล็ก"
+ },
+ "ResourceInfo_Title_KnowledgeTome": {
+  "en": "Tome of Knowledge",
+  "th": "ตำราความรู้"
+ },
+ "ResourceInfo_Title_LargeClayPit": {
+  "en": "Clay Deposit",
+  "th": "แหล่งดินเหนียว"
+ },
+ "ResourceInfo_Title_LargeDeepClayPit": {
+  "en": "Deep Clay Deposit",
+  "th": "แหล่งดินเหนียวลึก"
+ },
+ "ResourceInfo_Title_LargeDeepSandPit": {
+  "en": "Deep Sand Deposit",
+  "th": "แหล่งทรายลึก"
+ },
+ "ResourceInfo_Title_LargeDeepStonePit": {
+  "en": "Deep Stone Deposit",
+  "th": "แหล่งหินลึก"
+ },
+ "ResourceInfo_Title_LargeSandPit": {
+  "en": "Sand Pit",
+  "th": "บ่อทราย"
+ },
+ "ResourceInfo_Title_LinenClothes": {
+  "en": "Linen Clothes",
+  "th": "เสื้อผ้าลินิน"
+ },
+ "ResourceInfo_Title_Logs": {
+  "en": "Logs",
+  "th": "ท่อนไม้"
+ },
+ "ResourceInfo_Title_MapleTree": {
+  "en": "Maple Tree",
+  "th": "ต้นเมเปิล"
+ },
+ "ResourceInfo_Title_MarshElderBush": {
+  "en": "Bog Myrtle",
+  "th": "บ็อกเมอร์เทิล"
+ },
+ "ResourceInfo_Title_Meat": {
+  "en": "Meat",
+  "th": "เนื้อ"
+ },
+ "ResourceInfo_Title_Medicine": {
+  "en": "Medicine",
+  "th": "ยา"
+ },
+ "ResourceInfo_Title_Milk": {
+  "en": "Milk",
+  "th": "นม"
+ },
+ "ResourceInfo_Title_Mushroom": {
+  "en": "Mushrooms",
+  "th": "เห็ด"
+ },
+ "ResourceInfo_Title_MushroomCluster": {
+  "en": "Mushroom Cluster",
+  "th": "กลุ่มเห็ด"
+ },
+ "ResourceInfo_Title_Mushrooms": {
+  "en": "Mushrooms",
+  "th": "เห็ด"
+ },
+ "ResourceInfo_Title_NegativeChevrons": {
+  "en": "{0}{1}{2}",
+  "th": "{0}{1}{2}"
+ },
+ "ResourceInfo_Title_Nuts": {
+  "en": "Nuts",
+  "th": "ถั่วเปลือกแข็ง"
+ },
+ "ResourceInfo_Title_OakTree": {
+  "en": "Oak Tree",
+  "th": "ต้นโอ๊ก"
+ },
+ "ResourceInfo_Title_OakTreeStump": {
+  "en": "Oak Tree Stump",
+  "th": "ตอโอ๊ก"
+ },
+ "ResourceInfo_Title_Paper": {
+  "en": "Paper",
+  "th": "กระดาษ"
+ },
+ "ResourceInfo_Title_Pastry": {
+  "en": "Pastry",
+  "th": "ขนมอบ"
+ },
+ "ResourceInfo_Title_PatchofHerbs": {
+  "en": "Patch of Herbs",
+  "th": "ดงสมุนไพร"
+ },
+ "ResourceInfo_Title_Planks": {
+  "en": "Wood Planks",
+  "th": "แผ่นไม้"
+ },
+ "ResourceInfo_Title_Platemail": {
+  "en": "Platemail Armor",
+  "th": "เกราะแผ่นเหล็ก"
+ },
+ "ResourceInfo_Title_Poop": {
+  "en": "Manure",
+  "th": "มูลสัตว์"
+ },
+ "ResourceInfo_Title_Pottery": {
+  "en": "Pottery",
+  "th": "เครื่องปั้นดินเผา"
+ },
+ "ResourceInfo_Title_PreservedVeg": {
+  "en": "Preserved Vegetables",
+  "th": "ผักดอง"
+ },
+ "ResourceInfo_Title_Preserves": {
+  "en": "Preserves",
+  "th": "ผลไม้ถนอมอาหาร"
+ },
+ "ResourceInfo_Title_RaiderCamp": {
+  "en": "Raider Encampment",
+  "th": "ค่ายโจร"
+ },
+ "ResourceInfo_Title_RaiderGuardTower": {
+  "en": "Raider Lookout Tower",
+  "th": "หอคอยสังเกตการณ์ของโจร"
+ },
+ "ResourceInfo_Title_RedPine": {
+  "en": "Red Pine",
+  "th": "สนแดง"
+ },
+ "ResourceInfo_Title_Relic": {
+  "en": "Mysterious Relic",
+  "th": "วัตถุโบราณลึกลับ"
+ },
+ "ResourceInfo_Title_Rock": {
+  "en": "Rock",
+  "th": "ก้อนหิน"
+ },
+ "ResourceInfo_Title_RootVegetable": {
+  "en": "Root Vegetable",
+  "th": "พืชหัว"
+ },
+ "ResourceInfo_Title_Roots": {
+  "en": "Medicinal Roots",
+  "th": "รากสมุนไพร"
+ },
+ "ResourceInfo_Title_RoseBush": {
+  "en": "Rose Bush",
+  "th": "พุ่มกุหลาบ"
+ },
+ "ResourceInfo_Title_Ruins": {
+  "en": "Excavated Ruins",
+  "th": "ซากที่ขุดค้นแล้ว"
+ },
+ "ResourceInfo_Title_SalvageSite": {
+  "en": "Salvage Site",
+  "th": "แหล่งเก็บกู้"
+ },
+ "ResourceInfo_Title_Sand": {
+  "en": "Sand",
+  "th": "ทราย"
+ },
+ "ResourceInfo_Title_Shield": {
+  "en": "Shield",
+  "th": "โล่"
+ },
+ "ResourceInfo_Title_Shoes": {
+  "en": "Shoes",
+  "th": "รองเท้า"
+ },
+ "ResourceInfo_Title_SimpleWeapon": {
+  "en": "Crude Weapons",
+  "th": "อาวุธคุณภาพต่ำ"
+ },
+ "ResourceInfo_Title_SmallCarcass": {
+  "en": "Small Carcass",
+  "th": "ซากสัตว์เล็ก"
+ },
+ "ResourceInfo_Title_SmallClayPit": {
+  "en": "Small Clay Deposit",
+  "th": "แหล่งดินเหนียวเล็ก"
+ },
+ "ResourceInfo_Title_SmallDeepClayPit": {
+  "en": "Deep Clay Deposit",
+  "th": "แหล่งดินเหนียวลึก"
+ },
+ "ResourceInfo_Title_SmallDeepSandPit": {
+  "en": "Deep Sand Deposit",
+  "th": "แหล่งทรายลึก"
+ },
+ "ResourceInfo_Title_SmallDeepStonePit": {
+  "en": "Deep Stone Deposit",
+  "th": "แหล่งหินลึก"
+ },
+ "ResourceInfo_Title_SmallSandPit": {
+  "en": "Small Sand Pit",
+  "th": "บ่อทรายเล็ก"
+ },
+ "ResourceInfo_Title_SmallThicket": {
+  "en": "Small Thicket",
+  "th": "พุ่มไม้เล็ก"
+ },
+ "ResourceInfo_Title_SmokedFish": {
+  "en": "Smoked Fish",
+  "th": "ปลารมควัน"
+ },
+ "ResourceInfo_Title_SmokedMeat": {
+  "en": "Smoked Meat",
+  "th": "เนื้อรมควัน"
+ },
+ "ResourceInfo_Title_Soap": {
+  "en": "Soap",
+  "th": "สบู่"
+ },
+ "ResourceInfo_Title_Spice": {
+  "en": "Spices",
+  "th": "เครื่องเทศ"
+ },
+ "ResourceInfo_Title_SpruceTree": {
+  "en": "Spruce Tree",
+  "th": "ต้นสปรูซ"
+ },
+ "ResourceInfo_Title_Stone": {
+  "en": "Stone",
+  "th": "หิน"
+ },
+ "ResourceInfo_Title_Sumac": {
+  "en": "Sumac",
+  "th": "ซูแมค"
+ },
+ "ResourceInfo_Title_Tallow": {
+  "en": "Tallow",
+  "th": "ไขมันสัตว์"
+ },
+ "ResourceInfo_Title_Thicket": {
+  "en": "Thicket",
+  "th": "พุ่มไม้"
+ },
+ "ResourceInfo_Title_Tool": {
+  "en": "Tools",
+  "th": "เครื่องมือ"
+ },
+ "ResourceInfo_Title_Water": {
+  "en": "Water",
+  "th": "น้ำ"
+ },
+ "ResourceInfo_Title_Wax": {
+  "en": "Wax",
+  "th": "ขี้ผึ้ง"
+ },
+ "ResourceInfo_Title_WaypointFlag": {
+  "en": "Waypoint Flag",
+  "th": "ธงจุดหมาย"
+ },
+ "ResourceInfo_Title_Weapon": {
+  "en": "Weapons",
+  "th": "อาวุธ"
+ },
+ "ResourceInfo_Title_WheatBeer": {
+  "en": "Wheat Beer",
+  "th": "เบียร์ข้าวสาลี"
+ },
+ "ResourceInfo_Title_WhiteFir": {
+  "en": "White Fir",
+  "th": "เฟอร์ขาว"
+ },
+ "ResourceInfo_Title_Willow": {
+  "en": "Willow",
+  "th": "วิลโลว์"
+ },
+ "ResourceInfo_Title_WillowBush": {
+  "en": "Willow Bush",
+  "th": "พุ่มวิลโลว์"
+ },
+ "ResourceInfo_Title_Wolf": {
+  "en": "Wolf",
+  "th": "หมาป่า"
+ },
+ "ResourceInfo_Title_WolfCarcass": {
+  "en": "Wolf Carcass",
+  "th": "ซากหมาป่า"
+ },
+ "ResourceInfo_Toggle_Prioritized": {
+  "en": "Prioritized",
+  "th": "ให้ความสำคัญ"
+ },
+ "ResourceInfo_Tooltip_FishSchool": {
+  "en": "+{0:N0}% Fish Yield",
+  "th": "+{0:N0}% ผลผลิตปลา"
+ },
+ "ResourceInfo_YieldsTitle": {
+  "en": "Yields:",
+  "th": "ผลผลิต:"
  }
 }
