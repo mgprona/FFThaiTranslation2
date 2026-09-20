@@ -7,10 +7,15 @@
                     glossary/canonical/keyboard/กฎพหูพจน์-ระดับ-Tier/จุดคู่ → เขียน worklist ของคำที่ยังไม่มีคำแปล
                     พร้อม rewrite _non_i2.json ให้เหลือเฉพาะรายการที่ resolve ได้จาก Mod#2 (ตัด fallback เก่าทิ้ง)
   --merge PATH    : รวมผลแปล blind {en: th} เข้า _non_i2.json (validate: ว่าง/PUA/NFC/placeholder/key length)
+  --check         : sweep guard บนไฟล์จริง — self-map (ยกเว้นคีย์บอร์ด), glossary drift, I2 drift,
+                    PUA/NFC/placeholder/empty; I2 ที่ตรงกันเป๊ะ = info, คู่ที่แยกบริบทโดยเจตนา = WARN
+  --self-test     : ทดสอบ check_entries ด้วย fixture ในตัว (ไม่แตะไฟล์จริง)
 
 Usage:
     python -X utf8 tools/ingest_non_i2.py --worklist dump/non_i2_worklist.json
     python -X utf8 tools/ingest_non_i2.py --merge dump/translate/non_i2_batch_01_th.json
+    python -X utf8 tools/ingest_non_i2.py --check
+    python -X utf8 tools/ingest_non_i2.py --self-test
 """
 
 import argparse
@@ -259,6 +264,93 @@ EXPLICIT_OVERRIDES = {
 
 PLACEHOLDER = re.compile(r"\{\d+(?::[^}]+)?\}")
 
+# คู่ที่ EN ตรงกับ term I2 แต่เจตนาใช้คำต่าง (คนละบริบท) — ตรวจเมื่อ 2026-09-20:
+#   Production: non-I2 ใช้ "การผลิต" (ป้าย UI ทั่วไป), I2 ใช้ "ฝ่ายผลิต"
+#   Trader: non-I2 ใช้ "พ่อค้าเร่" (พ่อค้าที่เดินทาง), I2 ใช้ "เจ้าหน้าที่การค้า" (อาชีพ)
+I2_MISMATCH_ALLOWLIST = {"Production", "Trader"}
+
+
+def entry_errors(en, th):
+    errors = []
+    if not th.strip():
+        errors.append("empty")
+    if any(0xF700 <= ord(c) <= 0xF71A for c in th):
+        errors.append("PUA")
+    if unicodedata.normalize("NFC", th) != th or "\u0e4d\u0e32" in th:
+        errors.append("not NFC")
+    if not set(PLACEHOLDER.findall(th)) <= set(PLACEHOLDER.findall(en)):
+        errors.append("placeholder mismatch")
+    if len(en) >= 64:
+        errors.append("key too long")
+    return errors
+
+
+def check_entries(entries, vocab, proper, canonical):
+    errors, warnings = [], []
+    glossary = {**vocab, **proper}
+    for en, raw in entries.items():
+        raw = str(raw)
+        for e in entry_errors(en, raw):
+            errors.append(f"{en!r}: {e}")
+        th = normalize(raw)
+        if en == th and en not in KEYBOARD_KEYS:
+            errors.append(f"{en!r}: self-map (ไม่ใช่คีย์บอร์ด)")
+        if en in glossary and glossary[en] != th:
+            errors.append(f"{en!r}: glossary drift (glossary={glossary[en]!r})")
+        if en in canonical and canonical[en] != th:
+            if en in KEYBOARD_KEYS or en in I2_MISMATCH_ALLOWLIST:
+                warnings.append(
+                    f"{en!r}: I2 split (known) non-I2={th!r} i2={canonical[en]!r}"
+                )
+            else:
+                errors.append(f"{en!r}: I2 drift (i2={canonical[en]!r})")
+    return errors, warnings
+
+
+def do_check() -> int:
+    entries = json.loads(NON_I2.read_text(encoding="utf-8"))
+    vocab, proper, canonical = load_mod2_sources()
+    errors, warnings = check_entries(entries, vocab, proper, canonical)
+    overlap = sum(
+        1 for en, th in entries.items() if canonical.get(en) == normalize(str(th))
+    )
+    print(f"[non-I2] entries={len(entries)} | I2-identical overlap={overlap} (info)")
+    for w in warnings:
+        print("  WARN " + w)
+    if errors:
+        print(f"[non-I2] FAIL ({len(errors)}):")
+        for e in errors[:20]:
+            print("  " + e)
+        return 1
+    print("[non-I2] PASS — no empty/PUA/NFC/placeholder/self-map/drift issues")
+    return 0
+
+
+def run_self_test() -> bool:
+    vocab = {"Villager": "ชาวบ้าน"}
+    proper = {}
+    canonical = {"Shelter": "ที่พัก", "Production": "ฝ่ายผลิต"}
+    cases = [
+        ("good", {"Copper Sword": "ดาบทองแดง"}, 0, 0),
+        ("self-map", {"Foo": "Foo"}, 1, 0),
+        ("keyboard self-map", {"PageUp": "PageUp"}, 0, 0),
+        ("glossary drift", {"Villager": "ผิด"}, 1, 0),
+        ("I2 drift", {"Shelter": "อื่น"}, 1, 0),
+        ("I2 allowlist split", {"Production": "การผลิต"}, 0, 1),
+        ("PUA", {"X": "ก\uf701"}, 1, 0),
+        ("placeholder extra", {"Give": "ให้ {0}"}, 1, 0),
+        ("NFC", {"Y": "ก\u0e4d\u0e32"}, 1, 0),
+    ]
+    all_ok = True
+    for name, entries, want_err, want_warn in cases:
+        errors, warnings = check_entries(entries, vocab, proper, canonical)
+        ok = len(errors) == want_err and len(warnings) == want_warn
+        print(
+            f"[non-I2-selftest] {name}: {'PASS' if ok else f'FAIL errors={errors} warnings={warnings}'}"
+        )
+        all_ok &= ok
+    return all_ok
+
 
 def load_mod2_sources():
     glossary = json.loads(GLOSSARY.read_text(encoding="utf-8"))
@@ -357,17 +449,9 @@ def do_merge(path: Path) -> int:
     errors, added = [], 0
     for en, th in entries.items():
         th = normalize(str(th))
-        if not th.strip():
-            errors.append(f"{en!r}: empty")
-            continue
-        if any(0xF700 <= ord(c) <= 0xF71A for c in th):
-            errors.append(f"{en!r}: PUA")
-            continue
-        if not set(PLACEHOLDER.findall(th)) <= set(PLACEHOLDER.findall(en)):
-            errors.append(f"{en!r}: placeholder mismatch")
-            continue
-        if len(en) >= 64:
-            errors.append(f"{en!r}: key too long")
+        errs = entry_errors(en, th)
+        if errs:
+            errors.append(f"{en!r}: {', '.join(errs)}")
             continue
         current[en] = th
         added += 1
@@ -388,12 +472,18 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--worklist", type=Path, default=None)
     ap.add_argument("--merge", type=Path, default=None)
+    ap.add_argument("--check", action="store_true")
+    ap.add_argument("--self-test", action="store_true")
     args = ap.parse_args()
+    if args.self_test:
+        return 0 if run_self_test() else 1
+    if args.check:
+        return do_check()
     if args.worklist:
         return do_worklist(args.worklist)
     if args.merge:
         return do_merge(args.merge)
-    print("usage: --worklist PATH | --merge PATH")
+    print("usage: --worklist PATH | --merge PATH | --check | --self-test")
     return 2
 
 
