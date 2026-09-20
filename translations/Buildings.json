@@ -369,11 +369,11 @@
  },
  "BuildersData_DisplayName_GoatBarn": {
   "en": "Goat Barn",
-  "th": "คอกแพะ"
+  "th": "โรงแพะ"
  },
  "BuildersData_DisplayName_GoatBarn_Tier2": {
   "en": "Large Goat Barn",
-  "th": "คอกแพะใหญ่"
+  "th": "โรงแพะใหญ่"
  },
  "BuildersData_DisplayName_GoldMine": {
   "en": "Gold Mine",
@@ -869,11 +869,11 @@
  },
  "BuildersData_DisplayName_Well_Tier2": {
   "en": "Improved Well",
-  "th": "บ่อน้ำปรับปรุง"
+  "th": "บ่อน้ำแบบปรับปรุง"
  },
  "BuildersData_DisplayName_Windmill": {
   "en": "Windmill",
-  "th": "โรงสีลม"
+  "th": "โรงโม่แป้ง"
  },
  "BuildersData_DisplayName_WoodCutterBuilding": {
   "en": "Firewood Splitter",

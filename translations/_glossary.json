@@ -1,7 +1,7 @@
 {
-  "version": 4,
+  "version": 5,
   "status": "locked",
-  "comment": "v4 2026-09-19: เพิ่มคำจากรีวิว wave 1-2 (ACH/Blurbs/Buildings) + ปิด defer Barn=โรงวัว, Work Camp=ค่ายงาน; v3 เพิ่มจาก pilot; v1 ล็อกจาก EN corpus dump/i2_terms.json (5,346 terms = 5,988 runtime − 642 name-list)",
+  "comment": "v5 2026-09-19: ล็อกคำไอเทม/อาหาร/สัตว์/ยุทโธปกรณ์จาก audit (45 คำ) ก่อน Wave 4 — v4 Buildings +95; v3 pilot; v1 จาก EN corpus (5,346 terms)",
   "vocabulary": [
     {
       "en": "Town Center",
@@ -1045,6 +1045,188 @@
     {
       "en": "Peach",
       "th": "ท้อ"
+    },
+    {
+      "en": "Cow",
+      "th": "วัว"
+    },
+    {
+      "en": "Goat",
+      "th": "แพะ"
+    },
+    {
+      "en": "Chicken",
+      "th": "ไก่"
+    },
+    {
+      "en": "Horse",
+      "th": "ม้า"
+    },
+    {
+      "en": "Dog",
+      "th": "สุนัข"
+    },
+    {
+      "en": "Cat",
+      "th": "แมว"
+    },
+    {
+      "en": "Boar",
+      "th": "หมูป่า"
+    },
+    {
+      "en": "Deer",
+      "th": "กวาง"
+    },
+    {
+      "en": "Bear",
+      "th": "หมี"
+    },
+    {
+      "en": "Wolf",
+      "th": "หมาป่า"
+    },
+    {
+      "en": "Bread",
+      "th": "ขนมปัง"
+    },
+    {
+      "en": "Beer",
+      "th": "เบียร์"
+    },
+    {
+      "en": "Wheat Beer",
+      "th": "เบียร์ข้าวสาลี"
+    },
+    {
+      "en": "Meat",
+      "th": "เนื้อ"
+    },
+    {
+      "en": "Fish",
+      "th": "ปลา"
+    },
+    {
+      "en": "Cheese",
+      "th": "ชีส"
+    },
+    {
+      "en": "Milk",
+      "th": "นม"
+    },
+    {
+      "en": "Egg",
+      "th": "ไข่"
+    },
+    {
+      "en": "Grain",
+      "th": "ธัญพืช"
+    },
+    {
+      "en": "Beans",
+      "th": "ถั่ว"
+    },
+    {
+      "en": "Berry",
+      "th": "เบอร์รี"
+    },
+    {
+      "en": "Honey",
+      "th": "น้ำผึ้ง"
+    },
+    {
+      "en": "Herb",
+      "th": "สมุนไพร"
+    },
+    {
+      "en": "Medicinal Root",
+      "th": "รากสมุนไพร"
+    },
+    {
+      "en": "Spice",
+      "th": "เครื่องเทศ"
+    },
+    {
+      "en": "Wax",
+      "th": "ขี้ผึ้ง"
+    },
+    {
+      "en": "Nut",
+      "th": "ถั่วเปลือกแข็ง"
+    },
+    {
+      "en": "Charcoal",
+      "th": "ถ่านไม้",
+      "note": "แยกจาก Coal = ถ่านหิน"
+    },
+    {
+      "en": "Iron",
+      "th": "เหล็ก",
+      "note": "แยกจาก Iron Ore = แร่เหล็ก"
+    },
+    {
+      "en": "Brick",
+      "th": "อิฐ"
+    },
+    {
+      "en": "Glassware",
+      "th": "เครื่องแก้ว"
+    },
+    {
+      "en": "Pottery",
+      "th": "เครื่องปั้นดินเผา"
+    },
+    {
+      "en": "Soap",
+      "th": "สบู่"
+    },
+    {
+      "en": "Candle",
+      "th": "เทียน"
+    },
+    {
+      "en": "Paper",
+      "th": "กระดาษ"
+    },
+    {
+      "en": "Book",
+      "th": "หนังสือ"
+    },
+    {
+      "en": "Furniture",
+      "th": "เฟอร์นิเจอร์"
+    },
+    {
+      "en": "Barrel",
+      "th": "ถังไม้"
+    },
+    {
+      "en": "Bow",
+      "th": "ธนู"
+    },
+    {
+      "en": "Crossbow",
+      "th": "หน้าไม้"
+    },
+    {
+      "en": "Arrow",
+      "th": "ลูกธนู"
+    },
+    {
+      "en": "Shield",
+      "th": "โล่"
+    },
+    {
+      "en": "Hauberk",
+      "th": "เสื้อเกราะโซ่"
+    },
+    {
+      "en": "Platemail Armor",
+      "th": "เกราะแผ่นเหล็ก"
+    },
+    {
+      "en": "Shoe",
+      "th": "รองเท้า"
     }
   ],
   "proper_nouns": [
