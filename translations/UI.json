@@ -2398,5 +2398,2493 @@
  "ResourcesWindow_Details_FoodSpoilage": {
   "en": "Food Spoilage:",
   "th": "การเน่าเสียของอาหาร:"
+ },
+ "ResourcesWindow_Details_ItemDegredation_100": {
+  "en": "Items at 100% or Less:",
+  "th": "ไอเทมที่ 100% หรือน้อยกว่า:"
+ },
+ "ResourcesWindow_Details_ItemDegredation_25": {
+  "en": "Items at 25% or Less:",
+  "th": "ไอเทมที่ 25% หรือน้อยกว่า:"
+ },
+ "ResourcesWindow_Details_ItemDegredation_50": {
+  "en": "Items at 50% or Less:",
+  "th": "ไอเทมที่ 50% หรือน้อยกว่า:"
+ },
+ "ResourcesWindow_Details_ItemDegredation_75": {
+  "en": "Items at 75% or Less:",
+  "th": "ไอเทมที่ 75% หรือน้อยกว่า:"
+ },
+ "ResourcesWindow_Details_ItemDegredation_Total": {
+  "en": "Total Items:",
+  "th": "ไอเทมทั้งหมด:"
+ },
+ "ResourcesWindow_Details_ItemDegredation_UnusedTotal": {
+  "en": "Total Unused:",
+  "th": "รวมที่ไม่ได้ใช้:"
+ },
+ "ResourcesWindow_Details_NoGranaries": {
+  "en": "No Granaries",
+  "th": "ไม่มียุ้งฉาง"
+ },
+ "ResourcesWindow_Details_NoRootCellars": {
+  "en": "No Root Cellars",
+  "th": "ไม่มีห้องเก็บของใต้ดิน"
+ },
+ "ResourcesWindow_Details_NoStockyards": {
+  "en": "No Stockyards",
+  "th": "ไม่มีลานเก็บของ"
+ },
+ "ResourcesWindow_Details_NoStorageDepots": {
+  "en": "No Storage Depots",
+  "th": "ไม่มีคลังเก็บของ"
+ },
+ "ResourcesWindow_Details_NoStorehouses": {
+  "en": "No Storehouses",
+  "th": "ไม่มีโรงเก็บของ"
+ },
+ "ResourcesWindow_Details_Spoilage": {
+  "en": "Spoilage:",
+  "th": "การเน่าเสีย:"
+ },
+ "ResourcesWindow_Details_StockedShelters": {
+  "en": "Fully Stocked Shelters:",
+  "th": "ที่พักที่มีของครบถ้วน:"
+ },
+ "ResourcesWindow_Details_StockedWithFirewood": {
+  "en": "Stocked with Firewood:",
+  "th": "มีฟืน:"
+ },
+ "ResourcesWindow_Details_StockedWithFood": {
+  "en": "Stocked with Food:",
+  "th": "มีอาหาร:"
+ },
+ "ResourcesWindow_Details_StockedWithLuxury": {
+  "en": "Stocked with Luxury:",
+  "th": "มีของหรูหรา:"
+ },
+ "ResourcesWindow_Details_StockedWithMedicine": {
+  "en": "Stocked with Medicine:",
+  "th": "มียา:"
+ },
+ "ResourcesWindow_Details_StockedWithWater": {
+  "en": "Stocked with Water:",
+  "th": "มีน้ำ:"
+ },
+ "ResourcesWindow_Details_Wear": {
+  "en": "Wear:",
+  "th": "การสึกหรอ:"
+ },
+ "ResourcesWindow_EmptyItemsLast": {
+  "en": "Empty Items Last",
+  "th": "ไอเทมว่างไว้ท้ายสุด"
+ },
+ "ResourcesWindow_EquipmentWear": {
+  "en": "Equipment Wear:",
+  "th": "การสึกหรอของอุปกรณ์:"
+ },
+ "ResourcesWindow_ExcavationProgress": {
+  "en": "Excavation Progress: {0:N0}%",
+  "th": "ความคืบหน้าการขุดค้น: {0:N0}%"
+ },
+ "ResourcesWindow_FoodSpoilage": {
+  "en": "Food Spoilage:",
+  "th": "การเน่าเสียของอาหาร:"
+ },
+ "ResourcesWindow_GainedThisYear": {
+  "en": "Gained This Year:",
+  "th": "ได้รับปีนี้:"
+ },
+ "ResourcesWindow_HelpMessage_Categories": {
+  "en": "Toggle how the resource categories are displayed and whether items the settlement does not have in storage are visible.",
+  "th": "สลับวิธีแสดงหมวดทรัพยากร และว่าจะแสดงไอเทมที่ถิ่นฐานไม่มีในคลังเก็บของหรือไม่"
+ },
+ "ResourcesWindow_HelpMessage_ResourceProduction": {
+  "en": "Quantities of all resources the settlement has in storage are shown here.\n\nSelect a resource to display detailed production info, set production limits, and see where the resource is produced and/or what it is used for.",
+  "th": "ปริมาณทรัพยากรทั้งหมดที่ถิ่นฐานมีในคลังเก็บของจะแสดงที่นี่\n\nเลือกทรัพยากรเพื่อแสดงข้อมูลการผลิตโดยละเอียด ตั้งขีดจำกัดการผลิต และดูว่าทรัพยากรถูกผลิตที่ใดและ/หรือถูกใช้ทำอะไร"
+ },
+ "ResourcesWindow_HelpMessage_Storage": {
+  "en": "This is a summary of all storage buildings in the settlement and how much space remains within them. Also shows the status of all shelters in the settlement as well as the spoilage and wear of food and other items.\n\nFood spoils over time, with some foods lasting longer than others depending on how they are stored. Clothing and equipment wear out over time as villagers use them.",
+  "th": "นี่คือสรุปสิ่งก่อสร้างเก็บของทั้งหมดในถิ่นฐานและพื้นที่ว่างที่เหลืออยู่ อีกทั้งแสดงสถานะที่พักทั้งหมดในถิ่นฐาน รวมถึงการเน่าเสียและการสึกหรอของอาหารและไอเทมอื่นๆ\n\nอาหารเน่าเสียตามเวลา อาหารบางชนิดเก็บได้นานกว่าขึ้นอยู่กับวิธีจัดเก็บ เสื้อผ้าและอุปกรณ์สึกหรอตามเวลาที่ชาวบ้านใช้งาน"
+ },
+ "ResourcesWindow_IngredientFor": {
+  "en": "Ingredient For:",
+  "th": "เป็นส่วนผสมของ:"
+ },
+ "ResourcesWindow_InlineCategories": {
+  "en": "Inline Categories",
+  "th": "หมวดหมู่แบบแสดงในบรรทัด"
+ },
+ "ResourcesWindow_LostThisYear": {
+  "en": "Lost This Year:",
+  "th": "สูญเสียปีนี้:"
+ },
+ "ResourcesWindow_NoStorageForItem": {
+  "en": "Your settlement has reached its storage limit for this item. Construct additional storage buildings to solve this issue.",
+  "th": "ถิ่นฐานถึงขีดจำกัดการจัดเก็บสำหรับไอเทมนี้แล้ว สร้างสิ่งก่อสร้างเก็บของเพิ่มเติมเพื่อแก้ปัญหานี้"
+ },
+ "ResourcesWindow_ProducedBy": {
+  "en": "Produced By:",
+  "th": "ผลิตโดย:"
+ },
+ "ResourcesWindow_ProductionDetails_Auto": {
+  "en": "AUTO",
+  "th": "อัตโนมัติ"
+ },
+ "ResourcesWindow_ProductionDetails_Buttons_Desc": {
+  "en": "Click increments by: +/- 1\nShift-Click increments by: +/- 10\nCtrl-Click increments by: +/- 100\nCtrl-Shift-Click increments by: +/- 1000",
+  "th": "คลิกเพิ่ม/ลดครั้งละ: +/- 1\nShift-คลิกเพิ่ม/ลดครั้งละ: +/- 10\nCtrl-คลิกเพิ่ม/ลดครั้งละ: +/- 100\nCtrl-Shift-คลิกเพิ่ม/ลดครั้งละ: +/- 1000"
+ },
+ "ResourcesWindow_ProductionDetails_Decreasing": {
+  "en": "Decreasing Monthly:",
+  "th": "ลดลงต่อเดือน:"
+ },
+ "ResourcesWindow_ProductionDetails_DisposeButtonTooltip": {
+  "en": "Dispose of Items",
+  "th": "ทิ้งไอเทม"
+ },
+ "ResourcesWindow_ProductionDetails_DisposePanelText": {
+  "en": "Are you sure you want to permanently dispose of {1} {0}?",
+  "th": "แน่ใจหรือไม่ว่าต้องการทิ้ง {1} {0} อย่างถาวร?"
+ },
+ "ResourcesWindow_ProductionDetails_DisposePanelTitle": {
+  "en": "Confirm Disposal",
+  "th": "ยืนยันการทิ้ง"
+ },
+ "ResourcesWindow_ProductionDetails_Increasing": {
+  "en": "Increasing Monthly:",
+  "th": "เพิ่มขึ้นต่อเดือน:"
+ },
+ "ResourcesWindow_ProductionDetails_ItemsToDiscard": {
+  "en": "Items to Discard",
+  "th": "ไอเทมที่จะทิ้ง"
+ },
+ "ResourcesWindow_ProductionDetails_Monthly": {
+  "en": "Monthly Change:",
+  "th": "การเปลี่ยนแปลงต่อเดือน:"
+ },
+ "ResourcesWindow_ProductionDetails_Quota_Max": {
+  "en": "Maximum Quota",
+  "th": "โควตาสูงสุด"
+ },
+ "ResourcesWindow_ProductionDetails_Quota_Max_Desc": {
+  "en": "The maximum quantity of the resource the settlement must maintain.\n\nIf settlement storage has more than this quantity, then production is halted and workers assigned to producing this resource are returned to the laborer pool.",
+  "th": "ปริมาณสูงสุดของทรัพยากรที่ถิ่นฐานต้องรักษาไว้\n\nหากคลังเก็บของของถิ่นฐานมีมากกว่าปริมาณนี้ การผลิตจะหยุดลง และแรงงานที่ได้รับมอบหมายให้ผลิตทรัพยากรนี้จะกลับสู่กลุ่มกรรมกร"
+ },
+ "ResourcesWindow_ProductionDetails_Quota_Min": {
+  "en": "Minimum Quota",
+  "th": "โควตาต่ำสุด"
+ },
+ "ResourcesWindow_ProductionDetails_Quota_Min_Default": {
+  "en": "Auto",
+  "th": "อัตโนมัติ"
+ },
+ "ResourcesWindow_ProductionDetails_Quota_Min_Desc": {
+  "en": "The minimum quantity of the resource the settlement must maintain. By default, the minimum quota is automatically set to {0} of maximum.\n\nIf settlement storage has less than this quantity, then production resumes and available laborers are assigned to produce this resource.",
+  "th": "ปริมาณต่ำสุดของทรัพยากรที่ถิ่นฐานต้องรักษาไว้ โดยค่าเริ่มต้น โควตาต่ำสุดจะถูกตั้งเป็น {0} ของค่าสูงสุดโดยอัตโนมัติ\n\nหากคลังเก็บของของถิ่นฐานมีน้อยกว่าปริมาณนี้ การผลิตจะกลับมาดำเนินต่อ และกรรมกรที่ว่างจะถูกมอบหมายให้ผลิตทรัพยากรนี้"
+ },
+ "ResourcesWindow_ProductionDetails_Quota_Toggle_Desc": {
+  "en": "Enable / disable production limits.\n\nIf production limits are disabled, villagers will produce this resource as long as required materials are available. If production limits are enabled, villagers will halt/resume production depending on the minimum / maximum values set.",
+  "th": "เปิด/ปิดขีดจำกัดการผลิต\n\nหากปิดขีดจำกัดการผลิต ชาวบ้านจะผลิตทรัพยากรนี้ตราบเท่าที่มีวัสดุที่จำเป็น หากเปิดขีดจำกัดการผลิต ชาวบ้านจะหยุด/กลับมาผลิตตามค่าต่ำสุด/สูงสุดที่ตั้งไว้"
+ },
+ "ResourcesWindow_ProductionDetails_Status_Active": {
+  "en": "Production Active",
+  "th": "การผลิตดำเนินอยู่"
+ },
+ "ResourcesWindow_ProductionDetails_Status_Disabled": {
+  "en": "Production Disabled",
+  "th": "การผลิตถูกปิด"
+ },
+ "ResourcesWindow_ProductionDetails_Status_Halted": {
+  "en": "Production Halted",
+  "th": "การผลิตหยุดชั่วคราว"
+ },
+ "ResourcesWindow_ProductionDetails_Status_NoWorkers": {
+  "en": "Production Unavailable",
+  "th": "การผลิตไม่พร้อมใช้งาน"
+ },
+ "ResourcesWindow_ProductionDetails_Status_NotApplicable": {
+  "en": "Missing Workers",
+  "th": "ขาดแรงงาน"
+ },
+ "ResourcesWindow_ProductionDetails_StorageLimitReached": {
+  "en": "Storage Limit Reached",
+  "th": "ถึงขีดจำกัดการจัดเก็บ"
+ },
+ "ResourcesWindow_SelectLimitTooltip": {
+  "en": "(Select to set Storage Limits)",
+  "th": "(เลือกเพื่อตั้งขีดจำกัดการจัดเก็บ)"
+ },
+ "ResourcesWindow_ShowCategories": {
+  "en": "Show Categories",
+  "th": "แสดงหมวดหมู่"
+ },
+ "ResourcesWindow_ShowEmptyItems": {
+  "en": "Show Empty Items",
+  "th": "แสดงไอเทมว่าง"
+ },
+ "ResourcesWindow_StockedShelters": {
+  "en": "Stocked Shelters:",
+  "th": "ที่พักที่มีของ:"
+ },
+ "ResourcesWindow_StorageHint": {
+  "en": "Quantities of all resources this building has in storage are shown here.",
+  "th": "ปริมาณทรัพยากรทั้งหมดที่สิ่งก่อสร้างนี้มีในคลังเก็บของจะแสดงที่นี่"
+ },
+ "ResourcesWindow_StorageLimitHint": {
+  "en": "Quantities of all resources this building has in storage are shown here.\n\nSelect a resource to set minimum and maximum storage limits for that item.",
+  "th": "ปริมาณทรัพยากรทั้งหมดที่สิ่งก่อสร้างนี้มีในคลังเก็บของจะแสดงที่นี่\n\nเลือกทรัพยากรเพื่อตั้งขีดจำกัดการจัดเก็บต่ำสุดและสูงสุดสำหรับไอเทมนั้น"
+ },
+ "ResourcesWindow_StorageLimitSetTooltip": {
+  "en": "Storage Limit Is Set",
+  "th": "ตั้งขีดจำกัดการจัดเก็บแล้ว"
+ },
+ "ResourcesWindow_StorageLimits_Max_Desc": {
+  "en": "The maximum desired amount of the item to be stored here. If the storage count goes enough above this amount, a request will be made to take out some of these items and put them into a different storage.",
+  "th": "ปริมาณสูงสุดที่ต้องการให้จัดเก็บไอเทมนี้ไว้ที่นี่ หากจำนวนที่จัดเก็บสูงกว่าปริมาณนี้มากพอ จะมีคำขอให้นำไอเทมบางส่วนออกไปเก็บในคลังอื่น"
+ },
+ "ResourcesWindow_StorageLimits_Min_Desc": {
+  "en": "The minimum amount desired to be at this storage. If the storage count goes enough below this amount, a request will be made to deliver some of the item here.",
+  "th": "ปริมาณต่ำสุดที่ต้องการให้มีในคลังนี้ หากจำนวนที่จัดเก็บต่ำกว่าปริมาณนี้มากพอ จะมีคำขอให้นำไอเทมบางส่วนมาส่งที่นี่"
+ },
+ "ResourcesWindow_StorageLimits_Reset_Desc": {
+  "en": "Resets the minimum limit to 0 and the maximum limit to infinity.",
+  "th": "รีเซ็ตขีดจำกัดต่ำสุดเป็น 0 และขีดจำกัดสูงสุดเป็นอนันต์"
+ },
+ "ResourcesWindow_StorageLimits_Status_Default": {
+  "en": "Storage Limits",
+  "th": "ขีดจำกัดการจัดเก็บ"
+ },
+ "ResourcesWindow_StorageLimits_Status_Paused": {
+  "en": "Storage Limits Paused",
+  "th": "ขีดจำกัดการจัดเก็บถูกพักไว้"
+ },
+ "ResourcesWindow_StorageLimits_Status_Paused_Desc": {
+  "en": "Storage limits cannot be set while an item is disabled in this storage building.",
+  "th": "ไม่สามารถตั้งขีดจำกัดการจัดเก็บได้ขณะไอเทมถูกปิดในสิ่งก่อสร้างเก็บของนี้"
+ },
+ "ResourcesWindow_StorageLimits_Status_Stocking": {
+  "en": "Stocking Item",
+  "th": "กำลังจัดเก็บไอเทม"
+ },
+ "ResourcesWindow_StorageLimits_Status_Transferring": {
+  "en": "Transferring Item",
+  "th": "กำลังขนย้ายไอเทม"
+ },
+ "ResourcesWindow_SubTitle": {
+  "en": "Select Item For More Info:",
+  "th": "เลือกไอเทมเพื่อดูข้อมูลเพิ่มเติม:"
+ },
+ "ResourcesWindow_UsedBy": {
+  "en": "Used By:",
+  "th": "ใช้โดย:"
+ },
+ "SettingsMenu_AAQuality": {
+  "en": "Anti-Aliasing",
+  "th": "การลบรอยหยัก"
+ },
+ "SettingsMenu_AmbientOcclusion": {
+  "en": "Ambient Occlusion",
+  "th": "การบดบังแสงแวดล้อม"
+ },
+ "SettingsMenu_Apply": {
+  "en": "Apply Changes",
+  "th": "ใช้การเปลี่ยนแปลง"
+ },
+ "SettingsMenu_AudioAmbient": {
+  "en": "Ambient",
+  "th": "เสียงแวดล้อม"
+ },
+ "SettingsMenu_AudioEffects": {
+  "en": "Effects",
+  "th": "เสียงเอฟเฟกต์"
+ },
+ "SettingsMenu_AudioMaster": {
+  "en": "Master",
+  "th": "เสียงหลัก"
+ },
+ "SettingsMenu_AudioMusic": {
+  "en": "Music",
+  "th": "เพลง"
+ },
+ "SettingsMenu_AudioUI": {
+  "en": "UI",
+  "th": "UI"
+ },
+ "SettingsMenu_AudioUnitVoice": {
+  "en": "VO",
+  "th": "เสียงพากย์"
+ },
+ "SettingsMenu_AutoSaveInterval": {
+  "en": "Auto Save Interval",
+  "th": "ช่วงเวลาบันทึกอัตโนมัติ"
+ },
+ "SettingsMenu_AutoSaveMinutes": {
+  "en": "{0:N0} Minutes",
+  "th": "{0:N0} นาที"
+ },
+ "SettingsMenu_Brightness": {
+  "en": "Brightness",
+  "th": "ความสว่าง"
+ },
+ "SettingsMenu_BuildingWidgetToggle": {
+  "en": "Building Widgets Are Toggled",
+  "th": "วิดเจ็ตสิ่งก่อสร้างถูกสลับแล้ว"
+ },
+ "SettingsMenu_CameraDragSensitivity": {
+  "en": "Camera Drag Sensitivity",
+  "th": "ความไวการลากกล้อง"
+ },
+ "SettingsMenu_CameraPanSensitivity": {
+  "en": "Camera Pan Sensitivity",
+  "th": "ความไวการเลื่อนกล้อง"
+ },
+ "SettingsMenu_ColorBlindness": {
+  "en": "Color Blindness Filter",
+  "th": "ตัวกรองตาบอดสี"
+ },
+ "SettingsMenu_ColorBlindnessFilter_Achromatomaly": {
+  "en": "Achromatomaly",
+  "th": "อะโครมาโตมาเลีย"
+ },
+ "SettingsMenu_ColorBlindnessFilter_Achromatopsia": {
+  "en": "Achromatopsia",
+  "th": "อะโครมาโตเพีย"
+ },
+ "SettingsMenu_ColorBlindnessFilter_Deuteranomaly": {
+  "en": "Deuteranomaly",
+  "th": "ดิวเทอราโนมาเลีย"
+ },
+ "SettingsMenu_ColorBlindnessFilter_Deuteranopia": {
+  "en": "Deuteranopia",
+  "th": "ดิวเทอราโนเพีย"
+ },
+ "SettingsMenu_ColorBlindnessFilter_Protanomaly": {
+  "en": "Protanomaly",
+  "th": "โพรทาโนมาเลีย"
+ },
+ "SettingsMenu_ColorBlindnessFilter_Protanopia": {
+  "en": "Protanopia",
+  "th": "โพรทาโนเพีย"
+ },
+ "SettingsMenu_ColorBlindnessFilter_Tritanomaly": {
+  "en": "Tritanomaly",
+  "th": "ไตรทาโนมาเลีย"
+ },
+ "SettingsMenu_ColorBlindnessFilter_Tritanopia": {
+  "en": "Tritanopia",
+  "th": "ไตรทาโนเพีย"
+ },
+ "SettingsMenu_ControlDisplayToggle": {
+  "en": "Enable Controls Display",
+  "th": "เปิดใช้การแสดงปุ่มควบคุม"
+ },
+ "SettingsMenu_Custom": {
+  "en": "Custom",
+  "th": "กำหนดเอง"
+ },
+ "SettingsMenu_Default": {
+  "en": "Set Defaults",
+  "th": "ตั้งค่าเริ่มต้น"
+ },
+ "SettingsMenu_DisableWeatherParticles": {
+  "en": "Disable Weather Particles",
+  "th": "ปิดอนุภาคสภาพอากาศ"
+ },
+ "SettingsMenu_Disabled": {
+  "en": "Disabled",
+  "th": "ปิดใช้งาน"
+ },
+ "SettingsMenu_Dof": {
+  "en": "Depth of Field",
+  "th": "ระยะชัดลึก"
+ },
+ "SettingsMenu_DofBokeh": {
+  "en": "Bokeh",
+  "th": "โบเก้"
+ },
+ "SettingsMenu_DofHighRes": {
+  "en": "High Resolution DoF",
+  "th": "ระยะชัดลึกความละเอียดสูง"
+ },
+ "SettingsMenu_DofIntensity": {
+  "en": "DoF Intensity",
+  "th": "ความเข้มระยะชัดลึก"
+ },
+ "SettingsMenu_DofIntensityValue": {
+  "en": "{0:N0}%",
+  "th": "{0:N0}%"
+ },
+ "SettingsMenu_DofSamples": {
+  "en": "DoF Sample Count",
+  "th": "จำนวนตัวอย่างระยะชัดลึก"
+ },
+ "SettingsMenu_DofSamples_High": {
+  "en": "High",
+  "th": "สูง"
+ },
+ "SettingsMenu_DofSamples_Low": {
+  "en": "Low",
+  "th": "ต่ำ"
+ },
+ "SettingsMenu_DofSamples_Med": {
+  "en": "Medium",
+  "th": "ปานกลาง"
+ },
+ "SettingsMenu_EnableAdvancedBuildingWidgets": {
+  "en": "Enable Detailed Building Widgets",
+  "th": "เปิดใช้ข้อมูลวิดเจ็ตสิ่งก่อสร้างแบบละเอียด"
+ },
+ "SettingsMenu_EnableAdvancedBuildingWidgets_Tooltip": {
+  "en": "Enable Detailed Widget Info for Buildings.\n\nNote: detailed widgets parse a significant amount of game data and can have a dramatic impact on your framerate and performance.",
+  "th": "เปิดใช้ข้อมูลวิดเจ็ตแบบละเอียดสำหรับสิ่งก่อสร้าง\n\nหมายเหตุ: วิดเจ็ตแบบละเอียดอ่านข้อมูลเกมจำนวนมาก และอาจส่งผลกระทบอย่างมากต่ออัตราเฟรมและประสิทธิภาพ"
+ },
+ "SettingsMenu_EnableAdvancedUnitWidgets": {
+  "en": "Enable Detailed Unit Widgets",
+  "th": "เปิดใช้ข้อมูลวิดเจ็ตหน่วยแบบละเอียด"
+ },
+ "SettingsMenu_EnableAdvancedUnitWidgets_Tooltip": {
+  "en": "Enable Detailed Widget Info for Units.\n\nNote: detailed widgets parse a significant amount of game data and can have a dramatic impact on your framerate and performance.",
+  "th": "เปิดใช้ข้อมูลวิดเจ็ตแบบละเอียดสำหรับหน่วย\n\nหมายเหตุ: วิดเจ็ตแบบละเอียดอ่านข้อมูลเกมจำนวนมาก และอาจส่งผลกระทบอย่างมากต่ออัตราเฟรมและประสิทธิภาพ"
+ },
+ "SettingsMenu_EnableEdgeScrollToggle": {
+  "en": "Enable Edge Scroll",
+  "th": "เปิดใช้การเลื่อนขอบจอ"
+ },
+ "SettingsMenu_ExclusiveFullscreen": {
+  "en": "Windowed Fullscreen",
+  "th": "เต็มจอแบบหน้าต่าง"
+ },
+ "SettingsMenu_ExclusiveFullscreen_Tooltip": {
+  "en": "Windowed Full Screen Mode: the game is output to a borderless window that is stretched to cover the screen",
+  "th": "โหมดเต็มจอแบบหน้าต่าง: เกมแสดงผลในหน้าต่างไร้ขอบที่ขยายให้เต็มหน้าจอ"
+ },
+ "SettingsMenu_Fullscreen": {
+  "en": "Fullscreen",
+  "th": "เต็มจอ"
+ },
+ "SettingsMenu_Fullscreen_Tooltip": {
+  "en": "Full Screen Mode: the game has full control of the screen's output",
+  "th": "โหมดเต็มจอ: เกมควบคุมการแสดงผลหน้าจอทั้งหมด"
+ },
+ "SettingsMenu_GameSpeed": {
+  "en": "Enable 5x Game Speed",
+  "th": "เปิดใช้ความเร็วเกม 5x"
+ },
+ "SettingsMenu_GameSpeedPerformanceWarning": {
+  "en": "Running the game on 5x speed puts a significant demand on your CPU and significantly increases system requirements.\n\nPlaying with on 5x can result in reduced framerates, depending on your hardware configuration.",
+  "th": "การเล่นเกมที่ความเร็ว 5x ใช้ทรัพยากร CPU สูงมาก และเพิ่มความต้องการของระบบอย่างมีนัยสำคัญ\n\nการเล่นที่ความเร็ว 5x อาจทำให้อัตราเฟรมลดลง ขึ้นอยู่กับการกำหนดค่าฮาร์ดแวร์"
+ },
+ "SettingsMenu_High": {
+  "en": "High",
+  "th": "สูง"
+ },
+ "SettingsMenu_Low": {
+  "en": "Low",
+  "th": "ต่ำ"
+ },
+ "SettingsMenu_Medium": {
+  "en": "Medium",
+  "th": "ปานกลาง"
+ },
+ "SettingsMenu_OcclusionHighlightEnabled": {
+  "en": "Occlusion Highlight Enabled",
+  "th": "เปิดใช้ไฮไลต์การบดบัง"
+ },
+ "SettingsMenu_PopCap": {
+  "en": "Maximum Villagers",
+  "th": "ชาวบ้านสูงสุด"
+ },
+ "SettingsMenu_PopCapPerformanceWarning": {
+  "en": "High population settlements significantly increase system requirements and are particularly taxing on the CPU.\n\nPlaying with very high populations can result in reduced framerates, depending on your hardware configuration.",
+  "th": "ถิ่นฐานที่มีประชากรมากจะเพิ่มความต้องการของระบบอย่างมีนัยสำคัญ และใช้ CPU หนักเป็นพิเศษ\n\nการเล่นที่มีประชากรมากมากอาจทำให้อัตราเฟรมลดลง ขึ้นอยู่กับการกำหนดค่าฮาร์ดแวร์"
+ },
+ "SettingsMenu_RefreshRate": {
+  "en": "Refresh Rate",
+  "th": "อัตรารีเฟรช"
+ },
+ "SettingsMenu_RenderDetailMeshes": {
+  "en": "Foliage",
+  "th": "พืชพรรณ"
+ },
+ "SettingsMenu_RenderQuality": {
+  "en": "Render Quality",
+  "th": "คุณภาพการเรนเดอร์"
+ },
+ "SettingsMenu_Resolution": {
+  "en": "Resolution",
+  "th": "ความละเอียด"
+ },
+ "SettingsMenu_RunInBackground": {
+  "en": "Run In Background",
+  "th": "ทำงานเบื้องหลัง"
+ },
+ "SettingsMenu_ShadowQuality": {
+  "en": "Shadows",
+  "th": "เงา"
+ },
+ "SettingsMenu_SoftParticles": {
+  "en": "Soft Particles",
+  "th": "อนุภาคนุ่ม"
+ },
+ "SettingsMenu_SoftShadows": {
+  "en": "Soft Shadows",
+  "th": "เงานุ่ม"
+ },
+ "SettingsMenu_StartupMonitor": {
+  "en": "Startup Monitor",
+  "th": "จอภาพเริ่มต้น"
+ },
+ "SettingsMenu_StartupMonitor_Dropdown": {
+  "en": "Monitor {0}",
+  "th": "จอภาพ {0}"
+ },
+ "SettingsMenu_Supersampling": {
+  "en": "Supersampling",
+  "th": "ซูเปอร์แซมพลิง"
+ },
+ "SettingsMenu_Tooltip_HighResDoF": {
+  "en": "Enables 1:1 texture size for depth of field effect.",
+  "th": "เปิดใช้ขนาดเท็กซ์เจอร์ 1:1 สำหรับเอฟเฟกต์ระยะชัดลึก"
+ },
+ "SettingsMenu_UIScale": {
+  "en": "UI Scale",
+  "th": "ขนาด UI"
+ },
+ "SettingsMenu_Unlimited": {
+  "en": "Unlimited",
+  "th": "ไม่จำกัด"
+ },
+ "SettingsMenu_UseBilinearFilter": {
+  "en": "Use Bilinear Filter",
+  "th": "ใช้ตัวกรองไบลิเนียร์"
+ },
+ "SettingsMenu_UseRenderTexture": {
+  "en": "Use Render Texture",
+  "th": "ใช้เรนเดอร์เท็กซ์เจอร์"
+ },
+ "SettingsMenu_VeryHigh": {
+  "en": "Very High",
+  "th": "สูงมาก"
+ },
+ "SettingsMenu_Vsync": {
+  "en": "V-Sync",
+  "th": "V-Sync"
+ },
+ "SettingsMenu_Vsync_Tooltip": {
+  "en": "Synchronize the frame rate with your monitor's refresh rate",
+  "th": "ซิงโครไนซ์อัตราเฟรมกับอัตรารีเฟรชของจอภาพ"
+ },
+ "ShelterWindow_MaxOccupants": {
+  "en": "Max Occupants",
+  "th": "ผู้อยู่อาศัยสูงสุด"
+ },
+ "ShelterWindow_Title": {
+  "en": "Move",
+  "th": "ย้าย"
+ },
+ "StartScenarioWindow_Title": {
+  "en": "Town Center",
+  "th": "ที่ทำการเมือง"
+ },
+ "StorageWindow_Harvest": {
+  "en": "Harvest",
+  "th": "เก็บเกี่ยว"
+ },
+ "StorageWindow_TotalOfCapacity": {
+  "en": "Total Capacity",
+  "th": "ความจุรวม"
+ },
+ "TutorialWindow_Button": {
+  "en": "Tutorials/Hints Window",
+  "th": "หน้าต่างบทแนะนำ/คำใบ้"
+ },
+ "TutorialWindow_Title": {
+  "en": "Tutorials / Hints",
+  "th": "บทแนะนำ / คำใบ้"
+ },
+ "UIBuildingFilterWindow_Title": {
+  "en": "BUILDINGS",
+  "th": "สิ่งก่อสร้าง"
+ },
+ "UIBuildsiteWindowTooltip_AddWorkers": {
+  "en": "Decrease/Increase assigned workers.",
+  "th": "ลด/เพิ่มแรงงานที่มอบหมาย"
+ },
+ "UIBuildsiteWindowTooltip_AssignedWorkers": {
+  "en": "Current number of workers assigned.",
+  "th": "จำนวนแรงงานที่มอบหมายในปัจจุบัน"
+ },
+ "UIBuildsiteWindow_BuildsiteTitle": {
+  "en": "{0} Build Site",
+  "th": "พื้นที่ก่อสร้าง {0}"
+ },
+ "UIBuildsiteWindow_ConstructionEnabled": {
+  "en": "Construction Enabled",
+  "th": "เปิดใช้การก่อสร้าง"
+ },
+ "UIBuildsiteWindow_ConstructionOutOfSeason": {
+  "en": "Construction Halted For Season",
+  "th": "หยุดการก่อสร้างชั่วคราวตามฤดู"
+ },
+ "UIBuildsiteWindow_Prioritize": {
+  "en": "Prioritized",
+  "th": "จัดลำดับความสำคัญ"
+ },
+ "UIBuildsiteWindow_RequiredResourcesLabel": {
+  "en": "Required Resources",
+  "th": "ทรัพยากรที่ต้องใช้"
+ },
+ "UIDebugWindow_ErrorState": {
+  "en": "A critical error state has been detected. Please submit the error log to the developers at support@crateentertainment.com. The error log file can be found at: {0}",
+  "th": "ตรวจพบสภาวะข้อผิดพลาดรุนแรง โปรดส่งไฟล์บันทึกข้อผิดพลาดให้นักพัฒนาที่ support@crateentertainment.com ไฟล์บันทึกข้อผิดพลาดอยู่ที่: {0}"
+ },
+ "UIGraveyardInfoWindow_CapacityLabel": {
+  "en": "Capacity:",
+  "th": "ความจุ:"
+ },
+ "UIGraveyardInfoWindow_GraveyardDescr": {
+  "en": "This graveyard was first constructed in year {0}.",
+  "th": "สุสานแห่งนี้สร้างขึ้นครั้งแรกในปี {0}"
+ },
+ "UIGraveyardInfoWindow_WindowLabel": {
+  "en": "Graveyard",
+  "th": "สุสาน"
+ },
+ "UIHappinessWindow_HappinessPenalty": {
+  "en": "-{0}% due to reduced happiness",
+  "th": "-{0}% เนื่องจากความสุขลดลง"
+ },
+ "UIImmigrationEventWindow_AcceptButtonText": {
+  "en": "Accept Them",
+  "th": "รับพวกเขา"
+ },
+ "UIImmigrationEventWindow_DenyButtonText": {
+  "en": "Turn Them Away",
+  "th": "ส่งพวกเขากลับ"
+ },
+ "UIImmigrationEventWindow_Title": {
+  "en": "Incoming Travelers Wish to Immigrate",
+  "th": "นักเดินทางที่มาถึงประสงค์จะอพยพเข้ามา"
+ },
+ "UIImmigrationEventWindow_WindowText": {
+  "en": "{0} people have arrived at your village. They have plans to immigrate. Will you accept them into your village or turn them away?",
+  "th": "{0} คนเดินทางมาถึงหมู่บ้าน พวกเขาวางแผนจะอพยพเข้ามา จะรับพวกเขาเข้าหมู่บ้านหรือส่งพวกเขากลับ?"
+ },
+ "UIPauseWindow_DuplicateKeybindAlert": {
+  "en": "<color=#FF7700>Warning:</color>\n'{0}' is already bound to:\n{1}",
+  "th": "<color=#FF7700>คำเตือน:</color>\n'{0}' ถูกผูกไว้แล้วกับ:\n{1}"
+ },
+ "UIRaiderPreparationWarningWindow_BatteringRam": {
+  "en": "Scouts have reported unusual raider activity amassing on your borders. The enemy is preparing to besiege your settlement with battering rams capable of withstanding arrow fire. Make preparations while you can!",
+  "th": "หน่วยสอดแนมรายงานกิจกรรมโจรผิดปกติที่รวมตัวอยู่บริเวณชายแดน ศัตรูกำลังเตรียมล้อมถิ่นฐานด้วยกระทุ้งประตูที่ทนทานต่อลูกธนู เตรียมพร้อมไว้ขณะยังมีเวลา!"
+ },
+ "UIRaiderPreparationWarningWindow_Catapult": {
+  "en": "There is word of a new siege weapon being constructed by the raiders. These catapults will make short work of your defenses if not promptly dealt with after they arrive. It would be prudent to rally your forces for such an attack.",
+  "th": "มีข่าวว่าพวกโจรกำลังสร้างอาวุธล้อมเมืองชนิดใหม่ เครื่องยิงหินเหล่านี้จะทำลายแนวป้องกันได้อย่างรวดเร็วหากไม่จัดการทันทีหลังจากมันมาถึง ควรระดมกำลังไว้รับมือการโจมตีแบบนี้"
+ },
+ "UIRaiderPreparationWarningWindow_Champion": {
+  "en": "Recent raider activity in the area suggests that powerful champions are gathering in significant numbers. These armored brutes wield fierce weapons and brandish shields, making them a formidable foe your people have not yet had to contend with.",
+  "th": "กิจกรรมโจรในพื้นที่ช่วงนี้บ่งชี้ว่านักรบชั้นยอดจำนวนมากกำลังรวมตัวกัน นักรบหุ้มเกราะร่างใหญ่เหล่านี้กวัดแกว่งอาวุธดุร้ายและโล่ ทำให้พวกเขาเป็นศัตรูที่น่าเกรงขามซึ่งชาวบ้านยังไม่เคยต้องรับมือ"
+ },
+ "UIRaiderPreparationWarningWindow_FirstRaid": {
+  "en": "Hostile bands of raiders have been spotted roaming the outskirts of your lands. Be prepared in case they attack the settlement!",
+  "th": "พบกลุ่มโจรศัตรูเร่ร่อนอยู่รอบนอกดินแดน เตรียมพร้อมไว้ในกรณีที่พวกเขาโจมตีถิ่นฐาน!"
+ },
+ "UIRaiderPreparationWarningWindow_Title": {
+  "en": "Increased Raider Activity",
+  "th": "กิจกรรมโจรเพิ่มขึ้น"
+ },
+ "UIRansomEventWindow_AcceptButtonText": {
+  "en": "Pay Them",
+  "th": "จ่ายให้พวกเขา"
+ },
+ "UIRansomEventWindow_AttackButtonText": {
+  "en": "Attack!",
+  "th": "โจมตี!"
+ },
+ "UIRansomEventWindow_RaidersReturnWindowText": {
+  "en": "You must pay {0} gold to the invaders or they will attack.",
+  "th": "ต้องจ่าย {0} ทองให้ผู้รุกราน มิฉะนั้นพวกเขาจะโจมตี"
+ },
+ "UIRansomEventWindow_RaidersTitle": {
+  "en": "Invaders Demand Payment",
+  "th": "ผู้รุกรานเรียกเงิน"
+ },
+ "UIRansomEventWindow_RaidersWindowText": {
+  "en": "You have {0} months left to pay {1} gold to the invaders or they will attack.",
+  "th": "เหลือเวลาอีก {0} เดือนในการจ่าย {1} ทองให้ผู้รุกราน มิฉะนั้นพวกเขาจะโจมตี"
+ },
+ "UIRansomEventWindow_ReturnWindowText": {
+  "en": "You must pay {0} gold to the invaders or they will attack.",
+  "th": "ต้องจ่าย {0} ทองให้ผู้รุกราน มิฉะนั้นพวกเขาจะโจมตี"
+ },
+ "UIRansomEventWindow_Title": {
+  "en": "An Invading Army Demands Payment",
+  "th": "กองทัพรุกรานเรียกเงิน"
+ },
+ "UIRansomEventWindow_WaitButtonText": {
+  "en": "Wait",
+  "th": "รอ"
+ },
+ "UIRansomEventWindow_WindowText": {
+  "en": "You have {0} months left to pay {1} gold to the invaders or they will attack.",
+  "th": "เหลือเวลาอีก {0} เดือนในการจ่าย {1} ทองให้ผู้รุกราน มิฉะนั้นพวกเขาจะโจมตี"
+ },
+ "UIRelicEventWindow_Description_GoldExcavated": {
+  "en": "Villagers have finished excavating an ancient ruin!\n\n{0} gold has been acquired.",
+  "th": "ชาวบ้านขุดค้นซากปรักหักพังโบราณเสร็จแล้ว!\n\nได้รับ {0} ทอง"
+ },
+ "UIRelicEventWindow_Description_RelicExcavated": {
+  "en": "Villagers have finished excavating an ancient ruin!\n\nA new {0} {1} has been acquired:",
+  "th": "ชาวบ้านขุดค้นซากปรักหักพังโบราณเสร็จแล้ว!\n\nได้รับ {0} {1} ใหม่:"
+ },
+ "UIRelicEventWindow_Description_RelicFromMerchant": {
+  "en": "A new {0} {1} has been acquired through a rare trade from a traveling merchant:",
+  "th": "ได้รับ {0} {1} ใหม่จากการค้าหายากกับพ่อค้าเร่:"
+ },
+ "UIRelicEventWindow_Description_RelicFromRaidCamp": {
+  "en": "Rare spoils were obtained from a defeated enemy camp! A new {0} {1} has been acquired:",
+  "th": "ได้ของริบหายากจากค่ายศัตรูที่พ่ายแพ้! ได้รับ {0} {1} ใหม่:"
+ },
+ "UIRelicEventWindow_Description_RelicFromRaider": {
+  "en": "Rare spoils were obtained from a slain raider! A new {0} {1} has been acquired:",
+  "th": "ได้ของริบหายากจากโจรที่ถูกสังหาร! ได้รับ {0} {1} ใหม่:"
+ },
+ "UIRelicEventWindow_Title_GoldExcavated": {
+  "en": "Gold Excavated!",
+  "th": "ขุดพบทอง!"
+ },
+ "UIRelicEventWindow_Title_RelicAcquired": {
+  "en": "Relic Acquired!",
+  "th": "ได้วัตถุโบราณ!"
+ },
+ "UISelectBarnWindow_GrazeStatus": {
+  "en": "Graze Status:",
+  "th": "สถานะการเล็มหญ้า:"
+ },
+ "UISelectBarnWindow_HerdStatus": {
+  "en": "Herd Status:",
+  "th": "สถานะฝูง:"
+ },
+ "UISelectChickenCoopWindow_GrazeStatus": {
+  "en": "Graze Status:",
+  "th": "สถานะการเล็มหญ้า:"
+ },
+ "UISelectChickenCoopWindow_HerdStatus": {
+  "en": "Flock Status:",
+  "th": "สถานะฝูง:"
+ },
+ "UISelectGoatBarnWindow_GrazeStatus": {
+  "en": "Graze Status:",
+  "th": "สถานะการเล็มหญ้า:"
+ },
+ "UISelectGoatBarnWindow_HerdStatus": {
+  "en": "Herd Status:",
+  "th": "สถานะฝูง:"
+ },
+ "UISelectModeWindow_Deselect": {
+  "en": "{0}: <color=#DD6666>Deselect</color>",
+  "th": "{0}: <color=#DD6666>ยกเลิกการเลือก</color>"
+ },
+ "UISelectModeWindow_Select": {
+  "en": "Release {0}: <color=#66DD66>Select</color>",
+  "th": "ปล่อย {0}: <color=#66DD66>เลือก</color>"
+ },
+ "UITemple_Controls_ActiveBenefits": {
+  "en": "Active Benefits:",
+  "th": "ผลประโยชน์ที่ได้รับ:"
+ },
+ "UITemple_Controls_Button_Rename": {
+  "en": "Rename Religion",
+  "th": "เปลี่ยนชื่อศาสนา"
+ },
+ "UITemple_Controls_Button_Rename_Desc": {
+  "en": "Rename your settlement's religion. This will override any names generated by your selection of Relics.",
+  "th": "เปลี่ยนชื่อศาสนาของถิ่นฐาน ชื่อนี้จะแทนที่ชื่อที่สร้างจากการเลือกวัตถุโบราณ"
+ },
+ "UITemple_Controls_Button_ResetName": {
+  "en": "Reset custom religion name.",
+  "th": "รีเซ็ตชื่อศาสนาที่กำหนดเอง"
+ },
+ "UITemple_Controls_RelicFound_Title": {
+  "en": "New Relic Acquired!",
+  "th": "ได้วัตถุโบราณใหม่!"
+ },
+ "UITemple_Controls_RelicList_Title": {
+  "en": "Available Relics:",
+  "th": "วัตถุโบราณที่ใช้ได้:"
+ },
+ "UITemple_Controls_RelicSelection_None": {
+  "en": "None",
+  "th": "ไม่มี"
+ },
+ "UITemple_Controls_RelicSlot_Cooldown": {
+  "en": "This relic slot has recently been changed and will remain locked for the next {0} months",
+  "th": "ช่องวัตถุโบราณนี้เพิ่งถูกเปลี่ยนและจะถูกล็อกต่อไปอีก {0} เดือน"
+ },
+ "UITemple_Controls_RelicSlot_Empty": {
+  "en": "This Relic slot is available for assignment",
+  "th": "ช่องวัตถุโบราณนี้ว่างสำหรับมอบหมาย"
+ },
+ "UITemple_Controls_RelicSlot_Inactive": {
+  "en": "This Relic slot is inactive. Assign additional priests to the temple.",
+  "th": "ช่องวัตถุโบราณนี้ไม่ทำงาน มอบหมายนักบวชเพิ่มให้วิหาร"
+ },
+ "UITemple_Controls_RelicSlot_ModalConfirm": {
+  "en": "This relic slot will be locked for {0} months after a new relic is placed. Are you sure you want to set {1} in this slot?",
+  "th": "ช่องวัตถุโบราณนี้จะถูกล็อกเป็นเวลา {0} เดือนหลังจากวางวัตถุโบราณใหม่ลงไป แน่ใจหรือไม่ว่าต้องการกำหนด {1} ในช่องนี้"
+ },
+ "UITemple_Controls_RelicSlot_ModalConfirmTitle": {
+  "en": "Relic Confirmation",
+  "th": "ยืนยันวัตถุโบราณ"
+ },
+ "UITemple_Controls_RelicSlot_ModalEmptyConfirm": {
+  "en": "This relic slot will be locked for {0} months after removing the current relic. Do you wish to proceed?",
+  "th": "ช่องวัตถุโบราณนี้จะถูกล็อกเป็นเวลา {0} เดือนหลังจากถอดวัตถุโบราณปัจจุบันออก ต้องการดำเนินการต่อหรือไม่"
+ },
+ "UITemple_Controls_RelicSlot_Unavailable": {
+  "en": "This Relic slot is unavailable. Upgrade the temple to unlock.",
+  "th": "ช่องวัตถุโบราณนี้ยังไม่พร้อมใช้งาน อัปเกรดวิหารเพื่อปลดล็อก"
+ },
+ "UITemple_Controls_RelicSpiritualityBonus": {
+  "en": "Relic Spirituality Bonus: +{0}%",
+  "th": "โบนัสจิตวิญญาณจากวัตถุโบราณ: +{0}%"
+ },
+ "UITemple_Controls_RelicSpiritualityBonus_Desc": {
+  "en": "The temple's spirituality is boosted by the presence of sacred relics.",
+  "th": "จิตวิญญาณของวิหารเพิ่มขึ้นเมื่อมีวัตถุโบราณศักดิ์สิทธิ์อยู่"
+ },
+ "UITemple_Controls_VillagersServed": {
+  "en": "\nVillagers Enlightened This Year: {0:N0}\nVillagers Enlightened Last Year: {1:N0}",
+  "th": "\nชาวบ้านที่ได้รับการขัดเกลาจิตวิญญาณปีนี้: {0:N0}\nชาวบ้านที่ได้รับการขัดเกลาจิตวิญญาณปีที่แล้ว: {1:N0}"
+ },
+ "UITemple_RelicCategory_Martyr": {
+  "en": "Martyr Relic",
+  "th": "วัตถุโบราณผู้พลีชีพ"
+ },
+ "UITemple_RelicCategory_OldGods": {
+  "en": "Old God Relic",
+  "th": "วัตถุโบราณเทพเก่า"
+ },
+ "UITemple_RelicCategory_Prophet": {
+  "en": "Prophet Relic",
+  "th": "วัตถุโบราณศาสดา"
+ },
+ "UITemple_RelicCategory_Warrior": {
+  "en": "Warrior Relic",
+  "th": "วัตถุโบราณนักรบ"
+ },
+ "UITemple_RelicCategory_Wilds": {
+  "en": "Wilds Relic",
+  "th": "วัตถุโบราณไพร"
+ },
+ "UITemple_RelicSet_01": {
+  "en": "Children of the Earth",
+  "th": "บุตรแห่งแผ่นดิน"
+ },
+ "UITemple_RelicSet_02": {
+  "en": "Paragons in Sacrifice",
+  "th": "แบบอย่างแห่งการเสียสละ"
+ },
+ "UITemple_RelicSet_03": {
+  "en": "Warriors of Justice",
+  "th": "นักรบแห่งความยุติธรรม"
+ },
+ "UITemple_RelicSet_04": {
+  "en": "Temple of Harmony",
+  "th": "วิหารแห่งความสามัคคี"
+ },
+ "UITemple_RelicSet_05": {
+  "en": "Cult of Ravager",
+  "th": "ลัทธิแห่งผู้ทำลายล้าง"
+ },
+ "UITemple_RelicSet_06": {
+  "en": "Crimson Revivalists",
+  "th": "ผู้ฟื้นคืนชีพสีชาด"
+ },
+ "UITemple_RelicSet_07": {
+  "en": "Children of the Celestial Mother",
+  "th": "บุตรแห่งมารดาสวรรค์"
+ },
+ "UITemple_RelicSet_08": {
+  "en": "Disciples of the Golden Idol",
+  "th": "สาวกแห่งรูปเคารพทองคำ"
+ },
+ "UITemple_RelicSet_09": {
+  "en": "Vanguards of Vengeance",
+  "th": "ทัพหน้าแห่งการแก้แค้น"
+ },
+ "UITemple_RelicSet_10": {
+  "en": "Temple of the First Harvest",
+  "th": "วิหารแห่งการเก็บเกี่ยวครั้งแรก"
+ },
+ "UITemple_RelicSet_11": {
+  "en": "Order of the Sacred Boar",
+  "th": "คณะแห่งหมูป่าศักดิ์สิทธิ์"
+ },
+ "UITemple_RelicSet_Default": {
+  "en": "Temple of New Beginnings",
+  "th": "วิหารแห่งการเริ่มต้นใหม่"
+ },
+ "UITemple_Relic_01": {
+  "en": "Ark of the Vengeful Dead",
+  "th": "หีบแห่งผู้ตายอาฆาต"
+ },
+ "UITemple_Relic_02": {
+  "en": "Ashes of the Martyr",
+  "th": "เถ้าอังคารของผู้พลีชีพ"
+ },
+ "UITemple_Relic_03": {
+  "en": "Bloodied Stone of Idrick the Innocent",
+  "th": "หินเปื้อนเลือดของอิดริกผู้บริสุทธิ์"
+ },
+ "UITemple_Relic_04": {
+  "en": "Hair of Saint Hadia",
+  "th": "เส้นผมของนักบุญฮาเดีย"
+ },
+ "UITemple_Relic_05": {
+  "en": "Tears of the Mother",
+  "th": "น้ำตาของมารดา"
+ },
+ "UITemple_Relic_06": {
+  "en": "Teeth of Jonia the Ascetic",
+  "th": "ฟันของโยเนียผู้บำเพ็ญตบะ"
+ },
+ "UITemple_Relic_07": {
+  "en": "Antlers of the Great Spirit",
+  "th": "เขากวางของมหาวิญญาณ"
+ },
+ "UITemple_Relic_08": {
+  "en": "Eternal Ice of Amatok",
+  "th": "น้ำแข็งนิรันดร์ของอามาโตก"
+ },
+ "UITemple_Relic_09": {
+  "en": "Eye of the Hunter",
+  "th": "ดวงตาของนายพราน"
+ },
+ "UITemple_Relic_10": {
+  "en": "Root of the First Tree",
+  "th": "รากของต้นไม้ต้นแรก"
+ },
+ "UITemple_Relic_11": {
+  "en": "Tusk of the Autumn Boar",
+  "th": "เขี้ยวของหมูป่าฤดูใบไม้ร่วง"
+ },
+ "UITemple_Relic_12": {
+  "en": "Gildar's Coin Purse",
+  "th": "กระเป๋าเหรียญของกิลดาร์"
+ },
+ "UITemple_Relic_13": {
+  "en": "Shard of Markovian’s Blade",
+  "th": "เศษใบดาบของมาร์โคเวียน"
+ },
+ "UITemple_Relic_14": {
+  "en": "Shroud of the Unknown Soldier",
+  "th": "ผ้าห่อศพของทหารนิรนาม"
+ },
+ "UITemple_Relic_15": {
+  "en": "Targo's Hammer",
+  "th": "ค้อนของทาร์โก"
+ },
+ "UITemple_Relic_16": {
+  "en": "Tribute to Fallen Kings",
+  "th": "เครื่องบรรณาการแด่กษัตริย์ผู้ล่วงลับ"
+ },
+ "UITemple_Relic_DescriptionOverride_01": {
+  "en": "Raiders and Wildlife are more deadly and aggressive",
+  "th": "โจรและสัตว์ป่าอันตรายและก้าวร้าวมากขึ้น"
+ },
+ "UITemple_Relic_DescriptionOverride_05": {
+  "en": "Birth rate and health of Villagers increased by {0}%",
+  "th": "อัตราการเกิดและสุขภาพของชาวบ้านเพิ่มขึ้น {0}%"
+ },
+ "UITemple_Relic_DescriptionOverride_07": {
+  "en": "Hunter Cabins yield {0}% more meat",
+  "th": "กระท่อมนายพรานให้เนื้อเพิ่มขึ้น {0}%"
+ },
+ "UITemple_Relic_DescriptionOverride_09": {
+  "en": "Bows, Crossbows and Towers deal {0}% more damage",
+  "th": "ธนู หน้าไม้ และหอคอยสร้างความเสียหายเพิ่มขึ้น {0}%"
+ },
+ "UITemple_Relic_DescriptionOverride_10": {
+  "en": "Trees grow {0}% faster and orchards produce {1}% more fruit",
+  "th": "ต้นไม้เติบโตเร็วขึ้น {0}% และสวนผลไม้ให้ผลไม้เพิ่มขึ้น {1}%"
+ },
+ "UITemple_Relic_DescriptionOverride_11": {
+  "en": "Shields and Hide Coats provide +{0} armor",
+  "th": "โล่และเสื้อหนังสัตว์ให้เกราะ +{0}"
+ },
+ "UITemple_Relic_DescriptionOverride_13": {
+  "en": "Soldiers and Guards do {0}% more damage",
+  "th": "ทหารและทหารยามสร้างความเสียหายเพิ่มขึ้น {0}%"
+ },
+ "UITemple_Relic_DescriptionOverride_14": {
+  "en": "Increased duration of shoes, linen clothes, and coats by {0}%",
+  "th": "อายุการใช้งานของรองเท้า เสื้อผ้าลินิน และเสื้อกันหนาวเพิ่มขึ้น {0}%"
+ },
+ "UITemple_Relic_DescriptionOverride_15": {
+  "en": "Blacksmiths and Armories work {0}% faster",
+  "th": "ช่างตีเหล็กและโรงตีอาวุธทำงานเร็วขึ้น {0}%"
+ },
+ "UITradingPostWindow_BarnRequired": {
+  "en": "A barn is required to trade livestock.",
+  "th": "ต้องมีโรงวัวก่อนจึงจะซื้อขายปศุสัตว์ได้"
+ },
+ "UITradingPostWindow_Bonus": {
+  "en": "Bonus:",
+  "th": "โบนัส:"
+ },
+ "UITradingPostWindow_BuyAll": {
+  "en": "Set the transaction to buy the maximum amount of goods your Trading Post can afford.",
+  "th": "ตั้งรายการซื้อให้ซื้อสินค้าได้มากที่สุดเท่าที่สถานีการค้าจ่ายไหว"
+ },
+ "UITradingPostWindow_BuySell": {
+  "en": "Buy/Sell",
+  "th": "ซื้อ/ขาย"
+ },
+ "UITradingPostWindow_CancelTransfer": {
+  "en": "Click to cancel active transfer",
+  "th": "คลิกเพื่อยกเลิกการขนย้ายที่กำลังดำเนินอยู่"
+ },
+ "UITradingPostWindow_ChickenCoopRequired": {
+  "en": "A chicken coop is required to trade chickens.",
+  "th": "ต้องมีเล้าไก่ก่อนจึงจะซื้อขายไก่ได้"
+ },
+ "UITradingPostWindow_ConfirmBuy": {
+  "en": "Buy & Stock",
+  "th": "ซื้อและจัดเก็บ"
+ },
+ "UITradingPostWindow_ConfirmSell": {
+  "en": "Sell Items",
+  "th": "ขายไอเทม"
+ },
+ "UITradingPostWindow_ConfirmStock": {
+  "en": "Confirm And Stock Items",
+  "th": "ยืนยันและจัดเก็บไอเทม"
+ },
+ "UITradingPostWindow_ConfirmTrade": {
+  "en": "Confirm Trade & Stock in Trading Post",
+  "th": "ยืนยันการค้าและจัดเก็บในสถานีการค้า"
+ },
+ "UITradingPostWindow_ConfirmTransferBuy": {
+  "en": "Buy & Transfer",
+  "th": "ซื้อและขนย้าย"
+ },
+ "UITradingPostWindow_ConfirmTransferTrade": {
+  "en": "Confirm Trade & Transfer To Town Storage",
+  "th": "ยืนยันการค้าและขนย้ายไปคลังเมือง"
+ },
+ "UITradingPostWindow_Cost": {
+  "en": "Cost:",
+  "th": "ค่าใช้จ่าย:"
+ },
+ "UITradingPostWindow_DepartureDays": {
+  "en": "Departing In {0:N0} Days",
+  "th": "จะออกเดินทางใน {0:N0} วัน"
+ },
+ "UITradingPostWindow_Destock_Disabled": {
+  "en": "Item(s) will be moved to trade storage.",
+  "th": "ไอเทมจะถูกย้ายไปคลังการค้า"
+ },
+ "UITradingPostWindow_Destock_Enabled": {
+  "en": "Item(s) will be moved to town storage.",
+  "th": "ไอเทมจะถูกย้ายไปคลังเมือง"
+ },
+ "UITradingPostWindow_GlobalInventory": {
+  "en": "Settlement Inventory: {0:N0} {1}",
+  "th": "คลังไอเทมของถิ่นฐาน: {0:N0} {1}"
+ },
+ "UITradingPostWindow_GlobalStock": {
+  "en": "Town Storage",
+  "th": "คลังเมือง"
+ },
+ "UITradingPostWindow_GoatBarnRequired": {
+  "en": "A goat barn is required to trade goats.",
+  "th": "ต้องมีโรงแพะก่อนจึงจะซื้อขายแพะได้"
+ },
+ "UITradingPostWindow_HelpMessage_GlobalItemCount": {
+  "en": "Number of Items in the Town Storage",
+  "th": "จำนวนไอเทมในคลังเมือง"
+ },
+ "UITradingPostWindow_HelpMessage_ItemsBeingStocked": {
+  "en": "Items are Being Stocked Indicator",
+  "th": "ตัวบ่งชี้ว่าไอเทมนี้กำลังถูกจัดเก็บ"
+ },
+ "UITradingPostWindow_HelpMessage_MaintainCount": {
+  "en": "Click to Maintain Current Item Amount in Trading Post's Storage",
+  "th": "คลิกเพื่อคงจำนวนไอเทมปัจจุบันในคลังของสถานีการค้า"
+ },
+ "UITradingPostWindow_HelpMessage_PricePerItem": {
+  "en": "Price Per Item",
+  "th": "ราคาต่อไอเทม"
+ },
+ "UITradingPostWindow_HelpMessage_RelativePrice": {
+  "en": "Relative Price Indicator",
+  "th": "ตัวบ่งชี้ราคาเปรียบเทียบ"
+ },
+ "UITradingPostWindow_HelpMessage_RequestItem": {
+  "en": "Click to request the current item to be sold by the next merchant at a premium price.",
+  "th": "คลิกเพื่อขอให้พ่อค้าคนถัดไปนำไอเทมนี้มาขายในราคาพิเศษ"
+ },
+ "UITradingPostWindow_HelpMessage_StartTrading": {
+  "en": "Click to Start Trading",
+  "th": "คลิกเพื่อเริ่มการค้า"
+ },
+ "UITradingPostWindow_HelpMessage_TradeStorageCount": {
+  "en": "Number of Items Available in Trading Post's Storage",
+  "th": "จำนวนไอเทมที่มีในคลังของสถานีการค้า"
+ },
+ "UITradingPostWindow_HelpMessage_TraderGold": {
+  "en": "Traveling Merchant's Gold",
+  "th": "ทองของพ่อค้าเร่"
+ },
+ "UITradingPostWindow_HelpMessage_TraderItemCount": {
+  "en": "Number of Items in Traveling Merchant's Inventory Available for Purchase",
+  "th": "จำนวนไอเทมในคลังของพ่อค้าเร่ที่ซื้อได้"
+ },
+ "UITradingPostWindow_HelpMessage_TraderTabs": {
+  "en": "Use Tabs To Swich Between Available Traveling Merchants",
+  "th": "ใช้แท็บเพื่อสลับระหว่างพ่อค้าเร่ที่ใช้ได้"
+ },
+ "UITradingPostWindow_HelpMessage_TransferGold": {
+  "en": "Use 'Transfer Gold' to move gold in and out of the Trading Post's storage. Gold must be inside the Trading Post in order to buy items from Traveling Merchants.",
+  "th": "ใช้ 'ย้ายทอง' เพื่อย้ายทองเข้าและออกจากคลังของสถานีการค้า ต้องมีทองอยู่ในสถานีการค้าจึงจะซื้อไอเทมจากพ่อค้าเร่ได้"
+ },
+ "UITradingPostWindow_HelpMessage_TransferItems": {
+  "en": "Use 'Transfer Items' to move items in or out of the Trading Post's storage",
+  "th": "ใช้ 'ย้ายไอเทม' เพื่อย้ายไอเทมเข้าและออกจากคลังของสถานีการค้า"
+ },
+ "UITradingPostWindow_ItemPrice_Above1": {
+  "en": "<color=#BBDE4B>above average</color>",
+  "th": "<color=#BBDE4B>สูงกว่าค่าเฉลี่ย</color>"
+ },
+ "UITradingPostWindow_ItemPrice_Above2": {
+  "en": "<color=#BEFF43>far above average</color>",
+  "th": "<color=#BEFF43>สูงกว่าค่าเฉลี่ยมาก</color>"
+ },
+ "UITradingPostWindow_ItemPrice_Above3": {
+  "en": "<color=#BEFF43>significantly above average</color>",
+  "th": "<color=#BEFF43>สูงกว่าค่าเฉลี่ยอย่างมีนัยสำคัญ</color>"
+ },
+ "UITradingPostWindow_ItemPrice_Average1": {
+  "en": "<color=#D9C862>average</color>",
+  "th": "<color=#D9C862>ค่าเฉลี่ย</color>"
+ },
+ "UITradingPostWindow_ItemPrice_Below1": {
+  "en": "<color=#D4653B>below average</color>",
+  "th": "<color=#D4653B>ต่ำกว่าค่าเฉลี่ย</color>"
+ },
+ "UITradingPostWindow_ItemPrice_Below2": {
+  "en": "<color=#CF553A>far below average</color>",
+  "th": "<color=#CF553A>ต่ำกว่าค่าเฉลี่ยมาก</color>"
+ },
+ "UITradingPostWindow_ItemPrice_Description": {
+  "en": "Merchant is trading this commodity at {0} price.",
+  "th": "พ่อค้ากำลังซื้อขายสินค้านี้ในราคา{0}"
+ },
+ "UITradingPostWindow_ItemPrice_Monument": {
+  "en": "<color=#CF553A>premium</color>",
+  "th": "<color=#CF553A>พิเศษ</color>"
+ },
+ "UITradingPostWindow_ItemsToTrade": {
+  "en": "Items To Trade",
+  "th": "ไอเทมสำหรับการค้า"
+ },
+ "UITradingPostWindow_KeepInStock_False": {
+  "en": "Keep In Stock: Off",
+  "th": "เก็บในสต็อก: ปิด"
+ },
+ "UITradingPostWindow_KeepInStock_True": {
+  "en": "Keep In Stock: On",
+  "th": "เก็บในสต็อก: เปิด"
+ },
+ "UITradingPostWindow_MerchantBuying_False": {
+  "en": "Merchant Is <color=#CF553A>Not Buying</color> This Item",
+  "th": "พ่อค้า<color=#CF553A>ไม่ซื้อ</color>ไอเทมนี้"
+ },
+ "UITradingPostWindow_MerchantBuying_Premium": {
+  "en": "Merchant Is <color=#BEFF43>Buying</color> This Item At <color=#FFD700>Premium Prices</color>",
+  "th": "พ่อค้า<color=#BEFF43>ซื้อ</color>ไอเทมนี้ใน<color=#FFD700>ราคาพิเศษ</color>"
+ },
+ "UITradingPostWindow_MerchantBuying_True": {
+  "en": "Merchant Is <color=#BEFF43>Buying</color> This Item",
+  "th": "พ่อค้า<color=#BEFF43>ซื้อ</color>ไอเทมนี้"
+ },
+ "UITradingPostWindow_MerchantGoldStock": {
+  "en": "Merchant Gold: {0:N0}",
+  "th": "ทองของพ่อค้า: {0:N0}"
+ },
+ "UITradingPostWindow_MerchantInventory": {
+  "en": "Merchant Inventory: {0:N0} {1}",
+  "th": "คลังไอเทมของพ่อค้า: {0:N0} {1}"
+ },
+ "UITradingPostWindow_MerchantName_01": {
+  "en": "Atka of the Iron Clan",
+  "th": "แอตกาแห่งตระกูลเหล็ก"
+ },
+ "UITradingPostWindow_MerchantName_02": {
+  "en": "Lethros of Kardel",
+  "th": "เลธรอสแห่งคาร์เดล"
+ },
+ "UITradingPostWindow_MerchantName_03": {
+  "en": "Scorv the Butcher",
+  "th": "สกอร์ฟคนขายเนื้อ"
+ },
+ "UITradingPostWindow_MerchantName_04": {
+  "en": "Beldar the Peddler",
+  "th": "เบลดาร์พ่อค้าเร่"
+ },
+ "UITradingPostWindow_MerchantName_05": {
+  "en": "Ander Plainsrider",
+  "th": "แอนเดอร์ผู้ท่องทุ่งหญ้า"
+ },
+ "UITradingPostWindow_MerchantName_06": {
+  "en": "Massuke the Silvertongue",
+  "th": "มาซซูเกะเจ้าลิ้นเงิน"
+ },
+ "UITradingPostWindow_MerchantSelling_False": {
+  "en": "Merchant Is <color=#CF553A>Not Selling</color> This Item",
+  "th": "พ่อค้า<color=#CF553A>ไม่ขาย</color>ไอเทมนี้"
+ },
+ "UITradingPostWindow_MerchantSelling_True": {
+  "en": "Merchant Is <color=#BEFF43>Selling</color> This Item",
+  "th": "พ่อค้า<color=#BEFF43>ขาย</color>ไอเทมนี้"
+ },
+ "UITradingPostWindow_ModalRequest_Text": {
+  "en": "Are you sure you wish to request this item? You will not be able to change or request a new item until after a merchant has arrived with this item.",
+  "th": "แน่ใจหรือไม่ว่าต้องการขอไอเทมนี้ จะไม่สามารถเปลี่ยนหรือขอไอเทมใหม่ได้จนกว่าพ่อค้าจะมาถึงพร้อมไอเทมนี้"
+ },
+ "UITradingPostWindow_ModalRequest_Title": {
+  "en": "Request Item",
+  "th": "ขอไอเทม"
+ },
+ "UITradingPostWindow_MonumentSpecialPurchase_ButtonText": {
+  "en": "Desired",
+  "th": "ที่ต้องการ"
+ },
+ "UITradingPostWindow_MonumentSpecialPurchase_Description": {
+  "en": "The merchant is paying a premium rate for this item, but in limited quantities. Fill this request for large profits.",
+  "th": "พ่อค้าจ่ายในราคาพิเศษสำหรับไอเทมนี้ แต่ในปริมาณจำกัด ทำตามคำขอนี้เพื่อผลกำไรมหาศาล"
+ },
+ "UITradingPostWindow_NoMerchant": {
+  "en": "No Traders Are Present",
+  "th": "ไม่มีพ่อค้าเร่อยู่ในขณะนี้"
+ },
+ "UITradingPostWindow_NoWorkers": {
+  "en": "Trades cannot be conducted without traders present.",
+  "th": "ไม่สามารถทำการค้าได้หากไม่มีพ่อค้าเร่อยู่"
+ },
+ "UITradingPostWindow_PremiumDesired": {
+  "en": "Number desired at a premium rate",
+  "th": "จำนวนที่ต้องการในราคาพิเศษ"
+ },
+ "UITradingPostWindow_Price": {
+  "en": "Offered Price - Click to open Buy / Sell window",
+  "th": "ราคาที่เสนอ - คลิกเพื่อเปิดหน้าต่างซื้อ/ขาย"
+ },
+ "UITradingPostWindow_RequestButton": {
+  "en": "Request this item to be brought by the next merchant at premium prices.",
+  "th": "ขอให้พ่อค้าคนถัดไปนำไอเทมนี้มาในราคาพิเศษ"
+ },
+ "UITradingPostWindow_RequestButton_Disabled": {
+  "en": "An item has already been requested. You must wait until the merchant arrives with the item to request another item.",
+  "th": "มีการขอไอเทมไว้แล้ว ต้องรอจนกว่าพ่อค้าจะมาถึงพร้อมไอเทมจึงจะขอไอเทมอื่นได้"
+ },
+ "UITradingPostWindow_ResetTrade": {
+  "en": "Reset Trade",
+  "th": "รีเซ็ตการค้า"
+ },
+ "UITradingPostWindow_SelectBarn": {
+  "en": "Select a barn for your cow(s):",
+  "th": "เลือกโรงวัวสำหรับวัว:"
+ },
+ "UITradingPostWindow_SelectCatKennel": {
+  "en": "Select a kennel for your cat(s):",
+  "th": "เลือกคอกแมวสำหรับแมว:"
+ },
+ "UITradingPostWindow_SelectChickenCoop": {
+  "en": "Select a chicken coop for your chicken(s):",
+  "th": "เลือกเล้าไก่สำหรับไก่:"
+ },
+ "UITradingPostWindow_SelectDogKennel": {
+  "en": "Select a kennel for your dog(s):",
+  "th": "เลือกคอกสุนัขสำหรับสุนัข:"
+ },
+ "UITradingPostWindow_SelectGoatBarn": {
+  "en": "Select a goat barn for your goat(s):",
+  "th": "เลือกโรงแพะสำหรับแพะ:"
+ },
+ "UITradingPostWindow_SelectStable": {
+  "en": "Select a stable for your horse(s):",
+  "th": "เลือกคอกม้าสำหรับม้า:"
+ },
+ "UITradingPostWindow_SellAll": {
+  "en": "Set the transaction to sell the maximum amount of goods the visiting merchant can afford to purchase.",
+  "th": "ตั้งรายการขายให้ขายสินค้าได้มากที่สุดเท่าที่พ่อค้าที่มาเยือนจ่ายไหว"
+ },
+ "UITradingPostWindow_StableRequired": {
+  "en": "A stable is required to trade horses.",
+  "th": "ต้องมีคอกม้าก่อนจึงจะซื้อขายม้าได้"
+ },
+ "UITradingPostWindow_StockButton": {
+  "en": "Move Items To The Trading Post",
+  "th": "ย้ายไอเทมไปยังสถานีการค้า"
+ },
+ "UITradingPostWindow_StockGold": {
+  "en": "Move Gold To/From The Trading Post",
+  "th": "ย้ายทองเข้า/ออกจากสถานีการค้า"
+ },
+ "UITradingPostWindow_StockGoldTitle": {
+  "en": "Transfer Items To and From Trading Post",
+  "th": "ย้ายไอเทมเข้าและออกจากสถานีการค้า"
+ },
+ "UITradingPostWindow_Stocking": {
+  "en": "Stocking",
+  "th": "กำลังจัดเก็บ"
+ },
+ "UITradingPostWindow_Stocking_False": {
+  "en": "Item Is Not Being Stocked",
+  "th": "ไอเทมนี้ไม่ได้ถูกจัดเก็บ"
+ },
+ "UITradingPostWindow_Stocking_InStorage": {
+  "en": "Town Storage",
+  "th": "คลังเมือง"
+ },
+ "UITradingPostWindow_Stocking_TradingPost": {
+  "en": "Trading Post",
+  "th": "สถานีการค้า"
+ },
+ "UITradingPostWindow_Stocking_True": {
+  "en": "Item Is Being Stocked",
+  "th": "ไอเทมนี้กำลังถูกจัดเก็บ"
+ },
+ "UITradingPostWindow_TempleRequired": {
+  "en": "A temple is required to trade relics.",
+  "th": "ต้องมีวิหารก่อนจึงจะซื้อขายวัตถุโบราณได้"
+ },
+ "UITradingPostWindow_TownStorage": {
+  "en": "Items In Town Storage",
+  "th": "ไอเทมในคลังเมือง"
+ },
+ "UITradingPostWindow_TradeSliderBuy": {
+  "en": "Buy",
+  "th": "ซื้อ"
+ },
+ "UITradingPostWindow_TradeSliderDefault": {
+  "en": "Buy/Sell",
+  "th": "ซื้อ/ขาย"
+ },
+ "UITradingPostWindow_TradeSliderSell": {
+  "en": "Sell",
+  "th": "ขาย"
+ },
+ "UITradingPostWindow_TradeValue": {
+  "en": "Trade Value/Cost",
+  "th": "มูลค่าการค้า/ค่าใช้จ่าย"
+ },
+ "UITradingPostWindow_TraderInventory": {
+  "en": "Trader Inventory: {0:N0} {1}",
+  "th": "คลังไอเทมของพ่อค้าเร่: {0:N0} {1}"
+ },
+ "UITradingPostWindow_TradersInventory": {
+  "en": "Trader's Inventory",
+  "th": "คลังไอเทมของพ่อค้าเร่"
+ },
+ "UITradingPostWindow_TradingPostGoldStock": {
+  "en": "Trading Post Gold: {0:N0}",
+  "th": "ทองของสถานีการค้า: {0:N0}"
+ },
+ "UITradingPostWindow_TradingPostInventory": {
+  "en": "Trading Post Inventory: {0:N0} {1}",
+  "th": "คลังไอเทมของสถานีการค้า: {0:N0} {1}"
+ },
+ "UITradingPostWindow_TransferGold": {
+  "en": "Transfer Gold",
+  "th": "ย้ายทอง"
+ },
+ "UITradingPostWindow_TransferItems": {
+  "en": "Transfer Items",
+  "th": "ย้ายไอเทม"
+ },
+ "UITradingPostWindow_TransferItems_HelpMessage_NumToMoveGlobal": {
+  "en": "Number of Items to Move to Town Storage",
+  "th": "จำนวนไอเทมที่จะย้ายไปคลังเมือง"
+ },
+ "UITradingPostWindow_WorkerPositions": {
+  "en": "Worker Positions",
+  "th": "ตำแหน่งแรงงาน"
+ },
+ "UITradingPostWindow_YourInventory": {
+  "en": "Your Inventory",
+  "th": "คลังไอเทมส่วนตัว"
+ },
+ "UITriggeredImmigrationEventWindow_OkButtonText": {
+  "en": "OK",
+  "th": "ตกลง"
+ },
+ "UITriggeredImmigrationEventWindow_Title": {
+  "en": "More People Wish To Join Your Settlement",
+  "th": "มีผู้คนอีกมากที่ต้องการเข้าร่วมถิ่นฐาน"
+ },
+ "UITriggeredImmigrationEventWindow_WindowText": {
+  "en": "More people await word to join your settlement. Amass a {0} month supply of food and {1} houses.\n\nMaintaining significant food stocks will help attract more people to your town.",
+  "th": "ยังมีผู้คนอีกมากที่รอข่าวเพื่อเข้าร่วมถิ่นฐาน สะสมอาหารให้พอใช้ {0} เดือน และสร้างบ้าน {1} หลัง\n\nการสำรองอาหารไว้ในปริมาณมากจะช่วยดึงดูดผู้คนมายังเมืองมากขึ้น"
+ },
+ "UITriggeredImmigrationEventWindow_WindowTextWithBuildings": {
+  "en": "More people await word to join your settlement. Amass a {0} month supply of food and {1} houses.\n\nYour town will also need the following buildings.\n\n{2}",
+  "th": "ยังมีผู้คนอีกมากที่รอข่าวเพื่อเข้าร่วมถิ่นฐาน สะสมอาหารให้พอใช้ {0} เดือน และสร้างบ้าน {1} หลัง\n\nเมืองยังต้องมีสิ่งก่อสร้างต่อไปนี้ด้วย\n\n{2}"
+ },
+ "UITriggeredImmigrationEventWindow_WindowTextWithBuildings_FoodOnly": {
+  "en": "More people await word to join your settlement. Amass a {0} month supply of food to attract them.\n\nYour town will also need the following buildings.\n\n{1}",
+  "th": "ยังมีผู้คนอีกมากที่รอข่าวเพื่อเข้าร่วมถิ่นฐาน สะสมอาหารให้พอใช้ {0} เดือนเพื่อดึงดูดพวกเขา\n\nเมืองยังต้องมีสิ่งก่อสร้างต่อไปนี้ด้วย\n\n{1}"
+ },
+ "UITriggeredImmigrationEventWindow_WindowTextWithBuildings_HousesOnly": {
+  "en": "More people await word to join your settlement. Build {0} houses to attract them.\n\nYour town will also need the following buildings.\n\n{1}",
+  "th": "ยังมีผู้คนอีกมากที่รอข่าวเพื่อเข้าร่วมถิ่นฐาน สร้างบ้าน {0} หลังเพื่อดึงดูดพวกเขา\n\nเมืองยังต้องมีสิ่งก่อสร้างต่อไปนี้ด้วย\n\n{1}"
+ },
+ "UITriggeredImmigrationEventWindow_WindowTextWithBuildings_NoTargets": {
+  "en": "More people await word to join your settlement. Build the following buildings to attract them.\n\n{0}",
+  "th": "ยังมีผู้คนอีกมากที่รอข่าวเพื่อเข้าร่วมถิ่นฐาน สร้างสิ่งก่อสร้างต่อไปนี้เพื่อดึงดูดพวกเขา\n\n{0}"
+ },
+ "UITriggeredImmigrationEventWindow_WindowText_Custom_00": {
+  "en": "More people are on their way to join your settlement. (Custom 00)",
+  "th": "มีผู้คนกำลังเดินทางมาเข้าร่วมถิ่นฐาน (กำหนดเอง 00)"
+ },
+ "UITriggeredImmigrationEventWindow_WindowText_Custom_01": {
+  "en": "A bustling market would help generate gold and attract new settlers to our growing town. Markets stock houses and generate gold based on the number of houses in their work area.",
+  "th": "ตลาดที่คึกคักจะช่วยสร้างทองและดึงดูดผู้ตั้งถิ่นฐานใหม่มาสู่เมืองที่กำลังเติบโต ตลาดจะจัดหาสินค้าให้บ้านและสร้างทองตามจำนวนบ้านในพื้นที่ทำงาน"
+ },
+ "UITriggeredImmigrationEventWindow_WindowText_Custom_02": {
+  "en": "Build a new school to set this town apart from other small villages. A school will help train a more efficient workforce and attract more educated settlers.",
+  "th": "สร้างโรงเรียนแห่งใหม่เพื่อให้เมืองนี้โดดเด่นจากหมู่บ้านเล็กอื่น โรงเรียนจะช่วยฝึกแรงงานให้มีประสิทธิภาพมากขึ้นและดึงดูดผู้ตั้งถิ่นฐานที่มีการศึกษามากขึ้น"
+ },
+ "UITriggeredImmigrationEventWindow_WindowText_Custom_03": {
+  "en": "Outsiders view our town as being a little dull but a theater would certainly liven things up. Build a theater to help satisfy villagers' entertainment needs and attract new settlers.",
+  "th": "คนภายนอกมองว่าเมืองนี้น่าเบื่อไปหน่อย แต่โรงละครจะช่วยให้คึกคักขึ้นอย่างแน่นอน สร้างโรงละครเพื่อตอบสนองความบันเทิงของชาวบ้านและดึงดูดผู้ตั้งถิ่นฐานใหม่"
+ },
+ "UITriggeredImmigrationEventWindow_WindowText_Custom_04": {
+  "en": "More people are on their way to join your settlement. (Custom 04)",
+  "th": "มีผู้คนกำลังเดินทางมาเข้าร่วมถิ่นฐาน (กำหนดเอง 04)"
+ },
+ "UITriggeredImmigrationEventWindow_WindowText_Custom_05": {
+  "en": "More people are on their way to join your settlement. (Custom 05)",
+  "th": "มีผู้คนกำลังเดินทางมาเข้าร่วมถิ่นฐาน (กำหนดเอง 05)"
+ },
+ "UITriggeredImmigrationEventWindow_WindowText_Custom_06": {
+  "en": "More people are on their way to join your settlement. (Custom 06)",
+  "th": "มีผู้คนกำลังเดินทางมาเข้าร่วมถิ่นฐาน (กำหนดเอง 06)"
+ },
+ "UITriggeredImmigrationEventWindow_WindowText_Custom_07": {
+  "en": "More people are on their way to join your settlement. (Custom 07)",
+  "th": "มีผู้คนกำลังเดินทางมาเข้าร่วมถิ่นฐาน (กำหนดเอง 07)"
+ },
+ "UITriggeredImmigrationEventWindow_WindowText_Custom_08": {
+  "en": "More people are on their way to join your settlement. (Custom 08)",
+  "th": "มีผู้คนกำลังเดินทางมาเข้าร่วมถิ่นฐาน (กำหนดเอง 08)"
+ },
+ "UITriggeredImmigrationEventWindow_WindowText_Custom_09": {
+  "en": "More people are on their way to join your settlement. (Custom 09)",
+  "th": "มีผู้คนกำลังเดินทางมาเข้าร่วมถิ่นฐาน (กำหนดเอง 09)"
+ },
+ "UITriggeredImmigrationEventWindow_WindowText_Custom_10": {
+  "en": "More people are on their way to join your settlement. (Custom 10)",
+  "th": "มีผู้คนกำลังเดินทางมาเข้าร่วมถิ่นฐาน (กำหนดเอง 10)"
+ },
+ "UITriggeredImmigrationEventWindow_WindowText_FoodOnly": {
+  "en": "More people await word to join your settlement. Amass a {0} month supply of food to attract them.",
+  "th": "ยังมีผู้คนอีกมากที่รอข่าวเพื่อเข้าร่วมถิ่นฐาน สะสมอาหารให้พอใช้ {0} เดือนเพื่อดึงดูดพวกเขา"
+ },
+ "UITriggeredImmigrationEventWindow_WindowText_HousesOnly": {
+  "en": "More people await word to join your settlement. Build {0} houses to attract them.",
+  "th": "ยังมีผู้คนอีกมากที่รอข่าวเพื่อเข้าร่วมถิ่นฐาน สร้างบ้าน {0} หลังเพื่อดึงดูดพวกเขา"
+ },
+ "UITriggeredImmigrationEventWindow_WindowText_NoTargets": {
+  "en": "More people are on their way to join your settlement.",
+  "th": "มีผู้คนกำลังเดินทางมาเข้าร่วมถิ่นฐาน"
+ },
+ "UIWidgetWindow_Title_Buildings": {
+  "en": "BUILDINGS",
+  "th": "สิ่งก่อสร้าง"
+ },
+ "UIWidgetWindow_Title_Units": {
+  "en": "UNITS",
+  "th": "หน่วย"
+ },
+ "UIWidget_Abandoned": {
+  "en": "The desirability near this building has declined and it has become abandoned. Abandoned buildings cannot be repaired.",
+  "th": "ความน่าอยู่รอบสิ่งก่อสร้างนี้ลดลงจนถูกทิ้งร้าง สิ่งก่อสร้างที่ถูกทิ้งร้างไม่สามารถซ่อมแซมได้"
+ },
+ "UIWidget_AbandonmentRisk": {
+  "en": "If desirability near this building doesn't improve, it will be abandoned.",
+  "th": "หากความน่าอยู่รอบสิ่งก่อสร้างนี้ไม่ดีขึ้น สิ่งก่อสร้างนี้จะถูกทิ้งร้าง"
+ },
+ "UIWidget_AddCompost": {
+  "en": "Add Compost",
+  "th": "ใส่ปุ๋ยหมัก"
+ },
+ "UIWidget_AnimalTrapping": {
+  "en": "Animal Trapping\nSet the target number of animal traps to setup and maintain.\nTrapping small animals is a good source of hides.",
+  "th": "การดักจับสัตว์\nกำหนดจำนวนกับดักสัตว์เป้าหมายที่จะตั้งและดูแล\nการดักจับสัตว์เล็กเป็นแหล่งหนังสัตว์ที่ดี"
+ },
+ "UIWidget_BarrelBonus": {
+  "en": "Barrels are providing this storage building with a bonus to the lifetime of perishable goods!\nNumber of Barrels: {0:N0}\nLifetime Increased By: {1:N0}%",
+  "th": "ถังไม้กำลังให้โบนัสอายุการเก็บรักษาของสินค้าเน่าเสียง่ายแก่สิ่งก่อสร้างเก็บของนี้!\nจำนวนถังไม้: {0:N0}\nอายุการเก็บรักษาเพิ่มขึ้น: {1:N0}%"
+ },
+ "UIWidget_BedriddenVillagers": {
+  "en": "This building has sick residents!",
+  "th": "สิ่งก่อสร้างนี้มีผู้อาศัยที่ป่วย!"
+ },
+ "UIWidget_BoarSpawn": {
+  "en": "Boar Sighted!",
+  "th": "พบหมูป่า!"
+ },
+ "UIWidget_BuildSiteDestination_WaitForClear": {
+  "en": "This area must be cleared before the target building can be relocated.",
+  "th": "ต้องเคลียร์พื้นที่นี้ก่อนจึงจะย้ายสิ่งก่อสร้างเป้าหมายได้"
+ },
+ "UIWidget_BuildSiteDestination_WaitForDeconstruction": {
+  "en": "Relocation to this buildsite will begin once the target building has been deconstructed.",
+  "th": "การย้ายไปยังพื้นที่ก่อสร้างนี้จะเริ่มเมื่อรื้อถอนสิ่งก่อสร้างเป้าหมายเสร็จแล้ว"
+ },
+ "UIWidget_BuildSite_Halted": {
+  "en": "Construction at this site has been temporarily halted.",
+  "th": "การก่อสร้างในพื้นที่นี้ถูกหยุดชั่วคราว"
+ },
+ "UIWidget_BuildSite_Prioritized": {
+  "en": "Construction is prioritized.",
+  "th": "การก่อสร้างถูกจัดลำดับความสำคัญแล้ว"
+ },
+ "UIWidget_BuildSite_WaitForClear": {
+  "en": "This build site needs to be cleared of obstructions before construction can begin!",
+  "th": "ต้องเคลียร์สิ่งกีดขวางในพื้นที่ก่อสร้างนี้ก่อนจึงจะเริ่มก่อสร้างได้!"
+ },
+ "UIWidget_BuildSite_WaitForDestinationClear": {
+  "en": "This building's relocation destination needs to be cleared of obstructions before construction can begin!",
+  "th": "ต้องเคลียร์สิ่งกีดขวาง ณ จุดหมายปลายทางที่จะย้ายสิ่งก่อสร้างนี้ก่อนจึงจะเริ่มก่อสร้างได้!"
+ },
+ "UIWidget_BuildSite_Winter": {
+  "en": "Construction has been halted due to winter.",
+  "th": "การก่อสร้างถูกหยุดชั่วคราวเนื่องจากฤดูหนาว"
+ },
+ "UIWidget_Building_DisplayState": {
+  "en": "Building Widgets:",
+  "th": "วิดเจ็ตสิ่งก่อสร้าง:"
+ },
+ "UIWidget_CanUpgrade": {
+  "en": "This building can be upgraded!",
+  "th": "สิ่งก่อสร้างนี้สามารถอัปเกรดได้!"
+ },
+ "UIWidget_CannotSell": {
+  "en": "The visiting trader is not interested in buying this item.",
+  "th": "พ่อค้าเร่ที่มาเยือนไม่สนใจซื้อไอเทมนี้"
+ },
+ "UIWidget_CannotWork": {
+  "en": "Workers are unable to work:\n{0}",
+  "th": "แรงงานไม่สามารถทำงานได้:\n{0}"
+ },
+ "UIWidget_CannotWork_Bedridden": {
+  "en": "Sick Worker(s)",
+  "th": "แรงงานที่ป่วย"
+ },
+ "UIWidget_CannotWork_Entry_MissingSourceItems": {
+  "en": "Missing Source Item(s): {0}",
+  "th": "ขาดไอเทมต้นทาง: {0}"
+ },
+ "UIWidget_CannotWork_ManufacturingStorageFull": {
+  "en": "Manufacturing Storage Is Full",
+  "th": "คลังเก็บของงานผลิตเต็ม"
+ },
+ "UIWidget_CannotWork_WorkAreaIsEmpty": {
+  "en": "Work Area Is Empty",
+  "th": "พื้นที่ทำงานว่างเปล่า"
+ },
+ "UIWidget_CatStatus_Debuff_ColdWeather": {
+  "en": "Cold weather is affecting your cats. Status is reduced by {0:N0}%",
+  "th": "อากาศหนาวกำลังส่งผลต่อแมว สถานะลดลง {0:N0}%"
+ },
+ "UIWidget_CatStatus_Debuff_LackOfFood": {
+  "en": "The kennel is missing food stockpiles! Status is reduced by {0:N0}%",
+  "th": "คอกแมวขาดคลังอาหารสำรอง! สถานะลดลง {0:N0}%"
+ },
+ "UIWidget_CatStatus_Debuff_Overpopulation": {
+  "en": "Your cat kennel is overpopulated!! Status is reduced by {0:N0}%",
+  "th": "คอกแมวมีประชากรมากเกินไป!! สถานะลดลง {0:N0}%"
+ },
+ "UIWidget_CatStatus_Debuff_PoorDiet": {
+  "en": "Your cats are hungry and haven't eaten! Status is reduced by {0:N0}%",
+  "th": "แมวหิวและยังไม่ได้กินอาหาร! สถานะลดลง {0:N0}%"
+ },
+ "UIWidget_CatStatus_Debuff_Sick": {
+  "en": "Your cats are sick! Improve status quickly or risk losing them to disease!",
+  "th": "แมวป่วย! เร่งปรับปรุงสถานะ มิฉะนั้นอาจเสียแมวไปเพราะโรค!"
+ },
+ "UIWidget_Cat_Sickly": {
+  "en": "The Kennel is rife with disease! Cat health is rapidly deteriorating!",
+  "th": "คอกแมวเต็มไปด้วยโรค! สุขภาพแมวเสื่อมลงอย่างรวดเร็ว!"
+ },
+ "UIWidget_Cat_Unhealthy": {
+  "en": "Cats in the Kennel are unhealthy. Improve health status or risk losing animals!",
+  "th": "แมวในคอกอ่อนแอ ปรับปรุงสถานะสุขภาพ มิฉะนั้นอาจเสียสัตว์ไป!"
+ },
+ "UIWidget_CompostQueued": {
+  "en": "This field will be fertilized with compost next year.",
+  "th": "แปลงนี้จะได้รับการใส่ปุ๋ยหมักในปีหน้า"
+ },
+ "UIWidget_CompostQueuedShort": {
+  "en": "Pending Compost",
+  "th": "รอใส่ปุ๋ยหมัก"
+ },
+ "UIWidget_CompostYard_HasCompost": {
+  "en": "Compost is ready to be spread on crop fields!",
+  "th": "ปุ๋ยหมักพร้อมใส่ในแปลงเพาะปลูกแล้ว!"
+ },
+ "UIWidget_Condemned": {
+  "en": "This building is condemned! Select to repair or destroy!",
+  "th": "สิ่งก่อสร้างนี้ถูกประกาศชำรุด! เลือกเพื่อซ่อมแซมหรือทำลาย!"
+ },
+ "UIWidget_CropField_Disease": {
+  "en": "Crop Diseases:",
+  "th": "โรคพืช:"
+ },
+ "UIWidget_CropField_LostToAnimals": {
+  "en": "{0:N0} crops eaten by animals.",
+  "th": "พืชผล {0:N0} ถูกสัตว์กัดกิน"
+ },
+ "UIWidget_CropField_LostToFrost": {
+  "en": "{0:N0} crops killed by frost.",
+  "th": "พืชผล {0:N0} ตายจากน้ำค้างแข็ง"
+ },
+ "UIWidget_CropField_LostToHeatStress": {
+  "en": "{0:N0} crops lost to heat stress.",
+  "th": "พืชผล {0:N0} เสียหายจากภาวะร้อนเกิน"
+ },
+ "UIWidget_CropField_LostToRot": {
+  "en": "{0:N0} crops lost to rot.",
+  "th": "พืชผล {0:N0} เสียหายจากการเน่า"
+ },
+ "UIWidget_CropField_LowFertility": {
+  "en": "Soil fertility in this field is getting low! \n(click for more information)",
+  "th": "ความอุดมสมบูรณ์ของดินในแปลงนี้เริ่มต่ำ! \n(คลิกเพื่อดูข้อมูลเพิ่มเติม)"
+ },
+ "UIWidget_Cropfield_LostToDrought": {
+  "en": "{0:N0} crops lost to drought.",
+  "th": "พืชผล {0:N0} เสียหายจากภัยแล้ง"
+ },
+ "UIWidget_DeerSpawn": {
+  "en": "Deer Sighted!",
+  "th": "พบกวาง!"
+ },
+ "UIWidget_DisplayState_Advance": {
+  "en": "Advanced",
+  "th": "ขั้นสูง"
+ },
+ "UIWidget_DisplayState_MilitaryAndRaidersOnly": {
+  "en": "Military Units Only",
+  "th": "เฉพาะหน่วยทหาร"
+ },
+ "UIWidget_DisplayState_Off": {
+  "en": "Off",
+  "th": "ปิด"
+ },
+ "UIWidget_DisplayState_Simple": {
+  "en": "Basic",
+  "th": "พื้นฐาน"
+ },
+ "UIWidget_DogStatus_Debuff_ColdWeather": {
+  "en": "Cold weather is affecting your dogs. Status is reduced by {0:N0}%",
+  "th": "อากาศหนาวกำลังส่งผลต่อสุนัข สถานะลดลง {0:N0}%"
+ },
+ "UIWidget_DogStatus_Debuff_LackOfFood": {
+  "en": "The kennel is missing food stockpiles! Status is reduced by {0:N0}%",
+  "th": "คอกสุนัขขาดคลังอาหารสำรอง! สถานะลดลง {0:N0}%"
+ },
+ "UIWidget_DogStatus_Debuff_Overpopulation": {
+  "en": "Your dog kennel is overpopulated!! Status is reduced by {0:N0}%",
+  "th": "คอกสุนัขมีประชากรมากเกินไป!! สถานะลดลง {0:N0}%"
+ },
+ "UIWidget_DogStatus_Debuff_PoorDiet": {
+  "en": "Your dogs are hungry and haven't eaten! Status is reduced by {0:N0}%",
+  "th": "สุนัขหิวและยังไม่ได้กินอาหาร! สถานะลดลง {0:N0}%"
+ },
+ "UIWidget_DogStatus_Debuff_Sick": {
+  "en": "Your dogs are sick! Improve status quickly or risk losing them to disease!",
+  "th": "สุนัขป่วย! เร่งปรับปรุงสถานะ มิฉะนั้นอาจเสียสุนัขไปเพราะโรค!"
+ },
+ "UIWidget_Dog_Sickly": {
+  "en": "The Kennel is rife with disease! Dog health is rapidly deteriorating!",
+  "th": "คอกสุนัขเต็มไปด้วยโรค! สุขภาพสุนัขเสื่อมลงอย่างรวดเร็ว!"
+ },
+ "UIWidget_Dog_Unhealthy": {
+  "en": "Dogs in the Kennel are unhealthy. Improve health status or risk losing animals!",
+  "th": "สุนัขในคอกอ่อนแอ ปรับปรุงสถานะสุขภาพ มิฉะนั้นอาจเสียสัตว์ไป!"
+ },
+ "UIWidget_DroppedResource_DisplayState": {
+  "en": "Dropped Resource Widgets:",
+  "th": "วิดเจ็ตของที่ตกหล่น:"
+ },
+ "UIWidget_EmptyCropSeason": {
+  "en": "This field has empty crop seasons!",
+  "th": "แปลงนี้มีฤดูที่ไม่ได้ปลูกพืช!"
+ },
+ "UIWidget_EmptyWell": {
+  "en": "This well is low on water! Build more wells or upgrade them to increase water capacity and fill rate. Tree cover near wells can help improve ground water levels.",
+  "th": "บ่อน้ำนี้มีน้ำเหลือน้อย! สร้างบ่อน้ำเพิ่มหรืออัปเกรดเพื่อเพิ่มความจุน้ำและอัตราการเติมน้ำ ต้นไม้ใกล้บ่อน้ำช่วยเพิ่มระดับน้ำใต้ดินได้"
+ },
+ "UIWidget_FishingBonus": {
+  "en": "Fish School",
+  "th": "ฝูงปลา"
+ },
+ "UIWidget_FishingProductivity_AreaBonus": {
+  "en": "({0}{1:N0}%)",
+  "th": "({0}{1:N0}%)"
+ },
+ "UIWidget_FishingProductivity_FishCount": {
+  "en": "Fish Count: {0:N0}",
+  "th": "จำนวนปลา: {0:N0}"
+ },
+ "UIWidget_FishingProductivity_FishingAreas": {
+  "en": "Fishing Areas: {0:N0}",
+  "th": "พื้นที่ตกปลา: {0:N0}"
+ },
+ "UIWidget_FishingProductivity_ProductivityBonus": {
+  "en": "Fishing Productivity: {0:N0}",
+  "th": "ผลิตภาพการตกปลา: {0:N0}"
+ },
+ "UIWidget_FishingProductivity_SquareMeters": {
+  "en": "({0:N0} sq. meters)",
+  "th": "({0:N0} sq. meters)"
+ },
+ "UIWidget_ForagingProductivity_DevelopedLand": {
+  "en": "Developed Land: {0:N0}%",
+  "th": "พื้นที่พัฒนาแล้ว: {0:N0}%"
+ },
+ "UIWidget_ForagingProductivity_Title": {
+  "en": "Foraging Sources In Range",
+  "th": "แหล่งเก็บของป่าในระยะ"
+ },
+ "UIWidget_GrazingArea_Plants": {
+  "en": "Plants to Graze: {0:N0}",
+  "th": "พืชสำหรับแทะเล็ม: {0:N0}"
+ },
+ "UIWidget_HealerBedsFull": {
+  "en": "The healer has run out of beds for patients! New patients will not be treated until a bed is available.",
+  "th": "หมอไม่มีเตียงสำหรับผู้ป่วยเหลือแล้ว! ผู้ป่วยรายใหม่จะไม่ได้รับการรักษาจนกว่าจะมีเตียงว่าง"
+ },
+ "UIWidget_HeavyToolsDisabled": {
+  "en": "Heavy Tools Disabled",
+  "th": "เครื่องมือหนักถูกปิดใช้งาน"
+ },
+ "UIWidget_HeavyTools_Disabled": {
+  "en": "Heavy tools are disabled and will not be stocked.",
+  "th": "เครื่องมือหนักถูกปิดใช้งานและจะไม่มีการจัดเก็บ"
+ },
+ "UIWidget_HeavyTools_InUse": {
+  "en": "Heavy tools are being used for work.",
+  "th": "เครื่องมือหนักกำลังถูกใช้ในการทำงาน"
+ },
+ "UIWidget_HeavyTools_NoTools": {
+  "en": "This building can take advantage of heavy tools, but has none! Production has been reduced by {0:N0}%",
+  "th": "สิ่งก่อสร้างนี้ใช้ประโยชน์จากเครื่องมือหนักได้ แต่ไม่มีเลย! การผลิตลดลง {0:N0}%"
+ },
+ "UIWidget_HeavyTools_Required": {
+  "en": "Heavy tools are required for this building to begin work.",
+  "th": "ต้องมีเครื่องมือหนักเพื่อให้สิ่งก่อสร้างนี้เริ่มทำงาน"
+ },
+ "UIWidget_IdleForager": {
+  "en": "Foragers haven't found anything for a while! Consider moving their foraging area to a new location!",
+  "th": "คนเก็บของป่าไม่พบอะไรมาสักพักแล้ว! ควรพิจารณาย้ายพื้นที่เก็บของป่าไปยังตำแหน่งใหม่!"
+ },
+ "UIWidget_IdleHunter": {
+  "en": "Hunters haven't found any game for a while! Consider moving their hunting grounds to a new location!",
+  "th": "นายพรานไม่พบสัตว์ให้ล่ามาสักพักแล้ว! ควรพิจารณาย้ายพื้นที่ล่าสัตว์ไปยังตำแหน่งใหม่!"
+ },
+ "UIWidget_ItemPriceTooltip": {
+  "en": "Up or down arrows indicate a price that is above or below average.",
+  "th": "ลูกศรขึ้นหรือลงแสดงราคาที่สูงหรือต่ำกว่าค่าเฉลี่ย"
+ },
+ "UIWidget_KeepInStock": {
+  "en": "Always stock this many.",
+  "th": "เก็บสำรองจำนวนนี้เสมอ"
+ },
+ "UIWidget_KeepInStockFalse": {
+  "en": "Stock one time only.",
+  "th": "เก็บสำรองเพียงครั้งเดียว"
+ },
+ "UIWidget_KeepInStock_False": {
+  "en": "Don't keep in stock",
+  "th": "ไม่เก็บสำรอง"
+ },
+ "UIWidget_KeepInStock_True": {
+  "en": "Keep in stock",
+  "th": "เก็บสำรอง"
+ },
+ "UIWidget_KennelControls_DivideKennel_Desc": {
+  "en": "Select the number of animals to be transferred to another building.",
+  "th": "เลือกจำนวนสัตว์ที่จะย้ายไปยังสิ่งก่อสร้างอื่น"
+ },
+ "UIWidget_KennelControls_KennelSize_Desc": {
+  "en": "Set the maximum kennel capacity for this building.",
+  "th": "ตั้งค่าความจุสูงสุดของคอกสัตว์เลี้ยงสำหรับสิ่งก่อสร้างนี้"
+ },
+ "UIWidget_KnowledgePoint": {
+  "en": "Knowledge is available to invest in the Technology Tree",
+  "th": "มีแต้มความรู้สำหรับลงทุนในผังเทคโนโลยี"
+ },
+ "UIWidget_LivestockControls_DisableMilking": {
+  "en": "Disable Milking",
+  "th": "ปิดการรีดนม"
+ },
+ "UIWidget_LivestockControls_DivideHerd": {
+  "en": "Divide Herd",
+  "th": "แบ่งฝูง"
+ },
+ "UIWidget_LivestockControls_DivideHerd_Desc": {
+  "en": "Select the number of livestock to be transferred to another building.",
+  "th": "เลือกจำนวนปศุสัตว์ที่จะย้ายไปยังสิ่งก่อสร้างอื่น"
+ },
+ "UIWidget_LivestockControls_EnableMilking": {
+  "en": "Enable Milking",
+  "th": "เปิดการรีดนม"
+ },
+ "UIWidget_LivestockControls_FeedIcon_Desc": {
+  "en": "The feed stored in the building to provide the livestock during the winter months. Livestock can be fed Grains, Root Vegetables, and/or Hay.",
+  "th": "อาหารสัตว์ที่จัดเก็บไว้ในสิ่งก่อสร้างเพื่อใช้เลี้ยงปศุสัตว์ในช่วงฤดูหนาว ปศุสัตว์กินธัญพืช พืชหัว และ/หรือหญ้าแห้งได้"
+ },
+ "UIWidget_LivestockControls_HerdSize": {
+  "en": "Herd Size",
+  "th": "ขนาดฝูง"
+ },
+ "UIWidget_LivestockControls_HerdSize_Desc": {
+  "en": "Set the maximum herd size for this building. Any extra livestock will automatically be sent to slaughter.",
+  "th": "ตั้งค่าขนาดฝูงสูงสุดสำหรับสิ่งก่อสร้างนี้ ปศุสัตว์ส่วนเกินจะถูกส่งไปเชือดโดยอัตโนมัติ"
+ },
+ "UIWidget_LivestockControls_LocateGrazing_Desc": {
+  "en": "Locate this building's grazing area on the map.",
+  "th": "ระบุตำแหน่งพื้นที่แทะเล็มของสิ่งก่อสร้างนี้บนแผนที่"
+ },
+ "UIWidget_LivestockControls_PetFeedIcon_Desc": {
+  "en": "The pet food stored in the building. Pets can be fed meat and fish. If meat and fish are out of supply, smoked meat and smoked fish will be stocked instead.",
+  "th": "อาหารสัตว์เลี้ยงที่จัดเก็บไว้ในสิ่งก่อสร้าง สัตว์เลี้ยงกินเนื้อและปลาได้ หากเนื้อและปลาไม่เพียงพอ จะจัดเก็บเนื้อรมควันและปลารมควันแทน"
+ },
+ "UIWidget_LivestockControls_PopulationIcon_Desc": {
+  "en": "Population of livestock in the building. A higher healthy population means more livestock born each year.\n\nOverpopulation and poor health leads to reduced births. Increasing the number of herders leads to increased births.",
+  "th": "จำนวนปศุสัตว์ในสิ่งก่อสร้าง ประชากรที่มีสุขภาพดีมากกว่าจะให้ปศุสัตว์เกิดใหม่ต่อปีมากกว่า\n\nประชากรมากเกินไปและสุขภาพไม่ดีทำให้การเกิดลดลง การเพิ่มจำนวนคนเลี้ยงสัตว์ทำให้การเกิดเพิ่มขึ้น"
+ },
+ "UIWidget_LivestockControls_SetGrazing": {
+  "en": "Set Grazing Area",
+  "th": "กำหนดพื้นที่แทะเล็ม"
+ },
+ "UIWidget_LivestockControls_SetGrazing_Desc": {
+  "en": "Set the building's grazing area on the map so livestock can graze during the warm months of the year. A higher fodder bonus means better grazing quality.",
+  "th": "กำหนดพื้นที่แทะเล็มของสิ่งก่อสร้างบนแผนที่ เพื่อให้ปศุสัตว์แทะเล็มได้ในช่วงเดือนที่อากาศอบอุ่น โบนัสอาหารสัตว์ที่สูงขึ้นหมายถึงคุณภาพการแทะเล็มที่ดีขึ้น"
+ },
+ "UIWidget_LivestockControls_Slaughter": {
+  "en": "Slaughter",
+  "th": "เชือด"
+ },
+ "UIWidget_LivestockControls_Slaughter_Desc": {
+  "en": "Select the number of livestock to be slaughtered for meat and other products as soon as possible. Full storage in the building can delay this process.",
+  "th": "เลือกจำนวนปศุสัตว์ที่จะถูกเชือดเพื่อเอาเนื้อและผลิตภัณฑ์อื่นโดยเร็วที่สุด คลังเก็บของของสิ่งก่อสร้างที่เต็มอาจทำให้กระบวนการนี้ล่าช้า"
+ },
+ "UIWidget_LivestockControls_StoreFeed": {
+  "en": "Store Feed:",
+  "th": "จัดเก็บอาหารสัตว์:"
+ },
+ "UIWidget_LivestockStatus_BirthRate": {
+  "en": "Birth Rate: {0:N0} / Year",
+  "th": "อัตราการเกิด: {0:N0} / ปี"
+ },
+ "UIWidget_LivestockStatus_BirthRateTooltip": {
+  "en": "Animals at this building are no longer bred when max capacity is reached.",
+  "th": "สัตว์ในสิ่งก่อสร้างนี้จะไม่ถูกเพาะพันธุ์อีกเมื่อถึงความจุสูงสุด"
+ },
+ "UIWidget_LivestockStatus_CatFoodStores": {
+  "en": "Food Stores: {0:N0} / {1:N0}",
+  "th": "คลังอาหาร: {0:N0} / {1:N0}"
+ },
+ "UIWidget_LivestockStatus_Debuff_ColdWeather": {
+  "en": "Cold weather is affecting your livestock. Status is reduced by {0:N0}%",
+  "th": "อากาศหนาวกำลังส่งผลต่อปศุสัตว์ สถานะลดลง {0:N0}%"
+ },
+ "UIWidget_LivestockStatus_Debuff_FodderQuality": {
+  "en": "Low quality fodder! Status is reduced by {0:N0}%",
+  "th": "คุณภาพอาหารสัตว์ต่ำ! สถานะลดลง {0:N0}%"
+ },
+ "UIWidget_LivestockStatus_Debuff_LackOfFood": {
+  "en": "Your herd is suffering from a lack of food stockpiles! Status is reduced by {0:N0}%",
+  "th": "ฝูงกำลังขาดคลังอาหารสำรอง! สถานะลดลง {0:N0}%"
+ },
+ "UIWidget_LivestockStatus_Debuff_Milking": {
+  "en": "Livestock milking is enabled. Status is reduced by {0:N0}%",
+  "th": "กำลังเปิดการรีดนมปศุสัตว์ สถานะลดลง {0:N0}%"
+ },
+ "UIWidget_LivestockStatus_Debuff_Overpopulation": {
+  "en": "Your herd is overpopulated! Status is reduced by {0:N0}%",
+  "th": "ฝูงมีประชากรมากเกินไป! สถานะลดลง {0:N0}%"
+ },
+ "UIWidget_LivestockStatus_Debuff_PoorDiet": {
+  "en": "Your livestock are hungry and haven't eaten! Status is reduced by {0:N0}%",
+  "th": "ปศุสัตว์หิวและยังไม่ได้กินอาหาร! สถานะลดลง {0:N0}%"
+ },
+ "UIWidget_LivestockStatus_Debuff_Sick": {
+  "en": "Your herd is sick! Improve status quickly or risk losing livestock!",
+  "th": "ฝูงป่วย! เร่งปรับปรุงสถานะ มิฉะนั้นอาจเสียปศุสัตว์ไป!"
+ },
+ "UIWidget_LivestockStatus_DogFoodStores": {
+  "en": "Food Stores: {0:N0} / {1:N0}",
+  "th": "คลังอาหาร: {0:N0} / {1:N0}"
+ },
+ "UIWidget_LivestockStatus_Enabled": {
+  "en": "Milking: Yes",
+  "th": "รีดนม: ใช่"
+ },
+ "UIWidget_LivestockStatus_FeedStores": {
+  "en": "Feed Stores: {0:N0} / {1:N0}",
+  "th": "คลังอาหารสัตว์: {0:N0} / {1:N0}"
+ },
+ "UIWidget_LivestockStatus_FodderQuality": {
+  "en": "Fodder Quality: {0:N0}%",
+  "th": "คุณภาพอาหารสัตว์: {0:N0}%"
+ },
+ "UIWidget_LivestockStatus_Healthy": {
+  "en": "Healthy",
+  "th": "สุขภาพดี"
+ },
+ "UIWidget_LivestockStatus_MilkProduction": {
+  "en": "Milk Production: {0:N0}%",
+  "th": "การผลิตน้ำนม: {0:N0}%"
+ },
+ "UIWidget_LivestockStatus_MilkingDisabled": {
+  "en": "Milking: No",
+  "th": "รีดนม: ไม่"
+ },
+ "UIWidget_LivestockStatus_MilkingEnabled": {
+  "en": "Milking: Yes",
+  "th": "รีดนม: ใช่"
+ },
+ "UIWidget_LivestockStatus_NoHerd": {
+  "en": "No Herd",
+  "th": "ไม่มีฝูง"
+ },
+ "UIWidget_LivestockStatus_Population": {
+  "en": "Population: {0:N0} / {1:N0}",
+  "th": "ประชากร: {0:N0} / {1:N0}"
+ },
+ "UIWidget_LivestockStatus_Sickly": {
+  "en": "Sickly",
+  "th": "ป่วย"
+ },
+ "UIWidget_LivestockStatus_Unhealthy": {
+  "en": "Unhealthy",
+  "th": "อ่อนแอ"
+ },
+ "UIWidget_Livestock_FodderQuality": {
+  "en": "Your livestock are suffering from poor fodder quality!",
+  "th": "ปศุสัตว์กำลังได้รับผลกระทบจากคุณภาพอาหารสัตว์ต่ำ!"
+ },
+ "UIWidget_Livestock_LackOfFood": {
+  "en": "Your food stocks are low!",
+  "th": "อาหารสำรองเหลือน้อย!"
+ },
+ "UIWidget_Livestock_MilkOutputReduction": {
+  "en": "Milk output reduced by {0:N0}%",
+  "th": "ผลผลิตน้ำนมลดลง {0:N0}%"
+ },
+ "UIWidget_Livestock_NoFood": {
+  "en": "Food is running low for some fo your cattle!",
+  "th": "อาหารสำหรับวัวบางตัวเริ่มไม่เพียงพอ!"
+ },
+ "UIWidget_Livestock_NotEnoughFoodForWinter": {
+  "en": "Not enough food stored to last through the winter!",
+  "th": "อาหารสัตว์สำรองไม่เพียงพอสำหรับฤดูหนาว!"
+ },
+ "UIWidget_Livestock_OverMilked": {
+  "en": "The herd is fatigued from over-milking!",
+  "th": "ฝูงอ่อนล้าจากการรีดนมมากเกินไป!"
+ },
+ "UIWidget_Livestock_Overpopulated": {
+  "en": "This building is supporting a herd that is far too large! Consider slaughtering some animals.",
+  "th": "สิ่งก่อสร้างนี้รองรับฝูงที่ใหญ่เกินไปมาก! ควรพิจารณาเชือดสัตว์บางส่วน"
+ },
+ "UIWidget_Livestock_PoorDiet": {
+  "en": "Your livestock are hungry and haven't eaten anything!",
+  "th": "ปศุสัตว์หิวและยังไม่ได้กินอะไรเลย!"
+ },
+ "UIWidget_Livestock_ProductionLimit": {
+  "en": "Livestock cannot be butchered at this building due to production limits on:\n\n{0}",
+  "th": "ไม่สามารถเชือดปศุสัตว์ที่สิ่งก่อสร้างนี้ได้เนื่องจากข้อจำกัดการผลิตของ:\n\n{0}"
+ },
+ "UIWidget_Livestock_Sickly": {
+  "en": "The herd is sickly! Animal health is rapidly deteriorating!",
+  "th": "ฝูงป่วย! สุขภาพสัตว์เสื่อมลงอย่างรวดเร็ว!"
+ },
+ "UIWidget_Livestock_StatusReduction": {
+  "en": "Health status reduced by {0:N0}%",
+  "th": "สถานะสุขภาพลดลง {0:N0}%"
+ },
+ "UIWidget_Livestock_Unhealthy": {
+  "en": "The herd is unhealthy! Improve health status or risk losing animals!",
+  "th": "ฝูงอ่อนแอ! ปรับปรุงสถานะสุขภาพ มิฉะนั้นอาจเสียสัตว์!"
+ },
+ "UIWidget_Livestock_Winter": {
+  "en": "Weather has become far too cold for livestock to be outdoors!",
+  "th": "อากาศหนาวเกินไปที่ปศุสัตว์จะอยู่กลางแจ้งได้!"
+ },
+ "UIWidget_MerchantPresent": {
+  "en": "A traveling merchant has arrived with new goods to trade!",
+  "th": "พ่อค้าเร่มาถึงพร้อมสินค้าใหม่สำหรับการค้า!"
+ },
+ "UIWidget_MissingAmmo": {
+  "en": "Missing ranged ammunition!\nRanged combat may be impossible at this building until more ammunition is made available in your settlement!",
+  "th": "ขาดกระสุนสำหรับอาวุธระยะไกล!\nการต่อสู้ระยะไกลอาจทำไม่ได้ที่สิ่งก่อสร้างนี้ จนกว่าจะมีกระสุนเพิ่มเติมในถิ่นฐาน!"
+ },
+ "UIWidget_MissingItem": {
+  "en": "Missing Item:",
+  "th": "ไอเทมที่ขาด:"
+ },
+ "UIWidget_MissingMeleeWeapon": {
+  "en": "Missing melee weapon(s)!\nClose combat effectiveness will be reduced until more melee weapons are made available in your settlement.",
+  "th": "ขาดอาวุธระยะประชิด!\nประสิทธิภาพการต่อสู้ระยะประชิดจะลดลงจนกว่าจะมีอาวุธระยะประชิดเพิ่มเติมในถิ่นฐาน"
+ },
+ "UIWidget_MissingRangedWeapon": {
+  "en": "Missing ranged weapon(s)!\nRanged combat may be impossible at this building until more ranged weapons are made available in your settlement!",
+  "th": "ขาดอาวุธระยะไกล!\nการต่อสู้ระยะไกลอาจทำไม่ได้ที่สิ่งก่อสร้างนี้ จนกว่าจะมีอาวุธระยะไกลเพิ่มเติมในถิ่นฐาน!"
+ },
+ "UIWidget_MissingTraps": {
+  "en": "Target Number Of Traps Not Set",
+  "th": "ยังไม่ได้กำหนดจำนวนเป้าหมายของกับดัก"
+ },
+ "UIWidget_NeedsWater": {
+  "en": "This building does not have access to a clean water source. Build a well nearby!",
+  "th": "สิ่งก่อสร้างนี้ไม่มีแหล่งน้ำสะอาด สร้างบ่อน้ำในบริเวณใกล้เคียง!"
+ },
+ "UIWidget_NoCompost": {
+  "en": "No Compost",
+  "th": "ไม่มีปุ๋ยหมัก"
+ },
+ "UIWidget_NoDriver": {
+  "en": "This wagon has no driver!",
+  "th": "เกวียนนี้ไม่มีคนขับ!"
+ },
+ "UIWidget_NoEntertainment": {
+  "en": "This building is not currently providing entertainment!",
+  "th": "สิ่งก่อสร้างนี้ไม่ได้ให้ความบันเทิงในขณะนี้!"
+ },
+ "UIWidget_NoFirewood": {
+  "en": "This building has no firewood!",
+  "th": "สิ่งก่อสร้างนี้ไม่มีฟืน!"
+ },
+ "UIWidget_NoFishInRange": {
+  "en": "No fish in range!",
+  "th": "ไม่มีปลาในระยะ!"
+ },
+ "UIWidget_NoFood": {
+  "en": "This building has no food!",
+  "th": "สิ่งก่อสร้างนี้ไม่มีอาหาร!"
+ },
+ "UIWidget_NoFruitTrees": {
+  "en": "There are no fruit bearing trees within range of this Arborist Building!",
+  "th": "ไม่มีต้นไม้ที่ออกผลในระยะของอาคารผู้ดูแลไม้ผลนี้!"
+ },
+ "UIWidget_NoFunds": {
+  "en": "This building has periodic expenses that could not be paid! Ensure your gold reserves don't get too low.",
+  "th": "สิ่งก่อสร้างนี้มีค่าใช้จ่ายรอบเรียกเก็บที่ไม่สามารถจ่ายได้! ดูแลอย่าให้ทองสำรองต่ำเกินไป"
+ },
+ "UIWidget_NoFunds_DefensiveBuilding": {
+  "en": "This building has periodic expenses that could not be paid! Unpaid soldiers may eventually abandon their post, or desert the village altogether!",
+  "th": "สิ่งก่อสร้างนี้มีค่าใช้จ่ายรอบเรียกเก็บที่ไม่สามารถจ่ายได้! ทหารที่ไม่ได้รับค่าตอบแทนอาจละทิ้งตำแหน่งในที่สุด หรือหนีทัพออกจากหมู่บ้านไปเลย!"
+ },
+ "UIWidget_NoHeavyTools": {
+  "en": "This building is missing heavy tools! Production will be limited or stopped altogether until they are acquired!",
+  "th": "สิ่งก่อสร้างนี้ขาดเครื่องมือหนัก! การผลิตจะถูกจำกัดหรือหยุดทั้งหมดจนกว่าจะได้รับมา!"
+ },
+ "UIWidget_NoPaper": {
+  "en": "The Academy has run out of paper, slowing progress on new discoveries",
+  "th": "สถาบันไม่มีกระดาษแล้ว ทำให้ความคืบหน้าของการค้นพบใหม่ช้าลง"
+ },
+ "UIWidget_NoPath": {
+  "en": "Villagers may not be able to reach this building!",
+  "th": "ชาวบ้านอาจไม่สามารถไปถึงสิ่งก่อสร้างนี้ได้!"
+ },
+ "UIWidget_NoStonesInRange": {
+  "en": "There are no stones in range of this work camp!",
+  "th": "ไม่มีหินในระยะของค่ายงานนี้!"
+ },
+ "UIWidget_NoTools": {
+  "en": "Workers are missing tools! Tools are needed to work efficiently at this building.",
+  "th": "แรงงานขาดเครื่องมือ! ต้องมีเครื่องมือเพื่อทำงานอย่างมีประสิทธิภาพที่สิ่งก่อสร้างนี้"
+ },
+ "UIWidget_NoTrapLocations": {
+  "en": "There are no valid locations to place a trap within the hunting area!",
+  "th": "ไม่มีตำแหน่งที่วางกับดักได้ในพื้นที่ล่าสัตว์!"
+ },
+ "UIWidget_NoTreesInRange": {
+  "en": "There are no trees in range of this work camp!",
+  "th": "ไม่มีต้นไม้ในระยะของค่ายงานนี้!"
+ },
+ "UIWidget_NoWagonPickup": {
+  "en": "Nothing To Pick-Up",
+  "th": "ไม่มีของให้รับ"
+ },
+ "UIWidget_NoWorkers": {
+  "en": "This building has room for more workers!",
+  "th": "สิ่งก่อสร้างนี้ยังมีที่ว่างสำหรับแรงงานเพิ่ม!"
+ },
+ "UIWidget_OutOfOre": {
+  "en": "This mine is out of ore!",
+  "th": "เหมืองนี้แร่หมดแล้ว!"
+ },
+ "UIWidget_ProductionHalted": {
+  "en": "This building has halted production due to production limits.",
+  "th": "สิ่งก่อสร้างนี้หยุดการผลิตเนื่องจากถึงขีดจำกัดการผลิต"
+ },
+ "UIWidget_ProductionStopped": {
+  "en": "This building's production has been toggled off.",
+  "th": "การผลิตของสิ่งก่อสร้างนี้ถูกปิดไว้"
+ },
+ "UIWidget_ProductionStopped_ForagerShack": {
+  "en": "This building has stopped production!\nEither there is nothing to forage in its work area,\nor the settlement has no room to store foraged goods!",
+  "th": "สิ่งก่อสร้างนี้หยุดการผลิต!\nอาจเป็นเพราะไม่มีอะไรให้เก็บของป่าในพื้นที่ทำงาน\nหรือถิ่นฐานไม่มีที่ว่างสำหรับเก็บทรัพยากรของป่า!"
+ },
+ "UIWidget_Rats": {
+  "en": "Building is overrun with rodents! Build a Rat Catcher to clear them out!",
+  "th": "สิ่งก่อสร้างเต็มไปด้วยสัตว์ฟันแทะ! สร้างคนดักหนูเพื่อกำจัดให้หมด!"
+ },
+ "UIWidget_RatsMax": {
+  "en": "Building is swarming with rodents, which can lead to devastating disease! Build a Rat Catcher to clear them out!",
+  "th": "สิ่งก่อสร้างเต็มไปด้วยสัตว์ฟันแทะ ซึ่งอาจนำไปสู่โรคร้ายแรง! สร้างคนดักหนูเพื่อกำจัดให้หมด!"
+ },
+ "UIWidget_RepairNow": {
+  "en": "This building is marked for immediate repairs.",
+  "th": "สิ่งก่อสร้างนี้ถูกทำเครื่องหมายให้ซ่อมแซมทันที"
+ },
+ "UIWidget_Resource_CarcassCount": {
+  "en": "({0:N0} {1})",
+  "th": "({0:N0} {1})"
+ },
+ "UIWidget_Resource_DisplayState": {
+  "en": "Resource Widgets:",
+  "th": "วิดเจ็ตทรัพยากร:"
+ },
+ "UIWidget_Resource_Empty": {
+  "en": "(Empty)",
+  "th": "(ว่าง)"
+ },
+ "UIWidget_RogueLivestock": {
+  "en": "This animal has gone rogue and is wandering off!",
+  "th": "สัตว์ตัวนี้หลุดและกำลังเดินเร่ร่อนออกไป!"
+ },
+ "UIWidget_SetWagonPickup": {
+  "en": "Pickup Now",
+  "th": "รับของตอนนี้"
+ },
+ "UIWidget_SickLivestock": {
+  "en": "This animal is sick!",
+  "th": "สัตว์ตัวนี้ป่วย!"
+ },
+ "UIWidget_SpoilMessage": {
+  "en": "Items Have Recently Been Lost:\n{0}",
+  "th": "ไอเทมที่เพิ่งสูญหาย:\n{0}"
+ },
+ "UIWidget_SpoilReason_Rodents": {
+  "en": "Food Lost to Rodents:",
+  "th": "อาหารที่เสียหายจากสัตว์ฟันแทะ:"
+ },
+ "UIWidget_SpoilReason_Time": {
+  "en": "Food Lost to Spoilage:",
+  "th": "อาหารที่เสียหายจากการเน่าเสีย:"
+ },
+ "UIWidget_StorageBuilding_BarrelBonus": {
+  "en": "{0:N0}%",
+  "th": "{0:N0}%"
+ },
+ "UIWidget_StorageBuilding_BarrelBonusTooltip": {
+  "en": "Total Spoilage Reduction Bonus",
+  "th": "โบนัสลดการเน่าเสียรวม"
+ },
+ "UIWidget_StorageBuilding_BarrelDesc": {
+  "en": "Spoilage Reduction\nBonus Per Barrel: <color=#FF9200>{0:N0}%</color>",
+  "th": "ลดการเน่าเสีย\nโบนัสต่อถังไม้: <color=#FF9200>{0:N0}%</color>"
+ },
+ "UIWidget_StorageBuilding_BarrelLifeTooltip": {
+  "en": "Barrel Durability Remaining",
+  "th": "ความทนทานที่เหลือของถังไม้"
+ },
+ "UIWidget_StorageBuilding_BarrelTooltip": {
+  "en": "Barrels provide a bonus to the length of time food can be stored before spoiling.",
+  "th": "ถังไม้ให้โบนัสระยะเวลาที่อาหารจัดเก็บได้ก่อนเน่าเสีย"
+ },
+ "UIWidget_StorageBuilding_EmptyBarrelSlot": {
+  "en": "EMPTY",
+  "th": "ว่าง"
+ },
+ "UIWidget_StorageBuilding_StockBarrels_Disabled": {
+  "en": "Barrel stocking is currently disabled for this storage.",
+  "th": "การจัดเก็บถังไม้ถูกปิดใช้งานสำหรับคลังนี้ในขณะนี้"
+ },
+ "UIWidget_StorageBuilding_StockBarrels_Enabled": {
+  "en": "Barrel stocking is currently enabled for this storage.",
+  "th": "การจัดเก็บถังไม้ถูกเปิดใช้งานสำหรับคลังนี้ในขณะนี้"
+ },
+ "UIWidget_StorageFull": {
+  "en": "This building's storage is full!",
+  "th": "คลังเก็บของของสิ่งก่อสร้างนี้เต็ม!"
+ },
+ "UIWidget_TempShelterOccupied": {
+  "en": "Temporarily Sheltering Occupants",
+  "th": "ผู้อาศัยพักพิงชั่วคราว"
+ },
+ "UIWidget_TreatingVillagers": {
+  "en": "Villagers are being treated for illness(es) by the healer.\n{0:N0}/{1:N0} Beds Occupied",
+  "th": "หมอกำลังรักษาอาการป่วยของชาวบ้าน\nเตียงที่ใช้อยู่ {0:N0}/{1:N0}"
+ },
+ "UIWidget_Unit_DisplayState": {
+  "en": "Unit Widgets:",
+  "th": "วิดเจ็ตหน่วย:"
+ },
+ "UIWidget_UnpaidExpenses": {
+  "en": "This building has periodic expenses that could not be paid so its functions have been halted!",
+  "th": "สิ่งก่อสร้างนี้มีค่าใช้จ่ายรอบเรียกเก็บที่ไม่สามารถจ่ายได้ จึงหยุดการทำงานลง!"
+ },
+ "UIWidget_UnsanitaryConditions": {
+  "en": "Residents are complaining of unsanitary conditions! Build a Compost Yard to help clean up waste!",
+  "th": "ผู้อาศัยบ่นเรื่องสุขอนามัยที่ไม่ดี! สร้างลานปุ๋ยหมักเพื่อช่วยกำจัดของเสีย!"
+ },
+ "UIWidget_UpkeepMeter": {
+  "en": "Structural Integrity: {0:N0}%",
+  "th": "ความสมบูรณ์ของโครงสร้าง: {0:N0}%"
+ },
+ "UIWidget_UpkeepMeter_Condemned": {
+  "en": "This building has become condemned due to neglect, and will require extensive repairs by builders before it can be used again!",
+  "th": "สิ่งก่อสร้างนี้ถูกประกาศชำรุดเนื่องจากการละเลย และต้องได้รับการซ่อมแซมอย่างมากจากช่างก่อสร้างก่อนจะใช้งานได้อีกครั้ง!"
+ },
+ "UIWidget_UpkeepMeter_RepairMaterials": {
+  "en": "Materials Required:",
+  "th": "วัสดุที่ต้องใช้:"
+ },
+ "UIWidget_UpkeepMeter_RepairsNeeded": {
+  "en": "This building's structural integrity is at {0:N0}% and requires repair by builders!",
+  "th": "ความสมบูรณ์ของโครงสร้างสิ่งก่อสร้างนี้อยู่ที่ {0:N0}% และต้องซ่อมแซมโดยช่างก่อสร้าง!"
+ },
+ "UIWidget_VillagerStatus_Exposed": {
+  "en": "Villager is exposed to the elements! Provide shelter and firewood to keep them warm!",
+  "th": "ชาวบ้านต้องเผชิญสภาพอากาศโดยไม่มีที่กำบัง! จัดหาที่พักและฟืนเพื่อให้ความอบอุ่น!"
+ },
+ "UIWidget_VillagerStatus_Homeless": {
+  "en": "Villager is homeless! Build additional shelters to prevent death from exposure!",
+  "th": "ชาวบ้านไม่มีที่อยู่อาศัย! สร้างที่พักเพิ่มเพื่อป้องกันการเสียชีวิตจากความหนาว!"
+ },
+ "UIWidget_VillagerStatus_Hungry": {
+  "en": "Villager is hungry!",
+  "th": "ชาวบ้านหิว!"
+ },
+ "UIWidget_VillagerStatus_NoAmmo": {
+  "en": "Villager has no ammo for their ranged weapon! Ranged attacks will be impossible until more is collected!",
+  "th": "ชาวบ้านไม่มีกระสุนสำหรับอาวุธระยะไกล! การโจมตีระยะไกลจะเป็นไปไม่ได้จนกว่าจะเก็บเพิ่มได้!"
+ },
+ "UIWidget_VillagerStatus_NoArmor": {
+  "en": "Villager has no armor! Incoming damage will not be reduced at all!",
+  "th": "ชาวบ้านไม่มีเกราะ! ความเสียหายที่ได้รับจะไม่ถูกลดเลย!"
+ },
+ "UIWidget_VillagerStatus_NoMeleeWeapon": {
+  "en": "Villager has no melee weapon! Melee combat effectiveness will be diminished!",
+  "th": "ชาวบ้านไม่มีอาวุธระยะประชิด! ประสิทธิภาพการต่อสู้ระยะประชิดจะลดลง!"
+ },
+ "UIWidget_VillagerStatus_NoPath": {
+  "en": "Cannot reach work building",
+  "th": "ไม่สามารถไปถึงสถานที่ทำงานได้"
+ },
+ "UIWidget_VillagerStatus_NoRangedWeapon": {
+  "en": "Villager has no ranged weapon! Ranged attacks are impossible!",
+  "th": "ชาวบ้านไม่มีอาวุธระยะไกล! การโจมตีระยะไกลเป็นไปไม่ได้!"
+ },
+ "UIWidget_VillagerStatus_NoShield": {
+  "en": "Villager has no shield! Incoming damage will not be blocked!",
+  "th": "ชาวบ้านไม่มีโล่! ความเสียหายที่ได้รับจะไม่ถูกป้องกัน!"
+ },
+ "UIWidget_VillagerStatus_Unhappy": {
+  "en": "Villager is unhappy!",
+  "th": "ชาวบ้านไม่มีความสุข!"
+ },
+ "UIWidget_VillagerStatus_Unhealthy": {
+  "en": "Villager is sick!",
+  "th": "ชาวบ้านป่วย!"
+ },
+ "UIWidget_VillagerStatus_Wounded": {
+  "en": "This villager is wounded and will soon die if not taken to a healer!",
+  "th": "ชาวบ้านคนนี้บาดเจ็บและจะเสียชีวิตในไม่ช้าหากไม่ได้รับการรักษาจากหมอ!"
+ },
+ "UIWidget_WagonEnRoute": {
+  "en": "Transferring",
+  "th": "กำลังขนย้าย"
+ },
+ "UIWidget_WagonQueued": {
+  "en": "Transfer Queued",
+  "th": "อยู่ในคิวขนย้าย"
+ },
+ "UIWidget_WellWaterLow": {
+  "en": "Water is running low! Build more wells or upgrade them to increase water capacity and fill rate. Tree cover near wells can help improve ground water levels.",
+  "th": "น้ำเหลือน้อย! สร้างบ่อน้ำเพิ่มหรืออัปเกรดเพื่อเพิ่มความจุน้ำและอัตราการเติมน้ำ ต้นไม้ใกล้บ่อน้ำช่วยเพิ่มระดับน้ำใต้ดินได้"
+ },
+ "UIWidget_WolfDen": {
+  "en": "Wolf Den",
+  "th": "รังหมาป่า"
+ },
+ "UIWidget_WorkOrder_InProgressLabel": {
+  "en": "In Progress",
+  "th": "กำลังดำเนินการ"
+ },
+ "UIWidget_WorkRate": {
+  "en": "Work Rate: {0:N0}%",
+  "th": "อัตราการทำงาน: {0:N0}%"
+ },
+ "UIWindowTitle_MovableObject": {
+  "en": "Movable Object Destination",
+  "th": "ปลายทางวัตถุที่เคลื่อนย้ายได้"
+ },
+ "UpgradeBonus_AdditionalArmor": {
+  "en": "Increased Durability",
+  "th": "ความทนทานเพิ่มขึ้น"
+ },
+ "UpgradeBonus_AdditionalAttackRange": {
+  "en": "Increased Attack Range",
+  "th": "ระยะโจมตีเพิ่มขึ้น"
+ },
+ "UpgradeBonus_AdditionalAttackSpeed": {
+  "en": "Increased Attack Speed",
+  "th": "ความเร็วโจมตีเพิ่มขึ้น"
+ },
+ "UpgradeBonus_AdditionalHealth": {
+  "en": "Increased Health",
+  "th": "สุขภาพเพิ่มขึ้น"
+ },
+ "UpgradeBonus_AdditionalHousingCapacity": {
+  "en": "Additional Housing Capacity",
+  "th": "ความจุที่อยู่อาศัยเพิ่มเติม"
+ },
+ "UpgradeBonus_AdditionalIncome": {
+  "en": "Additional Income",
+  "th": "รายได้เพิ่มเติม"
+ },
+ "UpgradeBonus_AdditionalManuDefs": {
+  "en": "Additional Item Recipes",
+  "th": "สูตรไอเทมเพิ่มเติม"
+ },
+ "UpgradeBonus_AdditionalMeleeDamage": {
+  "en": "Increased Melee Damage",
+  "th": "ความเสียหายระยะประชิดเพิ่มขึ้น"
+ },
+ "UpgradeBonus_AdditionalPatients": {
+  "en": "Care for Additional Patients",
+  "th": "รองรับผู้ป่วยเพิ่มเติม"
+ },
+ "UpgradeBonus_AdditionalRangedDamage": {
+  "en": "Additional Ranged Damage",
+  "th": "ความเสียหายระยะไกลเพิ่มเติม"
+ },
+ "UpgradeBonus_AdditionalRelic": {
+  "en": "Additional Relic Slot",
+  "th": "ช่องวัตถุโบราณเพิ่มเติม"
+ },
+ "UpgradeBonus_AdditionalWaterStorage": {
+  "en": "Increased Water Capacity",
+  "th": "ความจุน้ำเพิ่มขึ้น"
+ },
+ "UpgradeBonus_AdditionalWorkers": {
+  "en": "Additional Workers",
+  "th": "แรงงานเพิ่มเติม"
+ },
+ "UpgradeBonus_BetterMerchants": {
+  "en": "Better, More Specialized Merchants Can Visit",
+  "th": "พ่อค้าที่เก่งขึ้นและเชี่ยวชาญขึ้นสามารถมาเยือนได้"
+ },
+ "UpgradeBonus_CultivatedForagedItems": {
+  "en": "Foragers cultivate a selected resource in a garden.",
+  "th": "คนเก็บของป่าเพาะปลูกทรัพยากรที่เลือกไว้ในสวน"
+ },
+ "UpgradeBonus_Desirability": {
+  "en": "Increased Desirability",
+  "th": "ความน่าอยู่เพิ่มขึ้น"
+ },
+ "UpgradeBonus_DesirabilityHappinessBonus": {
+  "en": "Larger Happiness Bonus From Desirability",
+  "th": "โบนัสความสุขจากความน่าอยู่เพิ่มขึ้น"
+ },
+ "UpgradeBonus_FasterProduction": {
+  "en": "Item Production Speed Increased",
+  "th": "ความเร็วการผลิตไอเทมเพิ่มขึ้น"
+ },
+ "UpgradeBonus_FoodPreservation": {
+  "en": "Reduced Rate of Food Spoilage",
+  "th": "อัตราการเน่าเสียของอาหารลดลง"
+ },
+ "UpgradeBonus_IncreasedHerdSize": {
+  "en": "Increased Herd Size",
+  "th": "ขนาดฝูงเพิ่มขึ้น"
+ },
+ "UpgradeBonus_IncreasedMovementSpeed": {
+  "en": "Increased Movement Speed",
+  "th": "ความเร็วในการเคลื่อนที่เพิ่มขึ้น"
+ },
+ "UpgradeBonus_LargerWorkArea": {
+  "en": "Larger Work Area",
+  "th": "พื้นที่ทำงานใหญ่ขึ้น"
+ },
+ "UpgradeBonus_MarketDelivery": {
+  "en": "Home Delivery",
+  "th": "จัดส่งถึงบ้าน"
+ },
+ "UpgradeBonus_MedicineAvailability": {
+  "en": "MedicineAvailability",
+  "th": "ความพร้อมใช้ของยา"
+ },
+ "UpgradeBonus_QuickerWaterCollection": {
+  "en": "Quicker Water Accumulation",
+  "th": "การสะสมน้ำเร็วขึ้น"
+ },
+ "UpgradeBonus_ResourceEfficiency": {
+  "en": "Fewer Items Consumed During Production",
+  "th": "ใช้ไอเทมในการผลิตน้อยลง"
+ },
+ "UpgradeBonus_Spirituality": {
+  "en": "Increased Spirituality",
+  "th": "จิตวิญญาณเพิ่มขึ้น"
+ },
+ "UpgradeBonus_StorageCapacity": {
+  "en": "Increased Storage Capacity",
+  "th": "ความจุคลังเก็บของเพิ่มขึ้น"
+ },
+ "UpgradeBonus_TreePlanting": {
+  "en": "Can Replant Trees For Sustainable Logging",
+  "th": "สามารถปลูกต้นไม้ทดแทนเพื่อการทำไม้อย่างยั่งยืน"
+ },
+ "UpgradeBonus_UnlocksHeavyTools": {
+  "en": "Heavy Tools Can Now Be Used",
+  "th": "สามารถใช้เครื่องมือหนักได้แล้ว"
+ },
+ "UpgradeBonus_Upkeep": {
+  "en": "Increased Monthly Cost: {0}",
+  "th": "ค่าดูแลรายเดือนเพิ่มขึ้น: {0}"
+ },
+ "Window_Title_Details": {
+  "en": "Details:",
+  "th": "รายละเอียด:"
+ },
+ "Window_Title_VillageNotifications": {
+  "en": "Village Notifications",
+  "th": "การแจ้งเตือนของหมู่บ้าน"
+ },
+ "Window_Title_VillageProgress": {
+  "en": "Village Progress",
+  "th": "ความคืบหน้าของหมู่บ้าน"
+ },
+ "Window_Title_VillageQuests": {
+  "en": "Village Quests",
+  "th": "ภารกิจของหมู่บ้าน"
+ },
+ "Window_Title_VillageWarnings": {
+  "en": "Village Warnings",
+  "th": "คำเตือนของหมู่บ้าน"
  }
 }
