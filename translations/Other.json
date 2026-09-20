@@ -1,0 +1,3998 @@
+{
+ "Achievements_Civic": {
+  "en": "Civic",
+  "th": "พลเรือน"
+ },
+ "Achievements_Disabled": {
+  "en": "Achievements Disabled",
+  "th": "ความสำเร็จถูกปิดใช้งาน"
+ },
+ "Achievements_Military": {
+  "en": "Military",
+  "th": "การทหาร"
+ },
+ "Achievements_Production": {
+  "en": "Production",
+  "th": "การผลิต"
+ },
+ "Achievements_Survival": {
+  "en": "Survival",
+  "th": "การอยู่รอด"
+ },
+ "Achievements_Title": {
+  "en": "Achievements",
+  "th": "ความสำเร็จ"
+ },
+ "AgeBracket_01": {
+  "en": "Infant",
+  "th": "ทารก"
+ },
+ "AgeBracket_02": {
+  "en": "Child",
+  "th": "เด็ก"
+ },
+ "AgeBracket_03": {
+  "en": "Adolescent",
+  "th": "วัยรุ่น"
+ },
+ "AgeBracket_04": {
+  "en": "Adult",
+  "th": "ผู้ใหญ่"
+ },
+ "AgeBracket_05": {
+  "en": "Senior",
+  "th": "วัยสูงอายุ"
+ },
+ "AgeBracket_06": {
+  "en": "Elderly",
+  "th": "วัยชรา"
+ },
+ "AllowableItemsPanel_TitleText": {
+  "en": "Allowable Items",
+  "th": "ไอเทมที่อนุญาต"
+ },
+ "AnimalDisplayName_Bear": {
+  "en": "Bear",
+  "th": "หมี"
+ },
+ "AnimalDisplayName_Boar": {
+  "en": "Boar",
+  "th": "หมูป่า"
+ },
+ "AnimalDisplayName_Deer": {
+  "en": "Deer",
+  "th": "กวาง"
+ },
+ "AnimalDisplayName_Wolf": {
+  "en": "Wolf",
+  "th": "หมาป่า"
+ },
+ "ArboristBuilding_Info_AppleHarvest": {
+  "en": "[Sept - Oct]",
+  "th": "[ก.ย. - ต.ค.]"
+ },
+ "ArboristBuilding_Info_AutoReplant": {
+  "en": "Auto Replant",
+  "th": "ปลูกทดแทนอัตโนมัติ"
+ },
+ "ArboristBuilding_Info_Btn_Plant": {
+  "en": "Plant",
+  "th": "ปลูก"
+ },
+ "ArboristBuilding_Info_Left": {
+  "en": "Arborists: {0}\nApple Trees (Sep-Nov): {1}\nPeach Trees (Jun-Aug): {2}\nPear Trees (Aug-Oct): {3}",
+  "th": "ผู้ดูแลไม้ผล: {0}\nต้นแอปเปิล (ก.ย.-พ.ย.): {1}\nต้นท้อ (มิ.ย.-ส.ค.): {2}\nต้นแพร์ (ส.ค.-ต.ค.): {3}"
+ },
+ "ArboristBuilding_Info_PeachHarvest": {
+  "en": "[June - Aug]",
+  "th": "[มิ.ย. - ส.ค.]"
+ },
+ "ArboristBuilding_Info_PearHarvest": {
+  "en": "[Sept - Oct]",
+  "th": "[ก.ย. - ต.ค.]"
+ },
+ "ArboristBuilding_Info_PlacementSize": {
+  "en": "Placement Size",
+  "th": "ขนาดพื้นที่วาง"
+ },
+ "ArboristBuilding_Info_ProductionTitle": {
+  "en": "Fruit Produced:",
+  "th": "ผลไม้ที่ผลิตได้:"
+ },
+ "ArboristBuilding_Info_Right": {
+  "en": "Last 12 Months: <b><color=#FFDDBB>{0}</color></b>\nGrand Total: <b><color=#FFDDBB>{1}</color></b>",
+  "th": "12 เดือนล่าสุด: <b><color=#FFDDBB>{0}</color></b>\nรวมทั้งหมด: <b><color=#FFDDBB>{1}</color></b>"
+ },
+ "ArboristBuilding_Info_Tooltip_AutoReplant": {
+  "en": "Enables the arborists to automatically replant fruit trees within this building's work area.",
+  "th": "ช่วยให้ผู้ดูแลไม้ผลปลูกไม้ผลทดแทนโดยอัตโนมัติภายในพื้นที่ทำงานของอาคารนี้"
+ },
+ "ArboristBuilding_Info_TreeCount": {
+  "en": "Trees: <b><color=#FFDDBB>{0}</color></b>",
+  "th": "ต้นไม้: <b><color=#FFDDBB>{0}</color></b>"
+ },
+ "ArboristUI_Plant_Apple_Trees": {
+  "en": "Plant Apple Trees",
+  "th": "ปลูกต้นแอปเปิล"
+ },
+ "ArboristUI_Plant_Peach_Trees": {
+  "en": "Plant Peach Trees",
+  "th": "ปลูกต้นท้อ"
+ },
+ "ArboristUI_Plant_Pear_Trees": {
+  "en": "Plant Pear Trees",
+  "th": "ปลูกต้นแพร์"
+ },
+ "AssignVillager_Commute": {
+  "en": "Commute",
+  "th": "การเดินทาง"
+ },
+ "AssignVillager_Education": {
+  "en": "Education",
+  "th": "การศึกษา"
+ },
+ "AssignVillager_Name": {
+  "en": "Name",
+  "th": "ชื่อ"
+ },
+ "AssignVillager_ProfAbbrev": {
+  "en": "Prof.",
+  "th": "อาชีพ"
+ },
+ "AssignVillager_Status": {
+  "en": "Status",
+  "th": "สถานะ"
+ },
+ "AudioSettings_Ambient": {
+  "en": "Ambient",
+  "th": "เสียงแวดล้อม"
+ },
+ "AudioSettings_Effects": {
+  "en": "Effects",
+  "th": "เสียงเอฟเฟกต์"
+ },
+ "AudioSettings_Master": {
+  "en": "Audio Settings",
+  "th": "ตั้งค่าเสียง"
+ },
+ "AudioSettings_Music": {
+  "en": "Music",
+  "th": "เพลง"
+ },
+ "AudioSettings_Title": {
+  "en": "Audio Settings:",
+  "th": "ตั้งค่าเสียง:"
+ },
+ "AudioSettings_UI": {
+  "en": "UI",
+  "th": "UI"
+ },
+ "AutoUpgradesToolTip_Disabled": {
+  "en": "Automatic Building Upgrades Disabled",
+  "th": "ปิดการอัปเกรดสิ่งก่อสร้างอัตโนมัติ"
+ },
+ "AutoUpgradesToolTip_Enabled": {
+  "en": "Automatic Building Upgrades Enabled",
+  "th": "เปิดการอัปเกรดสิ่งก่อสร้างอัตโนมัติ"
+ },
+ "BuildSiteResource_ModalDelete_Text": {
+  "en": "Are you sure you want to delete this build site and reclaim its resources?",
+  "th": "แน่ใจหรือไม่ว่าต้องการลบพื้นที่ก่อสร้างนี้และเรียกคืนทรัพยากร?"
+ },
+ "BuildSiteResource_ModalDelete_Title": {
+  "en": "Delete Build Site",
+  "th": "ลบพื้นที่ก่อสร้าง"
+ },
+ "BuildersData_KnowledgeProducingBuilding": {
+  "en": "New Discovery: construct this building to earn Knowledge",
+  "th": "การค้นพบใหม่: สร้างสิ่งก่อสร้างนี้เพื่อรับแต้มความรู้"
+ },
+ "BuildingAlert_BuildingUpgradeAvailable": {
+  "en": "This building can be upgraded.",
+  "th": "สิ่งก่อสร้างนี้สามารถอัปเกรดได้"
+ },
+ "BuildingAlert_LackingWorkers": {
+  "en": "Workers still need to be assigned to this location!\n<i><color=red>Worker Type: {0}</color></i>",
+  "th": "ยังต้องมอบหมายแรงงานให้สถานที่นี้!\n<i><color=red>ประเภทแรงงาน: {0}</color></i>"
+ },
+ "BuildingAlert_NoFish": {
+  "en": "There are no <i><color=yellow>Fish</color></i> within your fishing \ntarget area! Move your fishing target \narea to a body of water that has <i><color=yellow>Fish</color></i>.",
+  "th": "ไม่มี <i><color=yellow>ปลา</color></i> อยู่ในพื้นที่เป้าหมาย\nการประมง! ย้ายพื้นที่เป้าหมาย\nการประมงไปยังแหล่งน้ำที่มี <i><color=yellow>ปลา</color></i>"
+ },
+ "BuildingAlert_NoMaxUsersSet": {
+  "en": "Increase this building's number of worker slots \nto at least 1 to allow villagers to work here.",
+  "th": "เพิ่มจำนวนตำแหน่งแรงงานของสิ่งก่อสร้างนี้\nเป็นอย่างน้อย 1 เพื่อให้ชาวบ้านทำงานที่นี่ได้"
+ },
+ "BuildingAlert_RelicsAvailable": {
+  "en": "The temple has room for additional relics.",
+  "th": "วิหารยังมีที่ว่างสำหรับวัตถุโบราณเพิ่มเติม"
+ },
+ "BuildingAlert_VillagerWithCriticalSupply": {
+  "en": "Supplies must be replenished for any {0} to continue work\n<i><color=red>Required Supplies: {1}</color></i>",
+  "th": "ต้องเติมเสบียงให้{0}จึงจะทำงานต่อได้\n<i><color=red>เสบียงที่ต้องใช้: {1}</color></i>"
+ },
+ "BuildingCategory_UpgradedBuilding": {
+  "en": "This building is upgraded from a lower tier structure.",
+  "th": "สิ่งก่อสร้างนี้อัปเกรดมาจากสิ่งก่อสร้างระดับที่ต่ำกว่า"
+ },
+ "BuildingDestruction_Combat": {
+  "en": "Building destroyed during combat.",
+  "th": "สิ่งก่อสร้างถูกทำลายระหว่างการต่อสู้"
+ },
+ "BuildingDestruction_Fire": {
+  "en": "Building destroyed by a recent fire.",
+  "th": "สิ่งก่อสร้างถูกทำลายจากเพลิงไหม้เมื่อไม่นานมานี้"
+ },
+ "BuildingDestruction_Upkeep": {
+  "en": "Building destroyed due to neglect.",
+  "th": "สิ่งก่อสร้างถูกทำลายเพราะถูกปล่อยปละละเลย"
+ },
+ "BuildingHUD_CondemnedBuilding": {
+  "en": "This building is condemned.",
+  "th": "สิ่งก่อสร้างนี้ถูกประกาศชำรุด"
+ },
+ "BuildingToolTip_BuildCostLabel": {
+  "en": "Cost:",
+  "th": "ค่าใช้จ่าย:"
+ },
+ "BuildingToolTip_Desirability": {
+  "en": "Desirability:",
+  "th": "ความน่าอยู่:"
+ },
+ "BuildingToolTip_ProducedItemsLabel": {
+  "en": "Produces:",
+  "th": "ผลิต:"
+ },
+ "BuildingToolTip_ReachedMaxBuildings": {
+  "en": "Must not exceed the max allowed for building type: {0} ({1})",
+  "th": "ต้องไม่เกินจำนวนสูงสุดที่อนุญาตสำหรับประเภทสิ่งก่อสร้าง: {0} ({1})"
+ },
+ "BuildingToolTip_RequirementsLabel": {
+  "en": "Requires:",
+  "th": "ต้องใช้:"
+ },
+ "BuildingTooltip_Bell": {
+  "en": "Toggle Garrison Villagers",
+  "th": "สลับให้ชาวบ้านประจำการภายใน"
+ },
+ "BuildingTooltip_Eject": {
+  "en": "Eject Garrisoned Villagers",
+  "th": "ไล่ชาวบ้านที่รักษาการณ์ออก"
+ },
+ "BuildingTooltip_UberBell": {
+  "en": "Toggle Shelter Inside",
+  "th": "สลับการหลบภัยภายใน"
+ },
+ "BuildingUpgrade_BuildingSupplies": {
+  "en": "Building Supplies Required",
+  "th": "วัสดุก่อสร้างที่ต้องใช้"
+ },
+ "BuildingUpgrade_FoodTypes": {
+  "en": "Food Types",
+  "th": "ประเภทอาหาร"
+ },
+ "BuildingUpgrade_LuxuryFoodTypes": {
+  "en": "Luxury Food Types",
+  "th": "ประเภทอาหารหรูหรา"
+ },
+ "BuildingUpgrade_Population": {
+  "en": "Population",
+  "th": "ประชากร"
+ },
+ "BuildingUpgrade_Requirements": {
+  "en": "Upgrade Requirements",
+  "th": "เงื่อนไขการอัปเกรด"
+ },
+ "BuildingUpgrade_StrategicPlanning": {
+  "en": "Location Desirability Bonus",
+  "th": "โบนัสความน่าอยู่ของทำเลที่ตั้ง"
+ },
+ "BuildingUpgrade_Tier": {
+  "en": "Tier",
+  "th": "ระดับ"
+ },
+ "BuildingUpgrade_Upgrading": {
+  "en": "Upgrading",
+  "th": "กำลังอัปเกรด"
+ },
+ "BuildingUpgrade_XOfItems": {
+  "en": "{0} of:",
+  "th": "จำนวน {0}:"
+ },
+ "BuildingWIndow_WorkCamp_PriorityLabel": {
+  "en": "Priority:",
+  "th": "ลำดับความสำคัญ:"
+ },
+ "BuildingWIndow_WorkCamp_ResourceRatioLabel": {
+  "en": "Resource Ratio:",
+  "th": "สัดส่วนทรัพยากร:"
+ },
+ "Building_ModalDelete_Text_NoRefund": {
+  "en": "Are you sure you want to delete this {0}?",
+  "th": "แน่ใจหรือไม่ว่าต้องการลบ{0}นี้?"
+ },
+ "Building_ModalDelete_Text_SoldierDisband": {
+  "en": "Are you sure you want to delete this {0}? The occupying military company will be disbanded.",
+  "th": "แน่ใจหรือไม่ว่าต้องการลบ{0}นี้? กองร้อยทหารที่ประจำอยู่จะถูกยุบ"
+ },
+ "Building_ModalDelete_Text_WithRefund": {
+  "en": "Are you sure you want to delete this {0} and reclaim 50% of its resources?",
+  "th": "แน่ใจหรือไม่ว่าต้องการลบ{0}นี้และเรียกคืนทรัพยากร 50%?"
+ },
+ "Building_ModalDelete_Title": {
+  "en": "Delete {0}",
+  "th": "ลบ{0}"
+ },
+ "Building_Modal_DisbandConfirmation_Text": {
+  "en": "Are you sure you wish to disband? Disbanding will fire all workers from the building!",
+  "th": "แน่ใจหรือไม่ว่าต้องการยุบ? การยุบจะปลดแรงงานทั้งหมดออกจากสิ่งก่อสร้าง!"
+ },
+ "Building_Modal_DisbandConfirmation_Title": {
+  "en": "Confirm Disband",
+  "th": "ยืนยันการยุบ"
+ },
+ "Building_Modal_ProductionToggleConfirmation_Text": {
+  "en": "Are you sure you wish to toggle production for the {0}? Disabling will fire all workers currently assigned!",
+  "th": "แน่ใจหรือไม่ว่าต้องการสลับการผลิตของ{0}? การปิดจะปลดแรงงานทั้งหมดที่ได้รับมอบหมายอยู่ในขณะนี้!"
+ },
+ "Building_Modal_ProductionToggleConfirmation_Title": {
+  "en": "Disable {0}",
+  "th": "ปิดใช้งาน{0}"
+ },
+ "Building_Modal_RelocateConfirmation_Crypt_Text": {
+  "en": "Graveyards can't be relocated while they contain partially built crypts.",
+  "th": "ไม่สามารถย้ายสุสานได้ขณะที่ยังมีสุสานใต้ดินที่สร้างไม่เสร็จ"
+ },
+ "Building_Modal_RelocateConfirmation_Graveyard_Text": {
+  "en": "Crypts can't be relocated when their graveyard is being relocated.",
+  "th": "ไม่สามารถย้ายสุสานใต้ดินได้ขณะที่สุสานของมันกำลังถูกย้าย"
+ },
+ "Building_Modal_RelocateConfirmation_Text": {
+  "en": "The cost to relocate is {0} gold ingots, are you sure you want to relocate?",
+  "th": "ค่าใช้จ่ายในการย้ายคือ {0} ทองแท่ง แน่ใจหรือไม่ว่าต้องการย้าย?"
+ },
+ "Building_Modal_RelocateConfirmation_Title": {
+  "en": "{0} Relocation Confirmation",
+  "th": "ยืนยันการย้าย{0}"
+ },
+ "Building_Modal_RelocateDeniedNoFunds_Text": {
+  "en": "The cost to relocate is {0} gold ingots. You do not have sufficient funds to relocate this building.",
+  "th": "ค่าใช้จ่ายในการย้ายคือ {0} ทองแท่ง มีเงินทุนไม่เพียงพอที่จะย้ายสิ่งก่อสร้างนี้"
+ },
+ "Building_Upgrade-Available": {
+  "en": "The <color=#ffd640><b>{0}</b></color> is <color=#92d600><b>ready</b></color> to be upgraded!",
+  "th": "<color=#ffd640><b>{0}</b></color> <color=#92d600><b>พร้อม</b></color>ที่จะอัปเกรดแล้ว!"
+ },
+ "Building_Upgrade-Unavailable": {
+  "en": "The <color=#ffd640><b>{0}</b></color> does <color=#c32000><b>not</b></color> currently\nmeet requirements to upgrade.",
+  "th": "<color=#ffd640><b>{0}</b></color> <color=#c32000><b>ยังไม่</b></color>ผ่าน\nเงื่อนไขการอัปเกรดในขณะนี้"
+ },
+ "Buildsite_ConstructionEnabled": {
+  "en": "Construction Enabled",
+  "th": "เปิดใช้งานการก่อสร้าง"
+ },
+ "Buildsite_Deconstruction_Title_01": {
+  "en": "{0} Deconstruction Site",
+  "th": "พื้นที่รื้อถอน{0}"
+ },
+ "Buildsite_Deconstruction_Title_02": {
+  "en": "Unknown Deconstruction Site",
+  "th": "พื้นที่รื้อถอนที่ไม่รู้จัก"
+ },
+ "Buildsite_Title_01": {
+  "en": "{0} Build Site",
+  "th": "พื้นที่ก่อสร้าง{0}"
+ },
+ "Buildsite_Title_02": {
+  "en": "Crop Field Build Site",
+  "th": "พื้นที่ก่อสร้างแปลงเพาะปลูก"
+ },
+ "Buildsite_Title_03": {
+  "en": "Build Site",
+  "th": "พื้นที่ก่อสร้าง"
+ },
+ "Buildsite_Title_04": {
+  "en": "Graveyard Build Site",
+  "th": "พื้นที่ก่อสร้างสุสาน"
+ },
+ "Buildsite_Title_05": {
+  "en": "Orchard Build Site",
+  "th": "พื้นที่ก่อสร้างสวนผลไม้"
+ },
+ "Buildsite_Title_FlattenArea": {
+  "en": "Flatten Area Site",
+  "th": "พื้นที่ปรับเรียบ"
+ },
+ "ButtonText_Achievements": {
+  "en": "Achievements",
+  "th": "ความสำเร็จ"
+ },
+ "ButtonText_AdvancedSettings": {
+  "en": "Advanced Settings",
+  "th": "ตั้งค่าขั้นสูง"
+ },
+ "ButtonText_Amenities": {
+  "en": "Amenities & Services",
+  "th": "สิ่งอำนวยความสะดวกและบริการ"
+ },
+ "ButtonText_ApplyChanges": {
+  "en": "Apply Changes",
+  "th": "ใช้การเปลี่ยนแปลง"
+ },
+ "ButtonText_AreaSelection": {
+  "en": "Area Selection",
+  "th": "เลือกพื้นที่"
+ },
+ "ButtonText_Cancel": {
+  "en": "Cancel",
+  "th": "ยกเลิก"
+ },
+ "ButtonText_ClearAll": {
+  "en": "Clear All",
+  "th": "ล้างทั้งหมด"
+ },
+ "ButtonText_CommunityPage": {
+  "en": "Community",
+  "th": "ชุมชน"
+ },
+ "ButtonText_Confirm": {
+  "en": "Confirm",
+  "th": "ยืนยัน"
+ },
+ "ButtonText_Credits": {
+  "en": "Credits",
+  "th": "เครดิต"
+ },
+ "ButtonText_Decoration": {
+  "en": "Decorations",
+  "th": "ของตกแต่ง"
+ },
+ "ButtonText_Defaults": {
+  "en": "Defaults",
+  "th": "ค่าเริ่มต้น"
+ },
+ "ButtonText_Defenses": {
+  "en": "Defenses",
+  "th": "การป้องกัน"
+ },
+ "ButtonText_DisableAll": {
+  "en": "Disable All",
+  "th": "ปิดทั้งหมด"
+ },
+ "ButtonText_EnableAll": {
+  "en": "Enable All",
+  "th": "เปิดทั้งหมด"
+ },
+ "ButtonText_EventLog": {
+  "en": "Event Log",
+  "th": "บันทึกเหตุการณ์"
+ },
+ "ButtonText_Exit": {
+  "en": "Exit",
+  "th": "ออกเกม"
+ },
+ "ButtonText_FoodProduction": {
+  "en": "Food Production",
+  "th": "การผลิตอาหาร"
+ },
+ "ButtonText_GameGuide": {
+  "en": "Game Guide",
+  "th": "คู่มือเกม"
+ },
+ "ButtonText_HarvestResources": {
+  "en": "Harvest Resources",
+  "th": "เก็บทรัพยากร"
+ },
+ "ButtonText_Housing": {
+  "en": "Housing",
+  "th": "ที่อยู่อาศัย"
+ },
+ "ButtonText_Livestock": {
+  "en": "Livestock",
+  "th": "ปศุสัตว์"
+ },
+ "ButtonText_Load": {
+  "en": "Load",
+  "th": "โหลด"
+ },
+ "ButtonText_MainMenu": {
+  "en": "Main Menu",
+  "th": "เมนูหลัก"
+ },
+ "ButtonText_Menu": {
+  "en": "Menu",
+  "th": "เมนู"
+ },
+ "ButtonText_OK": {
+  "en": "OK",
+  "th": "ตกลง"
+ },
+ "ButtonText_Prioritize": {
+  "en": "Prioritize",
+  "th": "ให้ความสำคัญ"
+ },
+ "ButtonText_Professions": {
+  "en": "Professions",
+  "th": "อาชีพ"
+ },
+ "ButtonText_Quit": {
+  "en": "Quit",
+  "th": "เลิกเล่น"
+ },
+ "ButtonText_RerollMap": {
+  "en": "Reroll Map",
+  "th": "สุ่มแผนที่ใหม่"
+ },
+ "ButtonText_Resources": {
+  "en": "Resources",
+  "th": "ทรัพยากร"
+ },
+ "ButtonText_RestartMap": {
+  "en": "Restart Map",
+  "th": "เริ่มแผนที่ปัจจุบันใหม่"
+ },
+ "ButtonText_Resume": {
+  "en": "Resume",
+  "th": "เล่นต่อ"
+ },
+ "ButtonText_Save": {
+  "en": "Save",
+  "th": "บันทึก"
+ },
+ "ButtonText_SelectBuildsite": {
+  "en": "Select Build Site",
+  "th": "เลือกพื้นที่ก่อสร้าง"
+ },
+ "ButtonText_SetDefaults": {
+  "en": "Set Defaults",
+  "th": "ตั้งค่าเริ่มต้น"
+ },
+ "ButtonText_Settings": {
+  "en": "Settings",
+  "th": "ตั้งค่า"
+ },
+ "ButtonText_Storage": {
+  "en": "Storage",
+  "th": "คลังเก็บของ"
+ },
+ "ButtonText_Transfer": {
+  "en": "Transfer",
+  "th": "โอนย้าย"
+ },
+ "ButtonText_Upgrade": {
+  "en": "Upgrade",
+  "th": "อัปเกรด"
+ },
+ "ButtonText_WallsAndRoads": {
+  "en": "Roads and Fencing",
+  "th": "ถนนและรั้ว"
+ },
+ "Cinematic001": {
+  "en": "Life can be harsh everywhere.",
+  "th": "ชีวิตอาจโหดร้ายได้ทุกที่"
+ },
+ "Cinematic002": {
+  "en": "But in the old world there was no hope of it ever improving.",
+  "th": "แต่ในโลกเก่าไม่มีความหวังว่ามันจะดีขึ้นได้เลย"
+ },
+ "Cinematic003": {
+  "en": "When our crops failed the ruling class would still collect the same share, leaving our children to starve.",
+  "th": "เมื่อพืชผลของเราเสียหาย ชนชั้นปกครองก็ยังเก็บส่วนแบ่งเท่าเดิม ปล่อยให้ลูกหลานของเราต้องอดอยาก"
+ },
+ "Cinematic004": {
+  "en": "And if we had any coin to our name, the tax man would appear demanding it for the Crown.",
+  "th": "และหากเรามีเหรียญติดตัวสักเหรียญ คนเก็บภาษีก็จะปรากฏตัวเพื่อทวงมันไปถวายราชสำนัก"
+ },
+ "Cinematic005": {
+  "en": "The nobles hid behind the safety of their walls and did nothing when raiders pillaged the outskirts of the city.",
+  "th": "พวกขุนนางหลบซ่อนอยู่หลังกำแพงอันปลอดภัยและไม่ทำอะไรเลย เมื่อโจรปล้นสะดมย่านชานเมือง"
+ },
+ "Cinematic006": {
+  "en": "And so, some of us decided that it was time to leave, that we'd rather take our chances in the wilderness seeking the promise of a new land, than starve to death in our homeland.",
+  "th": "ดังนั้น พวกเราบางคนจึงตัดสินใจว่าถึงเวลาที่ต้องจากไป เรายอมเสี่ยงโชคในถิ่นทุรกันดารเพื่อตามหาคำสัญญาแห่งดินแดนใหม่ ดีกว่าอดตายในบ้านเกิด"
+ },
+ "Cinematic007": {
+  "en": "The journey wasn't easy, we lost many along the way.",
+  "th": "การเดินทางไม่ง่ายเลย เราสูญเสียผู้คนมากมายระหว่างทาง"
+ },
+ "Cinematic008": {
+  "en": "This wild, unsettled land offers us the hope of a new start as the masters of our own destiny.",
+  "th": "ดินแดนรกร้างที่ยังไม่มีผู้คนอาศัยแห่งนี้มอบความหวังในการเริ่มต้นใหม่ให้เรา ในฐานะผู้กำหนดชะตากรรมของตนเอง"
+ },
+ "CivicMonument_EffectDescr_01": {
+  "en": "An expanded selection of decorations is available for construction",
+  "th": "มีของตกแต่งให้เลือกก่อสร้างได้หลากหลายขึ้น"
+ },
+ "CivicMonument_EffectDescr_02": {
+  "en": "Construction and relocation now require 80% less build time",
+  "th": "การก่อสร้างและการย้ายใช้เวลาก่อสร้างลดลง 80%"
+ },
+ "CivicMonument_EffectTitle_01": {
+  "en": "Masterwork Accord",
+  "th": "ข้อตกลงชิ้นเอก"
+ },
+ "CivicMonument_EffectTitle_02": {
+  "en": "Calloused Precision",
+  "th": "ความแม่นยำจากมือด้าน"
+ },
+ "ClearArea": {
+  "en": "CLEAR",
+  "th": "เคลียร์"
+ },
+ "CombatSettings_AnimalAttacks": {
+  "en": "Animal Attacks",
+  "th": "การโจมตีของสัตว์"
+ },
+ "CombatSettings_HighlightRaiders": {
+  "en": "Highlight Raiders",
+  "th": "ไฮไลต์โจร"
+ },
+ "CombatSettings_RaiderAttacks": {
+  "en": "Raider Attacks",
+  "th": "การโจมตีของโจร"
+ },
+ "CombatSettings_Title": {
+  "en": "Combat Settings",
+  "th": "ตั้งค่าการต่อสู้"
+ },
+ "CompostYardUI_ApplyCompost": {
+  "en": "Apply Compost",
+  "th": "ใส่ปุ๋ยหมัก"
+ },
+ "CompostYardUI_ApplyCompostTooltip": {
+  "en": "{0} field(s) are able to accept compost from this compost yard",
+  "th": "มี {0} แปลงที่สามารถรับปุ๋ยหมักจากลานปุ๋ยหมักนี้"
+ },
+ "CompostYardUI_AutoCompost": {
+  "en": "Auto-Compost",
+  "th": "ใส่ปุ๋ยหมักอัตโนมัติ"
+ },
+ "CompostYardUI_AutoCompostOption_HighestFertility": {
+  "en": "Highest Fertility",
+  "th": "ความอุดมสมบูรณ์สูงสุด"
+ },
+ "CompostYardUI_AutoCompostOption_HighestFertilityLargestField": {
+  "en": "Highest Fertility + Largest Field",
+  "th": "ความอุดมสมบูรณ์สูงสุด + แปลงใหญ่สุด"
+ },
+ "CompostYardUI_AutoCompostOption_HighestFertilitySmallestField": {
+  "en": "Highest Fertility + Smallest Field",
+  "th": "ความอุดมสมบูรณ์สูงสุด + แปลงเล็กสุด"
+ },
+ "CompostYardUI_AutoCompostOption_LowestFertility": {
+  "en": "Lowest Fertility",
+  "th": "ความอุดมสมบูรณ์ต่ำสุด"
+ },
+ "CompostYardUI_AutoCompostOption_LowestFertilityLargestField": {
+  "en": "Lowest Fertility + Largest Field",
+  "th": "ความอุดมสมบูรณ์ต่ำสุด + แปลงใหญ่สุด"
+ },
+ "CompostYardUI_AutoCompostOption_LowestFertilitySmallestField": {
+  "en": "Lowest Fertility + Smallest Field",
+  "th": "ความอุดมสมบูรณ์ต่ำสุด + แปลงเล็กสุด"
+ },
+ "CompostYardUI_AutoCompostOption_Off": {
+  "en": "Off",
+  "th": "ปิด"
+ },
+ "CompostYardUI_Collecting": {
+  "en": "Collecting",
+  "th": "กำลังรวบรวม"
+ },
+ "CompostYardUI_CompostTitle": {
+  "en": "Compost Pile Status:",
+  "th": "สถานะกองปุ๋ยหมัก:"
+ },
+ "CompostYardUI_Decomposing": {
+  "en": "Decomposing",
+  "th": "กำลังย่อยสลาย"
+ },
+ "CompostYardUI_EmptyPile": {
+  "en": "Empty",
+  "th": "ว่างเปล่า"
+ },
+ "CompostYardUI_FieldHasCompost": {
+  "en": "Field Already Has Compost",
+  "th": "แปลงมีปุ๋ยหมักอยู่แล้ว"
+ },
+ "CompostYardUI_FieldNeedsCompost": {
+  "en": "Ready For Compost",
+  "th": "พร้อมรับปุ๋ยหมัก"
+ },
+ "CompostYardUI_Mixing": {
+  "en": "Mixing",
+  "th": "กำลังผสม"
+ },
+ "CompostYardUI_Ready": {
+  "en": "Ready!",
+  "th": "พร้อม!"
+ },
+ "CompostYardUI_SelectField": {
+  "en": "Select A Crop Field to Apply Compost",
+  "th": "เลือกแปลงเพาะปลูกเพื่อใส่ปุ๋ยหมัก"
+ },
+ "Confirmation_ExitingToDesktop": {
+  "en": "Exiting to Desktop...",
+  "th": "กำลังออกจากเกมไปเดสก์ท็อป..."
+ },
+ "Confirmation_MainMenu": {
+  "en": "Quit and return to main menu?",
+  "th": "ออกจากเกมนี้และกลับไปยังเมนูหลักหรือไม่?"
+ },
+ "Confirmation_QuitGame": {
+  "en": "Quit and return to desktop?",
+  "th": "ออกจากเกมและกลับไปยังเดสก์ท็อปหรือไม่?"
+ },
+ "Confirmation_RerollMap": {
+  "en": "Are you sure you'd like to start a new map?",
+  "th": "แน่ใจหรือไม่ว่าต้องการเริ่มแผนที่ใหม่?"
+ },
+ "Confirmation_RestartMap": {
+  "en": "Are you sure you'd like to restart the current map?",
+  "th": "แน่ใจหรือไม่ว่าต้องการเริ่มแผนที่ปัจจุบันใหม่?"
+ },
+ "Controls_Title": {
+  "en": "Controls",
+  "th": "ปุ่มควบคุม"
+ },
+ "CriticalControlDisplay_AddAnchor": {
+  "en": "Add Anchor",
+  "th": "เพิ่มจุดยึด"
+ },
+ "CriticalControlDisplay_BeginPlacement": {
+  "en": "Begin Placement",
+  "th": "เริ่มวาง"
+ },
+ "CriticalControlDisplay_Cancel": {
+  "en": "Cancel",
+  "th": "ยกเลิก"
+ },
+ "CriticalControlDisplay_ConfirmPlacement": {
+  "en": "Place",
+  "th": "วาง"
+ },
+ "CriticalControlDisplay_EnableFreeBuild": {
+  "en": "Gridless Mode",
+  "th": "โหมดไร้ตาราง"
+ },
+ "CriticalControlDisplay_EnableGridMode": {
+  "en": "Grid Mode",
+  "th": "โหมดตาราง"
+ },
+ "CriticalControlDisplay_RotatePlaceable": {
+  "en": "Rotate",
+  "th": "หมุน"
+ },
+ "CriticalControlDisplay_SelectSize": {
+  "en": "Select Size",
+  "th": "เลือกขนาด"
+ },
+ "Day": {
+  "en": "Day",
+  "th": "วัน"
+ },
+ "DefaultSettings_ModalConfirm_Text": {
+  "en": "Are you sure you want to restore the default settings?",
+  "th": "แน่ใจหรือไม่ว่าต้องการคืนค่าตั้งค่าเริ่มต้น?"
+ },
+ "DesertionReason_Beer": {
+  "en": "not enough beer",
+  "th": "เบียร์ไม่เพียงพอ"
+ },
+ "DesertionReason_Cleanliness": {
+  "en": "wants cleaner conditions",
+  "th": "ต้องการสภาพแวดล้อมที่สะอาดขึ้น"
+ },
+ "DesertionReason_Clothes": {
+  "en": "unmet clothing needs",
+  "th": "ขาดแคลนเสื้อผ้า"
+ },
+ "DesertionReason_Entertainment": {
+  "en": "desires more entertainment",
+  "th": "ต้องการความบันเทิงมากขึ้น"
+ },
+ "DesertionReason_Food": {
+  "en": "inadequate food supply",
+  "th": "อาหารไม่เพียงพอ"
+ },
+ "DesertionReason_Grief": {
+  "en": "mourning the death of family members",
+  "th": "โศกเศร้าจากการเสียชีวิตของสมาชิกในครอบครัว"
+ },
+ "DesertionReason_Health": {
+  "en": "poor health",
+  "th": "สุขภาพไม่ดี"
+ },
+ "DesertionReason_Luxury": {
+  "en": "desiring more luxury items",
+  "th": "ต้องการของหรูหราเพิ่มขึ้น"
+ },
+ "DesertionReason_Shelter": {
+  "en": "without shelter",
+  "th": "ไม่มีที่พัก"
+ },
+ "DesertionReason_Shoes": {
+  "en": "in need of shoes",
+  "th": "ขาดรองเท้า"
+ },
+ "DesertionReason_Spirituality": {
+  "en": "lacking spirituality",
+  "th": "ขาดจิตวิญญาณ"
+ },
+ "DirectFeedback_CantBuildFogOfWar": {
+  "en": "Buildings cannot be placed in fog of war!",
+  "th": "ไม่สามารถวางสิ่งก่อสร้างในหมอกสงครามได้!"
+ },
+ "DirectFeedback_InvalidBuildingPlacement": {
+  "en": "Invalid Building Placement",
+  "th": "ตำแหน่งวางสิ่งก่อสร้างไม่ถูกต้อง"
+ },
+ "DirectFeedback_LowLaborers": {
+  "en": "Your laborer count is critically low.",
+  "th": "จำนวนกรรมกรของคุณต่ำในระดับวิกฤต"
+ },
+ "DirectFeedback_NoEducatedVillagers": {
+  "en": "No Educated Villagers Available For Employment",
+  "th": "ไม่มีชาวบ้านที่ได้รับการศึกษาสำหรับจ้างงาน"
+ },
+ "DirectFeedback_NotEnoughGold": {
+  "en": "Not Enough Gold Available",
+  "th": "ทองไม่เพียงพอ"
+ },
+ "DirectFeedback_TradingPostNeedsGold": {
+  "en": "Not Enough Gold Stocked At Trading Post. Stock More Gold.",
+  "th": "ทองที่จัดเก็บในสถานีการค้าไม่เพียงพอ จัดเก็บทองเพิ่มเติม"
+ },
+ "Dlc_MissingDlcLoadText1": {
+  "en": "This game was saved with the following missing DLC:",
+  "th": "เซฟเกมนี้ถูกบันทึกโดยใช้ DLC ที่ขาดหายไปดังต่อไปนี้:"
+ },
+ "Dlc_MissingDlcLoadText2": {
+  "en": "Without this DLC installed, assets may be missing or the game might not load properly.",
+  "th": "หากไม่ได้ติดตั้ง DLC นี้ แอสเซ็ตอาจหายไปหรือเกมอาจโหลดไม่สมบูรณ์"
+ },
+ "Dlc_MissingDlcTitle": {
+  "en": "DLC Assets Not Loaded",
+  "th": "ไม่ได้โหลดแอสเซ็ต DLC"
+ },
+ "Dlc_Name_DLC_001": {
+  "en": "Dogs & Cats",
+  "th": "สุนัขและแมว"
+ },
+ "Dlc_Name_DLC_002": {
+  "en": "DLC_002",
+  "th": "DLC_002"
+ },
+ "Dlc_Name_DLC_003": {
+  "en": "DLC_003",
+  "th": "DLC_003"
+ },
+ "Dlc_Name_DLC_004": {
+  "en": "DLC_004",
+  "th": "DLC_004"
+ },
+ "Dlc_Name_DLC_005": {
+  "en": "DLC_005",
+  "th": "DLC_005"
+ },
+ "Dlc_Name_DLC_006": {
+  "en": "DLC_006",
+  "th": "DLC_006"
+ },
+ "Dlc_Name_DLC_007": {
+  "en": "DLC_007",
+  "th": "DLC_007"
+ },
+ "Dlc_Name_DLC_008": {
+  "en": "DLC_008",
+  "th": "DLC_008"
+ },
+ "Dlc_Name_DLC_009": {
+  "en": "DLC_009",
+  "th": "DLC_009"
+ },
+ "Dlc_Name_DLC_010": {
+  "en": "DLC_010",
+  "th": "DLC_010"
+ },
+ "EconomicMonument_EffectDescr_01": {
+  "en": "Storage buildings and Vaults gain additional storage capacity",
+  "th": "อาคารคลังเก็บของและห้องนิรภัยได้รับความจุในการจัดเก็บเพิ่มเติม"
+ },
+ "EconomicMonument_EffectDescr_02": {
+  "en": "Merchants have deeper purses and occasionally arrive with special requests for premium payouts",
+  "th": "พ่อค้ามีเงินหนามากขึ้นและบางครั้งมาพร้อมคำขอพิเศษที่ให้ค่าตอบแทนระดับพรีเมียม"
+ },
+ "EconomicMonument_EffectTitle_01": {
+  "en": "Commerce Chambers",
+  "th": "หอการค้า"
+ },
+ "EconomicMonument_EffectTitle_02": {
+  "en": "Dealmaker",
+  "th": "นักเจรจาต่อรอง"
+ },
+ "Edu_Basic_Desc": {
+  "en": "A basic education in reading, writing, and arithmetic that will aid any villager in better performing their assigned profession.",
+  "th": "การศึกษาขั้นพื้นฐานด้านการอ่าน การเขียน และการคำนวณ ซึ่งช่วยให้ชาวบ้านทำงานในอาชีพที่ได้รับมอบหมายได้ดียิ่งขึ้น"
+ },
+ "Edu_Basic_Name": {
+  "en": "Basic",
+  "th": "พื้นฐาน"
+ },
+ "Edu_None_Desc": {
+  "en": "Lack of any education can make some professions a challenge and lead to lower productivity. Some professions will be inaccessible.",
+  "th": "การไม่มีการศึกษาเลยอาจทำให้บางอาชีพเป็นเรื่องยากและนำไปสู่ผลผลิตที่ต่ำลง บางอาชีพจะไม่สามารถเข้าถึงได้"
+ },
+ "Edu_None_Name": {
+  "en": "None",
+  "th": "ไม่มี"
+ },
+ "EndOfRaidBanner_CrushingDefeat": {
+  "en": "Crushing Defeat",
+  "th": "ความพ่ายแพ้ยับเยิน"
+ },
+ "EndOfRaidBanner_Defeat": {
+  "en": "Significant Losses",
+  "th": "ความสูญเสียอย่างมาก"
+ },
+ "EndOfRaidBanner_FlawlessVictory": {
+  "en": "Flawless Victory",
+  "th": "ชัยชนะแบบไร้ที่ติ"
+ },
+ "EndOfRaidBanner_MajorDefeat": {
+  "en": "Major Losses",
+  "th": "ความสูญเสียครั้งใหญ่"
+ },
+ "EndOfRaidBanner_MajorVictory": {
+  "en": "Major Victory",
+  "th": "ชัยชนะครั้งใหญ่"
+ },
+ "EndOfRaidBanner_Massacre": {
+  "en": "Massacre",
+  "th": "การสังหารหมู่"
+ },
+ "EndOfRaidBanner_PyrrhicVictory": {
+  "en": "Pyrrhic Victory",
+  "th": "ชัยชนะแบบไพร์ริก"
+ },
+ "EndOfRaidBanner_ResoundingVictory": {
+  "en": "Resounding Victory",
+  "th": "ชัยชนะอย่างท่วมท้น"
+ },
+ "EndOfRaidBanner_Robbed": {
+  "en": "Pillaged!",
+  "th": "ถูกปล้นสะดม!"
+ },
+ "EndOfRaidBanner_Victory": {
+  "en": "Victory",
+  "th": "ชัยชนะ"
+ },
+ "FFMod_MissingModLoadText1": {
+  "en": "This game was saved while subscribed to the following missing mod(s).",
+  "th": "เซฟเกมนี้ถูกบันทึกขณะสมัครใช้งานม็อดต่อไปนี้ที่ขาดหายไป"
+ },
+ "FFMod_MissingModLoadText2": {
+  "en": "Without these mods installed, assets may be missing or the game might not load properly.",
+  "th": "หากไม่ได้ติดตั้งม็อดเหล่านี้ แอสเซ็ตอาจหายไปหรือเกมอาจโหลดไม่สมบูรณ์"
+ },
+ "FFMod_MissingModText": {
+  "en": "Some mod assets could not be loaded, most likely because their associated mods have been removed or modified.",
+  "th": "ไม่สามารถโหลดแอสเซ็ตของม็อดบางส่วนได้ เป็นไปได้ว่าม็อดที่เกี่ยวข้องถูกนำออกหรือแก้ไข"
+ },
+ "FFMod_MissingModTitle": {
+  "en": "Mod Assets Not Loaded",
+  "th": "ไม่ได้โหลดแอสเซ็ตม็อด"
+ },
+ "FertilityBonus": {
+  "en": "Fertility:",
+  "th": "ความอุดมสมบูรณ์:"
+ },
+ "FishCountHUD_Label": {
+  "en": "Fish Count",
+  "th": "จำนวนปลา"
+ },
+ "FishingAreaCountHUD_Label": {
+  "en": "Fishing Areas",
+  "th": "พื้นที่ตกปลา"
+ },
+ "FishingProductivityHUD_Label": {
+  "en": "Fishing Productivity",
+  "th": "ประสิทธิภาพการตกปลา"
+ },
+ "FishingResourcesHUD_Label": {
+  "en": "Fishing Resources",
+  "th": "ทรัพยากรการตกปลา"
+ },
+ "FodderBonus": {
+  "en": "Fodder bonus",
+  "th": "โบนัสอาหารสัตว์"
+ },
+ "FodderHUD_FodderLabel": {
+  "en": "Fodder: {0}%",
+  "th": "อาหารสัตว์: {0}%"
+ },
+ "FoodType_Dairy": {
+  "en": "Dairy",
+  "th": "ผลิตภัณฑ์นม"
+ },
+ "FoodType_Description": {
+  "en": "Food Type",
+  "th": "ประเภทอาหาร"
+ },
+ "FoodType_Fruit": {
+  "en": "Fruit",
+  "th": "ผลไม้"
+ },
+ "FoodType_Grain": {
+  "en": "Grain",
+  "th": "ธัญพืช"
+ },
+ "FoodType_Luxury": {
+  "en": "Luxury",
+  "th": "ของหรูหรา"
+ },
+ "FoodType_None": {
+  "en": "None",
+  "th": "ไม่มี"
+ },
+ "FoodType_Protein": {
+  "en": "Protein",
+  "th": "โปรตีน"
+ },
+ "FoodType_Vegetable": {
+  "en": "Vegetable",
+  "th": "ผัก"
+ },
+ "ForagerPlacementHUD_DevelopedLand": {
+  "en": "Developed Land",
+  "th": "พื้นที่พัฒนาแล้ว"
+ },
+ "ForagerPlacementHUD_Label": {
+  "en": "Foraging Sources Spotted",
+  "th": "พบแหล่งเก็บของป่า"
+ },
+ "FoundPredatorTarget_Desc01": {
+  "en": "Predators were sighted near the village.",
+  "th": "พบเห็นสัตว์นักล่าใกล้หมู่บ้าน"
+ },
+ "FoundPredatorTarget_Title": {
+  "en": "There are predators prowling about the borders of the village!",
+  "th": "มีสัตว์นักล่าคอยตระเวนอยู่ตามชายขอบหมู่บ้าน!"
+ },
+ "FruitTreeLifespan": {
+  "en": "Tree Lifespan:",
+  "th": "อายุขัยต้นไม้:"
+ },
+ "GE_FertilityLossFromPlantings": {
+  "en": "{0}% reduced fertility penalty from planting crops",
+  "th": "ลดโทษความอุดมสมบูรณ์จากการปลูกพืชผลลง {0}%"
+ },
+ "GE_FlaxYield": {
+  "en": "Flax crops produce {0}% more yield",
+  "th": "พืชผลแฟลกซ์ให้ผลผลิตมากขึ้น {0}%"
+ },
+ "GE_FoodSpoilage": {
+  "en": "Food spoils {0}% slower",
+  "th": "อาหารเน่าเสียช้าลง {0}%"
+ },
+ "GE_GuaranteeRecovery_FesteringWounds": {
+  "en": "{0}% recovery rate from festering wounds",
+  "th": "อัตราการหายจากบาดแผลเป็นหนอง {0}%"
+ },
+ "GE_LuxuryGoodsLastLonger": {
+  "en": "Luxury goods last {0}% longer",
+  "th": "ของหรูหราคงทนนานขึ้น {0}%"
+ },
+ "GE_MeleeDamage_Villager": {
+  "en": "Increases Villager unarmed attack damage by {0}%",
+  "th": "เพิ่มความเสียหายโจมตีมือเปล่าของชาวบ้านขึ้น {0}%"
+ },
+ "GE_NewTreeGrowth": {
+  "en": "+{0}% Tree regrowth rate",
+  "th": "+{0}% อัตราการงอกใหม่ของต้นไม้"
+ },
+ "GE_SingleCropYield_Beans": {
+  "en": "+{0}% yield for Bean crops",
+  "th": "+{0}% ผลผลิตพืชผลถั่ว"
+ },
+ "GE_SingleCropYield_Grain": {
+  "en": "+{0}% yield for Grain crops",
+  "th": "+{0}% ผลผลิตพืชผลธัญพืช"
+ },
+ "GE_SingleCropYield_Greens": {
+  "en": "+{0}% yield for Greens crops",
+  "th": "+{0}% ผลผลิตพืชผลผักใบเขียว"
+ },
+ "GE_SingleCropYield_RootVegetable": {
+  "en": "+{0}% yield for Root Vegetable crops",
+  "th": "+{0}% ผลผลิตพืชผลพืชหัว"
+ },
+ "GE_SoldierExpenses": {
+  "en": "Soldier upkeep costs reduced by {0}%",
+  "th": "ค่าดูแลทหารลดลง {0}%"
+ },
+ "GE_VillagerHealth": {
+  "en": "All Villagers have {0}% more health",
+  "th": "ชาวบ้านทุกคนมีสุขภาพเพิ่มขึ้น {0}%"
+ },
+ "GE_VillagerHunger": {
+  "en": "Villagers get hungry {0}% slower",
+  "th": "ชาวบ้านหิวช้าลง {0}%"
+ },
+ "GameMenu_Resume": {
+  "en": "Resume",
+  "th": "เล่นต่อ"
+ },
+ "GameMenu_Title": {
+  "en": "Main Menu",
+  "th": "เมนูหลัก"
+ },
+ "GameSettings_Audio": {
+  "en": "Audio",
+  "th": "เสียง"
+ },
+ "GameSettings_Camera": {
+  "en": "Camera Settings",
+  "th": "ตั้งค่ากล้อง"
+ },
+ "GameSettings_Combat": {
+  "en": "Combat",
+  "th": "การต่อสู้"
+ },
+ "GameSettings_Controls": {
+  "en": "Controls",
+  "th": "การควบคุม"
+ },
+ "GameSettings_General": {
+  "en": "General",
+  "th": "ทั่วไป"
+ },
+ "GameSettings_Interface": {
+  "en": "Interface",
+  "th": "อินเทอร์เฟซ"
+ },
+ "GameSettings_InterfaceSettings": {
+  "en": "Interface Settings",
+  "th": "ตั้งค่าอินเทอร์เฟซ"
+ },
+ "GameSettings_Language": {
+  "en": "Language",
+  "th": "ภาษา"
+ },
+ "GameSettings_Title": {
+  "en": "Game Settings",
+  "th": "ตั้งค่าเกม"
+ },
+ "GameSettings_UI": {
+  "en": "UI",
+  "th": "ส่วนติดต่อผู้ใช้"
+ },
+ "GameSettings_Video": {
+  "en": "Video",
+  "th": "วิดีโอ"
+ },
+ "Gender_Female": {
+  "en": "Female",
+  "th": "หญิง"
+ },
+ "Gender_Male": {
+  "en": "Male",
+  "th": "ชาย"
+ },
+ "GeneralSettings_Title": {
+  "en": "General Settings",
+  "th": "ตั้งค่าทั่วไป"
+ },
+ "GraveyardTooltip_DescriptionContent": {
+  "en": "A place for villagers to bury and memorialize those that are lost. A graveyard will improve the morale of your villagers after the death of a loved one.",
+  "th": "สถานที่ให้ชาวบ้านฝังและรำลึกถึงผู้จากไป สุสานจะช่วยเพิ่มขวัญกำลังใจของชาวบ้านหลังจากสูญเสียคนที่รัก"
+ },
+ "GraveyardTooltip_DisplayName": {
+  "en": "Graveyard",
+  "th": "สุสาน"
+ },
+ "HappinessBeerWarning": {
+  "en": "Your villagers are looking for some liquid entertainment. Try building a brewery and producing beer.",
+  "th": "ชาวบ้านกำลังมองหาความบันเทิงรูปแบบเครื่องดื่ม ลองสร้างโรงเบียร์และผลิตเบียร์"
+ },
+ "HappinessCleanlinessWarning": {
+  "en": "Your villagers are unhappy because they lack sufficient soap. Try building a soap shop to help.",
+  "th": "ชาวบ้านไม่มีความสุขเพราะขาดสบู่เพียงพอ ลองสร้างร้านสบู่เพื่อช่วยแก้ปัญหา"
+ },
+ "HappinessClothesWarning": {
+  "en": "Your villagers are unhappy because they lack clothes. Try building a tannery or a weaver's shop to help.",
+  "th": "ชาวบ้านไม่มีความสุขเพราะขาดเสื้อผ้า ลองสร้างโรงฟอกหนังหรืออาคารช่างทอผ้าเพื่อช่วยแก้ปัญหา"
+ },
+ "HappinessCount_Happy": {
+  "en": "{0:N0} Villagers Are Happy",
+  "th": "ชาวบ้าน {0:N0} คนมีความสุข"
+ },
+ "HappinessCount_Unhappy": {
+  "en": "{0:N0} Villagers Are Unhappy",
+  "th": "ชาวบ้าน {0:N0} คนไม่มีความสุข"
+ },
+ "HappinessCount_VeryHappy": {
+  "en": "{0:N0} Villagers Are Very Happy",
+  "th": "ชาวบ้าน {0:N0} คนมีความสุขมาก"
+ },
+ "HappinessCount_VeryUnhappy": {
+  "en": "{0:N0} Villagers Are Very Unhappy",
+  "th": "ชาวบ้าน {0:N0} คนไม่มีความสุขอย่างมาก"
+ },
+ "HappinessEntertainmentWarning": {
+  "en": "Your villagers are unhappy because your town lacks entertainment venues. Construct buildings that provide entertainment.",
+  "th": "ชาวบ้านไม่มีความสุขเพราะเมืองของคุณขาดสถานบันเทิง สร้างสิ่งก่อสร้างที่ให้ความบันเทิง"
+ },
+ "HappinessFoodWarning": {
+  "en": "Your villagers are concerned about their food supply.",
+  "th": "ชาวบ้านกังวลเกี่ยวกับปริมาณอาหารของพวกเขา"
+ },
+ "HappinessGriefWarning": {
+  "en": "Your villagers are grieving over lost loved ones.",
+  "th": "ชาวบ้านกำลังโศกเศร้าจากการจากไปของคนที่รัก"
+ },
+ "HappinessHealthWarning": {
+  "en": "Your villagers are unhappy because of their poor health. Try addressing the issues that are making them unhealthy.",
+  "th": "ชาวบ้านไม่มีความสุขเพราะสุขภาพไม่ดี ลองแก้ไขปัญหาที่ทำให้พวกเขาสุขภาพแย่ลง"
+ },
+ "HappinessLuxuryWarning": {
+  "en": "Your villagers have expressed a desire for more household items. Try building a potter building, candle shop, glassmaker, or furniture workshop to help.",
+  "th": "ชาวบ้านแสดงความต้องการของใช้ในบ้านเพิ่มขึ้น ลองสร้างอาคารช่างปั้นหม้อ ร้านเทียน โรงทำแก้ว หรือโรงทำเฟอร์นิเจอร์เพื่อช่วยแก้ปัญหา"
+ },
+ "HappinessOverview_WorkRate": {
+  "en": "Work Rate",
+  "th": "อัตราการทำงาน"
+ },
+ "HappinessSelection_Beer_Description": {
+  "en": "After a long day's work your villagers may desire a good libation. Try producing beer to satiate their thirst.",
+  "th": "หลังจากการทำงานมาทั้งวัน ชาวบ้านอาจต้องการเครื่องดื่มสักแก้ว ลองผลิตเบียร์เพื่อดับกระหาย"
+ },
+ "HappinessSelection_Beer_Title": {
+  "en": "Beer Details",
+  "th": "รายละเอียดเบียร์"
+ },
+ "HappinessSelection_Cleanliness_Description": {
+  "en": "A lack of cleanliness in the settlement can cause rodent infestations that lead to spoiled food or outbreaks of disease. Improve cleanliness by removing waste using Compost Yards, clearing out rats with Rat Catchers, storing goods in barrels from a Cooper, storing grain in a Granary, and burying corpses in a Graveyard.",
+  "th": "การขาดความสะอาดในถิ่นฐานอาจทำให้เกิดการระบาดของสัตว์ฟันแทะ ซึ่งนำไปสู่อาหารเน่าเสียหรือการระบาดของโรค ปรับปรุงความสะอาดโดยกำจัดของเสียด้วยลานปุ๋ยหมัก กำจัดหนูด้วยคนดักหนู เก็บสินค้าในถังไม้จากช่างทำถัง เก็บธัญพืชในยุ้งฉาง และฝังศพในสุสาน"
+ },
+ "HappinessSelection_Cleanliness_Title": {
+  "en": "Cleanliness",
+  "th": "ความสะอาด"
+ },
+ "HappinessSelection_Clothes_Description": {
+  "en": "Clothing keeps your villagers warm in the winter months and comfortable while working in the summer months. If your villagers are unhappy about their wardrobe, try producing more leather coats and linen clothing.",
+  "th": "เสื้อผ้าช่วยให้ชาวบ้านอบอุ่นในช่วงฤดูหนาวและสบายตัวขณะทำงานในฤดูร้อน หากชาวบ้านไม่พอใจกับเสื้อผ้าของพวกเขา ลองผลิตเสื้อหนังสัตว์และเสื้อผ้าลินินเพิ่มขึ้น"
+ },
+ "HappinessSelection_Clothes_Title": {
+  "en": "Clothes Details",
+  "th": "รายละเอียดเสื้อผ้า"
+ },
+ "HappinessSelection_Entertainment_Description": {
+  "en": "Villagers need to be entertained. Try building entertainment venues near villager housing.",
+  "th": "ชาวบ้านต้องการความบันเทิง ลองสร้างสถานบันเทิงใกล้ที่อยู่อาศัยของชาวบ้าน"
+ },
+ "HappinessSelection_Entertainment_Title": {
+  "en": "Entertainment Details",
+  "th": "รายละเอียดความบันเทิง"
+ },
+ "HappinessSelection_Food_Description": {
+  "en": "If your village is short on food, or your villagers are forced to live on a diet with very little variety, they may become upset. Try producing more or a larger variety of food products.",
+  "th": "หากหมู่บ้านขาดแคลนอาหาร หรือชาวบ้านต้องกินอาหารที่มีความหลากหลายน้อย พวกเขาอาจไม่พอใจ ลองผลิตอาหารเพิ่มขึ้นหรือให้หลากหลายมากขึ้น"
+ },
+ "HappinessSelection_Food_Title": {
+  "en": "Food Details",
+  "th": "รายละเอียดอาหาร"
+ },
+ "HappinessSelection_Grief_Description": {
+  "en": "When your villagers suffer the loss of a loved one, they are stricken with grief. If your town is suffering losses, try constructing a cemetery to give your villagers somewhere to commemorate those they have lost.",
+  "th": "เมื่อชาวบ้านสูญเสียคนที่รัก พวกเขาจะเต็มไปด้วยความโศกเศร้า หากเมืองของคุณต้องสูญเสีย ลองสร้างสุสานเพื่อให้ชาวบ้านมีที่รำลึกถึงผู้ที่จากไป"
+ },
+ "HappinessSelection_Grief_Title": {
+  "en": "Grief Details",
+  "th": "รายละเอียดความโศกเศร้า"
+ },
+ "HappinessSelection_Health_Description": {
+  "en": "The health of your villagers is influenced by a number of factors. Quality food supply, clean living conditions, and the presence of items and amenities like a healer, clean water, and soap.",
+  "th": "สุขภาพของชาวบ้านได้รับอิทธิพลจากหลายปัจจัย ทั้งอาหารที่มีคุณภาพ สภาพความเป็นอยู่ที่สะอาด และการมีสิ่งของและสิ่งอำนวยความสะดวก เช่น หมอ น้ำสะอาด และสบู่"
+ },
+ "HappinessSelection_Health_Title": {
+  "en": "Health Details",
+  "th": "รายละเอียดสุขภาพ"
+ },
+ "HappinessSelection_Luxury_Description": {
+  "en": "The success of your village has left your villagers with time to focus on the finer things in life. To meet their demands for luxury items try producing things like pottery, furniture, candles, and soap. ",
+  "th": "ความสำเร็จของหมู่บ้านทำให้ชาวบ้านมีเวลาหันมาสนใจสิ่งประณีตในชีวิต เพื่อตอบสนองความต้องการสิ่งของหรูหรา ลองผลิตสิ่งของอย่างเครื่องปั้นดินเผา เฟอร์นิเจอร์ เทียน และสบู่ "
+ },
+ "HappinessSelection_Luxury_Title": {
+  "en": "Luxury Details",
+  "th": "รายละเอียดของหรูหรา"
+ },
+ "HappinessSelection_Shelter_Description": {
+  "en": "If your village lacks enough living space, or if too many villagers are forced to live in a single shelter, they will become unhappy with their living conditions.",
+  "th": "หากหมู่บ้านขาดพื้นที่อยู่อาศัยเพียงพอ หรือมีชาวบ้านจำนวนมากเกินไปที่ต้องอยู่ในที่พักเดียว พวกเขาจะไม่พอใจกับสภาพที่อยู่อาศัย"
+ },
+ "HappinessSelection_Shelter_Title": {
+  "en": "Shelter Details",
+  "th": "รายละเอียดที่พัก"
+ },
+ "HappinessSelection_Shoes_Description": {
+  "en": "Quality leather shoes help your villagers avoid injury while working around the village. Without them, your villagers will struggle to do their jobs and will quickly become unhappy as a result.",
+  "th": "รองเท้าหนังคุณภาพดีช่วยให้ชาวบ้านหลีกเลี่ยงการบาดเจ็บขณะทำงานรอบหมู่บ้าน หากไม่มีรองเท้า ชาวบ้านจะทำงานได้ยากลำบากและไม่มีความสุขอย่างรวดเร็ว"
+ },
+ "HappinessSelection_Shoes_Title": {
+  "en": "Shoes Details",
+  "th": "รายละเอียดรองเท้า"
+ },
+ "HappinessSelection_Spirituality_Description": {
+  "en": "Villagers need spiritual fulfillment. Try building shrines near villager housing and a temple for the settlement.",
+  "th": "ชาวบ้านต้องการความสมบูรณ์ทางจิตวิญญาณ ลองสร้างศาลใกล้ที่อยู่อาศัยของชาวบ้านและสร้างวิหารสำหรับถิ่นฐาน"
+ },
+ "HappinessSelection_Spirituality_Title": {
+  "en": "Spirituality Details",
+  "th": "รายละเอียดจิตวิญญาณ"
+ },
+ "HappinessSelection_StrategicPlanning_Description": {
+  "en": "Certain structures increase or decrease the desirability of surrounding areas. To keep villagers happy, it's important to build residences where desirability is high, like near the town center and away from noisy or smelly production buildings. You can add structures like parks, bakeries, statues, or gardens that raise the desirability of an area.",
+  "th": "สิ่งก่อสร้างบางอย่างเพิ่มหรือลดความน่าอยู่ของพื้นที่โดยรอบ เพื่อให้ชาวบ้านมีความสุข สิ่งสำคัญคือการสร้างที่อยู่อาศัยในพื้นที่ที่มีความน่าอยู่สูง เช่น ใกล้ที่ทำการเมือง และห่างจากสิ่งก่อสร้างด้านการผลิตที่มีเสียงดังหรือส่งกลิ่นเหม็น สามารถเพิ่มสิ่งก่อสร้างอย่างสวนสาธารณะ โรงอบขนมปัง รูปปั้น หรือสวน ที่ช่วยเพิ่มความน่าอยู่ของพื้นที่"
+ },
+ "HappinessSelection_StrategicPlanning_Title": {
+  "en": "Location Desirability Details",
+  "th": "รายละเอียดความน่าอยู่ของทำเล"
+ },
+ "HappinessShelterCapacityWarning": {
+  "en": "Your villagers are unhappy because they lack living space. Try building additional shelters to help.",
+  "th": "ชาวบ้านไม่มีความสุขเพราะขาดพื้นที่อยู่อาศัย ลองสร้างที่พักเพิ่มเติมเพื่อช่วยแก้ปัญหา"
+ },
+ "HappinessShoesWarning": {
+  "en": "Your villagers are unhappy because they lack footwear. Try building a cobbler's shop to help.",
+  "th": "ชาวบ้านไม่มีความสุขเพราะขาดรองเท้า ลองสร้างร้านช่างรองเท้าเพื่อช่วยแก้ปัญหา"
+ },
+ "HappinessSpiritualityWarning": {
+  "en": "Your villagers are unhappy because they lack places of worship. Try building shrines or a temple to help.",
+  "th": "ชาวบ้านไม่มีความสุขเพราะขาดสถานที่สักการะ ลองสร้างศาลหรือวิหารเพื่อช่วยแก้ปัญหา"
+ },
+ "HappinessStrategicPlanningWarning": {
+  "en": "Villagers are unhappy with the desirability of their housing. Improve it by adding amenities such as a healer, bakery, park, or statues. Make sure houses are not too close to noisy or smelly production buildings.",
+  "th": "ชาวบ้านไม่พอใจกับความน่าอยู่ของที่อยู่อาศัย ปรับปรุงโดยเพิ่มสิ่งอำนวยความสะดวก เช่น หมอ โรงอบขนมปัง สวนสาธารณะ หรือรูปปั้น และตรวจสอบให้แน่ใจว่าบ้านไม่ได้อยู่ใกล้สิ่งก่อสร้างด้านการผลิตที่มีเสียงดังหรือส่งกลิ่นเหม็นเกินไป"
+ },
+ "HarvestArea": {
+  "en": "HARVEST",
+  "th": "เก็บเกี่ยว"
+ },
+ "HealthPanel_Diet": {
+  "en": "Diet",
+  "th": "โภชนาการ"
+ },
+ "HealthPanel_Endurance": {
+  "en": "Endurance",
+  "th": "ความทนทาน"
+ },
+ "HealthPanel_Exposure": {
+  "en": "Exposure",
+  "th": "ภาวะหนาวเกิน"
+ },
+ "HealthPanel_Happiness": {
+  "en": "Happiness",
+  "th": "ความสุข"
+ },
+ "HealthPanel_Health": {
+  "en": "Health",
+  "th": "สุขภาพ"
+ },
+ "HealthPanel_Thirst": {
+  "en": "Thirst",
+  "th": "ความกระหาย"
+ },
+ "HintMessage_ArboristHasNoTrees": {
+  "en": "One or more Arborists have no trees to tend.",
+  "th": "ผู้ดูแลไม้ผลอย่างน้อยหนึ่งคนไม่มีต้นไม้ให้ดูแล"
+ },
+ "HintMessage_BuildStorageBuildings_RootCellar": {
+  "en": "Villagers are unable to find space to store food. \nConstruct more Root Cellars or Storehouses to provide additional storage for these items.",
+  "th": "ไม่มีพื้นที่จัดเก็บอาหาร \nสร้างห้องเก็บของใต้ดินหรือโรงเก็บของเพิ่มเติมเพื่อเพิ่มพื้นที่จัดเก็บสำหรับสิ่งของเหล่านี้"
+ },
+ "HintMessage_BuildStorageBuildings_Stockyard": {
+  "en": "Villagers are unable to find space to store raw materials. \nConstruct more Stockyards to provide additional storage for these items.",
+  "th": "ไม่มีพื้นที่จัดเก็บวัตถุดิบ \nสร้างลานเก็บของเพิ่มเติมเพื่อเพิ่มพื้นที่จัดเก็บสำหรับวัตถุดิบเหล่านี้"
+ },
+ "HintMessage_BuildStorageBuildings_Storehouse": {
+  "en": "Villagers are unable to find space to store produced goods. \nConstruct more Storehouses to provide additional storage for these items.",
+  "th": "ไม่มีพื้นที่จัดเก็บสินค้าที่ผลิตได้ \nสร้างโรงเก็บของเพิ่มเติมเพื่อเพิ่มพื้นที่จัดเก็บสำหรับสินค้าเหล่านี้"
+ },
+ "HintMessage_CoalPolicy": {
+  "en": "Your village is critically low on firewood and coal.\nIncrease firewood or coal production to ensure your villagers have enough to survive the cold winter months.",
+  "th": "หมู่บ้านของคุณขาดแคลนฟืนและถ่านหินในระดับวิกฤต\nเพิ่มการผลิตฟืนหรือถ่านหินเพื่อให้ชาวบ้านมีเพียงพอที่จะผ่านฤดูหนาวอันหนาวเหน็บได้"
+ },
+ "HintMessage_Desirability": {
+  "en": "Low desirability is making villagers want to leave.",
+  "th": "ความน่าอยู่ต่ำทำให้ชาวบ้านอยากย้ายออก"
+ },
+ "HintMessage_Exposure": {
+  "en": "Your villagers are dying from exposure to the elements.",
+  "th": "ชาวบ้านของคุณกำลังเสียชีวิตจากภาวะหนาวเกิน"
+ },
+ "HintMessage_Fertility": {
+  "en": "Farmers are reporting that fields are losing soil fertility.",
+  "th": "เกษตรกรรายงานว่าแปลงกำลังสูญเสียความอุดมสมบูรณ์ของดิน"
+ },
+ "HintMessage_Firewood": {
+  "en": "Your village is critically low on firewood.\nIncrease firewood production to ensure your villagers have enough to survive the cold winter months.",
+  "th": "หมู่บ้านของคุณขาดแคลนฟืนในระดับวิกฤต\nเพิ่มการผลิตฟืนเพื่อให้ชาวบ้านมีเพียงพอที่จะผ่านฤดูหนาวอันหนาวเหน็บได้"
+ },
+ "HintMessage_Food": {
+  "en": "Your village is critically low on food supplies.\nIncrease food production through farming, hunting, or other means to ensure your villagers have enough to eat.",
+  "th": "หมู่บ้านของคุณขาดแคลนอาหารในระดับวิกฤต\nเพิ่มการผลิตอาหารด้วยการเพาะปลูก การล่าสัตว์ หรือวิธีอื่น เพื่อให้ชาวบ้านมีอาหารเพียงพอ"
+ },
+ "HintMessage_Graveyard": {
+  "en": "Your settlement needs a Graveyard to bury the dead.",
+  "th": "ถิ่นฐานของคุณต้องการสุสานเพื่อฝังผู้เสียชีวิต"
+ },
+ "HintMessage_LowBuilders": {
+  "en": "Your village is low on builders. Add more to ensure building maintenance and construction tasks are getting completed.",
+  "th": "หมู่บ้านของคุณขาดแคลนช่างก่อสร้าง เพิ่มช่างก่อสร้างเพื่อให้งานบำรุงรักษาและงานก่อสร้างสำเร็จลุล่วง"
+ },
+ "HintMessage_LowLaborers": {
+  "en": "Your village is low on laborers. Add more to increase efficiency.",
+  "th": "หมู่บ้านของคุณขาดแคลนกรรมกร เพิ่มกรรมกรเพื่อเพิ่มประสิทธิภาพ"
+ },
+ "HintMessage_MoveWorkArea": {
+  "en": "Work areas are empty and may need to be moved.",
+  "th": "พื้นที่ทำงานว่างเปล่าและอาจต้องย้าย"
+ },
+ "HintMessage_PopulationCapacity": {
+  "en": "Your settlement requires additional housing to support a larger population.",
+  "th": "ถิ่นฐานของคุณต้องการที่อยู่อาศัยเพิ่มเติมเพื่อรองรับประชากรมากขึ้น"
+ },
+ "HintMessage_SelectHarvestableResources": {
+  "en": "Build Sites need resources, but none have been selected for harvest!",
+  "th": "พื้นที่ก่อสร้างต้องการทรัพยากร แต่ยังไม่ได้เลือกทรัพยากรที่จะเก็บเกี่ยว!"
+ },
+ "HintMessage_StructuralIntegrity": {
+  "en": "Builders are falling behind on upkeep. Add more to catch up on construction tasks.",
+  "th": "ช่างก่อสร้างตามงานบำรุงรักษาไม่ทัน เพิ่มช่างก่อสร้างเพื่อให้งานก่อสร้างตามทัน"
+ },
+ "HintMessage_Tools": {
+  "en": "Many of your villagers are missing tools. Tools are critical to maximize production.",
+  "th": "ชาวบ้านหลายคนขาดเครื่องมือ เครื่องมือมีความสำคัญอย่างยิ่งต่อการเพิ่มการผลิตให้สูงสุด"
+ },
+ "HintMessage_WoundedVillager": {
+  "en": "Villagers are gravely wounded and will perish unless a Healer is constructed.",
+  "th": "ชาวบ้านบาดเจ็บสาหัสและจะเสียชีวิตหากไม่สร้างบ้านหมอ"
+ },
+ "HintType_BuildStorageBuilding_RootCellar": {
+  "en": "No Root Cellar Storage",
+  "th": "ไม่มีที่เก็บในห้องเก็บของใต้ดิน"
+ },
+ "HintType_BuildStorageBuilding_Stockyard": {
+  "en": "No Stockyard Storage",
+  "th": "ไม่มีที่เก็บในลานเก็บของ"
+ },
+ "HintType_BuildStorageBuilding_Storehouse": {
+  "en": "No Storehouse Storage",
+  "th": "ไม่มีที่เก็บในโรงเก็บของ"
+ },
+ "HintType_Desirability": {
+  "en": "Housing Desirabiliy",
+  "th": "ความน่าอยู่ของที่อยู่อาศัย"
+ },
+ "HintType_Fertility": {
+  "en": "Crop Fertility",
+  "th": "ความอุดมสมบูรณ์ของพืชผล"
+ },
+ "HintType_Graveyard": {
+  "en": "Graveyards",
+  "th": "สุสาน"
+ },
+ "HintType_LowBuilderCount": {
+  "en": "Need More Builders",
+  "th": "ต้องการช่างก่อสร้างเพิ่ม"
+ },
+ "HintType_LowLaborerCount": {
+  "en": "Need More Laborers",
+  "th": "ต้องการกรรมกรเพิ่ม"
+ },
+ "HintType_MoveWorkArea": {
+  "en": "Empty Work Area",
+  "th": "พื้นที่ทำงานว่างเปล่า"
+ },
+ "HintType_PopulationCapacity": {
+  "en": "Population Capacity",
+  "th": "ความจุประชากร"
+ },
+ "HintType_SelectResourcesToHarvest": {
+  "en": "Resource Selection",
+  "th": "การเลือกทรัพยากร"
+ },
+ "HintType_StructuralIntegrity": {
+  "en": "Building Upkeep",
+  "th": "ค่าดูแลสิ่งก่อสร้าง"
+ },
+ "HintType_WoundedVillager": {
+  "en": "Villager Is Wounded",
+  "th": "ชาวบ้านบาดเจ็บ"
+ },
+ "HoneyBonus": {
+  "en": "Honey Bonus",
+  "th": "โบนัสนํ้าผึ้ง"
+ },
+ "HotKey_ToggleFreeBuild": {
+  "en": "Toggle Build Mode",
+  "th": "สลับโหมดสร้างฟรี"
+ },
+ "HuntingPlacementHUD_Label": {
+  "en": "Hunting",
+  "th": "การล่าสัตว์"
+ },
+ "InputInstruction_Clear_Add": {
+  "en": "Click and Drag to <color=#66DD66>SELECT</color> Objects To Clear",
+  "th": "คลิกและลากเพื่อ <color=#66DD66>เลือก</color> วัตถุที่ต้องการเคลียร์"
+ },
+ "InputInstruction_Clear_Remove": {
+  "en": "Click and Drag to <color=#DD6666>DESELECT</color> Objects to Clear",
+  "th": "คลิกและลากเพื่อ <color=#DD6666>ยกเลิกเลือก</color> วัตถุที่ต้องการเคลียร์"
+ },
+ "InputInstruction_Harvest_Add": {
+  "en": "Click and Drag to <color=#66DD66>SELECT</color> Harvestable Objects",
+  "th": "คลิกและลากเพื่อ <color=#66DD66>เลือก</color> วัตถุที่เก็บเกี่ยวได้"
+ },
+ "InputInstruction_Harvest_Remove": {
+  "en": "Click and Drag to <color=#DD6666>DESELECT</color> Harvestable Objects",
+  "th": "คลิกและลากเพื่อ <color=#DD6666>ยกเลิกเลือก</color> วัตถุที่เก็บเกี่ยวได้"
+ },
+ "InterfaceSettings_EnableControlsDisplay": {
+  "en": "Enable Controls Display",
+  "th": "เปิดใช้การแสดงการควบคุม"
+ },
+ "InterfaceSettings_EnableCriticalControlsDisplay": {
+  "en": "Enable Building Controls Display",
+  "th": "เปิดใช้การแสดงการควบคุมสิ่งก่อสร้าง"
+ },
+ "InterfaceSettings_OptimizeUIObjects": {
+  "en": "Optimize UI Objects",
+  "th": "เพิ่มประสิทธิภาพวัตถุ UI"
+ },
+ "InterfaceSettings_Title": {
+  "en": "Interface Settings",
+  "th": "ตั้งค่าอินเทอร์เฟซ"
+ },
+ "InterfaceSettings_WidgetScale": {
+  "en": "Widget Scale",
+  "th": "ขนาดวิดเจ็ต"
+ },
+ "InvaderUnit_Arbalest": {
+  "en": "Invader Arbalest",
+  "th": "ทหารหน้าไม้กลผู้รุกราน"
+ },
+ "InvaderUnit_Champion": {
+  "en": "Invader Champion",
+  "th": "นักรบชั้นเยี่ยมผู้รุกราน"
+ },
+ "InvaderUnit_Footman": {
+  "en": "Invader Footman",
+  "th": "ทหารราบผู้รุกราน"
+ },
+ "InvaderUnit_HeavyInfantry": {
+  "en": "Invader Heavy Infantry",
+  "th": "ทหารราบหนักผู้รุกราน"
+ },
+ "InvaderUnit_Horseman": {
+  "en": "Raider Heavy Cavalry",
+  "th": "ทหารม้าหนักของโจร"
+ },
+ "InvaderUnit_Pikeman": {
+  "en": "Invader Pikeman",
+  "th": "ทหารหอกผู้รุกราน"
+ },
+ "Invalid Location": {
+  "en": "Invalid Location",
+  "th": "ที่ตั้งไม่ถูกต้อง"
+ },
+ "InventoryPanel_ItemsNeeded": {
+  "en": "{0}: (-{1})",
+  "th": "{0}: (-{1})"
+ },
+ "InventoryPanel_ItemsNone": {
+  "en": "No items in {0} inventory.",
+  "th": "ไม่มีสิ่งของในคลัง {0}"
+ },
+ "InventoryPanel_ItemsOwned": {
+  "en": "{0}: {1}",
+  "th": "{0}: {1}"
+ },
+ "InventoryPanel_Public": {
+  "en": "public",
+  "th": "สาธารณะ"
+ },
+ "InventoryPanel_Resident": {
+  "en": "resident",
+  "th": "ผู้อยู่อาศัย"
+ },
+ "InventoryPanel_TitleText": {
+  "en": "Items in {0} inventory:",
+  "th": "สิ่งของในคลัง{0}:"
+ },
+ "Label_Hints": {
+  "en": "Hints",
+  "th": "คำใบ้"
+ },
+ "Label_Notifications": {
+  "en": "Notifications",
+  "th": "การแจ้งเตือน"
+ },
+ "Label_Seed": {
+  "en": "Seed:",
+  "th": "ซีด:"
+ },
+ "LanguageSettings_Title": {
+  "en": "Language Settings",
+  "th": "ตั้งค่าภาษา"
+ },
+ "Language_ChineseSimplified": {
+  "en": "简体中文",
+  "th": "จีนตัวย่อ"
+ },
+ "Language_ChineseTraditional": {
+  "en": "繁體中文",
+  "th": "จีนตัวเต็ม"
+ },
+ "Language_Czech": {
+  "en": "Čeština",
+  "th": "เช็ก"
+ },
+ "Language_English": {
+  "en": "English",
+  "th": "อังกฤษ"
+ },
+ "Language_French": {
+  "en": "Français",
+  "th": "ฝรั่งเศส"
+ },
+ "Language_German": {
+  "en": "Deutsch",
+  "th": "เยอรมัน"
+ },
+ "Language_Italian": {
+  "en": "Italiano",
+  "th": "อิตาลี"
+ },
+ "Language_Japanese": {
+  "en": "日本語",
+  "th": "ญี่ปุ่น"
+ },
+ "Language_Korean": {
+  "en": "한국어",
+  "th": "เกาหลี"
+ },
+ "Language_Polish": {
+  "en": "Polski",
+  "th": "โปแลนด์"
+ },
+ "Language_Portuguese": {
+  "en": "Português",
+  "th": "โปรตุเกส"
+ },
+ "Language_Russian": {
+  "en": "Русский",
+  "th": "รัสเซีย"
+ },
+ "Language_Spanish": {
+  "en": "Español",
+  "th": "สเปน"
+ },
+ "Language_Swedish": {
+  "en": "Svenska",
+  "th": "สวีเดน"
+ },
+ "Language_Ukrainian": {
+  "en": "Український",
+  "th": "ยูเครน"
+ },
+ "LivestockStatus_LackOfFood": {
+  "en": "Lack of Food: There is not enough fodder in this barn to sustain the herd. Add more to the barn's stores or send the herd to graze on wild fodder.",
+  "th": "ขาดอาหาร: อาหารสัตว์ในโรงวัวนี้มีไม่พอเลี้ยงฝูง เพิ่มอาหารสัตว์ในคลังของโรงวัว หรือส่งฝูงออกไปแทะเล็มพืชอาหารสัตว์ตามธรรมชาติ"
+ },
+ "LivestockStatus_Overpopulation": {
+  "en": "Overpopulation: You have too many cows in one barn.",
+  "th": "ฝูงแน่นเกินไป: มีวัวมากเกินไปในโรงวัวเดียว"
+ },
+ "LivestockStatus_WinterWeather": {
+  "en": "Winter Weather: All work and no play makes cows depressed.",
+  "th": "อากาศฤดูหนาว: เอาแต่ทำงานไม่มีเวลาเล่น ทำให้วัวซึมเศร้า"
+ },
+ "Livestock_HealthTooltip": {
+  "en": "Livestock Health Factors:",
+  "th": "ปัจจัยสุขภาพปศุสัตว์:"
+ },
+ "Livestock_HealthTooltip_FodderQuality": {
+  "en": "Low Fodder Quality",
+  "th": "คุณภาพอาหารสัตว์ต่ำ"
+ },
+ "Livestock_HealthTooltip_LackOfFood": {
+  "en": "Lack of Food",
+  "th": "ขาดอาหาร"
+ },
+ "Livestock_HealthTooltip_NotEnoughFoodForWinter": {
+  "en": "Need Winter Feedstock",
+  "th": "ต้องการอาหารสัตว์สำรองสำหรับฤดูหนาว"
+ },
+ "Livestock_HealthTooltip_Overpopulated": {
+  "en": "Overpopulated",
+  "th": "ฝูงแน่นเกินไป"
+ },
+ "Livestock_HealthTooltip_PoorDiet": {
+  "en": "Hunger",
+  "th": "ความหิว"
+ },
+ "Livestock_HealthTooltip_TooMuchWaste": {
+  "en": "Too Much Waste",
+  "th": "ของเสียมากเกินไป"
+ },
+ "LoadingScreen_DefaultText": {
+  "en": "Loading...",
+  "th": "กำลังโหลด..."
+ },
+ "LoadingScreen_Tip": {
+  "en": "Tip:",
+  "th": "เคล็ดลับ:"
+ },
+ "LuxuryTax": {
+  "en": "Luxury",
+  "th": "ของหรูหรา"
+ },
+ "MainMenu_Continue": {
+  "en": "Continue",
+  "th": "เล่นต่อ"
+ },
+ "MainMenu_KeybindsResetMessage": {
+  "en": "NOTE: With the v0.9.2 update, many new keybinds have been introduced. All existing keybinds have been reset to their default settings.",
+  "th": "หมายเหตุ: การอัปเดต v0.9.2 ได้เพิ่มคีย์ลัดใหม่จำนวนมาก คีย์ลัดเดิมทั้งหมดถูกรีเซ็ตกลับเป็นค่าเริ่มต้น"
+ },
+ "MainMenu_LanguageReload": {
+  "en": "The game client will have to restart to apply language settings.",
+  "th": "ต้องรีสตาร์ตไคลเอนต์เกมเพื่อให้การตั้งค่าภาษามีผล"
+ },
+ "MainMenu_LoadGame": {
+  "en": "Load Game",
+  "th": "โหลดเกม"
+ },
+ "MainMenu_MovingSavedGamesMessage_0": {
+  "en": "In order for the game to run, Farthest Frontier's data folder:\n\n<color=yellow>{0}</color>\n\nNeeds to be migrated to the following directory:\n\n<color=yellow>{1}</color>\n\nPress '{2}' to continue.",
+  "th": "เพื่อให้เกมทำงานได้ โฟลเดอร์ข้อมูลของ Farthest Frontier:\n\n<color=yellow>{0}</color>\n\nจำเป็นต้องย้ายไปยังไดเรกทอรีต่อไปนี้:\n\n<color=yellow>{1}</color>\n\nกด '{2}' เพื่อดำเนินการต่อ"
+ },
+ "MainMenu_MovingSavedGamesMessage_1": {
+  "en": "In order for the game to run, Farthest Frontier's data folder:\n\n<color=yellow>{0}</color>\n\nNeeds to be migrated to the following directory:\n\n<color=yellow>{1}</color>\n\nThere is not enough storage space at that location to contain your current data. Please make additional space or relocate the directory to another drive by right-clicking it and selecting Properties.\n\nPress '{2}' to exit.",
+  "th": "เพื่อให้เกมทำงานได้ โฟลเดอร์ข้อมูลของ Farthest Frontier:\n\n<color=yellow>{0}</color>\n\nจำเป็นต้องย้ายไปยังไดเรกทอรีต่อไปนี้:\n\n<color=yellow>{1}</color>\n\nพื้นที่จัดเก็บ ณ ตำแหน่งนั้นไม่เพียงพอสำหรับข้อมูลปัจจุบัน โปรดเพิ่มพื้นที่หรือย้ายไดเรกทอรีไปยังไดรฟ์อื่นโดยคลิกขวาที่ไดเรกทอรีแล้วเลือกคุณสมบัติ\n\nกด '{2}' เพื่อออกจากเกม"
+ },
+ "MainMenu_MovingSavedGamesMessage_2": {
+  "en": "Migration of Farthest Frontier's data folder to the following location, failed:\n\n<color=yellow>{0}</color>\n\nPlease verify that folder exists and you have permissions to write to it.\n\nPress '{1}' to exit.",
+  "th": "การย้ายโฟลเดอร์ข้อมูลของ Farthest Frontier ไปยังตำแหน่งต่อไปนี้ล้มเหลว:\n\n<color=yellow>{0}</color>\n\nโปรดตรวจสอบว่าโฟลเดอร์นั้นมีอยู่และมีสิทธิ์เขียนข้อมูลลงไป\n\nกด '{1}' เพื่อออกจากเกม"
+ },
+ "MainMenu_NewSettlement": {
+  "en": "New Settlement\n",
+  "th": "ตั้งถิ่นฐานใหม่\n"
+ },
+ "MainMenu_Random": {
+  "en": "Random",
+  "th": "สุ่ม"
+ },
+ "MainMenu_SelectMapType": {
+  "en": "Select Map Type:",
+  "th": "เลือกประเภทแผนที่:"
+ },
+ "MainMenu_ShowControls": {
+  "en": "Display Dynamic Keybinds",
+  "th": "แสดงคีย์ลัดแบบไดนามิก"
+ },
+ "MainMenu_WelcomeMessage_1": {
+  "en": "We hope you enjoy and we’ll see you on the frontier!",
+  "th": "หวังว่าจะสนุกไปด้วยกัน แล้วพบกันที่ชายแดน!"
+ },
+ "MainMenu_WelcomeMessage_2": {
+  "en": "We hope you enjoy and we’ll see you on the frontier!",
+  "th": "หวังว่าจะสนุกไปด้วยกัน แล้วพบกันที่ชายแดน!"
+ },
+ "MainMenu_WelcomeMesssage_0": {
+  "en": "Welcome to Farthest Frontier!\nWe are excited to share this early look at the game with you as we work towards a full release.\n\nPlease note that the Early Access version of the game is not content complete, and you may encounter bugs and possibly performance issues while playing. For assistance, and to report issues, please visit our forum:\n",
+  "th": "ยินดีต้อนรับสู่ Farthest Frontier!\nรู้สึกตื่นเต้นที่ได้แบ่งปันมุมมองแรกเริ่มของเกมให้ทุกคนได้ลอง ขณะที่การพัฒนากำลังมุ่งสู่การเปิดตัวเต็มรูปแบบ\n\nโปรดทราบว่าเวอร์ชัน Early Access ของเกมยังมีเนื้อหาไม่ครบถ้วน และอาจพบข้อบกพร่องหรือปัญหาด้านประสิทธิภาพระหว่างเล่น หากต้องการความช่วยเหลือหรือรายงานปัญหา โปรดเยี่ยมชมฟอรัม:\n"
+ },
+ "ManageBuildings": {
+  "en": "MANAGE",
+  "th": "จัดการ"
+ },
+ "ManageBuildingsDescription": {
+  "en": "\nDrag-select items to manage.\n\nHold <color=#66DD66>SHIFT</color> to deselect.\n\n",
+  "th": "\nลากเลือกสิ่งที่ต้องการจัดการ\n\nกด <color=#66DD66>SHIFT</color> ค้างไว้เพื่อยกเลิกการเลือก\n\n"
+ },
+ "ManageBuildingsRebuildCost": {
+  "en": "Rebuild Cost",
+  "th": "ค่าสร้างใหม่"
+ },
+ "ManageBuildingsUpgradeCost": {
+  "en": "Upgrade Cost",
+  "th": "ค่าอัปเกรด"
+ },
+ "ManageBuildings_PrioritizeSet_Text": {
+  "en": "Priority Set",
+  "th": "ตั้งลำดับความสำคัญแล้ว"
+ },
+ "ManageBuildings_SalvageConfirm_Text": {
+  "en": "Are you sure you want to salvage these structures?",
+  "th": "แน่ใจหรือไม่ว่าต้องการรื้อถอนสิ่งก่อสร้างเหล่านี้"
+ },
+ "ManageBuildings_SalvageConfirm_Title": {
+  "en": "Confirmation",
+  "th": "ยืนยัน"
+ },
+ "ManufactureSelectionPanel_EnableOrDisableProducedItems": {
+  "en": "Enable or disable produced items",
+  "th": "เปิดหรือปิดสินค้าที่จะผลิต"
+ },
+ "Manufacturing_CriticalSupply_MissingMaterials01": {
+  "en": "Production has stopped due to missing materials!",
+  "th": "การผลิตหยุดลงเพราะขาดวัสดุ!"
+ },
+ "Manufacturing_CriticalSupply_ToolTip01": {
+  "en": "Production stopped! This building is lacking either the workers or materials necessary to function.",
+  "th": "การผลิตหยุดลง! สิ่งก่อสร้างนี้ขาดแรงงานหรือวัสดุที่จำเป็นต่อการทำงาน"
+ },
+ "MaxKnowledgePoints_Academy": {
+  "en": "All possible discoveries have been made. Work has been halted at the Academy.",
+  "th": "ค้นพบสิ่งที่เป็นไปได้ทั้งหมดแล้ว สถาบันจึงหยุดดำเนินการ"
+ },
+ "MilitaryCompanyButton_Archers": {
+  "en": "Archers",
+  "th": "พลธนู"
+ },
+ "MilitaryCompanyButton_Cavalry": {
+  "en": "Cavalry",
+  "th": "ทหารม้า"
+ },
+ "MilitaryCompanyButton_Infantry": {
+  "en": "Infantry",
+  "th": "ทหารราบ"
+ },
+ "MilitaryCompanyButton_Units": {
+  "en": "Units",
+  "th": "หน่วย"
+ },
+ "MilitaryMonument_ChangeBannerButton": {
+  "en": "Change Banner",
+  "th": "เปลี่ยนธง"
+ },
+ "MilitaryMonument_Cooldown": {
+  "en": "Cooldown:",
+  "th": "คูลดาวน์:"
+ },
+ "MilitaryMonument_CooldownDays": {
+  "en": "{0} Days",
+  "th": "{0} วัน"
+ },
+ "MilitaryMonument_Damage": {
+  "en": "Damage:",
+  "th": "ความเสียหาย:"
+ },
+ "MilitaryMonument_EffectDescr_01": {
+  "en": "Taunted raiders become stronger with each of your victories",
+  "th": "โจรที่ถูกยั่วยุจะแข็งแกร่งขึ้นทุกครั้งที่มีชัยชนะ"
+ },
+ "MilitaryMonument_EffectDescr_02": {
+  "en": "Soldiers gain veterancy 100% faster",
+  "th": "ทหารได้รับความชำนาญเร็วขึ้น 100%"
+ },
+ "MilitaryMonument_EffectTitle_01": {
+  "en": "Escalating Conflict",
+  "th": "ความขัดแย้งที่ทวีความรุนแรง"
+ },
+ "MilitaryMonument_EffectTitle_02": {
+  "en": "Hardened by Strife",
+  "th": "หล่อหลอมด้วยศึกสงคราม"
+ },
+ "MilitaryMonument_Health": {
+  "en": "Health:",
+  "th": "สุขภาพ:"
+ },
+ "MilitaryMonument_RaidSize": {
+  "en": "Raid Size:",
+  "th": "ขนาดการปล้น:"
+ },
+ "MilitaryMonument_RaiderSpawnActive": {
+  "en": "Enemies are targeting the town, taunting is temporarily disabled",
+  "th": "ศัตรูกำลังมุ่งเป้าโจมตีเมือง การยั่วยุถูกปิดชั่วคราว"
+ },
+ "MilitaryMonument_TauntBtnText": {
+  "en": "Taunt Raiders",
+  "th": "ยั่วยุโจร"
+ },
+ "MilitaryMonument_Victories": {
+  "en": "Victories:",
+  "th": "ชัยชนะ:"
+ },
+ "MineralDeposit_Title": {
+  "en": "Mineral Deposit",
+  "th": "แหล่งแร่"
+ },
+ "MineralPlacement_Label": {
+  "en": "Minerals In Range",
+  "th": "แร่ในรัศมี"
+ },
+ "ModalRebuildStructure_Button_Clear": {
+  "en": "Clear",
+  "th": "รื้อ"
+ },
+ "ModalRebuildStructure_Button_Rebuild": {
+  "en": "Rebuild",
+  "th": "สร้างใหม่"
+ },
+ "ModalRebuildStructure_Text": {
+  "en": "Would you like to rebuild this {0} for {1}% of the cost?",
+  "th": "ต้องการสร้าง {0} นี้ใหม่โดยใช้ค่าใช้จ่าย {1}% ของราคาปกติหรือไม่"
+ },
+ "ModalRebuildStructure_Title": {
+  "en": "Rebuild Damaged {0}",
+  "th": "สร้าง {0} ที่เสียหายใหม่"
+ },
+ "ModalRuinsClear_DisbandCompany": {
+  "en": "Warning: Clearing this rubble will disband the military company. Do you still wish to clear it?",
+  "th": "คำเตือน: การรื้อซากปรักหักพังนี้จะทำให้กองทหารถูกยุบ ยังต้องการรื้อหรือไม่"
+ },
+ "Month": {
+  "en": "Month",
+  "th": "เดือน"
+ },
+ "Month_01": {
+  "en": "January",
+  "th": "มกราคม"
+ },
+ "Month_02": {
+  "en": "February",
+  "th": "กุมภาพันธ์"
+ },
+ "Month_03": {
+  "en": "March",
+  "th": "มีนาคม"
+ },
+ "Month_04": {
+  "en": "April",
+  "th": "เมษายน"
+ },
+ "Month_05": {
+  "en": "May",
+  "th": "พฤษภาคม"
+ },
+ "Month_06": {
+  "en": "June",
+  "th": "มิถุนายน"
+ },
+ "Month_07": {
+  "en": "July",
+  "th": "กรกฎาคม"
+ },
+ "Month_08": {
+  "en": "August",
+  "th": "สิงหาคม"
+ },
+ "Month_09": {
+  "en": "September",
+  "th": "กันยายน"
+ },
+ "Month_10": {
+  "en": "October",
+  "th": "ตุลาคม"
+ },
+ "Month_11": {
+  "en": "November",
+  "th": "พฤศจิกายน"
+ },
+ "Month_12": {
+  "en": "December",
+  "th": "ธันวาคม"
+ },
+ "Months": {
+  "en": "months",
+  "th": "เดือน"
+ },
+ "MoveMobileBuildingControl_MoveLabel": {
+  "en": "Move",
+  "th": "ย้าย"
+ },
+ "Overlay_Animal": {
+  "en": "Show/Hide Chicken/Cow/Horse Grazing Overlay",
+  "th": "แสดง/ซ่อนโอเวอร์เลย์การแทะเล็มของไก่/วัว/ม้า"
+ },
+ "Overlay_Cropfield": {
+  "en": "Show/Hide Crop Fertility Overlay",
+  "th": "แสดง/ซ่อนโอเวอร์เลย์ความอุดมสมบูรณ์ของพืชผล"
+ },
+ "Overlay_Desirability": {
+  "en": "Show/Hide Desirability Overlay",
+  "th": "แสดง/ซ่อนโอเวอร์เลย์ความน่าอยู่"
+ },
+ "Overlay_FruitTree": {
+  "en": "Show/Hide Fruit Tree Fertility Overlay",
+  "th": "แสดง/ซ่อนโอเวอร์เลย์ความอุดมสมบูรณ์ของไม้ผล"
+ },
+ "Overlay_Goat": {
+  "en": "Show/Hide Goat Grazing Overlay",
+  "th": "แสดง/ซ่อนโอเวอร์เลย์การแทะเล็มของแพะ"
+ },
+ "Overlay_Water": {
+  "en": "Show/Hide Ground Water Overlay",
+  "th": "แสดง/ซ่อนโอเวอร์เลย์น้ำใต้ดิน"
+ },
+ "PlaceableHUDUI_AltForDetails": {
+  "en": "Hold [<color=green>Alt</color>] For Details",
+  "th": "กด [<color=green>Alt</color>] ค้างเพื่อดูรายละเอียด"
+ },
+ "PlaceableHUDUI_PerBeer": {
+  "en": "Per Beer",
+  "th": "ต่อเบียร์"
+ },
+ "PlaceableHUDUI_TaxesTitle": {
+  "en": "Income:",
+  "th": "รายได้:"
+ },
+ "PlacementHUD_FodderBonus": {
+  "en": "Fodder Bonus:",
+  "th": "โบนัสอาหารสัตว์:"
+ },
+ "PlacementHUD_ForagingSources": {
+  "en": "Foraging Sources",
+  "th": "แหล่งเก็บของป่า"
+ },
+ "PlacementHUD_HoneyBonus": {
+  "en": "Honey Bonus:",
+  "th": "โบนัสน้ำผึ้ง:"
+ },
+ "PlacementHUD_HuntingAndFishing": {
+  "en": "Hunting/Fishing",
+  "th": "ล่าสัตว์/ตกปลา"
+ },
+ "PlacementHUD_MineralsInRange": {
+  "en": "Minerals In Range",
+  "th": "แร่ในรัศมี"
+ },
+ "PlacementHUD_WaterBonus": {
+  "en": "Water Bonus:",
+  "th": "โบนัสน้ำ:"
+ },
+ "Policies_Civic": {
+  "en": "Civic",
+  "th": "พลเรือน"
+ },
+ "Policies_Military": {
+  "en": "Military",
+  "th": "การทหาร"
+ },
+ "Policies_Production": {
+  "en": "Production",
+  "th": "การผลิต"
+ },
+ "Policies_Title": {
+  "en": "Policies",
+  "th": "นโยบาย"
+ },
+ "Policy_01": {
+  "en": "Intensive Animal Farming",
+  "th": "การเลี้ยงสัตว์แบบเข้มข้น"
+ },
+ "Policy_02": {
+  "en": "Convenience Tax",
+  "th": "ภาษีอำนวยความสะดวก"
+ },
+ "Policy_03": {
+  "en": "Overseeding",
+  "th": "การหว่านเมล็ดทับ"
+ },
+ "Policy_04": {
+  "en": "Extended Shifts",
+  "th": "กะทำงานนานขึ้น"
+ },
+ "Policy_05": {
+  "en": "Prohibition",
+  "th": "การห้ามสุรา"
+ },
+ "Policy_06": {
+  "en": "Coal-Fired Stoves",
+  "th": "เตาถ่านหิน"
+ },
+ "Policy_07": {
+  "en": "Rationing",
+  "th": "การปันส่วน"
+ },
+ "Policy_08": {
+  "en": "Commerce Negotiations",
+  "th": "การเจรจาการค้า"
+ },
+ "Policy_09": {
+  "en": "Minutemen",
+  "th": "ทหารอาสาฉุกเฉิน"
+ },
+ "Policy_10": {
+  "en": "Conscription",
+  "th": "การเกณฑ์ทหาร"
+ },
+ "Policy_11": {
+  "en": "Munitions Distribution",
+  "th": "การแจกจ่ายอาวุธ"
+ },
+ "Policy_Cooldown": {
+  "en": "Cooldown: {0} Months",
+  "th": "คูลดาวน์: {0} เดือน"
+ },
+ "Policy_DescriptionOverride_01": {
+  "en": "Barns and Chicken Coops generate {0}% more meat, but animal health is reduced by {1}%.",
+  "th": "โรงวัวและเล้าไก่ให้เนื้อเพิ่มขึ้น {0}% แต่สุขภาพสัตว์ลดลง {1}%"
+ },
+ "Policy_DescriptionOverride_02": {
+  "en": "Markets generate {0}% additional taxes, but town happiness is reduced by {1}%.",
+  "th": "ตลาดสร้างรายได้ภาษีเพิ่มขึ้น {0}% แต่ความสุขของเมืองลดลง {1}%"
+ },
+ "Policy_DescriptionOverride_03": {
+  "en": "Crop yields are increased by {0}%, but fertility reduction from crops is increased by {1}%.",
+  "th": "ผลผลิตพืชเพิ่มขึ้น {0}% แต่การลดลงของความอุดมสมบูรณ์จากพืชผลเพิ่มขึ้น {1}%"
+ },
+ "Policy_DescriptionOverride_04": {
+  "en": "Production Speed is increased by {0}%, but chance to incur injuries is increased by {1}% and town happiness reduced by {2}%.",
+  "th": "ความเร็วในการผลิตเพิ่มขึ้น {0}% แต่โอกาสเกิดการบาดเจ็บเพิ่มขึ้น {1}% และความสุขของเมืองลดลง {2}%"
+ },
+ "Policy_DescriptionOverride_05": {
+  "en": "Villagers are {0}% less likely to get drunk, but town happiness is reduced by {1}%.",
+  "th": "ชาวบ้านมีโอกาสเมาเหล้าน้อยลง {0}% แต่ความสุขของเมืองลดลง {1}%"
+ },
+ "Policy_DescriptionOverride_06": {
+  "en": "Shelters can use Coal instead of Firewood for heating. If toggled off, only firewood is used.",
+  "th": "ที่พักสามารถใช้ถ่านหินแทนฟืนเพื่อให้ความร้อน หากปิดการทำงาน จะใช้เฉพาะฟืนเท่านั้น"
+ },
+ "Policy_DescriptionOverride_07": {
+  "en": "Villagers consume {0}% less food, but town happiness is reduced by {1}%.",
+  "th": "ชาวบ้านบริโภคอาหารน้อยลง {0}% แต่ความสุขของเมืองลดลง {1}%"
+ },
+ "Policy_DescriptionOverride_08": {
+  "en": "Merchants carry {0}% more gold, but they pay {1}% less for goods.",
+  "th": "พ่อค้ามีทองเพิ่มขึ้น {0}% แต่จ่ายซื้อสินค้าลดลง {1}%"
+ },
+ "Policy_DescriptionOverride_09": {
+  "en": "Lookout towers can hold +{0} additional guard(s), but their upkeep is increased by {1}%.",
+  "th": "หอคอยสังเกตการณ์รับทหารยามเพิ่มได้ +{0} นาย แต่ค่าดูแลเพิ่มขึ้น {1}%"
+ },
+ "Policy_DescriptionOverride_10": {
+  "en": "Soldier recruitment costs are reduced by {0}%, but town happiness is reduced by {1}%.",
+  "th": "ค่าเกณฑ์ทหารลดลง {0}% แต่ความสุขของเมืองลดลง {1}%"
+ },
+ "Policy_DescriptionOverride_11": {
+  "en": "Hunters and Guards can use crossbows. If toggled off, crossbows are military only.",
+  "th": "นายพรานและทหารยามสามารถใช้หน้าไม้ได้ หากปิดไว้ หน้าไม้จะใช้ได้เฉพาะฝ่ายทหาร"
+ },
+ "Policy_LockedByTechTree": {
+  "en": "This policy can be unlocked within the Tech Tree",
+  "th": "นโยบายนี้ปลดล็อกได้ในผังเทคโนโลยี"
+ },
+ "Pronoun_He": {
+  "en": "he",
+  "th": "เขา"
+ },
+ "Pronoun_Object_Her": {
+  "en": "her",
+  "th": "เธอ"
+ },
+ "Pronoun_Object_Him": {
+  "en": "him",
+  "th": "เขา"
+ },
+ "Pronoun_Possessive_Hers": {
+  "en": "hers",
+  "th": "ของเธอ"
+ },
+ "Pronoun_Possessive_His": {
+  "en": "his",
+  "th": "ของเขา"
+ },
+ "Pronoun_She": {
+  "en": "she",
+  "th": "เธอ"
+ },
+ "RaiderUnit_Archer": {
+  "en": "Raider Archer",
+  "th": "พลธนูโจร"
+ },
+ "RaiderUnit_Armored": {
+  "en": "Raider Shieldbearer",
+  "th": "ทหารถือโล่โจร"
+ },
+ "RaiderUnit_Brawler": {
+  "en": "Raider Brawler",
+  "th": "นักตะลุมบอนโจร"
+ },
+ "RaiderUnit_Champion": {
+  "en": "Raider Warmaster",
+  "th": "จอมทัพโจร"
+ },
+ "RaiderUnit_Elite": {
+  "en": "Raider Clansman",
+  "th": "สมาชิกเผ่าโจร"
+ },
+ "RaiderUnit_Horseman": {
+  "en": "Raider Horseman",
+  "th": "พลขี่ม้าโจร"
+ },
+ "RaiderUnit_Pikeman": {
+  "en": "Raider Pikeman",
+  "th": "ทหารหอกโจร"
+ },
+ "RaiderUnit_Thief": {
+  "en": "Raider Thief",
+  "th": "โจรขโมย"
+ },
+ "RaiderUnit_Warrior": {
+  "en": "Raider Warrior",
+  "th": "นักรบโจร"
+ },
+ "RationLevelDropdown_RationLevel": {
+  "en": "Ration {0}",
+  "th": "ปันส่วน {0}"
+ },
+ "RealWorldSeasonString": {
+  "en": "{0} {1} - Year {2}",
+  "th": "{0} {1} - ปี {2}"
+ },
+ "RecurringExpense_Frequency_Daily": {
+  "en": "Daily Cost:",
+  "th": "ค่าใช้จ่ายรายวัน:"
+ },
+ "RecurringExpense_Frequency_Monthly": {
+  "en": "Monthly Cost:",
+  "th": "ค่าใช้จ่ายรายเดือน:"
+ },
+ "RecurringExpense_Frequency_Yearly": {
+  "en": "Yearly Cost:",
+  "th": "ค่าใช้จ่ายรายปี:"
+ },
+ "ResidencePanel_DesirabilityLabel": {
+  "en": "Desirability",
+  "th": "ความน่าอยู่"
+ },
+ "ResidencePanel_FirewoodLabel": {
+  "en": "Firewood",
+  "th": "ฟืน"
+ },
+ "ResidencePanel_FoodLabel": {
+  "en": "Food",
+  "th": "อาหาร"
+ },
+ "ResidencePanel_GarrisonedVillager": {
+  "en": "Garrisoned Villagers:",
+  "th": "ชาวบ้านที่ประจำการ:"
+ },
+ "ResidencePanel_LuxuryItemsLabel": {
+  "en": "Luxury Items",
+  "th": "ของหรูหรา"
+ },
+ "ResidencePanel_StockerLabel": {
+  "en": "Stocker",
+  "th": "คนเติมของ"
+ },
+ "ResidentDiseaseTooltip_Contagious": {
+  "en": "Contagious",
+  "th": "ติดต่อได้"
+ },
+ "ResidentDiseaseTooltip_Noncontagious": {
+  "en": "Non-Contagious",
+  "th": "ไม่ติดต่อ"
+ },
+ "ResidentPanel_N": {
+  "en": "N",
+  "th": "N"
+ },
+ "ResidentPanel_NoResidentsLabel": {
+  "en": "No residents live here.",
+  "th": "ไม่มีผู้อยู่อาศัยในที่นี้"
+ },
+ "ResidentPanel_ResidentStatusInside": {
+  "en": "[exp: {0}, coat: {1}]",
+  "th": "[ภาวะหนาว: {0}, เสื้อกันหนาว: {1}]"
+ },
+ "ResidentPanel_ResidentStatusOutside": {
+  "en": "[outside]",
+  "th": "[นอกอาคาร]"
+ },
+ "ResidentPanel_ResidentValue": {
+  "en": "{0}{1} {2}",
+  "th": "{0}{1} {2}"
+ },
+ "ResidentPanel_ResidentsLabel": {
+  "en": "Residents:",
+  "th": "ผู้อยู่อาศัย:"
+ },
+ "ResidentPanel_UnfilledResident": {
+  "en": "Unfilled",
+  "th": "ว่าง"
+ },
+ "ResidentPanel_UserDisabledResident": {
+  "en": "Slot Disabled",
+  "th": "ช่องถูกปิดใช้งาน"
+ },
+ "ResidentPanel_Y": {
+  "en": "Y",
+  "th": "Y"
+ },
+ "Resource Production": {
+  "en": "Resource Production",
+  "th": "การผลิตทรัพยากร"
+ },
+ "ResourcesHUD_AgeBrackets": {
+  "en": "Age Brackets:",
+  "th": "ช่วงอายุ:"
+ },
+ "ResourcesHUD_ConvalescingCount": {
+  "en": "Convalescing:",
+  "th": "กำลังพักฟื้น:"
+ },
+ "ResourcesHUD_Diet": {
+  "en": "Diet:",
+  "th": "โภชนาการ:"
+ },
+ "ResourcesHUD_Endurance": {
+  "en": "Endurance:",
+  "th": "ความทนทาน:"
+ },
+ "ResourcesHUD_Exposure": {
+  "en": "Exposure:",
+  "th": "ภาวะหนาวเกิน:"
+ },
+ "ResourcesHUD_FitToWorkCount": {
+  "en": "Fit to work:",
+  "th": "พร้อมทำงาน:"
+ },
+ "ResourcesHUD_FoodLeft": {
+  "en": "Months of Food in Public Storage:",
+  "th": "จำนวนเดือนของอาหารในคลังสาธารณะ:"
+ },
+ "ResourcesHUD_Happiness": {
+  "en": "Happiness:",
+  "th": "ความสุข:"
+ },
+ "ResourcesHUD_Health": {
+  "en": "Health:",
+  "th": "สุขภาพ:"
+ },
+ "ResourcesHUD_HousingCount": {
+  "en": "Housing count:",
+  "th": "จำนวนที่อยู่อาศัย:"
+ },
+ "ResourcesHUD_PctEducated": {
+  "en": "Educated:",
+  "th": "มีการศึกษา:"
+ },
+ "ResourcesHUD_PctHasTool": {
+  "en": "Has Tools:",
+  "th": "มีเครื่องมือ:"
+ },
+ "ResourcesHUD_TotalFood": {
+  "en": "Total food:",
+  "th": "อาหารทั้งหมด:"
+ },
+ "ResourcesHUD_TownStatusAverages": {
+  "en": "Town status averages:",
+  "th": "ค่าเฉลี่ยสถานะเมือง:"
+ },
+ "ResourcesHUD_VillagerCount": {
+  "en": "Villager count:",
+  "th": "จำนวนชาวบ้าน:"
+ },
+ "ResourcesToolTip_Brick": {
+  "en": "Brick",
+  "th": "อิฐ"
+ },
+ "ResourcesToolTip_Clay": {
+  "en": "Clay",
+  "th": "ดินเหนียว"
+ },
+ "ResourcesToolTip_Firewood": {
+  "en": "Firewood",
+  "th": "ฟืน"
+ },
+ "ResourcesToolTip_GoldChange": {
+  "en": "Monthly Gold Report",
+  "th": "รายงานทองรายเดือน"
+ },
+ "ResourcesToolTip_GoldIngot": {
+  "en": "Gold",
+  "th": "ทอง"
+ },
+ "ResourcesToolTip_Logs": {
+  "en": "Logs",
+  "th": "ท่อนไม้"
+ },
+ "ResourcesToolTip_OneTime": {
+  "en": "One time:",
+  "th": "ครั้งเดียว:"
+ },
+ "ResourcesToolTip_Planks": {
+  "en": "Wood Planks",
+  "th": "แผ่นไม้"
+ },
+ "ResourcesToolTip_Recurring": {
+  "en": "Recurring:",
+  "th": "ต่อเนื่อง:"
+ },
+ "ResourcesToolTip_Stone": {
+  "en": "Stone",
+  "th": "หิน"
+ },
+ "Resourceswindow_Title": {
+  "en": "Settlement Items",
+  "th": "ไอเทมในถิ่นฐาน"
+ },
+ "RoadManager_Begin": {
+  "en": "Click terrain to begin a new road, right-click to cancel.",
+  "th": "คลิกภูมิประเทศเพื่อเริ่มถนนสายใหม่ คลิกขวาเพื่อยกเลิก"
+ },
+ "RoadManager_Click_To_Start": {
+  "en": "Click to start road.",
+  "th": "คลิกเพื่อเริ่มถนน"
+ },
+ "RoadManager_Finish": {
+  "en": "Click to finish road, right-click to cancel.\nHold <color=#66DD66>SHIFT</color> for straight roads.",
+  "th": "คลิกเพื่อจบถนน คลิกขวาเพื่อยกเลิก\nกด <color=#66DD66>SHIFT</color> ค้างไว้เพื่อสร้างถนนเส้นตรง"
+ },
+ "RoadManager_Initial_Move": {
+  "en": "Move mouse to extend road.",
+  "th": "เลื่อนเมาส์เพื่อต่อถนน"
+ },
+ "RoadManager_Invalid_Body": {
+  "en": "<color=#DD6666>Invalid placement (body).</color>",
+  "th": "<color=#DD6666>วางตำแหน่งไม่ได้ (ช่วงกลาง)</color>"
+ },
+ "RoadManager_Invalid_Endpoint": {
+  "en": "<color=#DD6666>Invalid placement (endpoint).</color>",
+  "th": "<color=#DD6666>วางตำแหน่งไม่ได้ (จุดปลาย)</color>"
+ },
+ "RoadManager_Terrain_Too_Steep": {
+  "en": "<color=#DD6666>Invalid placement (terrain too steep).</color>",
+  "th": "<color=#DD6666>วางตำแหน่งไม่ได้ (ภูมิประเทศลาดชันเกินไป)</color>"
+ },
+ "RoadManager_Title": {
+  "en": "Place Road",
+  "th": "วางถนน"
+ },
+ "RoadManager_Too_Long": {
+  "en": "<color=#DD6666>Road is too long.</color>",
+  "th": "<color=#DD6666>ถนนยาวเกินไป</color>"
+ },
+ "RoadManager_Too_Short": {
+  "en": "<color=#DD6666>Road is too short.</color>",
+  "th": "<color=#DD6666>ถนนสั้นเกินไป</color>"
+ },
+ "RuinsPanel_Clear": {
+  "en": "Clear",
+  "th": "เคลียร์"
+ },
+ "RuinsPanel_Destroyed": {
+  "en": "Destroyed",
+  "th": "ถูกทำลาย"
+ },
+ "RuinsPanel_Rebuild": {
+  "en": "Rebuild",
+  "th": "สร้างใหม่"
+ },
+ "SaveGameMetaData": {
+  "en": "Name: {0}\nSeed: {1}\nVillagers: {2:N0}\nYear {3:N0}\nTotal Play Time: {4:N0}h{5:N0}m\n{6}",
+  "th": "ชื่อ: {0}\nซีด: {1}\nชาวบ้าน: {2:N0}\nปี {3:N0}\nเวลาเล่นทั้งหมด: {4:N0} h {5:N0} m\n{6}"
+ },
+ "SaveGameVersion": {
+  "en": "Ver: {0}",
+  "th": "เวอร์ชัน: {0}"
+ },
+ "Season_Autumn": {
+  "en": "Autumn",
+  "th": "ฤดูใบไม้ร่วง"
+ },
+ "Season_Spring": {
+  "en": "Spring",
+  "th": "ฤดูใบไม้ผลิ"
+ },
+ "Season_Summer": {
+  "en": "Summer",
+  "th": "ฤดูร้อน"
+ },
+ "Season_Winter": {
+  "en": "Winter",
+  "th": "ฤดูหนาว"
+ },
+ "SelectSoldier_All": {
+  "en": "Select All Military Units",
+  "th": "เลือกหน่วยทั้งหมด"
+ },
+ "SelectSoldier_Cavalry": {
+  "en": "Select Cavalry Units",
+  "th": "เลือกหน่วยม้า"
+ },
+ "SelectSoldier_Infantry": {
+  "en": "Select Infantry Units",
+  "th": "เลือกหน่วยราบ"
+ },
+ "SelectSoldier_Ranged": {
+  "en": "Select Archer Units",
+  "th": "เลือกหน่วยพลธนู"
+ },
+ "SelectionMode_Berries": {
+  "en": "Berries",
+  "th": "เบอร์รี"
+ },
+ "SelectionMode_Buildings": {
+  "en": "Buildings",
+  "th": "สิ่งก่อสร้าง"
+ },
+ "SelectionMode_Bushes": {
+  "en": "Bushes",
+  "th": "พุ่มไม้"
+ },
+ "SelectionMode_Clay": {
+  "en": "Clay",
+  "th": "ดินเหนียว"
+ },
+ "SelectionMode_Decorations": {
+  "en": "Decorations",
+  "th": "ของตกแต่ง"
+ },
+ "SelectionMode_Plazas": {
+  "en": "Plazas",
+  "th": "ลานกว้าง"
+ },
+ "SelectionMode_Roads": {
+  "en": "Roads",
+  "th": "ถนน"
+ },
+ "SelectionMode_Shelters": {
+  "en": "Shelters",
+  "th": "ที่พัก"
+ },
+ "SelectionMode_Stones": {
+  "en": "Stones",
+  "th": "หิน"
+ },
+ "SelectionMode_Towers": {
+  "en": "Towers",
+  "th": "หอคอย"
+ },
+ "SelectionMode_Trees": {
+  "en": "Trees",
+  "th": "ต้นไม้"
+ },
+ "SelectionMode_Unknown": {
+  "en": "Unknown",
+  "th": "ไม่ทราบ"
+ },
+ "SelectionMode_Walls": {
+  "en": "Walls",
+  "th": "กำแพง"
+ },
+ "SoilBonus": {
+  "en": "Soil Mixture (Clay/Sand)",
+  "th": "ส่วนผสมดิน (ดินเหนียว/ทราย)"
+ },
+ "SoldierCategory_Cavalry": {
+  "en": "Cavalry",
+  "th": "ทหารม้า"
+ },
+ "SoldierCategory_Infantry": {
+  "en": "Infantry",
+  "th": "ทหารราบ"
+ },
+ "SoldierCategory_Siege": {
+  "en": "Siege",
+  "th": "เครื่องล้อม"
+ },
+ "SoldierCategory_Units": {
+  "en": "Units",
+  "th": "หน่วย"
+ },
+ "SoldierManagement_ArmorTypeAdded": {
+  "en": "Able to equip {0}",
+  "th": "สามารถติดตั้ง {0}"
+ },
+ "SoldierManagement_ButtonText_Train": {
+  "en": "Train",
+  "th": "ฝึก"
+ },
+ "SoldierManagement_Patrolling": {
+  "en": "Patrolling",
+  "th": "กำลังลาดตระเวน"
+ },
+ "SoldierManagement_Title": {
+  "en": "Military Companies",
+  "th": "กองทหาร"
+ },
+ "SoldierManagement_TrainFailureReason_Capacity": {
+  "en": "The town is at capacity for this unit type",
+  "th": "เมืองมีหน่วยประเภทนี้ถึงขีดจำกัดแล้ว"
+ },
+ "SoldierManagement_TrainFailureReason_Gold": {
+  "en": "More gold is needed to train this unit",
+  "th": "ต้องใช้ทองเพิ่มเพื่อฝึกหน่วยนี้"
+ },
+ "SoldierManagement_TrainFailureReason_NotEnoughHorses": {
+  "en": "Not enough horses",
+  "th": "ม้าไม่เพียงพอ"
+ },
+ "SoldierManagement_TrainFailureReason_NotEnoughVillagers": {
+  "en": "Not enough villagers are available for training",
+  "th": "ชาวบ้านไม่เพียงพอสำหรับการฝึก"
+ },
+ "SoldierManagement_TrainFailureReason_Stables": {
+  "en": "There are no horses available for this unit to be trained",
+  "th": "ไม่มีม้าสำหรับฝึกหน่วยนี้"
+ },
+ "SoldierManagement_TrainFailureReason_TrainingBuilding": {
+  "en": "A {0} is required in order to train this unit",
+  "th": "ต้องมี {0} เพื่อฝึกหน่วยนี้"
+ },
+ "SoldierStance_Defensive": {
+  "en": "Defensive Stance",
+  "th": "ท่าตั้งรับ"
+ },
+ "SoldierStance_Hold": {
+  "en": "Hold Position",
+  "th": "ยึดตำแหน่ง"
+ },
+ "SoldierStance_Offensive": {
+  "en": "Offensive Stance",
+  "th": "ท่าบุก"
+ },
+ "SoldierStance_Retreat": {
+  "en": "Retreat to Garrison",
+  "th": "ถอยกลับกองทหารรักษาการณ์"
+ },
+ "SoldierType_Archer": {
+  "en": "Archer",
+  "th": "พลธนู"
+ },
+ "SoldierType_Archer_Desc": {
+  "en": "Ranged infantry unit.\n\nCan equip bows and crossbows and carries additional arrows.",
+  "th": "หน่วยราบระยะไกล\n\nสามารถติดตั้งธนูและหน้าไม้ พร้อมพกลูกธนูเพิ่มเติม"
+ },
+ "SoldierType_Archer_DescUpgraded": {
+  "en": "Ranged infantry unit.\n\nCan equip bows, crossbows, and hauberks and carries additional arrows.",
+  "th": "หน่วยราบระยะไกล\n\nสามารถติดตั้งธนู หน้าไม้ และเสื้อเกราะโซ่ พร้อมพกลูกธนูเพิ่มเติม"
+ },
+ "SoldierType_Archer_Plural": {
+  "en": "Archers",
+  "th": "พลธนู"
+ },
+ "SoldierType_Catapult": {
+  "en": "Catapult",
+  "th": "เครื่องยิงหิน"
+ },
+ "SoldierType_Catapult_Desc": {
+  "en": "Long range siege weapon capable of causing devastation in an area, but fires slowly.",
+  "th": "อาวุธล้อมระยะไกลที่สร้างความเสียหายเป็นวงกว้างได้ แต่ยิงช้า"
+ },
+ "SoldierType_HeavyInfantry": {
+  "en": "Heavy Infantry",
+  "th": "ทหารราบหนัก"
+ },
+ "SoldierType_HeavyInfantry_Desc": {
+  "en": "Heavy melee infantry unit.\n\nCan equip weapons, heavy weapons, hauberks, platemail, and shields.",
+  "th": "หน่วยราบระยะประชิดขนาดหนัก\n\nสามารถติดตั้งอาวุธ อาวุธหนัก เสื้อเกราะโซ่ เกราะแผ่นเหล็ก และโล่"
+ },
+ "SoldierType_Horseman": {
+  "en": "Horseman",
+  "th": "พลขี่ม้า"
+ },
+ "SoldierType_Horseman_Desc": {
+  "en": "Fast cavalry unit that excels at closing the distance to enemy archers and catapults.\n\nCan equip weapons, shields, and hauberks.",
+  "th": "หน่วยม้าที่รวดเร็ว โดดเด่นในการเข้าประชิดพลธนูและเครื่องยิงหินของศัตรู\n\nสามารถติดตั้งอาวุธ โล่ และเสื้อเกราะโซ่"
+ },
+ "SoldierType_Horseman_Plural": {
+  "en": "Horsemen",
+  "th": "พลขี่ม้า"
+ },
+ "SoldierType_Lancer": {
+  "en": "Lancer",
+  "th": "ทหารม้าหอก"
+ },
+ "SoldierType_Lancer_Desc": {
+  "en": "Powerful cavalry unit that excels at shattering enemy ranks. Slower and heavier armored than Horsemen.\n\nCan equip weapons, heavy weapons, hauberks, and platemail.",
+  "th": "หน่วยม้าทรงพลัง โดดเด่นในการทำลายแนวรบของศัตรู ช้ากว่าและสวมเกราะหนักกว่าพลขี่ม้า\n\nสามารถติดตั้งอาวุธ อาวุธหนัก เสื้อเกราะโซ่ และเกราะแผ่นเหล็ก"
+ },
+ "SoldierType_Lancer_Plural": {
+  "en": "Lancers",
+  "th": "ทหารม้าหอก"
+ },
+ "SoldierType_LightInfantry": {
+  "en": "Light Infantry",
+  "th": "ทหารราบเบา"
+ },
+ "SoldierType_LightInfantry_Desc": {
+  "en": "Basic melee infantry unit.\n\nCan equip weapons, hauberks, and shields.",
+  "th": "หน่วยราบระยะประชิดพื้นฐาน\n\nสามารถติดตั้งอาวุธ เสื้อเกราะโซ่ และโล่"
+ },
+ "SoldierType_Pikeman": {
+  "en": "Pikeman",
+  "th": "ทหารหอก"
+ },
+ "SoldierType_Pikeman_Desc": {
+  "en": "Specialized melee infantry unit that excels against enemy cavalry.\n\nCan equip weapons, heavy weapons, hauberks, and platemail. Cannot equip shields.",
+  "th": "หน่วยราบระยะประชิดเฉพาะทาง โดดเด่นในการต่อกรกับทหารม้าศัตรู\n\nสามารถติดตั้งอาวุธ อาวุธหนัก เสื้อเกราะโซ่ และเกราะแผ่นเหล็ก แต่ไม่สามารถติดตั้งโล่"
+ },
+ "SoldierType_Pikeman_Plural": {
+  "en": "Pikemen",
+  "th": "ทหารหอก"
+ },
+ "SpeedControls_Desc": {
+  "en": "Reduce the game speed for toggled events.",
+  "th": "ลดความเร็วเกมสำหรับเหตุการณ์ที่เปิดใช้ไว้"
+ },
+ "SpeedControls_Title": {
+  "en": "Speed Controls",
+  "th": "ควบคุมความเร็ว"
+ },
+ "SplineRoadToolTip_BuildCostLabel": {
+  "en": "Cost per 100m: {0} work +",
+  "th": "ค่าใช้จ่ายต่อ 100m: {0} แรงงาน +"
+ },
+ "SquareMeters": {
+  "en": "sq. meters",
+  "th": "sq. meters"
+ },
+ "StartScenario_Confirm": {
+  "en": "Confirm",
+  "th": "ยืนยัน"
+ },
+ "StartScenario_ScoutingFinished": {
+  "en": "<size=22><color=#C6AD8B>~ We've finished scouting the surrounding area ~</color></size>\n\nSurvey the land your villagers have explored and choose a promising site to construct your town center. \n\nIt's important to choose a location that's near the resources you'll need to build a successful settlement. Things like clay, iron ore, and potential food sources.",
+  "th": "<size=22><color=#C6AD8B>~ การสำรวจพื้นที่โดยรอบเสร็จสิ้นแล้ว ~</color></size>\n\nตรวจดูผืนดินที่ชาวบ้านสำรวจไว้แล้ว และเลือกทำเลที่มีศักยภาพเพื่อสร้างที่ทำการเมือง \n\nการเลือกที่ตั้งที่ใกล้ทรัพยากรซึ่งจำเป็นต่อการตั้งถิ่นฐานให้สำเร็จนั้นสำคัญมาก ทั้งดินเหนียว แร่เหล็ก และแหล่งอาหารที่เป็นไปได้"
+ },
+ "Steam_LaunchError": {
+  "en": "Launch Error",
+  "th": "ข้อผิดพลาดในการเปิดเกม"
+ },
+ "Steam_LaunchErrorDetails": {
+  "en": "Please launch Farthest Frontier via your Steam client.",
+  "th": "โปรดเปิด Farthest Frontier ผ่านแอป Steam"
+ },
+ "StorageHUDUI_LowInventorySpaceTitle": {
+  "en": "Low Inventory Space",
+  "th": "พื้นที่เก็บของเหลือน้อย"
+ },
+ "StrategicPlanningBonus": {
+  "en": "Location Desirability",
+  "th": "ความน่าอยู่ของทำเล"
+ },
+ "SubSeason_Early": {
+  "en": "Early",
+  "th": "ต้น"
+ },
+ "SubSeason_Late": {
+  "en": "Late",
+  "th": "ปลาย"
+ },
+ "SubSeason_Mid": {
+  "en": "Mid",
+  "th": "กลาง"
+ },
+ "TaskTypeDisplayName_Logistics": {
+  "en": "Planning Deliveries",
+  "th": "วางแผนการจัดส่ง"
+ },
+ "TaskTypeDisplayName_ParkWagon": {
+  "en": "Parking Wagon",
+  "th": "จอดเกวียน"
+ },
+ "Toggle_Overlays": {
+  "en": "Overlay Controls",
+  "th": "ควบคุมโอเวอร์เลย์"
+ },
+ "ToolbarBottomLeft_SavingGame": {
+  "en": "Saving Game ...",
+  "th": "กำลังบันทึกเกม ..."
+ },
+ "ToolbarBottomRight_Buildings": {
+  "en": "Building Menu",
+  "th": "เมนูสิ่งก่อสร้าง"
+ },
+ "ToolbarBottomRight_Clear": {
+  "en": "Clear",
+  "th": "เคลียร์"
+ },
+ "ToolbarBottomRight_Filter": {
+  "en": "Filter HUD Widgets",
+  "th": "กรองวิดเจ็ต HUD"
+ },
+ "ToolbarBottomRight_Flag": {
+  "en": "Set Exploration Point",
+  "th": "ตั้งจุดสำรวจ"
+ },
+ "ToolbarBottomRight_Flatten": {
+  "en": "Flatten Terrain",
+  "th": "ปรับพื้นให้เรียบ"
+ },
+ "ToolbarBottomRight_Harvest": {
+  "en": "Harvest Resources",
+  "th": "เก็บทรัพยากร"
+ },
+ "ToolbarBottomRight_Harvest_Tooltip": {
+  "en": "Use the Harvest button to mark groups of resources for harvesting!",
+  "th": "ใช้ปุ่มเก็บเพื่อทำเครื่องหมายกลุ่มทรัพยากรที่ต้องการเก็บเกี่ยว"
+ },
+ "ToolbarBottomRight_Home": {
+  "en": "Center Camera On Village",
+  "th": "เลื่อนกล้องไปที่หมู่บ้าน"
+ },
+ "ToolbarBottomRight_Manage": {
+  "en": "Manage Buildings",
+  "th": "จัดการสิ่งก่อสร้าง"
+ },
+ "ToolbarBottomRight_Policies": {
+  "en": "Policies",
+  "th": "นโยบาย"
+ },
+ "ToolbarBottomRight_Professions": {
+  "en": "Villager Professions",
+  "th": "อาชีพของชาวบ้าน"
+ },
+ "ToolbarBottomRight_Resources": {
+  "en": "Resources In Storage",
+  "th": "ทรัพยากรในคลังเก็บของ"
+ },
+ "ToolbarBottomRight_Walls": {
+  "en": "Manage Walls",
+  "th": "จัดการกำแพง"
+ },
+ "ToolbarSide_Happiness": {
+  "en": "Villager Happiness",
+  "th": "ความสุขของชาวบ้าน"
+ },
+ "ToolbarSide_Notifications": {
+  "en": "Notifications",
+  "th": "การแจ้งเตือน"
+ },
+ "ToolbarSide_Quests": {
+  "en": "Current Quests",
+  "th": "ภารกิจปัจจุบัน"
+ },
+ "ToolbarSide_Town": {
+  "en": "Town Info",
+  "th": "ข้อมูลเมือง"
+ },
+ "ToolbarSide_Warnings": {
+  "en": "Warnings",
+  "th": "คำเตือน"
+ },
+ "TopBar_Blizzard_Icon_Tooltip": {
+  "en": "Blizzard in Progress!",
+  "th": "กำลังเกิดพายุหิมะ!"
+ },
+ "TopBar_Heatwave_Icon_Tooltip": {
+  "en": "Heat Wave In Progress!",
+  "th": "กำลังเกิดคลื่นความร้อน!"
+ },
+ "TownCenterOverview_Level": {
+  "en": "Current Tier: {0:N0}",
+  "th": "ระดับปัจจุบัน: {0:N0}"
+ },
+ "TownCenterOverview_LevelNext": {
+  "en": "Next Tier: {0:N0}",
+  "th": "ระดับถัดไป: {0:N0}"
+ },
+ "TownCenterPlacement_ModalConfirm_Text": {
+  "en": "Are you sure you want to place your Town Center at this location?",
+  "th": "แน่ใจหรือไม่ว่าต้องการวางที่ทำการเมืองที่ตำแหน่งนี้"
+ },
+ "TownCenterPlacement_ModalConfirm_Title": {
+  "en": "Confirmation",
+  "th": "ยืนยัน"
+ },
+ "TownCenterPlacement_RaiderCampNearby_Text": {
+  "en": "Warning: Raider Camp Nearby",
+  "th": "คำเตือน: มีค่ายโจรอยู่ใกล้เคียง"
+ },
+ "TownCenterPlacement_RaiderCampWarning_Text": {
+  "en": "Warning: scouts report that raiders have established a camp nearby!\n\nAre you sure you want to place your Town Center at this location?",
+  "th": "คำเตือน: พลสำรวจรายงานว่าโจรได้ตั้งค่ายอยู่ใกล้เคียง!\n\nแน่ใจหรือไม่ว่าต้องการวางที่ทำการเมืองที่ตำแหน่งนี้"
+ },
+ "TownOverview_ActiveDiseases": {
+  "en": "Active Diseases",
+  "th": "โรคที่กำลังระบาด"
+ },
+ "TownOverview_BasicNeeds": {
+  "en": "Basic Needs:",
+  "th": "ความต้องการพื้นฐาน:"
+ },
+ "TownOverview_Bedridden": {
+  "en": "bedridden.",
+  "th": "นอนติดเตียง"
+ },
+ "TownOverview_CommunityHealth": {
+  "en": "Community Health",
+  "th": "สุขภาพชุมชน"
+ },
+ "TownOverview_Cost": {
+  "en": "Cost:",
+  "th": "ค่าใช้จ่าย:"
+ },
+ "TownOverview_DiseaseRisks": {
+  "en": "Disease Risks",
+  "th": "ความเสี่ยงโรค"
+ },
+ "TownOverview_OverallHappiness": {
+  "en": "Overall Happiness:",
+  "th": "ความสุขโดยรวม:"
+ },
+ "TownOverview_Requirements": {
+  "en": "Requirements:",
+  "th": "ข้อกำหนด:"
+ },
+ "TownOverview_SettlementStatus": {
+  "en": "Settlement Status",
+  "th": "สถานะถิ่นฐาน"
+ },
+ "TownOverview_Sick": {
+  "en": "sick.",
+  "th": "ป่วย"
+ },
+ "TownOverview_TimeManagement": {
+  "en": "Time Management:",
+  "th": "การจัดการเวลา:"
+ },
+ "TownOverview_Title": {
+  "en": "Town Center",
+  "th": "ที่ทำการเมือง"
+ },
+ "TownOverview_Upgrade": {
+  "en": "Upgrade",
+  "th": "อัปเกรด"
+ },
+ "TownOverview_VillagerNeeds": {
+  "en": "Villager Needs",
+  "th": "ความต้องการของชาวบ้าน"
+ },
+ "TownOverview_VillagersAre": {
+  "en": "villager(s) are",
+  "th": "ชาวบ้าน"
+ },
+ "TownOverview_VillagersSufferFrom": {
+  "en": "villager(s) suffer from",
+  "th": "ชาวบ้านป่วยเป็น"
+ },
+ "TransportWagon_AlreadyInRoute": {
+  "en": "This {0} is on your route.",
+  "th": "{0}นี้อยู่ในเส้นทางแล้ว"
+ },
+ "TransportWagon_Driver": {
+  "en": "Driver:",
+  "th": "คนขับ:"
+ },
+ "TransportWagon_InvalidDropoff": {
+  "en": "This {0} is not a valid drop-off building.\n Valid drop-off buildings:",
+  "th": "{0}นี้ไม่ใช่สิ่งก่อสร้างจุดส่งของที่ใช้ได้\n สิ่งก่อสร้างจุดส่งของที่ใช้ได้:"
+ },
+ "TransportWagon_InvalidPickup": {
+  "en": "This {0} is not a valid pick-up building.\n Valid pick-up buildings:",
+  "th": "{0}นี้ไม่ใช่สิ่งก่อสร้างจุดรับของที่ใช้ได้\n สิ่งก่อสร้างจุดรับของที่ใช้ได้:"
+ },
+ "TransportWagon_ItemsTitle": {
+  "en": "Transfer Items",
+  "th": "โอนย้ายไอเทม"
+ },
+ "TransportWagon_MaxStops": {
+  "en": "Maximum stops have been added.",
+  "th": "เพิ่มจุดแวะครบจำนวนสูงสุดแล้ว"
+ },
+ "TransportWagon_ModalDelete_Text": {
+  "en": "Are you sure you want to delete this transport wagon?",
+  "th": "แน่ใจหรือไม่ว่าต้องการลบเกวียนขนส่งนี้"
+ },
+ "TransportWagon_ModalDelete_Title": {
+  "en": "Delete Transport Wagon",
+  "th": "ลบเกวียนขนส่ง"
+ },
+ "TransportWagon_NewRoute": {
+  "en": "Select 'new' to create a wagon route ...",
+  "th": "เลือก 'ใหม่' เพื่อสร้างเส้นทางเกวียน ..."
+ },
+ "TransportWagon_NoDriver": {
+  "en": "No Driver!",
+  "th": "ไม่มีคนขับ!"
+ },
+ "TransportWagon_Paused": {
+  "en": "Paused...",
+  "th": "หยุดชั่วคราว..."
+ },
+ "TransportWagon_SelectDropoff": {
+  "en": "Select dropoff storage ...",
+  "th": "เลือกคลังปลายทาง ..."
+ },
+ "TransportWagon_SelectPickup": {
+  "en": "Select pickup stop #{0} or click 'X' to finish.",
+  "th": "เลือกจุดรับของที่ #{0} หรือคลิก 'X' เพื่อเสร็จสิ้น"
+ },
+ "TransportWagon_StorageLabel": {
+  "en": "Transport Wagon Storage",
+  "th": "คลังเก็บของเกวียนขนส่ง"
+ },
+ "TransportWagon_Valid": {
+  "en": "Select this {0} to add it to your route.",
+  "th": "เลือก{0}นี้เพื่อเพิ่มเข้าเส้นทาง"
+ },
+ "UI Scale": {
+  "en": "UI Scale",
+  "th": "ขนาด UI"
+ },
+ "UIAcademy_NextKnowledgePoint": {
+  "en": "Next Discovery: {0}%",
+  "th": "การค้นพบถัดไป: {0}%"
+ },
+ "UIAcademy_NextKnowledgePointMonths": {
+  "en": "Months to New Discovery: {0}",
+  "th": "เดือนจนถึงการค้นพบใหม่: {0}"
+ },
+ "UIAcademy_PaperAvailableTooltip": {
+  "en": "Scholars have access to Paper, accelerating future research.",
+  "th": "นักปราชญ์มีกระดาษใช้ ช่วยเร่งการวิจัยในอนาคต"
+ },
+ "UIAcademy_PaperMissingTooltip": {
+  "en": "Scholars are missing access to Paper. Paper dramatically increases the rate research is performed.",
+  "th": "นักปราชญ์ไม่มีกระดาษใช้ กระดาษช่วยเพิ่มอัตราการวิจัยอย่างมาก"
+ },
+ "UIAlertButtonAnnualReport_ButtonText": {
+  "en": "Annual Report",
+  "th": "รายงานประจำปี"
+ },
+ "UIBarnSubWidget_Fodder": {
+  "en": "FODDER",
+  "th": "อาหารสัตว์"
+ },
+ "UIBarnSubWidget_Graze": {
+  "en": "GRAZING",
+  "th": "การเล็มหญ้า"
+ },
+ "UIBlurb_RebuildAllButton": {
+  "en": "Rebuild All Destroyed Buildings",
+  "th": "สร้างสิ่งก่อสร้างที่ถูกทำลายทั้งหมดใหม่"
+ },
+ "UIBuilderButton_Location_AmenitiesAndServices": {
+  "en": "Amenities & Services",
+  "th": "สิ่งอำนวยความสะดวก/บริการ"
+ },
+ "UIBuilderButton_Location_Decorations": {
+  "en": "Decorations",
+  "th": "ของตกแต่ง"
+ },
+ "UIBuilderButton_Location_Defenses": {
+  "en": "Defenses",
+  "th": "การป้องกัน"
+ },
+ "UIBuilderButton_Location_FoodProduction": {
+  "en": "Food Production",
+  "th": "การผลิตอาหาร"
+ },
+ "UIBuilderButton_Location_ResourceProduction": {
+  "en": "Resource Production",
+  "th": "การผลิตทรัพยากร"
+ },
+ "UIBuilderButton_Location_Shelter": {
+  "en": "Housing",
+  "th": "ที่อยู่อาศัย"
+ },
+ "UIBuilderButton_Location_Storage": {
+  "en": "Storage",
+  "th": "คลังเก็บของ"
+ },
+ "UIBuilderButton_Location_WallsAndRoads": {
+  "en": "Roads and Fencing",
+  "th": "ถนนและรั้ว"
+ },
+ "UIBuildingTooltip_Location": {
+  "en": "Found in \"{0}\"",
+  "th": "อยู่ใน \"{0}\""
+ },
+ "UICropInfo_ImpactOnYield": {
+  "en": "Impact On Yield:",
+  "th": "ผลกระทบต่อผลผลิต:"
+ },
+ "UIEnemyDefeatedEvent_Description_RaiderCampDefeated": {
+  "en": "A raider encampment has been conquered. In addition to the spoils of war, future raider activity has been delayed for the next {0} months as they recover from this defeat.",
+  "th": "ค่ายโจรถูกพิชิตแล้ว นอกเหนือจากของที่ยึดได้จากชัยชนะ กิจกรรมของโจรจะล่าช้าออกไปอีก {0} เดือน เพื่อให้ฟื้นตัวจากความพ่ายแพ้ครั้งนี้"
+ },
+ "UIEnemyDefeatedEvent_LootLabel": {
+  "en": "Loot Acquired:",
+  "th": "ของที่ปล้นได้:"
+ },
+ "UIEnemyDefeatedEvent_Title_RaiderCampDefeated": {
+  "en": "Raider Encampment Defeated!",
+  "th": "พิชิตค่ายโจรแล้ว!"
+ },
+ "UIFertilityHUD_Above_Max_Size": {
+  "en": "Above Max Size",
+  "th": "เกินขนาดสูงสุด"
+ },
+ "UIFertilityHUD_Below_Min_Size": {
+  "en": "Below Min Size",
+  "th": "ต่ำกว่าขนาดต่ำสุด"
+ },
+ "UIFertilityHUD_Field_Size": {
+  "en": "Field Size",
+  "th": "ขนาดแปลง"
+ },
+ "UIFertilityHUD_Title_Crops": {
+  "en": "Fertility",
+  "th": "ความอุดมสมบูรณ์"
+ },
+ "UIFertilityHUD_Title_Fodder": {
+  "en": "FODDER QUALITY",
+  "th": "คุณภาพอาหารสัตว์"
+ },
+ "UIFertilityHUD_Title_Honey": {
+  "en": "HONEY PRODUCTION",
+  "th": "การผลิตน้ำผึ้ง"
+ },
+ "UIFertilityHUD_Title_NumWorkers": {
+  "en": "Workers",
+  "th": "แรงงาน"
+ },
+ "UIFertilityHUD_Title_Yield": {
+  "en": "Yield",
+  "th": "ผลผลิต"
+ },
+ "UIForager_CannotCultivateItem": {
+  "en": "This resource cannot be cultivated in this region.",
+  "th": "ทรัพยากรนี้ไม่สามารถเพาะปลูกได้ในภูมิภาคนี้"
+ },
+ "UIForager_CultivationTitle": {
+  "en": "Forager Cultivation",
+  "th": "การเพาะปลูกของคนเก็บของป่า"
+ },
+ "UIForager_CultivationTooltip": {
+  "en": "Select which resource to cultivate within the Forager's Garden. The success of cultivated foraged items varies by region.",
+  "th": "เลือกทรัพยากรที่ต้องการเพาะปลูกในสวนเก็บของป่า ความสำเร็จของของป่าที่เพาะปลูกจะแตกต่างกันไปตามภูมิภาค"
+ },
+ "UIForager_Tier1Icon_Tooltip": {
+  "en": "Toggle to set this resource's priority when foraging.",
+  "th": "สลับเพื่อกำหนดลำดับความสำคัญของทรัพยากรนี้ในการเก็บของป่า"
+ },
+ "UIForager_Tier1Title_Tooltip": {
+  "en": "Select which resources within the Forager's work area should be prioritized.",
+  "th": "เลือกทรัพยากรในพื้นที่ทำงานของคนเก็บของป่าที่ควรได้รับความสำคัญก่อน"
+ },
+ "UIGameOver_GameOverText": {
+  "en": "Your people have succumbed to the frontier. The settlement has fallen.",
+  "th": "ผู้คนพ่ายแพ้ต่อดินแดนชายขอบ ถิ่นฐานล่มสลายแล้ว"
+ },
+ "UIGameOver_StatsBuildingsConstructed": {
+  "en": "Total Buildings Constructed:",
+  "th": "สิ่งก่อสร้างที่สร้างทั้งหมด:"
+ },
+ "UIGameOver_StatsGoodsProduced": {
+  "en": "Total Goods Produced:",
+  "th": "สินค้าที่ผลิตทั้งหมด:"
+ },
+ "UIGameOver_StatsHighestPopulation": {
+  "en": "Highest Population:",
+  "th": "ประชากรสูงสุด:"
+ },
+ "UIGameOver_StatsMostGoldStored": {
+  "en": "Most Gold Stored:",
+  "th": "ทองสะสมสูงสุด:"
+ },
+ "UIGameOver_StatsRaidersKilled": {
+  "en": "Raiders Killed:",
+  "th": "โจรที่ถูกสังหาร:"
+ },
+ "UIGameOver_StatsYear": {
+  "en": "Year:",
+  "th": "ปี:"
+ },
+ "UIHappinessTooltip_BirthRate": {
+  "en": "Birth Rate: {0:N0}%",
+  "th": "อัตราการเกิด: {0:N0}%"
+ },
+ "UIHappinessTooltip_CombatEffectiveness": {
+  "en": "Combat Effectiveness: {0:N0}%",
+  "th": "ประสิทธิภาพการต่อสู้: {0:N0}%"
+ },
+ "UIHappinessTooltip_ImmigrationRate": {
+  "en": "Immigration Rate: {0:N0}%",
+  "th": "อัตราการอพยพเข้า: {0:N0}%"
+ },
+ "UIHappinessTooltip_OverallHappiness": {
+  "en": "Overall Happiness:",
+  "th": "ความสุขโดยรวม:"
+ },
+ "UIHappinessTooltip_VillagerHappiness": {
+  "en": "Villager Happiness",
+  "th": "ความสุขของชาวบ้าน"
+ },
+ "UIHappinessTooltip_WorkRate": {
+  "en": "Work Rate: {0:N0}%",
+  "th": "อัตราการทำงาน: {0:N0}%"
+ },
+ "UIMilitaryCompany_ChangeBannerButton": {
+  "en": "Change Company Banner",
+  "th": "เปลี่ยนธงกองทหาร"
+ },
+ "UIMilitaryCompany_MilitaryCompaniesOverviewButton": {
+  "en": "Military Companies Window",
+  "th": "หน้าต่างภาพรวมกองทหาร"
+ },
+ "UIMilitaryCompany_Morale": {
+  "en": "Morale:",
+  "th": "ขวัญกำลังใจ:"
+ },
+ "UIMilitaryCompany_NoBannersAvailable": {
+  "en": "No Banners Available",
+  "th": "ไม่มีธงที่ใช้ได้"
+ },
+ "UIMilitaryCompany_NoValidCompaniesForTransfer": {
+  "en": "No Valid Companies For Transfer",
+  "th": "ไม่มีกองทหารที่โอนย้ายได้"
+ },
+ "UIMilitaryCompany_RecruitButton": {
+  "en": "Recruit",
+  "th": "เกณฑ์"
+ },
+ "UIMilitaryCompany_RenameCompany": {
+  "en": "Rename Military Company",
+  "th": "เปลี่ยนชื่อกองทหาร"
+ },
+ "UIMilitaryCompany_Tooltip_Veterancy": {
+  "en": "Veterancy provides bonuses to soldier damage and health. It is earned through experience in combat against raiders and invading armies.",
+  "th": "ความชำนาญมอบโบนัสความเสียหายและสุขภาพแก่ทหาร โดยได้มาจากประสบการณ์ในการต่อสู้กับโจรและกองทัพรุกราน"
+ },
+ "UIMilitaryCompany_TransferButton": {
+  "en": "Transfer Soldiers",
+  "th": "โอนย้ายทหาร"
+ },
+ "UIMilitaryCompany_TransferableCount": {
+  "en": "Transferable Count:",
+  "th": "จำนวนที่โอนย้ายได้:"
+ },
+ "UIMilitaryCompany_Veterancy": {
+  "en": "Veterancy:",
+  "th": "ความชำนาญ:"
+ },
+ "UIMilitaryCompany_Veterancy_DamageBonus": {
+  "en": "{0}% Increased Damage",
+  "th": "ความเสียหายเพิ่มขึ้น {0}%"
+ },
+ "UIMilitaryCompany_Veterancy_HealthBonus": {
+  "en": "{0}% Increased Health",
+  "th": "สุขภาพเพิ่มขึ้น {0}%"
+ },
+ "UIMilitaryCompany_Veterancy_Tooltip": {
+  "en": "As members of the company gain experience in battle, their veterancy makes them more formidable combatants:",
+  "th": "เมื่อสมาชิกในกองทหารสั่งสมประสบการณ์จากการรบ ความชำนาญทำให้เป็นนักรบที่น่าเกรงขามยิ่งขึ้น:"
+ },
+ "UIModule_DisplayItems": {
+  "en": "{0}: {1}",
+  "th": "{0}: {1}"
+ },
+ "UIModule_DisplayItemsNeeded": {
+  "en": "{0}: (-{1})",
+  "th": "{0}: (-{1})"
+ },
+ "UIModule_MaxBuilders": {
+  "en": "Max Builders: {0}",
+  "th": "ช่างก่อสร้างสูงสุด: {0}"
+ },
+ "UIModule_MaxWorkers": {
+  "en": "Max Workers: {0}",
+  "th": "แรงงานสูงสุด: {0}"
+ },
+ "UIMultiselectDropdown_All": {
+  "en": "All",
+  "th": "ทั้งหมด"
+ },
+ "UIMultiselectDropdown_Multiple": {
+  "en": "Multiple",
+  "th": "หลายรายการ"
+ },
+ "UIMultiselectDropdown_None": {
+  "en": "None",
+  "th": "ไม่มี"
+ },
+ "UIOccupantSlot_Tooltip_Disabled": {
+  "en": "Work is disabled at this building. This slot is empty.",
+  "th": "การทำงานถูกปิดที่สิ่งก่อสร้างนี้ ช่องนี้ว่างเปล่า"
+ },
+ "UIOccupantSlot_Tooltip_Unfilled": {
+  "en": "This worker slot has been enabled, but is currently unfilled.\nMake sure you have assigned enough workers for this \noccupation in the employment window.",
+  "th": "ช่องแรงงานนี้ถูกเปิดใช้งานแล้ว แต่ยังไม่มีผู้ทำงาน\nตรวจสอบว่าได้จัดสรรแรงงานเพียงพอสำหรับ \nอาชีพนี้ในหน้าต่างการจ้างงานแล้ว"
+ },
+ "UIPauseMenu_InvalidFilename": {
+  "en": "Invalid File Name",
+  "th": "ชื่อไฟล์ไม่ถูกต้อง"
+ },
+ "UIPauseMenu_Keybinds_Duplicate": {
+  "en": "Duplicate",
+  "th": "ซ้ำ"
+ },
+ "UIPauseMenu_Keybinds_Overwrite": {
+  "en": "Overwrite",
+  "th": "เขียนทับ"
+ },
+ "UIPauseMenu_LoadTitle": {
+  "en": "LOAD",
+  "th": "โหลด"
+ },
+ "UIPauseMenu_NewSave": {
+  "en": "NEW SAVE",
+  "th": "บันทึกใหม่"
+ },
+ "UIPauseMenu_SaveTitle": {
+  "en": "SAVE",
+  "th": "บันทึก"
+ },
+ "UIPauseMenu_Version": {
+  "en": "Version: {0}",
+  "th": "เวอร์ชัน: {0}"
+ },
+ "UIPetList_Title_SeekDog": {
+  "en": "Select A Dog to Assign",
+  "th": "เลือกสุนัขเพื่อมอบหมาย"
+ },
+ "UIPetList_Title_SeekDog_BuildingName": {
+  "en": "Select A Dog To Assign At '{0}'",
+  "th": "เลือกสุนัขเพื่อมอบหมายที่ '{0}'"
+ },
+ "UIPetState_Doghouse": {
+  "en": "Guarding Territory",
+  "th": "เฝ้าอาณาเขต"
+ },
+ "UIPetState_Hungry": {
+  "en": "Awaiting Food",
+  "th": "รออาหาร"
+ },
+ "UIPetState_HunterProtection": {
+  "en": "Guarding Hunter",
+  "th": "คุ้มกันนายพราน"
+ },
+ "UIPetState_RatTracking": {
+  "en": "Sniffing out Rats",
+  "th": "ดมกลิ่นหาหนู"
+ },
+ "UIPetState_Retreating": {
+  "en": "Retreating",
+  "th": "ถอยหนี"
+ },
+ "UIPetState_SeekingFood": {
+  "en": "Seeking Food",
+  "th": "หาอาหาร"
+ },
+ "UIPetState_Wandering": {
+  "en": "Wandering",
+  "th": "เดินเตร่"
+ },
+ "UIPlacement_Apiary_HoneyViabilityDisplay": {
+  "en": "Honey Production Viability: {0}%",
+  "th": "ความเหมาะสมในการผลิตน้ำผึ้ง: {0}%"
+ },
+ "UIProfessionCategory_FoodProduction": {
+  "en": "Food",
+  "th": "อาหาร"
+ },
+ "UIProfessionCategory_GoodsProduction": {
+  "en": "Goods",
+  "th": "สินค้า"
+ },
+ "UIProfessionCategory_Military": {
+  "en": "Military",
+  "th": "การทหาร"
+ },
+ "UIProfessionCategory_Resources": {
+  "en": "Resources",
+  "th": "ทรัพยากร"
+ },
+ "UIProfessionCategory_Services": {
+  "en": "Services",
+  "th": "บริการ"
+ },
+ "UIRaiderUnit_Armor": {
+  "en": "Armor:",
+  "th": "เกราะ:"
+ },
+ "UIRaiderUnit_Damage": {
+  "en": "Damage:",
+  "th": "ความเสียหาย:"
+ },
+ "UIRaiderUnit_Health": {
+  "en": "Health:",
+  "th": "สุขภาพ:"
+ },
+ "UIRaiderUnit_InvadingArmy_Desc": {
+  "en": "A professional soldier in a highly organized army who will not hesitate to pillage your settlement if the hefty demands of their lord are not met.",
+  "th": "ทหารอาชีพในกองทัพที่จัดระเบียบอย่างดี พร้อมปล้นสะดมถิ่นฐานโดยไม่ลังเล หากข้อเรียกร้องอันหนักหนาของขุนนางไม่ได้รับการตอบสนอง"
+ },
+ "UIRaiderUnit_Raider_Desc": {
+  "en": "A member of a disorganized, but no less deadly, group of raiders intent on stealing and pillaging whatever they can, leaving your settlement vulnerable to future attacks.",
+  "th": "สมาชิกของกลุ่มโจรที่ไร้ระเบียบแต่อันตรายไม่แพ้กัน ซึ่งมุ่งขโมยและปล้นสะดมทุกสิ่งที่ทำได้ ทำให้ถิ่นฐานเสี่ยงต่อการโจมตีในอนาคต"
+ },
+ "UIResourceCategory_All": {
+  "en": "All Items",
+  "th": "ไอเทมทั้งหมด"
+ },
+ "UIResourceCategory_Food": {
+  "en": "Food",
+  "th": "อาหาร"
+ },
+ "UIResourceCategory_ProducedMaterials": {
+  "en": "Produced Materials",
+  "th": "วัสดุแปรรูป"
+ },
+ "UIResourceCategory_RawMaterials": {
+  "en": "Raw Materials",
+  "th": "วัตถุดิบ"
+ },
+ "UIResourceCategory_UsableItems": {
+  "en": "Usable Items",
+  "th": "ไอเทมใช้สอย"
+ },
+ "UISalvageSuccessEvent_Description": {
+  "en": "Your people explored a salvage site and managed to procure some valuable goods!",
+  "th": "ชาวเมืองสำรวจแหล่งเก็บกู้และได้ของมีค่ามาจำนวนหนึ่ง!"
+ },
+ "UISalvageSuccessEvent_Title": {
+  "en": "Salvaged Goods",
+  "th": "ของที่เก็บกู้ได้"
+ },
+ "UIToggle_BuildingProduction_DisableProduction": {
+  "en": "Disable Production",
+  "th": "ปิดการผลิต"
+ },
+ "UIToggle_BuildingProduction_EnableProduction": {
+  "en": "Enable Production",
+  "th": "เปิดการผลิต"
+ },
+ "UITopBar_AddVillagersTooltip": {
+  "en": "Spawn additional villagers at the Town Center, capped by your settlement's housing capacity.\n\nClick increments by: +/- 1\nShift-Click increments by: +/- 10\nCtrl-Click increments by: +/- 100",
+  "th": "เพิ่มชาวบ้านที่อาคารที่ทำการเมือง โดยจำกัดตามความจุที่อยู่อาศัยของถิ่นฐาน\n\nคลิกเพื่อปรับครั้งละ: +/- 1\nShift+คลิกเพื่อปรับครั้งละ: +/- 10\nCtrl+คลิกเพื่อปรับครั้งละ: +/- 100"
+ },
+ "UITopBar_AttackAlertDescription": {
+  "en": "Your village is under attack",
+  "th": "หมู่บ้านถูกโจมตี"
+ },
+ "UITopBar_BirthRateLabel": {
+  "en": "Birth Rate:",
+  "th": "อัตราการเกิด:"
+ },
+ "UITopBar_CombatEffectivenessLabel": {
+  "en": "Combat Efficiency:",
+  "th": "ประสิทธิภาพการต่อสู้:"
+ },
+ "UITopBar_EarlyAttackAlertDescription": {
+  "en": "Raiders are approaching",
+  "th": "โจรกำลังใกล้เข้ามา"
+ },
+ "UITopBar_ExcavationAttackAlertDescription": {
+  "en": "Your relic excavation site is under attack",
+  "th": "แหล่งขุดค้นวัตถุโบราณถูกโจมตี"
+ },
+ "UITopBar_ImmigrationRateLabel": {
+  "en": "Immigration Rate:",
+  "th": "อัตราการอพยพเข้า:"
+ },
+ "UITopBar_PopCapWarning": {
+  "en": "Town population has reached the <b>{0}</b> cap of <b>{1}</b> villagers. <b>{2}</b> can be adjusted in <b>{3} -> {4}</b>. Keep in mind that playing with very high populations can result in reduced framerates, depending on your hardware configuration.",
+  "th": "ประชากรเมืองถึงขีดจำกัด <b>{0}</b> ที่ <b>{1}</b> ชาวบ้านแล้ว <b>{2}</b> สามารถปรับได้ใน <b>{3} -> {4}</b> โปรดทราบว่าการเล่นด้วยประชากรสูงมากอาจทำให้อัตราเฟรมลดลง ขึ้นอยู่กับการกำหนดค่าฮาร์ดแวร์"
+ },
+ "UITopBar_WorkRateLabel": {
+  "en": "Work Rate:",
+  "th": "อัตราการทำงาน:"
+ },
+ "UITownCenter_GarrisonedVillagers": {
+  "en": "Garrisoned",
+  "th": "ประจำการ"
+ },
+ "UITradingPostWIndow_BuySell_HelpMessage_CompleteKeepInStock": {
+  "en": "Complete Trade and Keep Items in Trading Post",
+  "th": "ทำการค้าให้เสร็จและเก็บสินค้าไว้ในสถานีการค้า"
+ },
+ "UITradingPostWIndow_BuySell_HelpMessage_CompleteMoveToStorage": {
+  "en": "Complete Trade and Move Items to Town Storage",
+  "th": "ทำการค้าให้เสร็จและย้ายสินค้าไปยังคลังเมือง"
+ },
+ "UITradingPostWIndow_BuySell_HelpMessage_GoldTotal": {
+  "en": "Total Cost of Items",
+  "th": "ราคารวมของสินค้า"
+ },
+ "UITradingPostWIndow_BuySell_HelpMessage_ItemTotal": {
+  "en": "Total Number of Items to Buy/Sell",
+  "th": "จำนวนสินค้ารวมที่จะซื้อ/ขาย"
+ },
+ "UITradingPostWIndow_BuySell_HelpMessage_Slider": {
+  "en": "Slide Left to Buy Items\nSlide Right to Sell Items",
+  "th": "เลื่อนซ้ายเพื่อซื้อสินค้า\nเลื่อนขวาเพื่อขายสินค้า"
+ },
+ "UITradingPostWIndow_TransferItems_HelpMessage_NumToMove": {
+  "en": "Number of Items to Move to Trading Post",
+  "th": "จำนวนสินค้าที่จะย้ายไปสถานีการค้า"
+ },
+ "UITradingPostWIndow_TransferItems_HelpMessage_Slider": {
+  "en": "Slide to Increase or Decrease Amount in Storage",
+  "th": "เลื่อนเพื่อเพิ่มหรือลดจำนวนในคลัง"
+ },
+ "UITradingPost_BuySell_Title": {
+  "en": "Trade For The Offered Price",
+  "th": "ซื้อขายตามราคาที่เสนอ"
+ },
+ "UITradingPost_NoBarn_Text": {
+  "en": "You must build a barn before you can trade for cows.",
+  "th": "ต้องสร้างโรงวัวก่อนจึงจะซื้อขายวัวได้"
+ },
+ "UITradingPost_NoBarn_Title": {
+  "en": "Required: Barn",
+  "th": "ต้องมี: โรงวัว"
+ },
+ "UITradingPost_NoCatKennel_Text": {
+  "en": "You must build a cat kennel before you can trade for cats.",
+  "th": "ต้องสร้างคอกแมวก่อนจึงจะซื้อขายแมวได้"
+ },
+ "UITradingPost_NoCatKennel_Title": {
+  "en": "Required: Cat Kennel",
+  "th": "ต้องมี: คอกแมว"
+ },
+ "UITradingPost_NoChickenCoop_Text": {
+  "en": "You must build a chicken coop before you can trade for chickens.",
+  "th": "ต้องสร้างเล้าไก่ก่อนจึงจะซื้อขายไก่ได้"
+ },
+ "UITradingPost_NoChickenCoop_Title": {
+  "en": "Required: Chicken Coop",
+  "th": "ต้องมี: เล้าไก่"
+ },
+ "UITradingPost_NoDogKennel_Text": {
+  "en": "You must build a dog kennel before you can trade for dogs.",
+  "th": "ต้องสร้างคอกสุนัขก่อนจึงจะซื้อขายสุนัขได้"
+ },
+ "UITradingPost_NoDogKennel_Title": {
+  "en": "Required: Dog Kennel",
+  "th": "ต้องมี: คอกสุนัข"
+ },
+ "UITradingPost_NoGoatBarn_Text": {
+  "en": "You must build a goat barn before you can trade for goats.",
+  "th": "ต้องสร้างโรงแพะก่อนจึงจะซื้อขายแพะได้"
+ },
+ "UITradingPost_NoGoatBarn_Title": {
+  "en": "Required: Goat Barn",
+  "th": "ต้องมี: โรงแพะ"
+ },
+ "UITradingPost_NoStable_Text": {
+  "en": "You must build a stable before you can trade for horses.",
+  "th": "ต้องสร้างคอกม้าก่อนจึงจะซื้อขายม้าได้"
+ },
+ "UITradingPost_NoStable_Title": {
+  "en": "Required: Stable",
+  "th": "ต้องมี: คอกม้า"
+ },
+ "UITradingPost_Requires": {
+  "en": "Requires:",
+  "th": "ต้องมี:"
+ },
+ "UITradingPost_StockItemsTitle": {
+  "en": "Transfer Items To and From Trading Post",
+  "th": "ย้ายสินค้าเข้าและออกจากสถานีการค้า"
+ },
+ "UIVictory_VictoryText_Civic": {
+  "en": "You Have Attained A Civic Victory!",
+  "th": "ได้รับชัยชนะด้านพลเรือน!"
+ },
+ "UIVictory_VictoryText_Economy": {
+  "en": "You Have Attained An Economic Victory!",
+  "th": "ได้รับชัยชนะด้านเศรษฐกิจ!"
+ },
+ "UIVictory_VictoryText_Military": {
+  "en": "You Have Attained A Military Victory!",
+  "th": "ได้รับชัยชนะด้านการทหาร!"
+ },
+ "UIVillagerCell_CommuteDist": {
+  "en": "Commute Distance: {0:N0}m",
+  "th": "ระยะทางไปทำงาน: {0:N0}m"
+ },
+ "UIVillagerCell_LifeStatus_Bedridden": {
+  "en": "Villager is bedridden!",
+  "th": "ชาวบ้านติดเตียง!"
+ },
+ "UIVillagerCell_LifeStatus_Dead": {
+  "en": "Villager has died!\nCause: {0}",
+  "th": "ชาวบ้านเสียชีวิต!\nสาเหตุ: {0}"
+ },
+ "UIVillagerList_Title_SeekEmployee": {
+  "en": "Select A Villager To Employ",
+  "th": "เลือกชาวบ้านเพื่อจ้างงาน"
+ },
+ "UIVillagerList_Title_SeekEmployee_BuildingName": {
+  "en": "Select A Villager To Employ At '{0}'",
+  "th": "เลือกชาวบ้านเพื่อจ้างงานที่ '{0}'"
+ },
+ "UIVillagerStorage_BrokenItem": {
+  "en": "Broken",
+  "th": "ชำรุด"
+ },
+ "UIVillagerStorage_WornItem": {
+  "en": "Worn",
+  "th": "สึกหรอ"
+ },
+ "UIWIdget_StorageBuilding_NumItems": {
+  "en": "Storage: {0:N0}/{1:N0}",
+  "th": "คลังเก็บของ: {0:N0}/{1:N0}"
+ },
+ "UIWIdget_UpkeepMeter_Collapsing": {
+  "en": "This building is collapsing!",
+  "th": "สิ่งก่อสร้างนี้กำลังถล่ม!"
+ },
+ "UIWIdget_UpkeepMeter_Unsalvageable": {
+  "en": "Due to lack of repairs, this building is unsalvageable and must be destroyed before a new building can be put in its place!",
+  "th": "เนื่องจากขาดการซ่อมแซม สิ่งก่อสร้างนี้กู้คืนไม่ได้ และต้องทำลายก่อนจึงจะสร้างสิ่งก่อสร้างใหม่ในตำแหน่งเดิมได้!"
+ },
+ "UnitWidgetDisplayName_BatteringRam": {
+  "en": "Battering Ram",
+  "th": "เครื่องกระทุ้งประตู"
+ },
+ "UnitWidgetDisplayName_Bear": {
+  "en": "Bear",
+  "th": "หมี"
+ },
+ "UnitWidgetDisplayName_Boar": {
+  "en": "Boar",
+  "th": "หมูป่า"
+ },
+ "UnitWidgetDisplayName_Chicken": {
+  "en": "Chicken",
+  "th": "ไก่"
+ },
+ "UnitWidgetDisplayName_Cow": {
+  "en": "Cows",
+  "th": "วัว"
+ },
+ "UnitWidgetDisplayName_Goat": {
+  "en": "Goat",
+  "th": "แพะ"
+ },
+ "UnitWidgetDisplayName_Horse": {
+  "en": "Horse",
+  "th": "ม้า"
+ },
+ "UnitWidgetDisplayName_LandAnimalResource": {
+  "en": "Deer",
+  "th": "กวาง"
+ },
+ "UnitWidgetDisplayName_Player": {
+  "en": "Villagers",
+  "th": "ชาวบ้าน"
+ },
+ "UnitWidgetDisplayName_Raider": {
+  "en": "Raiders",
+  "th": "โจร"
+ },
+ "UnitWidgetDisplayName_TransportWagon": {
+  "en": "Transport Wagons",
+  "th": "เกวียนขนส่ง"
+ },
+ "UnitWidgetDisplayName_Wolf": {
+  "en": "Wolves",
+  "th": "หมาป่า"
+ },
+ "UpgradeRequirement_Progress_BuildingCount": {
+  "en": "{1} / {2} {0} Built",
+  "th": "สร้าง{0}แล้ว {1} / {2}"
+ },
+ "VegetableFieldToolTip_DescriptionLabel": {
+  "en": "Description:",
+  "th": "คำอธิบาย:"
+ },
+ "VegetableFieldToolTip_NameLabel": {
+  "en": "Name:",
+  "th": "ชื่อ:"
+ },
+ "VegetableFieldToolTip_TimeToHarvestLabel": {
+  "en": "Time to Harvest:",
+  "th": "เวลาเก็บเกี่ยว:"
+ },
+ "VegetableFieldToolTip_TimeToHarvestValue": {
+  "en": "{0} days",
+  "th": "{0} วัน"
+ },
+ "VegetableFieldToolTip_TimeToRotLabel": {
+  "en": "Time to Rot:",
+  "th": "เวลาเน่าเสีย:"
+ },
+ "VegetableFieldToolTip_TimeToRotValue": {
+  "en": "{0} days",
+  "th": "{0} วัน"
+ },
+ "VegetableFields_Display_BeanField": {
+  "en": "Beans",
+  "th": "ถั่ว"
+ },
+ "VegetableFields_Display_BuckwheatField": {
+  "en": "Buckwheat",
+  "th": "บักวีต"
+ },
+ "VegetableFields_Display_CabbageField": {
+  "en": "Cabbage",
+  "th": "กะหล่ำปลี"
+ },
+ "VegetableFields_Display_CarrotField": {
+  "en": "Carrot",
+  "th": "แครอท"
+ },
+ "VegetableFields_Display_CloverField": {
+  "en": "Clover",
+  "th": "โคลเวอร์"
+ },
+ "VegetableFields_Display_FlaxField": {
+  "en": "Flax Fiber",
+  "th": "เส้นใยแฟลกซ์"
+ },
+ "VegetableFields_Display_HayField": {
+  "en": "Hay",
+  "th": "หญ้าแห้ง"
+ },
+ "VegetableFields_Display_LeekField": {
+  "en": "Leek",
+  "th": "กระเทียมต้น"
+ },
+ "VegetableFields_Display_PeaField": {
+  "en": "Pea",
+  "th": "ถั่วลันเตา"
+ },
+ "VegetableFields_Display_RyeField": {
+  "en": "Rye",
+  "th": "ข้าวไรย์"
+ },
+ "VegetableFields_Display_TurnipField": {
+  "en": "Turnip",
+  "th": "หัวผักกาด"
+ },
+ "VegetableFields_Display_WheatField": {
+  "en": "Wheat",
+  "th": "ข้าวสาลี"
+ },
+ "VegetableFields_PluralDisplay_BeanField": {
+  "en": "Bean",
+  "th": "ถั่ว"
+ },
+ "VegetableFields_PluralDisplay_BuckwheatField": {
+  "en": "Buckwheat",
+  "th": "บักวีต"
+ },
+ "VegetableFields_PluralDisplay_CabbageField": {
+  "en": "Cabbages",
+  "th": "กะหล่ำปลี"
+ },
+ "VegetableFields_PluralDisplay_CarrotField": {
+  "en": "Carrots",
+  "th": "แครอท"
+ },
+ "VegetableFields_PluralDisplay_CloverField": {
+  "en": "Clover",
+  "th": "โคลเวอร์"
+ },
+ "VegetableFields_PluralDisplay_FlaxField": {
+  "en": "Flax Fiber",
+  "th": "เส้นใยแฟลกซ์"
+ },
+ "VegetableFields_PluralDisplay_HayField": {
+  "en": "Hay",
+  "th": "หญ้าแห้ง"
+ },
+ "VegetableFields_PluralDisplay_LeekField": {
+  "en": "Leeks",
+  "th": "กระเทียมต้น"
+ },
+ "VegetableFields_PluralDisplay_PeaField": {
+  "en": "Peas",
+  "th": "ถั่วลันเตา"
+ },
+ "VegetableFields_PluralDisplay_RyeField": {
+  "en": "Rye",
+  "th": "ข้าวไรย์"
+ },
+ "VegetableFields_PluralDisplay_TurnipField": {
+  "en": "Turnips",
+  "th": "หัวผักกาด"
+ },
+ "VegetableFields_PluralDisplay_WheatField": {
+  "en": "Wheat",
+  "th": "ข้าวสาลี"
+ },
+ "VideoSettings_BackgroundFPS": {
+  "en": "Background FPS",
+  "th": "FPS เบื้องหลัง"
+ },
+ "VideoSettings_Title": {
+  "en": "Video Settings",
+  "th": "ตั้งค่าวิดีโอ"
+ },
+ "VillagerCured_HealerOnly": {
+  "en": "{0} is feeling better after visiting a village healer.",
+  "th": "{0} รู้สึกดีขึ้นหลังไปหาหมอประจำหมู่บ้าน"
+ },
+ "VillagerCured_MedicineAndHealer": {
+  "en": "{0} is feeling better after using medicine and visiting a village healer.",
+  "th": "{0} รู้สึกดีขึ้นหลังใช้ยาและไปหาหมอประจำหมู่บ้าน"
+ },
+ "VillagerCured_MedicineOnly": {
+  "en": "{0} is feeling better after using medicine.",
+  "th": "{0} รู้สึกดีขึ้นหลังใช้ยา"
+ },
+ "VillagerCured_NoTreatment": {
+  "en": "{0} is feeling better despite not receiving any treatment.",
+  "th": "{0} รู้สึกดีขึ้นแม้ไม่ได้รับการรักษา"
+ },
+ "VillagerDeathReason_Age": {
+  "en": "Age",
+  "th": "ชรา"
+ },
+ "VillagerDeathReason_Childbirth": {
+  "en": "Childbirth",
+  "th": "การคลอดบุตร"
+ },
+ "VillagerDeathReason_Combat": {
+  "en": "Combat",
+  "th": "การต่อสู้"
+ },
+ "VillagerDeathReason_Disease": {
+  "en": "Disease",
+  "th": "โรค"
+ },
+ "VillagerDeathReason_DiseaseDecorator": {
+  "en": "Disease ({0})",
+  "th": "โรค ({0})"
+ },
+ "VillagerDeathReason_Exposure": {
+  "en": "Exposure",
+  "th": "ภาวะหนาวเกิน"
+ },
+ "VillagerDeathReason_Fire": {
+  "en": "Fire",
+  "th": "ไฟ"
+ },
+ "VillagerDeathReason_Starvation": {
+  "en": "Starvation",
+  "th": "การอดอาหาร"
+ },
+ "VillagerDeathReason_Wounds": {
+  "en": "Wounds",
+  "th": "บาดแผล"
+ },
+ "VillagerStorage_Carried": {
+  "en": "Carried",
+  "th": "ของที่ถือ"
+ },
+ "VillagerStorage_Clothing": {
+  "en": "Clothing",
+  "th": "เสื้อผ้า"
+ },
+ "VillagerStorage_Food": {
+  "en": "Food",
+  "th": "อาหาร"
+ },
+ "VillagerStorage_Occupation": {
+  "en": "Occupation",
+  "th": "อาชีพ"
+ },
+ "VillagerUncured_HealerOnly": {
+  "en": "Despite visiting a village healer, {0} is feeling worse.",
+  "th": "แม้ไปหาหมอประจำหมู่บ้านแล้ว {0} กลับรู้สึกแย่ลง"
+ },
+ "VillagerUncured_MedicineAndHealer": {
+  "en": "Despite using medicine and visiting a village healer, {0} is feeling worse.",
+  "th": "แม้ใช้ยาและไปหาหมอประจำหมู่บ้านแล้ว {0} กลับรู้สึกแย่ลง"
+ },
+ "VillagerUncured_MedicineOnly": {
+  "en": "Despite using medicine, {0} is feeling worse.",
+  "th": "แม้ใช้ยา {0} กลับรู้สึกแย่ลง"
+ },
+ "VillagerUncured_NoTreatment": {
+  "en": "Due to not receiving treatment, {0} is feeling worse.",
+  "th": "เนื่องจากไม่ได้รับการรักษา {0} จึงรู้สึกแย่ลง"
+ },
+ "WaterBonus": {
+  "en": "Water bonus",
+  "th": "โบนัสน้ำ"
+ },
+ "WaterBonus_Details": {
+  "en": "Terrain Water Bonus: {0:N0}%\nSeasonal Water Bonus: {1:N0}%\nNearby Well(s) Penalty: {2:N0}%\n\n<b>Total Bonus: {3:N0}%, Water Capacity: {4:N0}/{5:N0}</b>",
+  "th": "โบนัสน้ำจากภูมิประเทศ: {0:N0}%\nโบนัสน้ำตามฤดูกาล: {1:N0}%\nผลเสียจากบ่อน้ำใกล้เคียง: {2:N0}%\n\n<b>โบนัสรวม: {3:N0}%, ความจุน้ำ: {4:N0}/{5:N0}</b>"
+ },
+ "WaterBonus_IsRaining": {
+  "en": "<color=#1da1f2>Rain is increasing water generation by {0:N0}%.</color>",
+  "th": "<color=#1da1f2>ฝนเพิ่มการผลิตน้ำขึ้น {0:N0}%</color>"
+ },
+ "WaterBonus_NearOtherWells": {
+  "en": "<color=red>Water replenishment bonus is reduced due to the proximity of other wells.</color>",
+  "th": "<color=red>โบนัสการเติมน้ำลดลงเนื่องจากอยู่ใกล้บ่อน้ำอื่น</color>"
+ },
+ "WaterBonus_PlaceableNearOtherWells": {
+  "en": "This location is near other wells. Available water will be divided among all wells near this location.",
+  "th": "ตำแหน่งนี้อยู่ใกล้บ่อน้ำอื่น น้ำที่ใช้ได้จะถูกแบ่งให้บ่อน้ำทั้งหมดที่อยู่ใกล้ตำแหน่งนี้"
+ },
+ "WeatherString": {
+  "en": "{0} Temp, {1}",
+  "th": "อุณหภูมิ {0}, {1}"
+ },
+ "WeatherTier_Cold": {
+  "en": "Cold",
+  "th": "หนาว"
+ },
+ "WeatherTier_DeadlyCold": {
+  "en": "Deadly Cold",
+  "th": "หนาวถึงตาย"
+ },
+ "WeatherTier_ExtremeCold": {
+  "en": "Extreme Cold",
+  "th": "หนาวสุดขั้ว"
+ },
+ "WeatherTier_ExtremelyHot": {
+  "en": "Extremely Hot",
+  "th": "ร้อนสุดขั้ว"
+ },
+ "WeatherTier_Freezing": {
+  "en": "Freezing",
+  "th": "เยือกแข็ง"
+ },
+ "WeatherTier_Hot": {
+  "en": "Hot",
+  "th": "ร้อน"
+ },
+ "WeatherTier_Moderate": {
+  "en": "Moderate",
+  "th": "ปานกลาง"
+ },
+ "WeatherTier_Warm": {
+  "en": "Warm",
+  "th": "อุ่น"
+ },
+ "WindTier_Calm": {
+  "en": "Calm",
+  "th": "สงบ"
+ },
+ "WindTier_DeadlyWind": {
+  "en": "Deadly Wind",
+  "th": "ลมถึงตาย"
+ },
+ "WindTier_ExtremeWind": {
+  "en": "Extreme Wind",
+  "th": "ลมสุดขั้ว"
+ },
+ "WindTier_LightBreeze": {
+  "en": "Light Breeze",
+  "th": "ลมเบา"
+ },
+ "WindTier_ModerateBreeze": {
+  "en": "Moderate Breeze",
+  "th": "ลมปานกลาง"
+ },
+ "WindTier_ModerateGale": {
+  "en": "Moderate Gale",
+  "th": "ลมพายุปานกลาง"
+ },
+ "WindTier_StrongBreeze": {
+  "en": "Strong Breeze",
+  "th": "ลมแรง"
+ },
+ "WindTier_StrongGale": {
+  "en": "Strong Gale",
+  "th": "ลมพายุแรง"
+ },
+ "WorkCampHUD_ForestrySurvey": {
+  "en": "Forestry Survey",
+  "th": "สำรวจป่าไม้"
+ },
+ "Year": {
+  "en": "Year",
+  "th": "ปี"
+ },
+ "blurb_cropsready_title_c": {
+  "en": "Crops Ready for Assignment",
+  "th": "พืชผลพร้อมจัดสรร"
+ },
+ "blurb_death_age_consolidated_desc01": {
+  "en": "<b>Villagers have Passed Away</b>\nSeveral villagers have died from old age. Ashes to ashes, dust to dust.",
+  "th": "<b>ชาวบ้านเสียชีวิต</b>\nชาวบ้านหลายคนเสียชีวิตในวัยชรา จากธุลีสู่ธุลี"
+ },
+ "settingsMenu_refreshRateBG": {
+  "en": "Background FPS",
+  "th": "FPS เบื้องหลัง"
+ }
+}

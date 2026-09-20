@@ -1,7 +1,7 @@
 {
-  "version": 5,
+  "version": 6,
   "status": "locked",
-  "comment": "v5 2026-09-19: ล็อกคำไอเทม/อาหาร/สัตว์/ยุทโธปกรณ์จาก audit (45 คำ) ก่อน Wave 4 — v4 Buildings +95; v3 pilot; v1 จาก EN corpus (5,346 terms)",
+  "comment": "v6 2026-09-19: ล็อกคำทหาร/สถานะ/UI จากรีวิว wave 5 (Archer, Pikeman, Overlay, Cooldown, Lord ฯลฯ) — v5 items/อาหาร; v1 corpus",
   "vocabulary": [
     {
       "en": "Town Center",
@@ -1227,6 +1227,58 @@
     {
       "en": "Shoe",
       "th": "รองเท้า"
+    },
+    {
+      "en": "Archer",
+      "th": "พลธนู"
+    },
+    {
+      "en": "Infantry",
+      "th": "ทหารราบ"
+    },
+    {
+      "en": "Light Infantry",
+      "th": "ทหารราบเบา"
+    },
+    {
+      "en": "Heavy Infantry",
+      "th": "ทหารราบหนัก"
+    },
+    {
+      "en": "Pikeman",
+      "th": "ทหารหอก"
+    },
+    {
+      "en": "Catapult",
+      "th": "เครื่องยิงหิน"
+    },
+    {
+      "en": "Siege Weapon",
+      "th": "อาวุธล้อมเมือง"
+    },
+    {
+      "en": "Overlay",
+      "th": "โอเวอร์เลย์"
+    },
+    {
+      "en": "Cooldown",
+      "th": "คูลดาวน์"
+    },
+    {
+      "en": "Item",
+      "th": "ไอเทม"
+    },
+    {
+      "en": "Lord",
+      "th": "ขุนนาง"
+    },
+    {
+      "en": "Stable",
+      "th": "คอกม้า"
+    },
+    {
+      "en": "Brewery",
+      "th": "โรงเบียร์"
     }
   ],
   "proper_nouns": [
