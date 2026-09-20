@@ -53,8 +53,15 @@
 
 ### T-M3: Coverage 25% → 50% → 75%
 
-- [ ] ลุย batch ต่อเนื่องเป็นชุด; ทุกขั้น coverage: `python -X utf8 tools/progress.py` → blockers=0 + review ครบ + commit
-- [ ] `progress.py`: coverage ต่อหมวด/รวม (นิยามเดียว = จำนวน key ที่ `th` ไม่ว่าง / key ทั้งหมดใน universe)
+- [x] ลุย batch ต่อเนื่องเป็นชุด; ทุกขั้น coverage: `python -X utf8 tools/progress.py` → blockers=0 + review ครบ + commit
+- [x] `progress.py`: coverage ต่อหมวด/รวม (นิยามเดียว = จำนวน key ที่ `th` ไม่ว่าง / key ทั้งหมดใน universe)
+
+**ผล T-M3 (2026-09-19):** ครบ **100%** ของ I2 universe — 5,345/5,346 keys (1 key EN ว่าง = ข้ามโดยเจตนา)
+- Waves: pilot 3 batch → W1 (ACH/Blurbs) → W2 (Buildings) → W3 (Controls/Credits/Items/Misc) → W4 (Misc/Resources/TechTree/Tutorials) → W5 (Other) → W6A/6B (UI 1,222) → W7 (Villagers 475)
+- 34/34 batches imported; `translations_by_key.json` = 5,345 keys
+- Gates: G1 ✅ 0 warnings; G2 ✅ 100% parity on 5,361 strings; G3 ✅ blockers=0
+- Glossary v1→v8 (326 vocab + 11 proper); fixture dev ถูกลบแล้ว
+- ทุก batch: translator (blind) → reviewer (คนละ session) → adjudicator → mechanical checks; 0 blocker ตลอด — MAJOR รวม ~14 จุด แก้ก่อน lock ทุกครั้ง
 
 ### T-M4: Coverage 100% + diff-vs-mod1
 
