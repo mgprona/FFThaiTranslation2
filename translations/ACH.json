@@ -798,5 +798,389 @@
  "NEW_ACHIEVEMENT_11_3_NAME": {
   "en": "Black Death",
   "th": "กาฬโรค"
+ },
+ "NEW_ACHIEVEMENT_11_4_DESC": {
+  "en": "Contruct the Academy and upgrade it to Tier 2.",
+  "th": "สร้างสถาบันและอัปเกรดเป็นระดับ 2"
+ },
+ "NEW_ACHIEVEMENT_11_4_NAME": {
+  "en": "Academia",
+  "th": "วงวิชาการ"
+ },
+ "NEW_ACHIEVEMENT_11_5_DESC": {
+  "en": "Construct 10 Deep Mines of any kind in a single settlement.",
+  "th": "สร้างเหมืองลึกทุกชนิดรวม 10 แห่งในถิ่นฐานเดียว"
+ },
+ "NEW_ACHIEVEMENT_11_5_NAME": {
+  "en": "Dig Greedily and Deeply",
+  "th": "ขุดลึกอย่างละโมบ"
+ },
+ "NEW_ACHIEVEMENT_11_6_DESC": {
+  "en": "Construct the Guild Hall.",
+  "th": "สร้างหอสมาคม"
+ },
+ "NEW_ACHIEVEMENT_11_6_NAME": {
+  "en": "Guild Dues",
+  "th": "ค่าบำรุงสมาคม"
+ },
+ "NEW_ACHIEVEMENT_11_7_DESC": {
+  "en": "Construct the Civic Monument.",
+  "th": "สร้างอนุสาวรีย์พลเรือน"
+ },
+ "NEW_ACHIEVEMENT_11_7_NAME": {
+  "en": "Era of Civility",
+  "th": "ยุคแห่งอารยะ"
+ },
+ "NEW_ACHIEVEMENT_11_8_DESC": {
+  "en": "Construct the Civic Monument on non-pacifist Vanquisher Difficulty.",
+  "th": "สร้างอนุสาวรีย์พลเรือนในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+ },
+ "NEW_ACHIEVEMENT_11_8_NAME": {
+  "en": "Monumental Era of Civility",
+  "th": "ยุคอารยะอันยิ่งใหญ่"
+ },
+ "NEW_ACHIEVEMENT_11_9_DESC": {
+  "en": "Construct the Economic Monument.",
+  "th": "สร้างอนุสาวรีย์เศรษฐกิจ"
+ },
+ "NEW_ACHIEVEMENT_11_9_NAME": {
+  "en": "Golden Age",
+  "th": "ยุคทอง"
+ },
+ "NEW_ACHIEVEMENT_12_0_DESC": {
+  "en": "Upgrade the Town Center to Tier 4 without producing or consuming any meat on Vanquisher Difficulty.",
+  "th": "อัปเกรดที่ทำการเมืองเป็นระดับ 4 โดยไม่ผลิตหรือบริโภคเนื้อเลยในระดับความยากผู้พิชิต"
+ },
+ "NEW_ACHIEVEMENT_12_0_NAME": {
+  "en": "Conscientious Diet",
+  "th": "การกินอย่างมีสำนึก"
+ },
+ "NEW_ACHIEVEMENT_12_10_DESC": {
+  "en": "Reach 100% overall happiness in a Tier 4 Settlement on Vanquisher difficulty.",
+  "th": "ทำให้ความสุขโดยรวมถึง 100% ในถิ่นฐานระดับ 4 ในระดับความยากผู้พิชิต"
+ },
+ "NEW_ACHIEVEMENT_12_10_NAME": {
+  "en": "My Happy Place",
+  "th": "สถานที่แห่งความสุข"
+ },
+ "NEW_ACHIEVEMENT_12_11_DESC": {
+  "en": "Recover all loot after getting robbed by raiders on non-pacifist Vanquisher Difficulty.",
+  "th": "กู้คืนของที่โจรปล้นไปให้ครบทั้งหมดในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+ },
+ "NEW_ACHIEVEMENT_12_11_NAME": {
+  "en": "Not on My Watch",
+  "th": "ไม่มีวันหลุดรอด"
+ },
+ "NEW_ACHIEVEMENT_12_12_DESC": {
+  "en": "Defeat 100 Raiders on non-pacifist difficulty.",
+  "th": "ปราบโจร 100 คนในระดับความยากแบบเปิดการต่อสู้"
+ },
+ "NEW_ACHIEVEMENT_12_12_NAME": {
+  "en": "Raider Threat",
+  "th": "ภัยจากโจร"
+ },
+ "NEW_ACHIEVEMENT_12_13_DESC": {
+  "en": "Defeat 1000 Raiders on non-pacifist difficulty.",
+  "th": "ปราบโจร 1000 คนในระดับความยากแบบเปิดการต่อสู้"
+ },
+ "NEW_ACHIEVEMENT_12_13_NAME": {
+  "en": "Raider Invasion",
+  "th": "การรุกรานของโจร"
+ },
+ "NEW_ACHIEVEMENT_12_14_DESC": {
+  "en": "Defeat 10,000 Raiders on non-pacifist Vanquisher Difficulty.",
+  "th": "ปราบโจร 10,000 คนในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+ },
+ "NEW_ACHIEVEMENT_12_14_NAME": {
+  "en": "Vanquished Raider Horde",
+  "th": "ปราบฝูงโจร"
+ },
+ "NEW_ACHIEVEMENT_12_15_DESC": {
+  "en": "Defeat 2000 Raiders on non-pacifist difficulty.",
+  "th": "ปราบโจร 2000 คนในระดับความยากแบบเปิดการต่อสู้"
+ },
+ "NEW_ACHIEVEMENT_12_15_NAME": {
+  "en": "Raider Menace",
+  "th": "ภัยคุกคามจากโจร"
+ },
+ "NEW_ACHIEVEMENT_12_16_DESC": {
+  "en": "Defeat 2000 Raiders on non-pacifist Vanquisher Difficulty.",
+  "th": "ปราบโจร 2000 คนในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+ },
+ "NEW_ACHIEVEMENT_12_16_NAME": {
+  "en": "Vanquished Raider Menace",
+  "th": "ปราบภัยคุกคามจากโจร"
+ },
+ "NEW_ACHIEVEMENT_12_17_DESC": {
+  "en": "Defeat 500 Raiders on non-pacifist difficulty.",
+  "th": "ปราบโจร 500 คนในระดับความยากแบบเปิดการต่อสู้"
+ },
+ "NEW_ACHIEVEMENT_12_17_NAME": {
+  "en": "Raider Incursion",
+  "th": "การล่วงล้ำของโจร"
+ },
+ "NEW_ACHIEVEMENT_12_18_DESC": {
+  "en": "Defeat 5000 Raiders on non-pacifist Vanquisher Difficulty.",
+  "th": "ปราบโจร 5000 คนในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+ },
+ "NEW_ACHIEVEMENT_12_18_NAME": {
+  "en": "Vanquished Raider Scourge",
+  "th": "ปราบหายนะจากโจร"
+ },
+ "NEW_ACHIEVEMENT_12_19_DESC": {
+  "en": "Earn 10 Knowledge Points in a single settlement.",
+  "th": "รับ 10 แต้มความรู้ในถิ่นฐานเดียว"
+ },
+ "NEW_ACHIEVEMENT_12_19_NAME": {
+  "en": "Intellectual Scholar",
+  "th": "นักปราชญ์ผู้รอบรู้"
+ },
+ "NEW_ACHIEVEMENT_12_1_DESC": {
+  "en": "Destroy a wolf den on Vanquisher, using only villagers.",
+  "th": "ทำลายรังหมาป่าในระดับความยากผู้พิชิตโดยใช้ชาวบ้านเท่านั้น"
+ },
+ "NEW_ACHIEVEMENT_12_1_NAME": {
+  "en": "Cry Wolf",
+  "th": "ร้องหมาป่า"
+ },
+ "NEW_ACHIEVEMENT_12_20_DESC": {
+  "en": "Earn 25 Knowledge Points in a single settlement.",
+  "th": "รับ 25 แต้มความรู้ในถิ่นฐานเดียว"
+ },
+ "NEW_ACHIEVEMENT_12_20_NAME": {
+  "en": "Distinguished Scholar",
+  "th": "นักปราชญ์ผู้ทรงคุณวุฒิ"
+ },
+ "NEW_ACHIEVEMENT_12_21_DESC": {
+  "en": "Earn 5 Knowledge Points in a single settlement.",
+  "th": "รับ 5 แต้มความรู้ในถิ่นฐานเดียว"
+ },
+ "NEW_ACHIEVEMENT_12_21_NAME": {
+  "en": "Scholar",
+  "th": "นักปราชญ์"
+ },
+ "NEW_ACHIEVEMENT_12_22_DESC": {
+  "en": "Kill 10 raiders with a hunter in a single settlement on non-pacifist difficulty.",
+  "th": "สังหารโจร 10 คนด้วยนายพรานในถิ่นฐานเดียวในระดับความยากแบบเปิดการต่อสู้"
+ },
+ "NEW_ACHIEVEMENT_12_22_NAME": {
+  "en": "Most Dangerous Game",
+  "th": "เกมอันตรายที่สุด"
+ },
+ "NEW_ACHIEVEMENT_12_23_DESC": {
+  "en": "Survive to 500 population without building a single defensive wall in non-pacifist mode.",
+  "th": "อยู่รอดจนมีประชากร 500 คนโดยไม่สร้างกำแพงป้องกันแม้แต่แนวเดียวในโหมดเปิดการต่อสู้"
+ },
+ "NEW_ACHIEVEMENT_12_23_NAME": {
+  "en": "Highlanders",
+  "th": "ชาวที่ราบสูง"
+ },
+ "NEW_ACHIEVEMENT_12_24_DESC": {
+  "en": "Survive to 500 population without building a single defensive wall or gate on non-pacifist Vanquisher Difficulty.",
+  "th": "อยู่รอดจนมีประชากร 500 คนโดยไม่สร้างกำแพงป้องกันหรือประตูเลยแม้แต่บานเดียวในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+ },
+ "NEW_ACHIEVEMENT_12_24_NAME": {
+  "en": "There can only be 500",
+  "th": "มีได้เพียง 500 เท่านั้น"
+ },
+ "NEW_ACHIEVEMENT_12_25_DESC": {
+  "en": "Reach 100 population in a single settlement.",
+  "th": "มีประชากรมากถึง 100 คนในถิ่นฐานเดียว"
+ },
+ "NEW_ACHIEVEMENT_12_25_NAME": {
+  "en": "Town",
+  "th": "เมือง"
+ },
+ "NEW_ACHIEVEMENT_12_26_DESC": {
+  "en": "Reach 250 population in a single settlement.",
+  "th": "มีประชากรมากถึง 250 คนในถิ่นฐานเดียว"
+ },
+ "NEW_ACHIEVEMENT_12_26_NAME": {
+  "en": "City",
+  "th": "นคร"
+ },
+ "NEW_ACHIEVEMENT_12_27_DESC": {
+  "en": "Reach 500 population in a single settlement.",
+  "th": "มีประชากรมากถึง 500 คนในถิ่นฐานเดียว"
+ },
+ "NEW_ACHIEVEMENT_12_27_NAME": {
+  "en": "Metropolis",
+  "th": "มหานคร"
+ },
+ "NEW_ACHIEVEMENT_12_28_DESC": {
+  "en": "Reach 500 population in the Arid Highlands on non-pacifist Vanquisher Difficulty.",
+  "th": "มีประชากรมากถึง 500 คนในที่ราบสูงแห้งแล้งในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+ },
+ "NEW_ACHIEVEMENT_12_28_NAME": {
+  "en": "Jewel in the Desert",
+  "th": "อัญมณีแห่งทะเลทราย"
+ },
+ "NEW_ACHIEVEMENT_12_29_DESC": {
+  "en": "Recruit 100 military units.",
+  "th": "เกณฑ์ทหาร 100 หน่วย"
+ },
+ "NEW_ACHIEVEMENT_12_29_NAME": {
+  "en": "Standing Army",
+  "th": "กองทัพประจำการ"
+ },
+ "NEW_ACHIEVEMENT_12_2_DESC": {
+  "en": "Construct 100 Decorative Structures in a single settlement.",
+  "th": "สร้างสิ่งก่อสร้างตกแต่ง 100 แห่งในถิ่นฐานเดียว"
+ },
+ "NEW_ACHIEVEMENT_12_2_NAME": {
+  "en": "Beautification",
+  "th": "การตกแต่งให้สวยงาม"
+ },
+ "NEW_ACHIEVEMENT_12_30_DESC": {
+  "en": "Recruit 12 military units.",
+  "th": "เกณฑ์ทหาร 12 หน่วย"
+ },
+ "NEW_ACHIEVEMENT_12_30_NAME": {
+  "en": "Militia",
+  "th": "กองทหารอาสา"
+ },
+ "NEW_ACHIEVEMENT_12_31_DESC": {
+  "en": "Recruit 50 military units.",
+  "th": "เกณฑ์ทหาร 50 หน่วย"
+ },
+ "NEW_ACHIEVEMENT_12_31_NAME": {
+  "en": "Garrison",
+  "th": "กองทหารรักษาการณ์"
+ },
+ "NEW_ACHIEVEMENT_12_3_DESC": {
+  "en": "Defeat all raider camps on the map on non-pacifist Vanquisher Difficulty without training any tier 2 or cavalry units.",
+  "th": "ปราบค่ายโจรทั้งหมดบนแผนที่ในระดับความยากผู้พิชิตแบบเปิดการต่อสู้โดยไม่ฝึกหน่วยระดับ 2 หรือทหารม้าเลย"
+ },
+ "NEW_ACHIEVEMENT_12_3_NAME": {
+  "en": "Elite Squad",
+  "th": "หน่วยรบชั้นยอด"
+ },
+ "NEW_ACHIEVEMENT_12_4_DESC": {
+  "en": "Survive the first winter without losing a villager.",
+  "th": "อยู่รอดในฤดูหนาวแรกโดยไม่เสียชาวบ้านแม้แต่คนเดียว"
+ },
+ "NEW_ACHIEVEMENT_12_4_NAME": {
+  "en": "The First Winter",
+  "th": "ฤดูหนาวแรก"
+ },
+ "NEW_ACHIEVEMENT_12_5_DESC": {
+  "en": "Survive the first winter without losing a villager on Vanquisher difficulty.",
+  "th": "อยู่รอดในฤดูหนาวแรกโดยไม่เสียชาวบ้านแม้แต่คนเดียวในระดับความยากผู้พิชิต"
+ },
+ "NEW_ACHIEVEMENT_12_5_NAME": {
+  "en": "The First Winter Vanquished",
+  "th": "ฤดูหนาวแรกที่พิชิตได้"
+ },
+ "NEW_ACHIEVEMENT_12_6_DESC": {
+  "en": "Crush raiders in 3 consecutive Flawless Victories in a row on non-pacifist difficulty.",
+  "th": "บดขยี้โจรด้วยชัยชนะแบบไร้ที่ติ 3 ครั้งติดต่อกันในระดับความยากแบบเปิดการต่อสู้"
+ },
+ "NEW_ACHIEVEMENT_12_6_NAME": {
+  "en": "Barely a Scratch",
+  "th": "ไร้รอยขีดข่วน"
+ },
+ "NEW_ACHIEVEMENT_12_7_DESC": {
+  "en": "Crush raiders in 3 consecutive Flawless Victories in a row on non-pacifist Vanquisher Difficulty.",
+  "th": "บดขยี้โจรด้วยชัยชนะแบบไร้ที่ติ 3 ครั้งติดต่อกันในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+ },
+ "NEW_ACHIEVEMENT_12_7_NAME": {
+  "en": "Finish Them!",
+  "th": "จัดการให้จบ!"
+ },
+ "NEW_ACHIEVEMENT_12_8_DESC": {
+  "en": "Generate 1,000,000 Gold Ingots in total.",
+  "th": "สร้างทองแท่งรวม 1,000,000 แท่ง"
+ },
+ "NEW_ACHIEVEMENT_12_8_NAME": {
+  "en": "Playing the Market",
+  "th": "เล่นตลาด"
+ },
+ "NEW_ACHIEVEMENT_12_9_DESC": {
+  "en": "Generate 1,000,000 Gold Ingots in total on non-pacifist Vanquisher Difficulty.",
+  "th": "สร้างทองแท่งรวม 1,000,000 แท่งในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+ },
+ "NEW_ACHIEVEMENT_12_9_NAME": {
+  "en": "Stocks Only Go Up",
+  "th": "หุ้นมีแต่ขึ้น"
+ },
+ "NEW_ACHIEVEMENT_13_0_DESC": {
+  "en": "Find or purchase 10 relics in a single settlement.",
+  "th": "พบหรือซื้อวัตถุโบราณ 10 ชิ้นในถิ่นฐานเดียว"
+ },
+ "NEW_ACHIEVEMENT_13_0_NAME": {
+  "en": "The Collector",
+  "th": "นักสะสม"
+ },
+ "NEW_ACHIEVEMENT_13_1_DESC": {
+  "en": "Discover all Relics.",
+  "th": "ค้นพบวัตถุโบราณทั้งหมด"
+ },
+ "NEW_ACHIEVEMENT_13_1_NAME": {
+  "en": "True Devotion",
+  "th": "ศรัทธาแท้จริง"
+ },
+ "NEW_ACHIEVEMENT_13_2_DESC": {
+  "en": "Discover all Martyr Relics.",
+  "th": "ค้นพบวัตถุโบราณของผู้พลีชีพทั้งหมด"
+ },
+ "NEW_ACHIEVEMENT_13_2_NAME": {
+  "en": "Faith through Sacrifice",
+  "th": "ศรัทธาผ่านการเสียสละ"
+ },
+ "NEW_ACHIEVEMENT_13_3_DESC": {
+  "en": "Discover all Warrior Relics.",
+  "th": "ค้นพบวัตถุโบราณของนักรบทั้งหมด"
+ },
+ "NEW_ACHIEVEMENT_13_3_NAME": {
+  "en": "Faith through Conquest",
+  "th": "ศรัทธาผ่านการพิชิต"
+ },
+ "NEW_ACHIEVEMENT_13_4_DESC": {
+  "en": "Discover all Wilds Relics.",
+  "th": "ค้นพบวัตถุโบราณแห่งป่าทั้งหมด"
+ },
+ "NEW_ACHIEVEMENT_13_4_NAME": {
+  "en": "Faith through Harmony",
+  "th": "ศรัทธาผ่านความกลมกลืน"
+ },
+ "NEW_ACHIEVEMENT_13_5_DESC": {
+  "en": "Buy 2000 meat from Scorv the Butcher in a single settlement.",
+  "th": "ซื้อเนื้อ 2000 ชิ้นจากสกอร์ฟคนขายเนื้อในถิ่นฐานเดียว"
+ },
+ "NEW_ACHIEVEMENT_13_5_NAME": {
+  "en": "Forbidden Flesh",
+  "th": "เนื้อต้องห้าม"
+ },
+ "NEW_ACHIEVEMENT_13_6_DESC": {
+  "en": "Accumulate 100,000 Gold Ingots in a single settlement.",
+  "th": "สะสมทองแท่ง 100,000 แท่งในถิ่นฐานเดียว"
+ },
+ "NEW_ACHIEVEMENT_13_6_NAME": {
+  "en": "Rainy Day Fund",
+  "th": "เงินสำรองยามฉุกเฉิน"
+ },
+ "NEW_ACHIEVEMENT_13_7_DESC": {
+  "en": "Accumulate 100,000 Gold Ingots in a single settlement on non-pacifist Vanquisher Difficulty.",
+  "th": "สะสมทองแท่ง 100,000 แท่งในถิ่นฐานเดียวในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+ },
+ "NEW_ACHIEVEMENT_13_7_NAME": {
+  "en": "Legendary Hoard",
+  "th": "ขุมทรัพย์ในตำนาน"
+ },
+ "NEW_ACHIEVEMENT_13_8_DESC": {
+  "en": "Survive for 10 consecutive years while the Ark of the Vengeful Dead is active within your Temple in non-pacifist mode.",
+  "th": "อยู่รอดติดต่อกัน 10 ปีขณะที่หีบแห่งผู้ตายอาฆาตเปิดใช้งานอยู่ภายในวิหารในโหมดเปิดการต่อสู้"
+ },
+ "NEW_ACHIEVEMENT_13_8_NAME": {
+  "en": "Vengeful Survivor",
+  "th": "ผู้รอดชีวิตอาฆาต"
+ },
+ "NEW_ACHIEVEMENT_13_9_DESC": {
+  "en": "Survive for 10 consecutive years on non-pacifist Vanquisher Difficulty while the Ark of the Vengeful Dead is active within your Temple.",
+  "th": "อยู่รอดติดต่อกัน 10 ปีในระดับความยากผู้พิชิตแบบเปิดการต่อสู้ขณะที่หีบแห่งผู้ตายอาฆาตเปิดใช้งานอยู่ภายในวิหาร"
+ },
+ "NEW_ACHIEVEMENT_13_9_NAME": {
+  "en": "Vengeful Vanquisher",
+  "th": "ผู้พิชิตอาฆาต"
  }
 }

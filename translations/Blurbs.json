@@ -1,0 +1,1814 @@
+{
+ "BlurbDisplay_CloseAll": {
+  "en": "Close All",
+  "th": "ปิดทั้งหมด"
+ },
+ "BlurbElement_Text_ClickHere": {
+  "en": "[Click Here]",
+  "th": "[คลิกที่นี่]"
+ },
+ "BlurbType_ArboristHasNoTrees": {
+  "en": "Arborist Needs Trees",
+  "th": "ผู้ดูแลไม้ผลต้องการต้นไม้"
+ },
+ "BlurbType_Building_Abandoned": {
+  "en": "Building Abandoned",
+  "th": "สิ่งก่อสร้างถูกทิ้งร้าง"
+ },
+ "BlurbType_Building_Attacked": {
+  "en": "Building Attacked",
+  "th": "สิ่งก่อสร้างถูกโจมตี"
+ },
+ "BlurbType_Building_Condemned": {
+  "en": "Building Condemned",
+  "th": "สิ่งก่อสร้างถูกประกาศชำรุด"
+ },
+ "BlurbType_Building_Destroyed": {
+  "en": "Building Destroyed",
+  "th": "สิ่งก่อสร้างถูกทำลาย"
+ },
+ "BlurbType_Building_NeedsMoreWorkers": {
+  "en": "Building Needs Workers",
+  "th": "สิ่งก่อสร้างต้องการแรงงาน"
+ },
+ "BlurbType_Building_OnFire": {
+  "en": "Building On Fire",
+  "th": "สิ่งก่อสร้างไฟไหม้"
+ },
+ "BlurbType_Cat_Added_Birth": {
+  "en": "Kitten Born",
+  "th": "ลูกแมวเกิด"
+ },
+ "BlurbType_Cat_Unhealthy": {
+  "en": "Unhealthy Cat",
+  "th": "แมวสุขภาพไม่ดี"
+ },
+ "BlurbType_CombatTargetSighted": {
+  "en": "Combat Target Sighted",
+  "th": "พบเป้าหมายการต่อสู้"
+ },
+ "BlurbType_CombatTargetSighted_Predator": {
+  "en": "Predator Sighted",
+  "th": "พบสัตว์นักล่า"
+ },
+ "BlurbType_CombatTargetSighted_Raider": {
+  "en": "Raider Sighted",
+  "th": "พบโจร"
+ },
+ "BlurbType_Combat_Predator": {
+  "en": "Predator Attack",
+  "th": "สัตว์นักล่าโจมตี"
+ },
+ "BlurbType_Combat_Raider": {
+  "en": "Raider Attack",
+  "th": "โจรโจมตี"
+ },
+ "BlurbType_CropField_MissingRotation": {
+  "en": "Missing Crop Rotation",
+  "th": "ขาดการหมุนเวียนพืชผล"
+ },
+ "BlurbType_Crops_FieldConstructed": {
+  "en": "Crop Field Ready",
+  "th": "แปลงเพาะปลูกพร้อมใช้"
+ },
+ "BlurbType_Crops_Lost": {
+  "en": "Crops Lost",
+  "th": "พืชผลสูญเสีย"
+ },
+ "BlurbType_DiseaseEvent": {
+  "en": "Disease Events",
+  "th": "เหตุการณ์โรค"
+ },
+ "BlurbType_Dog_Added_Birth": {
+  "en": "Puppy Born",
+  "th": "ลูกสุนัขเกิด"
+ },
+ "BlurbType_Dog_Unhealthy": {
+  "en": "Unhealthy Dog",
+  "th": "สุนัขสุขภาพไม่ดี"
+ },
+ "BlurbType_ExtremeWeatherWarning": {
+  "en": "Extreme Weather Warning",
+  "th": "คำเตือนสภาพอากาศรุนแรง"
+ },
+ "BlurbType_HousingShortage": {
+  "en": "Village Needs Housing",
+  "th": "หมู่บ้านต้องการที่อยู่อาศัย"
+ },
+ "BlurbType_ItemsLost": {
+  "en": "Items Lost",
+  "th": "สิ่งของสูญหาย"
+ },
+ "BlurbType_Livestock_Added_Birth": {
+  "en": "Livestock Animal Born",
+  "th": "ลูกปศุสัตว์เกิด"
+ },
+ "BlurbType_Livestock_Death_Combat": {
+  "en": "Livestock Killed In Combat",
+  "th": "ปศุสัตว์ถูกสังหารในการต่อสู้"
+ },
+ "BlurbType_Livestock_Death_Sick": {
+  "en": "Livestock Died From Illness",
+  "th": "ปศุสัตว์เสียชีวิตจากโรค"
+ },
+ "BlurbType_Livestock_GoneRogue": {
+  "en": "Livestock Gone Rogue",
+  "th": "ปศุสัตว์อาละวาด"
+ },
+ "BlurbType_Livestock_GrazingAreaDepleted": {
+  "en": "Grazing Area Depleted",
+  "th": "พื้นที่กินหญ้าหมด"
+ },
+ "BlurbType_Livestock_NoFood": {
+  "en": "Herd Has No Food",
+  "th": "ฝูงไม่มีอาหาร"
+ },
+ "BlurbType_Livestock_Sick": {
+  "en": "Herd Became Sickly",
+  "th": "ฝูงเริ่มป่วย"
+ },
+ "BlurbType_Livestock_Unhealthy": {
+  "en": "Herd Became Unhealthy",
+  "th": "ฝูงเริ่มมีสุขภาพไม่ดี"
+ },
+ "BlurbType_LowItem_Clothing": {
+  "en": "Low Item - Clothing",
+  "th": "ของใกล้หมด - เสื้อผ้า"
+ },
+ "BlurbType_LowItem_Coats": {
+  "en": "Low Item - Hide Coats",
+  "th": "ของใกล้หมด - เสื้อหนังสัตว์"
+ },
+ "BlurbType_LowItem_Firewood": {
+  "en": "Low Item - Firewood",
+  "th": "ของใกล้หมด - ฟืน"
+ },
+ "BlurbType_LowItem_Food": {
+  "en": "Low Item - Food",
+  "th": "ของใกล้หมด - อาหาร"
+ },
+ "BlurbType_LowItem_Tools": {
+  "en": "Low Item - Tools",
+  "th": "ของใกล้หมด - เครื่องมือ"
+ },
+ "BlurbType_MineOutOfOre": {
+  "en": "Mine Out of Ore",
+  "th": "เหมืองหมดแร่"
+ },
+ "BlurbType_NewYear": {
+  "en": "New Year",
+  "th": "ปีใหม่"
+ },
+ "BlurbType_NoGoldStorage": {
+  "en": "No Storage For Gold",
+  "th": "ไม่มีที่เก็บทอง"
+ },
+ "BlurbType_Pet_Death": {
+  "en": "Pet Death",
+  "th": "สัตว์เลี้ยงเสียชีวิต"
+ },
+ "BlurbType_Pet_NoFood": {
+  "en": "Kennel Missing Food",
+  "th": "คอกสัตว์เลี้ยงขาดอาหาร"
+ },
+ "BlurbType_Settlement_Raid_Begin": {
+  "en": "Raiders Approaching",
+  "th": "โจรกำลังใกล้เข้ามา"
+ },
+ "BlurbType_Settlement_Raid_End": {
+  "en": "Raid Finished",
+  "th": "การปล้นสิ้นสุดลง"
+ },
+ "BlurbType_Soldier_Deserted": {
+  "en": "Soldier Deserted",
+  "th": "ทหารหนีทัพ"
+ },
+ "BlurbType_TaxesCollected": {
+  "en": "Taxes Collected",
+  "th": "เก็บภาษีแล้ว"
+ },
+ "BlurbType_TechTreeEvent": {
+  "en": "Technology",
+  "th": "เทคโนโลยี"
+ },
+ "BlurbType_TooMuchWaste": {
+  "en": "Waste Buildup",
+  "th": "ของเสียสะสม"
+ },
+ "BlurbType_TradeWagonNearby": {
+  "en": "Trader Arrived",
+  "th": "พ่อค้าเร่มาถึงแล้ว"
+ },
+ "BlurbType_Villager_Attacked": {
+  "en": "Villager Attacked",
+  "th": "ชาวบ้านถูกโจมตี"
+ },
+ "BlurbType_Villager_ChildHasGrownUp": {
+  "en": "Child Has Grown Up",
+  "th": "เด็กเติบโตเป็นผู้ใหญ่"
+ },
+ "BlurbType_Villager_Death_Age": {
+  "en": "Villager Died of Old Age",
+  "th": "ชาวบ้านเสียชีวิตในวัยชรา"
+ },
+ "BlurbType_Villager_Death_Childbirth": {
+  "en": "Villager Died During Childbirth",
+  "th": "ชาวบ้านเสียชีวิตจากการคลอดบุตร"
+ },
+ "BlurbType_Villager_Death_Combat": {
+  "en": "Villager Died In Combat",
+  "th": "ชาวบ้านเสียชีวิตในการต่อสู้"
+ },
+ "BlurbType_Villager_Death_Disease": {
+  "en": "Villager Killed By Disease",
+  "th": "ชาวบ้านถูกโรคคร่าชีวิต"
+ },
+ "BlurbType_Villager_Death_Exposure": {
+  "en": "Villager Died From Exposure",
+  "th": "ชาวบ้านเสียชีวิตจากความหนาว"
+ },
+ "BlurbType_Villager_Death_Predator": {
+  "en": "Villager Killed By Predator",
+  "th": "ชาวบ้านถูกสัตว์นักล่าสังหาร"
+ },
+ "BlurbType_Villager_Death_Raider": {
+  "en": "Villager Killed By Raider",
+  "th": "ชาวบ้านถูกโจรสังหาร"
+ },
+ "BlurbType_Villager_Death_Starvation": {
+  "en": "Villager Starved",
+  "th": "ชาวบ้านเสียชีวิตจากความอดอยาก"
+ },
+ "BlurbType_Villager_Death_Wounds": {
+  "en": "Villager Died From Wounds",
+  "th": "ชาวบ้านเสียชีวิตจากบาดแผล"
+ },
+ "BlurbType_Villager_Deserted": {
+  "en": "Villager Deserted",
+  "th": "ชาวบ้านทิ้งถิ่นฐาน"
+ },
+ "BlurbType_Villager_Disease_Added": {
+  "en": "Villager Disease Added",
+  "th": "ชาวบ้านป่วยเป็นโรค"
+ },
+ "BlurbType_Villager_Disease_Cured": {
+  "en": "Villager Disease Cured",
+  "th": "ชาวบ้านหายจากโรค"
+ },
+ "BlurbType_Villager_Disease_Progressed": {
+  "en": "Villager Disease Progressed",
+  "th": "โรคของชาวบ้านลุกลาม"
+ },
+ "BlurbType_Villager_Graduation": {
+  "en": "Villager Graduation",
+  "th": "ชาวบ้านจบการศึกษา"
+ },
+ "BlurbType_Villager_JoinedSettlement": {
+  "en": "Villager Added",
+  "th": "ชาวบ้านเข้าร่วมถิ่นฐาน"
+ },
+ "BlurbType_Villager_MissingTools": {
+  "en": "Villager Needs Tools",
+  "th": "ชาวบ้านต้องการเครื่องมือ"
+ },
+ "Blurb_AbandonedBuilding_Desc01": {
+  "en": "Desirability around the {0} has declined and it has been abandoned. Improve the nearby desirability to restore it.",
+  "th": "ความน่าอยู่รอบ {0} ลดลงจนถูกทิ้งร้าง ปรับปรุงความน่าอยู่ในบริเวณใกล้เคียงเพื่อให้กลับมาใช้งานได้อีกครั้ง"
+ },
+ "Blurb_AbandonedBuilding_Desc01_C": {
+  "en": "Desirability around these buildings has declined and they have been abandoned. Improve the nearby desirability to restore them.",
+  "th": "ความน่าอยู่รอบสิ่งก่อสร้างเหล่านี้ลดลงจนถูกทิ้งร้าง ปรับปรุงความน่าอยู่ในบริเวณใกล้เคียงเพื่อให้กลับมาใช้งานได้อีกครั้ง"
+ },
+ "Blurb_AbandonedBuilding_Title": {
+  "en": "Building Abandoned!",
+  "th": "สิ่งก่อสร้างถูกทิ้งร้าง!"
+ },
+ "Blurb_AbandonedBuilding_Title_C": {
+  "en": "{0:N0} Buildings Abandoned!",
+  "th": "สิ่งก่อสร้างถูกทิ้งร้าง {0:N0} แห่ง!"
+ },
+ "Blurb_ArboristHasNoTrees_Desc01": {
+  "en": "A well-maintained orchard is an excellent source fruit, which can be used to diversify your village's diet and prevent illness like scurvy.",
+  "th": "สวนผลไม้ที่ได้รับการดูแลอย่างดีเป็นแหล่งผลไม้ชั้นเยี่ยม ซึ่งช่วยให้อาหารของหมู่บ้านหลากหลายและป้องกันโรคอย่างเลือดออกตามไรฟัน"
+ },
+ "Blurb_ArboristHasNoTrees_Title": {
+  "en": "An Arborist has no trees!",
+  "th": "ผู้ดูแลไม้ผลไม่มีต้นไม้!"
+ },
+ "Blurb_ArboristHasNoTrees_Title_C": {
+  "en": "{0:N0} Arborists have no trees!",
+  "th": "ผู้ดูแลไม้ผล {0:N0} คนไม่มีต้นไม้!"
+ },
+ "Blurb_Birth_Consolidated_Desc01": {
+  "en": "Your villagers celebrate the birth of {0:N0} new children.",
+  "th": "ชาวบ้านฉลองการเกิดของเด็กใหม่ {0:N0} คน"
+ },
+ "Blurb_Birth_Desc01": {
+  "en": "Your villagers celebrate the birth of a new child who has been named {0}.",
+  "th": "ชาวบ้านฉลองการเกิดของเด็กคนใหม่ที่ได้รับชื่อ {0}"
+ },
+ "Blurb_Birth_Title": {
+  "en": "New Villager Born!",
+  "th": "มีชาวบ้านเกิดใหม่!"
+ },
+ "Blurb_Birth_Title_Consolidated": {
+  "en": "{0:N0} New Villagers Born!",
+  "th": "มีชาวบ้านเกิดใหม่ {0:N0} คน!"
+ },
+ "Blurb_BuildingAttacked_Desc01": {
+  "en": "The {0} has been damaged in the recent attack!",
+  "th": "{0} ได้รับความเสียหายจากการโจมตีครั้งล่าสุด!"
+ },
+ "Blurb_BuildingAttacked_Desc01_C": {
+  "en": "{0:N0} buildings have been damaged in the recent attack!",
+  "th": "สิ่งก่อสร้าง {0:N0} แห่งได้รับความเสียหายจากการโจมตีครั้งล่าสุด!"
+ },
+ "Blurb_BuildingAttacked_Title": {
+  "en": "Building Attacked!",
+  "th": "สิ่งก่อสร้างถูกโจมตี!"
+ },
+ "Blurb_BuildingAttacked_Title_C": {
+  "en": "{0:N0} Buildings Attacked!",
+  "th": "สิ่งก่อสร้างถูกโจมตี {0:N0} แห่ง!"
+ },
+ "Blurb_BuildingDestroyedNoUpkeep_Desc01": {
+  "en": "The {0}'s upkeep has not been paid for some time. The structure has gradually reduced to ruin. Select the ruins to rebuild them for a portion of the original building's cost.",
+  "th": "ไม่มีการจ่ายค่าดูแลของ {0} มาระยะหนึ่งแล้ว สิ่งก่อสร้างจึงค่อยๆ ทรุดโทรมจนเป็นซากปรักหักพัง เลือกซากเพื่อสร้างใหม่ด้วยต้นทุนเพียงบางส่วนของอาคารเดิม"
+ },
+ "Blurb_BuildingDestroyedNoUpkeep_Title": {
+  "en": "The {0} is unsalvageable.",
+  "th": "{0} ไม่อาจกอบกู้ได้"
+ },
+ "Blurb_BuildingDestroyed_Desc01": {
+  "en": "A building has been destroyed and reduced to ruin! Select the ruins to rebuild them for a portion of the original building's cost.",
+  "th": "สิ่งก่อสร้างถูกทำลายจนเป็นซากปรักหักพัง! เลือกซากเพื่อสร้างใหม่ด้วยต้นทุนเพียงบางส่วนของอาคารเดิม"
+ },
+ "Blurb_BuildingDestroyed_Desc01_C": {
+  "en": "{0:N0} structures in your settlement have been destroyed and reduced to ruin. Select the ruins to rebuild them for a portion of the original building's cost.",
+  "th": "สิ่งก่อสร้าง {0:N0} แห่งในถิ่นฐานถูกทำลายจนเป็นซากปรักหักพัง เลือกซากเพื่อสร้างใหม่ด้วยต้นทุนเพียงบางส่วนของอาคารเดิม"
+ },
+ "Blurb_BuildingDestroyed_Title": {
+  "en": "Building Destroyed!",
+  "th": "สิ่งก่อสร้างถูกทำลาย!"
+ },
+ "Blurb_BuildingDestroyed_Title_C": {
+  "en": "{0:N0} Buildings Destroyed!",
+  "th": "สิ่งก่อสร้างถูกทำลาย {0:N0} แห่ง!"
+ },
+ "Blurb_BuildingNeedsWorkers_Desc": {
+  "en": "The {0} is shorthanded and could use additional workers. Manufacturing buildings become significantly more efficient when additional workers are added.",
+  "th": "{0} ขาดแคลนแรงงานและต้องการแรงงานเพิ่ม อาคารผลิตจะมีประสิทธิภาพดีขึ้นอย่างมากเมื่อเพิ่มแรงงาน"
+ },
+ "Blurb_BuildingNeedsWorkers_Desc_C": {
+  "en": "{0:N0} buildings in your settlement are shorthanded and could use additional workers. Manufacturing buildings become significantly more efficient when additional workers are added.",
+  "th": "สิ่งก่อสร้าง {0:N0} แห่งในถิ่นฐานขาดแคลนแรงงานและต้องการแรงงานเพิ่ม อาคารผลิตจะมีประสิทธิภาพดีขึ้นอย่างมากเมื่อเพิ่มแรงงาน"
+ },
+ "Blurb_BuildingNeedsWorkers_Title": {
+  "en": "A building needs more workers!",
+  "th": "สิ่งก่อสร้างต้องการแรงงานเพิ่ม!"
+ },
+ "Blurb_BuildingNeedsWorkers_Title_C": {
+  "en": "{0:N0} buildings need more workers!",
+  "th": "สิ่งก่อสร้าง {0:N0} แห่งต้องการแรงงานเพิ่ม!"
+ },
+ "Blurb_BuildingOnFire_Consolidated_Desc01": {
+  "en": "{0} buildings are on fire and must be dealt with quickly. Fires can be extinguished by villagers if there is a water source nearby.",
+  "th": "สิ่งก่อสร้าง {0} แห่งกำลังไฟไหม้และต้องจัดการโดยด่วน ชาวบ้านสามารถดับไฟได้หากมีแหล่งน้ำอยู่ใกล้ๆ"
+ },
+ "Blurb_BuildingOnFire_Consolidated_Title": {
+  "en": "{0} Buildings Have Caught On Fire!",
+  "th": "สิ่งก่อสร้าง {0} แห่งไฟไหม้!"
+ },
+ "Blurb_BuildingOnFire_Desc01": {
+  "en": "The {0} is on fire and it must be handled quickly. Fires can be extinguished by villagers if there is a water source nearby.",
+  "th": "{0} กำลังไฟไหม้และต้องจัดการโดยด่วน ชาวบ้านสามารถดับไฟได้หากมีแหล่งน้ำอยู่ใกล้ๆ"
+ },
+ "Blurb_BuildingOnFire_Title": {
+  "en": "A Building Is On Fire!",
+  "th": "สิ่งก่อสร้างไฟไหม้!"
+ },
+ "Blurb_CatBorn_Desc01": {
+  "en": "A new kitten was born and was added to your kennel!",
+  "th": "ลูกแมวเกิดใหม่และเข้าร่วมคอกแมว!"
+ },
+ "Blurb_CatBorn_Desc01_C": {
+  "en": "{0:N0} new kittens were born and added to your kennel!",
+  "th": "ลูกแมว {0:N0} ตัวเกิดใหม่และเข้าร่วมคอกแมว!"
+ },
+ "Blurb_CatBorn_Title": {
+  "en": "A Kitten Was Born!",
+  "th": "ลูกแมวเกิดใหม่!"
+ },
+ "Blurb_CatBorn_Title_C": {
+  "en": "{0:N0} Kittens Were Born!",
+  "th": "ลูกแมวเกิดใหม่ {0:N0} ตัว!"
+ },
+ "Blurb_CatCombat_Desc01": {
+  "en": "A Cat was viciously killed in combat!",
+  "th": "แมวถูกสังหารอย่างโหดร้ายในการต่อสู้!"
+ },
+ "Blurb_CatCombat_Desc01_C": {
+  "en": "{0:N0} Cats have been viciously killed in combat!",
+  "th": "แมว {0:N0} ตัวถูกสังหารอย่างโหดร้ายในการต่อสู้!"
+ },
+ "Blurb_CatCombat_Title": {
+  "en": "Cat Was Killed!",
+  "th": "แมวถูกสังหาร!"
+ },
+ "Blurb_CatCombat_Title_C": {
+  "en": "{0:N0} Cats Were Killed!",
+  "th": "แมวถูกสังหาร {0:N0} ตัว!"
+ },
+ "Blurb_CatDead_Desc01": {
+  "en": "A Cat has died due to poor kennel conditions.",
+  "th": "แมวเสียชีวิตเพราะสภาพคอกแมวที่ย่ำแย่"
+ },
+ "Blurb_CatDead_Desc01_C": {
+  "en": "{0:N0} Cats have died due to poor kennel conditions.",
+  "th": "แมว {0:N0} ตัวเสียชีวิตเพราะสภาพคอกแมวที่ย่ำแย่"
+ },
+ "Blurb_CatDead_Title": {
+  "en": "A Cat Died!",
+  "th": "แมวเสียชีวิต!"
+ },
+ "Blurb_CatDead_Title_C": {
+  "en": "{0:N0} Cats Died!",
+  "th": "แมวเสียชีวิต {0:N0} ตัว!"
+ },
+ "Blurb_CatOldAge_Desc01": {
+  "en": "A cat named {0} has died of old age!",
+  "th": "แมวชื่อ {0} เสียชีวิตในวัยชรา!"
+ },
+ "Blurb_CatOldAge_Desc01_C": {
+  "en": "{0:N0} cats have died of old age.",
+  "th": "แมว {0:N0} ตัวเสียชีวิตในวัยชรา"
+ },
+ "Blurb_CatOldAge_Title": {
+  "en": "A Cat Died of Old Age!",
+  "th": "แมวเสียชีวิตในวัยชรา!"
+ },
+ "Blurb_CatOldAge_Title_C": {
+  "en": "{0:N0} Cats Died of Old Age!",
+  "th": "แมวเสียชีวิตในวัยชรา {0:N0} ตัว!"
+ },
+ "Blurb_ChildrenGrownUp_Desc01": {
+  "en": "A child has grown up and is ready to join the labor pool!",
+  "th": "เด็กคนหนึ่งเติบโตขึ้นและพร้อมเข้าสู่กำลังแรงงาน!"
+ },
+ "Blurb_ChildrenGrownUp_Desc01_C": {
+  "en": "{0:N0} Children have grown up and are now ready to join the labor pool!",
+  "th": "เด็ก {0:N0} คนเติบโตขึ้นและพร้อมเข้าสู่กำลังแรงงาน!"
+ },
+ "Blurb_ChildrenGrownUp_Title": {
+  "en": "A child has grown up!",
+  "th": "เด็กเติบโตเป็นผู้ใหญ่!"
+ },
+ "Blurb_ChildrenGrownUp_Title_C": {
+  "en": "{0:N0} Children have grown up!",
+  "th": "เด็กเติบโตเป็นผู้ใหญ่ {0:N0} คน!"
+ },
+ "Blurb_ClothingLow_Desc01": {
+  "en": "Your settlement needs the following clothing items:\n{1}",
+  "th": "ถิ่นฐานต้องการเสื้อผ้าดังต่อไปนี้:\n{1}"
+ },
+ "Blurb_ClothingLow_Title": {
+  "en": "Villagers Need Clothing!",
+  "th": "ชาวบ้านต้องการเสื้อผ้า!"
+ },
+ "Blurb_CoatsLow_Desc01": {
+  "en": "Tanneries produce the hide coats needed to reduce the exposure to cold. Your villagers need more of them to prevent productivity loss and sometimes death.",
+  "th": "โรงฟอกหนังผลิตเสื้อหนังสัตว์ที่ช่วยลดภาวะหนาวเกิน ชาวบ้านต้องการเสื้อหนังสัตว์เพิ่มเพื่อป้องกันการสูญเสียประสิทธิภาพการทำงานและบางครั้งอาจถึงขั้นเสียชีวิต"
+ },
+ "Blurb_CoatsLow_Title": {
+  "en": "Your Villagers Need More Coats",
+  "th": "ชาวบ้านต้องการเสื้อหนังสัตว์เพิ่ม"
+ },
+ "Blurb_Combat_BuildingAttacked_Predator_Entry": {
+  "en": "1 predator is attacking buildings!",
+  "th": "สัตว์นักล่า 1 ตัวกำลังโจมตีสิ่งก่อสร้าง!"
+ },
+ "Blurb_Combat_BuildingAttacked_Predator_Entry_C": {
+  "en": "{0:N0} predators are attacking buildings!",
+  "th": "สัตว์นักล่า {0:N0} ตัวกำลังโจมตีสิ่งก่อสร้าง!"
+ },
+ "Blurb_Combat_BuildingAttacked_Raider_Entry": {
+  "en": "1 raider is damaging buildings!",
+  "th": "โจร 1 คนกำลังทำลายสิ่งก่อสร้าง!"
+ },
+ "Blurb_Combat_BuildingAttacked_Raider_Entry_C": {
+  "en": "{0:N0} raiders are damaging buildings!",
+  "th": "โจร {0:N0} คนกำลังทำลายสิ่งก่อสร้าง!"
+ },
+ "Blurb_Combat_DeadVillagers_Entry": {
+  "en": "1 villager has been killed in combat!",
+  "th": "ชาวบ้าน 1 คนถูกสังหารในการต่อสู้!"
+ },
+ "Blurb_Combat_DeadVillagers_Entry_C": {
+  "en": "{0:N0} villagers have been killed in combat!",
+  "th": "ชาวบ้าน {0:N0} คนถูกสังหารในการต่อสู้!"
+ },
+ "Blurb_Combat_EnemyKilled_Predator_Entry": {
+  "en": "1 predator has been killed!",
+  "th": "สัตว์นักล่าถูกสังหาร 1 ตัว!"
+ },
+ "Blurb_Combat_EnemyKilled_Predator_Entry_C": {
+  "en": "{0:N0} predators have been killed!",
+  "th": "สัตว์นักล่าถูกสังหาร {0:N0} ตัว!"
+ },
+ "Blurb_Combat_EnemyKilled_Raider_Entry": {
+  "en": "1 raider has been killed!",
+  "th": "โจรถูกสังหาร 1 คน!"
+ },
+ "Blurb_Combat_EnemyKilled_Raider_Entry_C": {
+  "en": "{0:N0} raiders have been killed!",
+  "th": "โจรถูกสังหาร {0:N0} คน!"
+ },
+ "Blurb_Combat_EnemyRetreating_Predator_Entry": {
+  "en": "A predator has been chased away!",
+  "th": "สัตว์นักล่าถูกไล่ไปแล้ว!"
+ },
+ "Blurb_Combat_EnemyRetreating_Predator_Entry_C": {
+  "en": "{0:N0} predators have been chased away!",
+  "th": "สัตว์นักล่า {0:N0} ตัวถูกไล่ไปแล้ว!"
+ },
+ "Blurb_Combat_EnemyRetreating_Raider_Entry": {
+  "en": "A raider is retreating!",
+  "th": "โจรกำลังล่าถอย!"
+ },
+ "Blurb_Combat_EnemyRetreating_Raider_Entry_C": {
+  "en": "{0:N0} raiders are retreating!",
+  "th": "โจร {0:N0} คนกำลังล่าถอย!"
+ },
+ "Blurb_Combat_EnemySighted_Predator_Entry": {
+  "en": "1 predator has been sighted!",
+  "th": "พบสัตว์นักล่า 1 ตัว!"
+ },
+ "Blurb_Combat_EnemySighted_Predator_Entry_C": {
+  "en": "{0:N0} predators have been sighted!",
+  "th": "พบสัตว์นักล่า {0:N0} ตัว!"
+ },
+ "Blurb_Combat_EnemySighted_Raider_Entry": {
+  "en": "1 raider has been sighted!",
+  "th": "พบโจร 1 คน!"
+ },
+ "Blurb_Combat_EnemySighted_Raider_Entry_C": {
+  "en": "A party of {0:N0} raiders is attacking!",
+  "th": "โจรกลุ่ม {0:N0} คนกำลังโจมตี!"
+ },
+ "Blurb_Combat_LivestockAttacked_Predator_Entry": {
+  "en": "1 Predator is attacking livestock!",
+  "th": "สัตว์นักล่า 1 ตัวกำลังโจมตีปศุสัตว์!"
+ },
+ "Blurb_Combat_LivestockAttacked_Predator_Entry_C": {
+  "en": "{0:N0} Predators are attacking livestock!",
+  "th": "สัตว์นักล่า {0:N0} ตัวกำลังโจมตีปศุสัตว์!"
+ },
+ "Blurb_Combat_Predator_Desc": {
+  "en": "{1}",
+  "th": "{1}"
+ },
+ "Blurb_Combat_Predator_Title": {
+  "en": "Predators are attacking!",
+  "th": "สัตว์นักล่ากำลังโจมตี!"
+ },
+ "Blurb_Combat_Raid_Desc": {
+  "en": "{1}",
+  "th": "{1}"
+ },
+ "Blurb_Combat_Raid_Title": {
+  "en": "The village is being raided!",
+  "th": "หมู่บ้านกำลังถูกปล้น!"
+ },
+ "Blurb_Combat_VillagerAttacked_Predator_Entry": {
+  "en": "1 predator is attacking villagers!",
+  "th": "สัตว์นักล่า 1 ตัวกำลังโจมตีชาวบ้าน!"
+ },
+ "Blurb_Combat_VillagerAttacked_Predator_Entry_C": {
+  "en": "{0:N0} predators are attacking villagers!",
+  "th": "สัตว์นักล่า {0:N0} ตัวกำลังโจมตีชาวบ้าน!"
+ },
+ "Blurb_Combat_VillagerAttacked_Raider_Entry": {
+  "en": "1 raider is attacking villagers!",
+  "th": "โจร 1 คนกำลังโจมตีชาวบ้าน!"
+ },
+ "Blurb_Combat_VillagerAttacked_Raider_Entry_C": {
+  "en": "{0:N0} raiders are attacking villagers!",
+  "th": "โจร {0:N0} คนกำลังโจมตีชาวบ้าน!"
+ },
+ "Blurb_Combat_VillagerAttacking_Predator_Entry": {
+  "en": "1 villager is fighting predators!",
+  "th": "ชาวบ้าน 1 คนกำลังต่อสู้กับสัตว์นักล่า!"
+ },
+ "Blurb_Combat_VillagerAttacking_Predator_Entry_C": {
+  "en": "{0:N0} Villagers are attacking predators!",
+  "th": "ชาวบ้าน {0:N0} คนกำลังต่อสู้กับสัตว์นักล่า!"
+ },
+ "Blurb_Combat_VillagerAttacking_Raider_Entry": {
+  "en": "1 villager is fighting raiders!",
+  "th": "ชาวบ้าน 1 คนกำลังต่อสู้กับโจร!"
+ },
+ "Blurb_Combat_VillagerAttacking_Raider_Entry_C": {
+  "en": "{0:N0} Villagers are attacking raiders!",
+  "th": "ชาวบ้าน {0:N0} คนกำลังต่อสู้กับโจร!"
+ },
+ "Blurb_Combat_WallAttacked_Raider_Entry": {
+  "en": "1 raider is attempting to breach the walls!",
+  "th": "โจร 1 คนกำลังพยายามเจาะกำแพง!"
+ },
+ "Blurb_Combat_WallAttacked_Raider_Entry_C": {
+  "en": "{0:N0} raiders are attempting to breach the walls!",
+  "th": "โจร {0:N0} คนกำลังพยายามเจาะกำแพง!"
+ },
+ "Blurb_CondemnedBuilding_Desc01": {
+  "en": "Upkeep has not been handled on the {0}! It has been condemned, requiring building materials in order to restore it to its normal state.",
+  "th": "ไม่ได้จัดการค่าดูแลของ {0}! สิ่งก่อสร้างถูกประกาศชำรุด ต้องใช้วัสดุก่อสร้างเพื่อฟื้นฟูให้กลับสู่สภาพปกติ"
+ },
+ "Blurb_CondemnedBuilding_Desc01_C": {
+  "en": "Upkeep has not been handled on the {0:N0} buildings! They have been condemned, requiring building materials in order to restore them to their normal state.",
+  "th": "ไม่ได้จัดการค่าดูแลของสิ่งก่อสร้าง {0:N0} แห่ง! ถูกประกาศชำรุด ต้องใช้วัสดุก่อสร้างเพื่อฟื้นฟูให้กลับสู่สภาพปกติ"
+ },
+ "Blurb_CondemnedBuilding_Title": {
+  "en": "Building Condemned!",
+  "th": "สิ่งก่อสร้างถูกประกาศชำรุด!"
+ },
+ "Blurb_CondemnedBuilding_Title_C": {
+  "en": "{0:N0} Buildings Condemned!",
+  "th": "สิ่งก่อสร้างถูกประกาศชำรุด {0:N0} แห่ง!"
+ },
+ "Blurb_CropFieldHasEmptyRotation_Desc01": {
+  "en": "Crop fields can setup three years of crops at a time, and will rotate every year. An empty rotation will not only be a loss of crops for that year, but will also miss out on field work and soil replenishment.",
+  "th": "แปลงเพาะปลูกกำหนดพืชผลล่วงหน้าได้ครั้งละสามปีและจะหมุนเวียนทุกปี รอบที่เว้นว่างไม่เพียงทำให้เสียพืชผลในปีนั้น แต่ยังพลาดการดูแลแปลงและการฟื้นฟูหน้าดิน"
+ },
+ "Blurb_CropFieldHasEmptyRotation_Title": {
+  "en": "A Crop Field Has An Empty Rotation!",
+  "th": "แปลงเพาะปลูกมีรอบว่าง!"
+ },
+ "Blurb_CropFieldHasEmptyRotation_Title_C": {
+  "en": "{0:N0} Crop Fields Have Empty Rotations!",
+  "th": "แปลงเพาะปลูก {0:N0} แห่งมีรอบว่าง!"
+ },
+ "Blurb_CropsDeath_Disease_Desc01": {
+  "en": "{1} have been lost due to disease and pests. To minimize field infestation, rotate the types of plants grown, use cover crops to restore field health and avoid planting fields of the same crop too close together as some diseases can be carried by the wind.",
+  "th": "{1} สูญเสียไปเพราะโรคและศัตรูพืช เพื่อลดการระบาดในแปลง ควรหมุนเวียนชนิดพืชที่ปลูก ใช้พืชคลุมดินเพื่อฟื้นฟูสภาพแปลง และหลีกเลี่ยงการปลูกพืชชนิดเดียวกันในแปลงที่อยู่ใกล้กันเกินไป เพราะบางโรคสามารถแพร่ตามลมได้"
+ },
+ "Blurb_CropsDeath_Disease_Desc01_C": {
+  "en": "{0:N0} crops from {1:N0} fields have been lost due to disease and pests. To minimize field infestation, rotate the types of plants grown, use cover crops to restore field health and avoid planting fields of the same crop too close together as some diseases can be carried by the wind.\n\nCrops Lost:\n{2}",
+  "th": "พืชผล {0:N0} จาก {1:N0} แปลงสูญเสียไปเพราะโรคและศัตรูพืช เพื่อลดการระบาดในแปลง ควรหมุนเวียนชนิดพืชที่ปลูก ใช้พืชคลุมดินเพื่อฟื้นฟูสภาพแปลง และหลีกเลี่ยงการปลูกพืชชนิดเดียวกันในแปลงที่อยู่ใกล้กันเกินไป เพราะบางโรคสามารถแพร่ตามลมได้\n\nพืชผลที่สูญเสีย:\n{2}"
+ },
+ "Blurb_CropsDeath_Disease_Title": {
+  "en": "Crops Lost to Disease!",
+  "th": "พืชผลสูญเสียจากโรค!"
+ },
+ "Blurb_CropsDeath_Disease_Title_C": {
+  "en": "Crops Lost to Disease!",
+  "th": "พืชผลสูญเสียจากโรค!"
+ },
+ "Blurb_CropsDeath_Drought_Desc01": {
+  "en": "{1} have been lost due to drought. To ward off the effects of drought on your crops, ensure that some fields are planted with drought tolerant crops.",
+  "th": "{1} สูญเสียไปเพราะภัยแล้ง เพื่อบรรเทาผลกระทบของภัยแล้งต่อพืชผล ควรปลูกพืชทนแล้งไว้ในบางแปลง"
+ },
+ "Blurb_CropsDeath_Drought_Desc01_C": {
+  "en": "{0:N0} crops from {1:N0} fields have been lost due to drought. To ward off the effects of drought on your crops, ensure that some fields are planted with drought tolerant crops.\n\n\nCrops Lost:\n{2}",
+  "th": "พืชผล {0:N0} จาก {1:N0} แปลงสูญเสียไปเพราะภัยแล้ง เพื่อบรรเทาผลกระทบของภัยแล้งต่อพืชผล ควรปลูกพืชทนแล้งไว้ในบางแปลง\n\n\nพืชผลที่สูญเสีย:\n{2}"
+ },
+ "Blurb_CropsDeath_Drought_Title": {
+  "en": "Crops Lost to Drought!",
+  "th": "พืชผลสูญเสียจากภัยแล้ง!"
+ },
+ "Blurb_CropsDeath_Drought_Title_C": {
+  "en": "Crops Lost to Drought!",
+  "th": "พืชผลสูญเสียจากภัยแล้ง!"
+ },
+ "Blurb_CropsDeath_Frost_Desc01": {
+  "en": "{1} have been lost due to an unexpected frost spell. To minimize the impact of frost damage on your food supply, ensure that some fields are planted with frost tolerant crops and that you have sufficient farmers to finish the autumn harvest before temperatures drop.",
+  "th": "{1} สูญเสียไปเพราะน้ำค้างแข็งที่มาโดยไม่คาดคิด เพื่อลดผลกระทบของความเสียหายจากน้ำค้างแข็งต่ออาหาร ควรปลูกพืชทนหนาวไว้ในบางแปลงและมีเกษตรกรเพียงพอที่จะเก็บเกี่ยวผลผลิตฤดูใบไม้ร่วงให้เสร็จก่อนอุณหภูมิลดลง"
+ },
+ "Blurb_CropsDeath_Frost_Desc01_C": {
+  "en": "{0:N0} crops from {1:N0} fields have been lost due to an unexpected frost spell. To minimize the impact of frost damage on your food supply, ensure that some fields are planted with frost tolerant crops and that you have sufficient farmers to finish the autumn harvest before temperatures drop.\n\nCrops Lost:\n{2}",
+  "th": "พืชผล {0:N0} จาก {1:N0} แปลงสูญเสียไปเพราะน้ำค้างแข็งที่มาโดยไม่คาดคิด เพื่อลดผลกระทบของความเสียหายจากน้ำค้างแข็งต่ออาหาร ควรปลูกพืชทนหนาวไว้ในบางแปลงและมีเกษตรกรเพียงพอที่จะเก็บเกี่ยวผลผลิตฤดูใบไม้ร่วงให้เสร็จก่อนอุณหภูมิลดลง\n\nพืชผลที่สูญเสีย:\n{2}"
+ },
+ "Blurb_CropsDeath_Frost_Title": {
+  "en": "Crops Lost to Frost!",
+  "th": "พืชผลสูญเสียจากน้ำค้างแข็ง!"
+ },
+ "Blurb_CropsDeath_Frost_Title_C": {
+  "en": "Crops Lost to Frost!",
+  "th": "พืชผลสูญเสียจากน้ำค้างแข็ง!"
+ },
+ "Blurb_CropsDeath_HeatStress_Desc01": {
+  "en": "{1} have been lost due to high temperatures. To ward off the effects of heat on your crops, ensure that some fields are planted with heat stress tolerant crops.",
+  "th": "{1} สูญเสียไปเพราะอุณหภูมิสูง เพื่อบรรเทาผลกระทบของความร้อนต่อพืชผล ควรปลูกพืชที่ทนต่อภาวะร้อนเกินไว้ในบางแปลง"
+ },
+ "Blurb_CropsDeath_HeatStress_Desc01_C": {
+  "en": "{0:N0} crops from {1:N0} fields have been lost due to high heat. To ward off the effects of heat on your crops, ensure that some fields are planted with heat stress tolerant crops.\n\nCrops Lost:\n{2}",
+  "th": "พืชผล {0:N0} จาก {1:N0} แปลงสูญเสียไปเพราะอุณหภูมิสูง เพื่อบรรเทาผลกระทบของความร้อนต่อพืชผล ควรปลูกพืชที่ทนต่อภาวะร้อนเกินไว้ในบางแปลง\n\nพืชผลที่สูญเสีย:\n{2}"
+ },
+ "Blurb_CropsDeath_HeatStress_Title": {
+  "en": "Crops Lost to Heat Stress!",
+  "th": "พืชผลสูญเสียจากภาวะร้อนเกิน!"
+ },
+ "Blurb_CropsDeath_HeatStress_Title_C": {
+  "en": "Crops Lost to Heat Stress!",
+  "th": "พืชผลสูญเสียจากภาวะร้อนเกิน!"
+ },
+ "Blurb_CropsDeath_Rot_Desc01": {
+  "en": "{1} have rotted after remaining in their field too long after harvest time.\n\nYou may need to assign additional farmers to harvest in time. Raider attacks can also keep farmers from tending to their fields.",
+  "th": "{1} เน่าเสียหลังค้างอยู่ในแปลงนานเกินกำหนดเก็บเกี่ยว\n\nอาจต้องจัดเกษตรกรเพิ่มเพื่อเก็บเกี่ยวให้ทันเวลา การโจมตีของโจรก็ทำให้เกษตรกรดูแลแปลงไม่ได้เช่นกัน"
+ },
+ "Blurb_CropsDeath_Rot_Desc01_C": {
+  "en": "{0:N0} crops from {1:N0} fields have been lost due to rot after remaining too long in their fields after harvesting time.\n\n{2}\n\nYou may need to assign additional farmers to harvest in time. Raider attacks can also keep farmers from tending to their fields.",
+  "th": "พืชผล {0:N0} จาก {1:N0} แปลงสูญเสียไปเพราะเน่าเสียหลังค้างอยู่ในแปลงนานเกินกำหนดเก็บเกี่ยว\n\n{2}\n\nอาจต้องจัดเกษตรกรเพิ่มเพื่อเก็บเกี่ยวให้ทันเวลา การโจมตีของโจรก็ทำให้เกษตรกรดูแลแปลงไม่ได้เช่นกัน"
+ },
+ "Blurb_CropsDeath_Rot_Title": {
+  "en": "Crops Lost to Rot!",
+  "th": "พืชผลสูญเสียจากการเน่าเสีย!"
+ },
+ "Blurb_CropsDeath_Rot_Title_C": {
+  "en": "Crops Lost to Rot!",
+  "th": "พืชผลสูญเสียจากการเน่าเสีย!"
+ },
+ "Blurb_CropsDeath_Wildlife_Desc01": {
+  "en": "{1} have been eaten by animals. Consider fencing your fields to keep wildlife out, or grazing your cattle elsewhere.",
+  "th": "{1} ถูกสัตว์กิน ควรล้อมรั้วแปลงเพาะปลูกเพื่อกันสัตว์ป่า หรือปล่อยวัวไปกินหญ้าที่อื่น"
+ },
+ "Blurb_CropsDeath_Wildlife_Desc01_C": {
+  "en": "{0:N0} crops from {1:N0} fields have been eaten by animals. Consider fencing your fields to keep wildlife out, or grazing your cattle elsewhere.\n\nCrops Lost:\n{2}",
+  "th": "พืชผล {0:N0} จาก {1:N0} แปลงถูกสัตว์กิน ควรล้อมรั้วแปลงเพาะปลูกเพื่อกันสัตว์ป่า หรือปล่อยวัวไปกินหญ้าที่อื่น\n\nพืชผลที่สูญเสีย:\n{2}"
+ },
+ "Blurb_CropsDeath_Wildlife_Title": {
+  "en": "Crops Lost to Animals!",
+  "th": "พืชผลสูญเสียจากสัตว์!"
+ },
+ "Blurb_CropsDeath_Wildlife_Title_C": {
+  "en": "Crops Lost to Animals!",
+  "th": "พืชผลสูญเสียจากสัตว์!"
+ },
+ "Blurb_CropsReady_Desc01": {
+  "en": "A new crop field has been constructed, and crops can now be assigned on a 3-year rotation.",
+  "th": "แปลงเพาะปลูกใหม่ถูกสร้างเสร็จแล้ว และสามารถกำหนดพืชผลแบบหมุนเวียน 3 ปีได้"
+ },
+ "Blurb_CropsReady_Desc01_C": {
+  "en": "New crop fields have been constructed, and crops can now be assigned on a 3-year rotation.",
+  "th": "แปลงเพาะปลูกใหม่หลายแห่งถูกสร้างเสร็จแล้ว และสามารถกำหนดพืชผลแบบหมุนเวียน 3 ปีได้"
+ },
+ "Blurb_CropsReady_Title": {
+  "en": "Crops Ready for Assignment",
+  "th": "พืชผลพร้อมจัดสรร"
+ },
+ "Blurb_Death_Age_Desc01": {
+  "en": "<b>A Villager has Passed Away</b>\nA poor {5} named {0} has died from old age. Ashes to ashes, dust to dust.",
+  "th": "<b>ชาวบ้านคนหนึ่งได้จากไป</b>\n{5}ผู้เคราะห์ร้ายชื่อ {0} เสียชีวิตในวัยชรา จากธุลีสู่ธุลี"
+ },
+ "Blurb_Death_Age_Title": {
+  "en": "Villager Has Died of Old Age!",
+  "th": "ชาวบ้านเสียชีวิตในวัยชรา!"
+ },
+ "Blurb_Death_Age_Title_C": {
+  "en": "{0:N0} Villagers Died of Old Age!",
+  "th": "ชาวบ้านเสียชีวิตในวัยชรา {0:N0} คน!"
+ },
+ "Blurb_Death_Combat_Consolidated_Desc01": {
+  "en": "{0:N0} villagers were felled in combat as they carried out their duties for the town. Those who knew them will mourn the loss and fear who may be next unless something is done to better defend the town.",
+  "th": "ชาวบ้าน {0:N0} คนถูกสังหารในการต่อสู้ขณะปฏิบัติหน้าที่ให้เมือง ผู้ที่รู้จักผู้เสียชีวิตจะโศกเศร้าต่อการสูญเสียและหวาดกลัวว่าใครจะตกเป็นรายต่อไป หากไม่มีมาตรการป้องกันเมืองที่ดีขึ้น"
+ },
+ "Blurb_Death_Combat_Desc01": {
+  "en": "{0} was felled in combat as {2} carried out {4} duties for the town as a {5}. Those who knew {3} well mourn the loss and fear who may be next unless something is done to better defend the town.",
+  "th": "{0} ถูกสังหารในการต่อสู้ขณะปฏิบัติหน้าที่ให้เมืองในฐานะ {5} ผู้ที่รู้จัก {0} ดีจะโศกเศร้าต่อการสูญเสียและหวาดกลัวว่าใครจะตกเป็นรายต่อไป หากไม่มีมาตรการป้องกันเมืองที่ดีขึ้น"
+ },
+ "Blurb_Death_Combat_Desc01_C": {
+  "en": "{0:N0} villagers were felled in combat as they carried out their duties for the town. Those who knew them will mourn the loss and fear who may be next unless something is done to better defend the town.",
+  "th": "ชาวบ้าน {0:N0} คนถูกสังหารในการต่อสู้ขณะปฏิบัติหน้าที่ให้เมือง ผู้ที่รู้จักผู้เสียชีวิตจะโศกเศร้าต่อการสูญเสียและหวาดกลัวว่าใครจะตกเป็นรายต่อไป หากไม่มีมาตรการป้องกันเมืองที่ดีขึ้น"
+ },
+ "Blurb_Death_Combat_Title": {
+  "en": "Villager Slain!",
+  "th": "ชาวบ้านถูกสังหาร!"
+ },
+ "Blurb_Death_Combat_Title_C": {
+  "en": "{0:N0} Villagers Slain!",
+  "th": "ชาวบ้านถูกสังหาร {0:N0} คน!"
+ },
+ "Blurb_Death_Consolidated_Desc": {
+  "en": "{1}",
+  "th": "{1}"
+ },
+ "Blurb_Death_Consolidated_Entry_Age": {
+  "en": "1 villager has died from old age!",
+  "th": "ชาวบ้าน 1 คนเสียชีวิตจากวัยชรา!"
+ },
+ "Blurb_Death_Consolidated_Entry_Age_C": {
+  "en": "{0:N0} villagers have died from old age!",
+  "th": "ชาวบ้าน {0:N0} คนเสียชีวิตจากวัยชรา!"
+ },
+ "Blurb_Death_Consolidated_Entry_Childbirth": {
+  "en": "1 villager has died during childbirth!",
+  "th": "ชาวบ้าน 1 คนเสียชีวิตระหว่างคลอดบุตร!"
+ },
+ "Blurb_Death_Consolidated_Entry_Childbirth_C": {
+  "en": "{0:N0} villagers have died during childbirth",
+  "th": "ชาวบ้าน {0:N0} คนเสียชีวิตระหว่างคลอดบุตร"
+ },
+ "Blurb_Death_Consolidated_Entry_Coatless": {
+  "en": "1 villager has died from exposure due to lack of coat!",
+  "th": "ชาวบ้าน 1 คนเสียชีวิตจากความหนาวเนื่องจากไม่มีเสื้อกันหนาว!"
+ },
+ "Blurb_Death_Consolidated_Entry_Coatless_C": {
+  "en": "{0:N0} villagers have died from exposure due to lack of coats!",
+  "th": "ชาวบ้าน {0:N0} คนเสียชีวิตจากความหนาวเนื่องจากไม่มีเสื้อกันหนาว!"
+ },
+ "Blurb_Death_Consolidated_Entry_Combat": {
+  "en": "1 villager has died in combat!",
+  "th": "ชาวบ้าน 1 คนเสียชีวิตในการต่อสู้!"
+ },
+ "Blurb_Death_Consolidated_Entry_Combat_C": {
+  "en": "{0:N0} villagers have died in combat!",
+  "th": "ชาวบ้าน {0:N0} คนเสียชีวิตในการต่อสู้!"
+ },
+ "Blurb_Death_Consolidated_Entry_Disease": {
+  "en": "1 villager has succumbed to illness!",
+  "th": "ชาวบ้าน 1 คนเสียชีวิตจากอาการป่วย!"
+ },
+ "Blurb_Death_Consolidated_Entry_Disease_C": {
+  "en": "{0:N0} villagers have succumbed to illness!",
+  "th": "ชาวบ้าน {0:N0} คนเสียชีวิตจากอาการป่วย!"
+ },
+ "Blurb_Death_Consolidated_Entry_Exposure": {
+  "en": "1 villager has died from exposure!",
+  "th": "ชาวบ้าน 1 คนเสียชีวิตจากความหนาว!"
+ },
+ "Blurb_Death_Consolidated_Entry_Exposure_C": {
+  "en": "{0:N0} villagers have died from exposure!",
+  "th": "ชาวบ้าน {0:N0} คนเสียชีวิตจากความหนาว!"
+ },
+ "Blurb_Death_Consolidated_Entry_Firewood": {
+  "en": "1 villager has died from exposure due to lack of firewood in their shelter!",
+  "th": "ชาวบ้าน 1 คนเสียชีวิตจากความหนาวเนื่องจากขาดแคลนฟืนในที่พัก!"
+ },
+ "Blurb_Death_Consolidated_Entry_Firewood_C": {
+  "en": "{0:N0} villagers have died from exposure due to lack of firewood in their shelter!",
+  "th": "ชาวบ้าน {0:N0} คนเสียชีวิตจากความหนาวเนื่องจากขาดแคลนฟืนในที่พัก!"
+ },
+ "Blurb_Death_Consolidated_Entry_GenericExposure": {
+  "en": "1 villager has died from exposure while traveling long distances!",
+  "th": "ชาวบ้าน 1 คนเสียชีวิตจากความหนาวระหว่างเดินทางไกล!"
+ },
+ "Blurb_Death_Consolidated_Entry_GenericExposure_C": {
+  "en": "{0:N0} villagers have died from exposure while traveling long distances!",
+  "th": "ชาวบ้าน {0:N0} คนเสียชีวิตจากความหนาวระหว่างเดินทางไกล!"
+ },
+ "Blurb_Death_Consolidated_Entry_Predator": {
+  "en": "1 villager has been killed by predators!",
+  "th": "ชาวบ้าน 1 คนถูกสัตว์นักล่าฆ่า!"
+ },
+ "Blurb_Death_Consolidated_Entry_Predator_C": {
+  "en": "{0:N0} villagers have been killed by predators!",
+  "th": "ชาวบ้าน {0:N0} คนถูกสัตว์นักล่าฆ่า!"
+ },
+ "Blurb_Death_Consolidated_Entry_Raider": {
+  "en": "1 villager has been killed by raiders!",
+  "th": "ชาวบ้าน 1 คนถูกโจรฆ่า!"
+ },
+ "Blurb_Death_Consolidated_Entry_Raider_C": {
+  "en": "{0:N0} villagers have been killed by raiders!",
+  "th": "ชาวบ้าน {0:N0} คนถูกโจรฆ่า!"
+ },
+ "Blurb_Death_Consolidated_Entry_Starvation": {
+  "en": "1 villager has died of starvation!",
+  "th": "ชาวบ้าน 1 คนเสียชีวิตจากการอดอาหาร!"
+ },
+ "Blurb_Death_Consolidated_Entry_Starvation_C": {
+  "en": "{0:N0} villagers have died of starvation!",
+  "th": "ชาวบ้าน {0:N0} คนเสียชีวิตจากการอดอาหาร!"
+ },
+ "Blurb_Death_Consolidated_Entry_Wounds": {
+  "en": "1 villager has succumbed to wounds from battle!",
+  "th": "ชาวบ้าน 1 คนเสียชีวิตจากบาดแผลจากการต่อสู้!"
+ },
+ "Blurb_Death_Consolidated_Entry_Wounds_C": {
+  "en": "{0:N0} villagers have succumbed to wounds from battle!",
+  "th": "ชาวบ้าน {0:N0} คนเสียชีวิตจากบาดแผลจากการต่อสู้!"
+ },
+ "Blurb_Death_Consolidated_Title": {
+  "en": "A villager has died!",
+  "th": "มีชาวบ้านเสียชีวิต!"
+ },
+ "Blurb_Death_Consolidated_Title_C": {
+  "en": "{0:N0} Villagers have died!",
+  "th": "ชาวบ้าน {0:N0} คนเสียชีวิต!"
+ },
+ "Blurb_Death_Disease_Desc01": {
+  "en": "A poor {5} named {0} has succumbed to {6}.",
+  "th": "{5}ผู้ยากไร้ชื่อ {0} เสียชีวิตจาก{6}"
+ },
+ "Blurb_Death_Disease_Desc01_C": {
+  "en": "{0:N0} villagers have succumbed to {1}.",
+  "th": "ชาวบ้าน {0:N0} คนเสียชีวิตจาก{1}"
+ },
+ "Blurb_Death_Disease_Title": {
+  "en": "Villager Succumbed to Illness!",
+  "th": "ชาวบ้านเสียชีวิตจากอาการป่วย!"
+ },
+ "Blurb_Death_Disease_Title_C": {
+  "en": "{0:N0} Villagers Succumbed to Illness!",
+  "th": "ชาวบ้าน {0:N0} คนเสียชีวิตจากอาการป่วย!"
+ },
+ "Blurb_Death_Exposure_Desc01": {
+  "en": "<b>A Villager has Died from Exposure</b>\n\n{0} the {5} has succumbed to the deadly cold.\n\nTo prevent deaths from exposure, ensure all dwellings are supplied with firewood, that villagers have warm clothing and coats, and that they are not forced to travel too long distances in the cold weather.",
+  "th": "<b>ชาวบ้านเสียชีวิตจากความหนาว</b>\n\n{5}ชื่อ {0} เสียชีวิตจากความหนาวเย็น\n\nเพื่อป้องกันการเสียชีวิตจากความหนาว ตรวจสอบให้ที่พักอาศัยทุกแห่งมีฟืน ชาวบ้านมีเสื้อผ้าอบอุ่นและเสื้อกันหนาว และไม่ถูกบังคับให้เดินทางไกลเกินไปในสภาพอากาศหนาวเย็น"
+ },
+ "Blurb_Death_Exposure_Desc01_C": {
+  "en": "<b>{0:N0} Villagers have Died from Exposure</b>\n\nTo prevent deaths from exposure, ensure all dwellings are supplied with firewood, that villagers have warm clothing and coats, and that they are not forced to travel too long distances in the cold weather.",
+  "th": "<b>ชาวบ้าน {0:N0} คนเสียชีวิตจากความหนาว</b>\n\nเพื่อป้องกันการเสียชีวิตจากความหนาว ตรวจสอบให้ที่พักอาศัยทุกแห่งมีฟืน ชาวบ้านมีเสื้อผ้าอบอุ่นและเสื้อกันหนาว และไม่ถูกบังคับให้เดินทางไกลเกินไปในสภาพอากาศหนาวเย็น"
+ },
+ "Blurb_Death_Exposure_Title": {
+  "en": "Villager Died of Exposure!",
+  "th": "ชาวบ้านเสียชีวิตจากความหนาว!"
+ },
+ "Blurb_Death_Exposure_Title_C": {
+  "en": "{0:N0} Villagers Died of Exposure!",
+  "th": "ชาวบ้าน {0:N0} คนเสียชีวิตจากความหนาว!"
+ },
+ "Blurb_Death_Predator_Desc01": {
+  "en": "{0} was cut down by predators as {2} carried out {4} duties for the town as a {5}. Those who knew {3} well mourn the loss and fear who may be next unless something is done to better defend the town.",
+  "th": "{0} ถูกสัตว์นักล่าฆ่าขณะที่{2}ปฏิบัติหน้าที่{4}ของเมืองในฐานะ{5} ผู้ที่รู้จัก{3}เป็นอย่างดีต่างโศกเศร้าต่อการจากไป และหวาดกลัวว่าใครจะเป็นรายต่อไป หากไม่มีมาตรการป้องกันเมืองให้ดีขึ้น"
+ },
+ "Blurb_Death_Predator_Desc01_C": {
+  "en": "{0:N0} villagers have been cut down by predators as they carried out their duties for the town. Those who knew them well will mourn the loss and fear that more will follow unless something is done to better defend the town.",
+  "th": "ชาวบ้าน {0:N0} คนถูกสัตว์นักล่าฆ่าขณะปฏิบัติหน้าที่ให้เมือง ผู้ที่รู้จักพวกเขาดีจะโศกเศร้าต่อการจากไป และหวาดกลัวว่าจะมีผู้เสียชีวิตตามมาอีก หากไม่มีมาตรการป้องกันเมืองให้ดีขึ้น"
+ },
+ "Blurb_Death_Predator_Title": {
+  "en": "Villager Killed by Predators!",
+  "th": "ชาวบ้านถูกสัตว์นักล่าฆ่า!"
+ },
+ "Blurb_Death_Predator_Title_C": {
+  "en": "{0:N0} Villagers Killed by Predators!",
+  "th": "ชาวบ้าน {0:N0} คนถูกสัตว์นักล่าฆ่า!"
+ },
+ "Blurb_Death_Raider_Desc01": {
+  "en": "{0} was cut down by savage raiders as {2} carried out {4} duties for the town as a {5}. Those who knew {3} well mourn the loss and fear who may be next unless something is done to better defend the town.",
+  "th": "{0} ถูกโจรโหดเหี้ยมฆ่าขณะที่{2}ปฏิบัติหน้าที่{4}ของเมืองในฐานะ{5} ผู้ที่รู้จัก{3}เป็นอย่างดีต่างโศกเศร้าต่อการจากไป และหวาดกลัวว่าใครจะเป็นรายต่อไป หากไม่มีมาตรการป้องกันเมืองให้ดีขึ้น"
+ },
+ "Blurb_Death_Raider_Desc01_C": {
+  "en": "{0:N0} villagers were cut down by savage raiders as they carried out their duties for the town. Those who knew them will mourn the loss and fear who may be next unless something is done to better defend the town.",
+  "th": "ชาวบ้าน {0:N0} คนถูกโจรโหดเหี้ยมฆ่าขณะปฏิบัติหน้าที่ให้เมือง ผู้ที่รู้จักพวกเขาจะโศกเศร้าต่อการจากไป และหวาดกลัวว่าใครจะเป็นรายต่อไป หากไม่มีมาตรการป้องกันเมืองให้ดีขึ้น"
+ },
+ "Blurb_Death_Raider_Title": {
+  "en": "Villager Slain By Raiders!",
+  "th": "ชาวบ้านถูกโจรฆ่า!"
+ },
+ "Blurb_Death_Raider_Title_C": {
+  "en": "{0:N0} Villagers Slain By Raiders!",
+  "th": "ชาวบ้าน {0:N0} คนถูกโจรฆ่า!"
+ },
+ "Blurb_Death_Starvation_Consolidated_Desc01": {
+  "en": "<b>Starvation on the Frontier</b>\n{0:N0} villagers have died from starvation. An abrupt end to the hope of finding prosperity on the frontier.",
+  "th": "<b>ความอดอยากในถิ่นชายแดน</b>\nชาวบ้าน {0:N0} คนเสียชีวิตจากการอดอาหาร ความหวังที่จะพบความมั่งคั่งในถิ่นชายแดนต้องจบลงอย่างกะทันหัน"
+ },
+ "Blurb_Death_Starvation_Consolidated_Title": {
+  "en": "{0:N0} Villagers Died of Starvation!",
+  "th": "ชาวบ้าน {0:N0} คนเสียชีวิตจากการอดอาหาร!"
+ },
+ "Blurb_Death_Starvation_Desc01": {
+  "en": "<b>A Villager has Passed Away</b>\nA poor {5} named {0} has died from starvation. An abrupt end to the hope of finding prosperity on the frontier.",
+  "th": "<b>ชาวบ้านได้จากไป</b>\n{5}ผู้ยากไร้ชื่อ {0} เสียชีวิตจากการอดอาหาร ความหวังที่จะพบความมั่งคั่งในถิ่นชายแดนต้องจบลงอย่างกะทันหัน"
+ },
+ "Blurb_Death_Starvation_Desc02": {
+  "en": "<b>A Villager has Passed Away</b>\nThe food supply was not abundant enough to provide for everyone. {0}'s family said goodbye as they themselves struggle to make due with their rations. {0} was a hard-working {5}.",
+  "th": "<b>ชาวบ้านได้จากไป</b>\nอาหารมีไม่เพียงพอสำหรับทุกคน ครอบครัวของ {0} กล่าวอำลาในขณะที่พวกเขาเองก็ต้องดิ้นรนเอาตัวรอดด้วยเสบียงที่มี {0} เป็น{5}ที่ขยันขันแข็ง"
+ },
+ "Blurb_Death_Starvation_Title": {
+  "en": "Villager Died of Starvation!",
+  "th": "ชาวบ้านเสียชีวิตจากการอดอาหาร!"
+ },
+ "Blurb_Death_Wounds_Desc01": {
+  "en": "<b>A Villager has Passed Away</b>\nA poor {5} named {0} has died from wounds sustained in combat. A grisly end to the hope of finding prosperity on the frontier.",
+  "th": "<b>ชาวบ้านได้จากไป</b>\n{5}ผู้ยากไร้ชื่อ {0} เสียชีวิตจากบาดแผลที่ได้รับจากการต่อสู้ จุดจบอันน่าสยดสยองของความหวังที่จะพบความมั่งคั่งในถิ่นชายแดน"
+ },
+ "Blurb_Death_Wounds_Desc01_C": {
+  "en": "<b>Villagers Have Passed Away</b>\n{0:N0} villagers have died from wounds sustained in combat. A grisly end to the hope of finding prosperity on the frontier.",
+  "th": "<b>ชาวบ้านได้จากไป</b>\nชาวบ้าน {0:N0} คนเสียชีวิตจากบาดแผลที่ได้รับจากการต่อสู้ จุดจบอันน่าสยดสยองของความหวังที่จะพบความมั่งคั่งในถิ่นชายแดน"
+ },
+ "Blurb_Death_Wounds_Title": {
+  "en": "Villager Died from Wounds!",
+  "th": "ชาวบ้านเสียชีวิตจากบาดแผล!"
+ },
+ "Blurb_Death_Wounds_Title_C": {
+  "en": "{0:N0} Villagers Died from Wounds!",
+  "th": "ชาวบ้าน {0:N0} คนเสียชีวิตจากบาดแผล!"
+ },
+ "Blurb_Desertion_HappinessDesc": {
+  "en": "Reason(s) for desertion:",
+  "th": "เหตุผลของการละทิ้งถิ่นฐาน:"
+ },
+ "Blurb_DiseaseCured_Desc01": {
+  "en": "<b>{0} the {5} has overcome {6}.</b>\n{7}",
+  "th": "<b>{5}ชื่อ {0} เอาชนะ{6}ได้แล้ว</b>\n{7}"
+ },
+ "Blurb_DiseaseCured_Desc01_C": {
+  "en": "{2}",
+  "th": "{2}"
+ },
+ "Blurb_DiseaseCured_Title": {
+  "en": "Villager Cured!",
+  "th": "ชาวบ้านหายป่วย!"
+ },
+ "Blurb_DiseaseCured_Title_C": {
+  "en": "{0:N0} Villagers Cured!",
+  "th": "ชาวบ้าน {0:N0} คนหายป่วย!"
+ },
+ "Blurb_DiseaseUncured_Desc01": {
+  "en": "A villager named {0} has taken a turn for the worse, and {3} {6} has progressed to {8}.",
+  "th": "ชาวบ้านชื่อ {0} มีอาการทรุดลง และ{6}ลุกลามถึงขั้น{8}"
+ },
+ "Blurb_DiseaseUncured_Desc01_C": {
+  "en": "Their {1} has progressed to {3}.",
+  "th": "{1}ของพวกเขาลุกลามถึงขั้น{3}"
+ },
+ "Blurb_DiseaseUncured_NoTreatment_Desc01": {
+  "en": "{7} {4} {5} has progressed to {6}.",
+  "th": "{7} {4} {5} ลุกลามถึงขั้น{6}"
+ },
+ "Blurb_DiseaseUncured_Title": {
+  "en": "Villager Is Feeling Worse!",
+  "th": "ชาวบ้านมีอาการแย่ลง!"
+ },
+ "Blurb_DiseaseUncured_Title_C": {
+  "en": "{0} Villagers Are Feeling Worse!",
+  "th": "ชาวบ้าน {0} คนมีอาการแย่ลง!"
+ },
+ "Blurb_Disease_Added_Desc": {
+  "en": "{1}",
+  "th": "{1}"
+ },
+ "Blurb_Disease_Added_Desc_C": {
+  "en": "{1}",
+  "th": "{1}"
+ },
+ "Blurb_Disease_Added_Entry": {
+  "en": "{0} has: {1}",
+  "th": "{0} มี: {1}"
+ },
+ "Blurb_Disease_Added_Entry_C": {
+  "en": "{0} villagers have {1}",
+  "th": "ชาวบ้าน {0} คนมี{1}"
+ },
+ "Blurb_Disease_Added_Title": {
+  "en": "A villager is sick!",
+  "th": "ชาวบ้าน 1 คนล้มป่วย!"
+ },
+ "Blurb_Disease_Added_Title_C": {
+  "en": "{0} villagers are sick!",
+  "th": "ชาวบ้าน {0} คนล้มป่วย!"
+ },
+ "Blurb_Disease_Cured_Desc": {
+  "en": "{1}",
+  "th": "{1}"
+ },
+ "Blurb_Disease_Cured_Desc_C": {
+  "en": "{1}",
+  "th": "{1}"
+ },
+ "Blurb_Disease_Cured_Entry": {
+  "en": "{0:N0} villager has recovered from {1}",
+  "th": "ชาวบ้าน {0:N0} คนหายจาก{1}"
+ },
+ "Blurb_Disease_Cured_Entry_C": {
+  "en": "{0} villagers have recovered from {1}",
+  "th": "ชาวบ้าน {0} คนหายจาก{1}"
+ },
+ "Blurb_Disease_Cured_Title": {
+  "en": "A villager has been cured!",
+  "th": "ชาวบ้าน 1 คนหายป่วยแล้ว!"
+ },
+ "Blurb_Disease_Cured_Title_C": {
+  "en": "{0:N0} villagers have been cured!",
+  "th": "ชาวบ้าน {0:N0} คนหายป่วยแล้ว!"
+ },
+ "Blurb_Disease_Death_Desc_C": {
+  "en": "{1}",
+  "th": "{1}"
+ },
+ "Blurb_Disease_Death_Entry": {
+  "en": "{0:N0} villager has died from {1}",
+  "th": "ชาวบ้าน {0:N0} คนเสียชีวิตจาก{1}"
+ },
+ "Blurb_Disease_Death_Entry_C": {
+  "en": "{0:N0} villagers have died from {1}",
+  "th": "ชาวบ้าน {0:N0} คนเสียชีวิตจาก{1}"
+ },
+ "Blurb_DogBorn_Desc01": {
+  "en": "A new puppy was born and was added to your kennel!",
+  "th": "ลูกสุนัขเกิดใหม่ 1 ตัวถูกเพิ่มเข้าคอกสุนัขแล้ว!"
+ },
+ "Blurb_DogBorn_Desc01_C": {
+  "en": "{0:N0} new puppies were born and added to your kennel!",
+  "th": "ลูกสุนัขเกิดใหม่ {0:N0} ตัวถูกเพิ่มเข้าคอกสุนัขแล้ว!"
+ },
+ "Blurb_DogBorn_Title": {
+  "en": "A Puppy Was Born!",
+  "th": "มีลูกสุนัขเกิดใหม่!"
+ },
+ "Blurb_DogBorn_Title_C": {
+  "en": "{0:N0} Puppies Were Born!",
+  "th": "มีลูกสุนัขเกิดใหม่ {0:N0} ตัว!"
+ },
+ "Blurb_DogCombat_Desc01": {
+  "en": "A Dog was viciously killed in combat!",
+  "th": "สุนัข 1 ตัวถูกฆ่าอย่างโหดร้ายในการต่อสู้!"
+ },
+ "Blurb_DogCombat_Desc01_C": {
+  "en": "{0:N0} Dogs have been viciously killed in combat!",
+  "th": "สุนัข {0:N0} ตัวถูกฆ่าอย่างโหดร้ายในการต่อสู้!"
+ },
+ "Blurb_DogCombat_Title": {
+  "en": "Dog Was Killed!",
+  "th": "สุนัขถูกฆ่า!"
+ },
+ "Blurb_DogCombat_Title_C": {
+  "en": "{0:N0} Dogs Were Killed!",
+  "th": "สุนัข {0:N0} ตัวถูกฆ่า!"
+ },
+ "Blurb_DogDead_Desc01": {
+  "en": "A Dog has died due to poor kennel conditions.",
+  "th": "สุนัข 1 ตัวเสียชีวิตเนื่องจากสภาพคอกสุนัขที่ย่ำแย่"
+ },
+ "Blurb_DogDead_Desc01_C": {
+  "en": "{0:N0} Dogs have died due to poor kennel conditions.",
+  "th": "สุนัข {0:N0} ตัวเสียชีวิตเนื่องจากสภาพคอกสุนัขที่ย่ำแย่"
+ },
+ "Blurb_DogDead_Title": {
+  "en": "A Dog Died!",
+  "th": "สุนัขเสียชีวิต!"
+ },
+ "Blurb_DogDead_Title_C": {
+  "en": "{0:N0} Dogs Died!",
+  "th": "สุนัข {0:N0} ตัวเสียชีวิต!"
+ },
+ "Blurb_DogOldAge_Desc01": {
+  "en": "A dog named {0} has died of old age!",
+  "th": "สุนัขชื่อ {0} เสียชีวิตด้วยวัยชรา!"
+ },
+ "Blurb_DogOldAge_Desc01_C": {
+  "en": "{0:N0} dogs have died of old age.",
+  "th": "สุนัข {0:N0} ตัวเสียชีวิตด้วยวัยชรา"
+ },
+ "Blurb_DogOldAge_Title": {
+  "en": "A Dog Died of Old Age!",
+  "th": "สุนัขเสียชีวิตด้วยวัยชรา!"
+ },
+ "Blurb_DogOldAge_Title_C": {
+  "en": "{0:N0} Dogs Died of Old Age!",
+  "th": "สุนัข {0:N0} ตัวเสียชีวิตด้วยวัยชรา!"
+ },
+ "Blurb_FoundCombatTarget_Desc01": {
+  "en": "An enemy has been spotted near the settlement!",
+  "th": "พบศัตรูใกล้ถิ่นฐาน!"
+ },
+ "Blurb_FoundCombatTarget_Desc01_C": {
+  "en": "{0:N0} Enemies have been spotted near the settlement!",
+  "th": "พบศัตรู {0:N0} รายใกล้ถิ่นฐาน!"
+ },
+ "Blurb_FoundCombatTarget_TItle_C": {
+  "en": "{0:N0} Enemies Sighted!",
+  "th": "พบศัตรู {0:N0} ราย!"
+ },
+ "Blurb_FoundCombatTarget_Title": {
+  "en": "Enemy Sighted!",
+  "th": "พบศัตรู!"
+ },
+ "Blurb_FoundPredatorTarget_Desc01": {
+  "en": "A predator has been spotted lurking on the outskirts of the settlement!",
+  "th": "พบสัตว์นักล่าซุ่มอยู่ในเขตชานถิ่นฐาน!"
+ },
+ "Blurb_FoundPredatorTarget_Desc01_C": {
+  "en": "{0:N0} predators have been spotted lurking on the outskirts of the settlement!",
+  "th": "พบสัตว์นักล่า {0:N0} ตัวซุ่มอยู่ในเขตชานถิ่นฐาน!"
+ },
+ "Blurb_FoundPredatorTarget_Title": {
+  "en": "Predator Sighted!",
+  "th": "พบสัตว์นักล่า!"
+ },
+ "Blurb_FoundPredatorTarget_Title_C": {
+  "en": "{0:N0} Predators Sighted!",
+  "th": "พบสัตว์นักล่า {0:N0} ตัว!"
+ },
+ "Blurb_FoundRaiderTarget_Desc01": {
+  "en": "A raider has been sighted near the borders of the village! Sound the alarm!",
+  "th": "พบโจรใกล้ชายแดนหมู่บ้าน! ส่งสัญญาณเตือน!"
+ },
+ "Blurb_FoundRaiderTarget_Desc01_C": {
+  "en": "{0:N0} raiders have been sighted near the borders of the village! Sound the alarm!",
+  "th": "พบโจร {0:N0} คนใกล้ชายแดนหมู่บ้าน! ส่งสัญญาณเตือน!"
+ },
+ "Blurb_FoundRaiderTarget_Title": {
+  "en": "Raider Sighted!",
+  "th": "พบโจร!"
+ },
+ "Blurb_FoundRaiderTarget_Title_C": {
+  "en": "{0:N0} Raiders Sighted!",
+  "th": "พบโจร {0:N0} คน!"
+ },
+ "Blurb_Graduation_Desc01": {
+  "en": "{0} has graduated, and now has a {1} education.",
+  "th": "{0} จบการศึกษาแล้ว และมีการศึกษาระดับ{1}"
+ },
+ "Blurb_Graduation_Desc01_C": {
+  "en": "{0:N0} villagers have graduated and now have a {1} education.",
+  "th": "ชาวบ้าน {0:N0} คนจบการศึกษาแล้ว และมีการศึกษาระดับ{1}"
+ },
+ "Blurb_Graduation_Title": {
+  "en": "Villager Graduated!",
+  "th": "ชาวบ้านจบการศึกษา!"
+ },
+ "Blurb_Graduation_Title_C": {
+  "en": "{0:N0} Villagers Graduated!",
+  "th": "ชาวบ้าน {0:N0} คนจบการศึกษา!"
+ },
+ "Blurb_GrazingAreaDepleted_Desc01": {
+  "en": "One of your herds is grazing in an area that has been depleted of fodder. Send them to a new location to keep them well fed.",
+  "th": "หนึ่งในฝูงปศุสัตว์กำลังเล็มหญ้าในพื้นที่ที่อาหารสัตว์หมดลง ย้ายฝูงไปยังพื้นที่ใหม่เพื่อให้มีอาหารกินอย่างเพียงพอ"
+ },
+ "Blurb_GrazingAreaDepleted_Desc01_C": {
+  "en": "{0:N0} herds are grazing in an area that has been depleted of fodder. Send them to a new location to keep them well fed.",
+  "th": "ฝูงปศุสัตว์ {0:N0} ฝูงกำลังเล็มหญ้าในพื้นที่ที่อาหารสัตว์หมดลง ย้ายฝูงไปยังพื้นที่ใหม่เพื่อให้มีอาหารกินอย่างเพียงพอ"
+ },
+ "Blurb_GrazingAreaDepleted_Title": {
+  "en": "Grazing Area Depleted!",
+  "th": "พื้นที่เล็มหญ้าหมดอาหารสัตว์!"
+ },
+ "Blurb_GrazingAreaDepleted_Title_C": {
+  "en": "{0:N0} Grazing Areas Depleted!",
+  "th": "พื้นที่เล็มหญ้าหมดอาหารสัตว์ {0:N0} แห่ง!"
+ },
+ "Blurb_HousingShortage_Desc01": {
+  "en": "There is not enough housing available for the number of villagers in your settlement! Build more shelters to prevent deaths from exposure to the elements.",
+  "th": "ที่อยู่อาศัยมีไม่เพียงพอสำหรับจำนวนชาวบ้านในถิ่นฐาน! สร้างที่พักเพิ่มเพื่อป้องกันการเสียชีวิตจากความหนาว"
+ },
+ "Blurb_HousingShortage_Title": {
+  "en": "Housing Shortage!",
+  "th": "ที่อยู่อาศัยไม่เพียงพอ!"
+ },
+ "Blurb_Immigration_Consolidated_Desc01": {
+  "en": "{0:N0} new settlers have arrived; attracted by the growing prosperity of your town. To increase the rate of immigration, ensure that you have surplus food and housing available.",
+  "th": "ผู้ตั้งถิ่นฐานใหม่ {0:N0} คนมาถึงแล้ว โดยได้รับแรงดึงดูดจากความมั่งคั่งที่เพิ่มขึ้นของเมือง เพื่อเพิ่มอัตราการอพยพเข้า ตรวจสอบให้มีอาหารและที่อยู่อาศัยเหลือเฟือ"
+ },
+ "Blurb_Immigration_Consolidated_Title": {
+  "en": "{0:N0} New Villagers Immigrated!",
+  "th": "ชาวบ้านใหม่ {0:N0} คนอพยพเข้ามา!"
+ },
+ "Blurb_Immigration_Desc01": {
+  "en": "A new settler named {0} has arrived; attracted by the growing prosperity of your town. To increase the rate of immigration, ensure that you have surplus food and housing available.",
+  "th": "ผู้ตั้งถิ่นฐานใหม่ชื่อ {0} มาถึงแล้ว โดยได้รับแรงดึงดูดจากความมั่งคั่งที่เพิ่มขึ้นของเมือง เพื่อเพิ่มอัตราการอพยพเข้า ตรวจสอบให้มีอาหารและที่อยู่อาศัยเหลือเฟือ"
+ },
+ "Blurb_Immigration_Title": {
+  "en": "New Villager Immigrated!",
+  "th": "ชาวบ้านใหม่อพยพเข้ามา!"
+ },
+ "Blurb_ItemsSpoiled_Desc01": {
+  "en": "Food lost to spoilage wastes the work of your villagers and can lead to food shortages. To reduce food lost to spoilage, preserve easily spoiled food through methods such as smoking, which can greatly extend how long meat and fish will last. Better storage methods, such as a root cellar, can help slow the rate at which many foods spoil. Finally, ensure that you are not over-producing items like bread, when it would keep much longer as wheat or flour.\n\nItems Lost:\n{1}",
+  "th": "อาหารที่เน่าเสียไปทำให้แรงงานของชาวบ้านสูญเปล่า และอาจนำไปสู่การขาดแคลนอาหารได้ เพื่อลดการสูญเสียอาหารจากการเน่าเสีย ควรถนอมอาหารที่เน่าเสียง่ายด้วยวิธีต่างๆ เช่น การรมควัน ซึ่งช่วยยืดอายุเนื้อสัตว์และปลาได้อย่างมาก วิธีจัดเก็บที่ดีขึ้น เช่น ห้องเก็บของใต้ดิน ช่วยชะลออัตราการเน่าเสียของอาหารหลายชนิดได้ สุดท้าย ตรวจสอบว่าไม่ได้ผลิตสิ่งของอย่างขนมปังมากเกินไป ทั้งที่เก็บไว้ได้นานกว่าหากอยู่ในรูปข้าวสาลีหรือแป้ง\n\nสิ่งของที่สูญเสีย:\n{1}"
+ },
+ "Blurb_ItemsSpoiled_Desc01_C": {
+  "en": "Food lost to spoilage wastes the work of your villagers and can lead to food shortages. To reduce food lost to spoilage, preserve easily spoiled food through methods such as smoking, which can greatly extend how long meat and fish will last. Better storage methods, such as a root cellar, can help slow the rate at which many foods spoil. Finally, ensure that you are not over-producing items like bread, when it would keep much longer as wheat or flour.\n\nItems Lost:\n{1}",
+  "th": "อาหารที่เน่าเสียไปทำให้แรงงานของชาวบ้านสูญเปล่า และอาจนำไปสู่การขาดแคลนอาหารได้ เพื่อลดการสูญเสียอาหารจากการเน่าเสีย ควรถนอมอาหารที่เน่าเสียง่ายด้วยวิธีต่างๆ เช่น การรมควัน ซึ่งช่วยยืดอายุเนื้อสัตว์และปลาได้อย่างมาก วิธีจัดเก็บที่ดีขึ้น เช่น ห้องเก็บของใต้ดิน ช่วยชะลออัตราการเน่าเสียของอาหารหลายชนิดได้ สุดท้าย ตรวจสอบว่าไม่ได้ผลิตสิ่งของอย่างขนมปังมากเกินไป ทั้งที่เก็บไว้ได้นานกว่าหากอยู่ในรูปข้าวสาลีหรือแป้ง\n\nสิ่งของที่สูญเสีย:\n{1}"
+ },
+ "Blurb_ItemsSpoiled_Title": {
+  "en": "{0} Items Have Spoiled",
+  "th": "สิ่งของ {0} รายการเน่าเสีย"
+ },
+ "Blurb_ItemsSpoiled_Title_C": {
+  "en": "{0} Items Have Spoiled",
+  "th": "สิ่งของ {0} รายการเน่าเสีย"
+ },
+ "Blurb_KnowledgePointAdded_Desc01": {
+  "en": "Your people's knowledge has expanded. Invest the knowledge in the technology tree to unlock new upgrades!",
+  "th": "ความรู้ของผู้คนเพิ่มพูนขึ้น นำความรู้ไปลงทุนในผังเทคโนโลยีเพื่อปลดล็อกการอัปเกรดใหม่!"
+ },
+ "Blurb_KnowledgePointAdded_Desc01_C": {
+  "en": "{0:N0} Knowledge was generated. Invest the knowledge in the technology tree to unlock new upgrades!",
+  "th": "สร้างความรู้ได้ {0:N0} หน่วย นำความรู้ไปลงทุนในผังเทคโนโลยีเพื่อปลดล็อกการอัปเกรดใหม่!"
+ },
+ "Blurb_KnowledgePointAdded_Title": {
+  "en": "Knowledge Generated!",
+  "th": "เกิดความรู้ใหม่!"
+ },
+ "Blurb_KnowledgePointAdded_Title_C": {
+  "en": "Knowledge Generated!",
+  "th": "เกิดความรู้ใหม่!"
+ },
+ "Blurb_LivestockAnimalBorn_Desc01": {
+  "en": "A new animal was born to one of your herds!",
+  "th": "มีสัตว์เกิดใหม่ 1 ตัวในฝูงปศุสัตว์!"
+ },
+ "Blurb_LivestockAnimalBorn_Desc01_C": {
+  "en": "{0:N0} new animals were born in your livestock herds!",
+  "th": "มีสัตว์เกิดใหม่ {0:N0} ตัวในฝูงปศุสัตว์!"
+ },
+ "Blurb_LivestockAnimalBorn_Title": {
+  "en": "Livestock Animal Born!",
+  "th": "มีปศุสัตว์เกิดใหม่!"
+ },
+ "Blurb_LivestockAnimalBorn_Title_C": {
+  "en": "{0:N0} Livestock Animals Born!",
+  "th": "มีปศุสัตว์เกิดใหม่ {0:N0} ตัว!"
+ },
+ "Blurb_LivestockAnimalCombat_Desc01": {
+  "en": "A Livestock Animal was viciously killed in combat!",
+  "th": "ปศุสัตว์ 1 ตัวถูกฆ่าอย่างโหดร้ายในการต่อสู้!"
+ },
+ "Blurb_LivestockAnimalCombat_Desc01_C": {
+  "en": "{0:N0} Livestock Animals have been viciously killed in combat!",
+  "th": "ปศุสัตว์ {0:N0} ตัวถูกฆ่าอย่างโหดร้ายในการต่อสู้!"
+ },
+ "Blurb_LivestockAnimalCombat_Title": {
+  "en": "Livestock Animal Was Killed!",
+  "th": "ปศุสัตว์ถูกฆ่า!"
+ },
+ "Blurb_LivestockAnimalCombat_Title_C": {
+  "en": "{0:N0} Livestock Animals Were Killed!",
+  "th": "ปศุสัตว์ {0:N0} ตัวถูกฆ่า!"
+ },
+ "Blurb_LivestockAnimalDead_Desc01": {
+  "en": "A Livestock Animal has died due to poor herd health.",
+  "th": "ปศุสัตว์ 1 ตัวเสียชีวิตเนื่องจากสุขภาพฝูงที่ย่ำแย่"
+ },
+ "Blurb_LivestockAnimalDead_Desc01_C": {
+  "en": "{0:N0} Livestock Animals have died due to poor herd health.",
+  "th": "ปศุสัตว์ {0:N0} ตัวเสียชีวิตเนื่องจากสุขภาพฝูงที่ย่ำแย่"
+ },
+ "Blurb_LivestockAnimalDead_Title": {
+  "en": "Livestock Animal Died!",
+  "th": "ปศุสัตว์เสียชีวิต!"
+ },
+ "Blurb_LivestockAnimalDead_Title_C": {
+  "en": "{0:N0} Livestock Animals Died!",
+  "th": "ปศุสัตว์ {0:N0} ตัวเสียชีวิต!"
+ },
+ "Blurb_Lost_To_Emigration_Desc01": {
+  "en": "Due to general unhappiness in the village, {0} has packed up and left town looking for brighter prospects.",
+  "th": "เนื่องจากความไม่พอใจโดยทั่วไปในหมู่บ้าน {0} จึงเก็บข้าวของและออกจากเมืองไปเพื่อมองหาอนาคตที่ดีกว่า"
+ },
+ "Blurb_Lost_To_Emigration_Title": {
+  "en": "Unhappy Villagers are Leaving!",
+  "th": "ชาวบ้านที่ไม่มีความสุขกำลังย้ายออก!"
+ },
+ "Blurb_LowFirewood_Desc01": {
+  "en": "If firewood runs out, production buildings that rely on it will cease to function and villagers may die of exposure during winter. Ensure your Wood Splitter has a worker assigned and is supplied with logs. Build additional Wood Splitters if more firewood production is needed.",
+  "th": "หากฟืนหมด อาคารผลิตที่ต้องใช้ฟืนจะหยุดทำงาน และชาวบ้านอาจเสียชีวิตจากความหนาวในช่วงฤดูหนาว ตรวจสอบว่าโรงผ่าฟืนมีแรงงานประจำและมีท่อนไม้เพียงพอ สร้างโรงผ่าฟืนเพิ่มเติมหากต้องการผลิตฟืนมากขึ้น"
+ },
+ "Blurb_LowFirewood_Title": {
+  "en": "Firewood is Low!",
+  "th": "ฟืนเหลือน้อย!"
+ },
+ "Blurb_LowFood_Desc01": {
+  "en": "Your villagers will soon face starvation unless food supplies are increased! Forage or build additional hunter and fisher cabins to quickly boost supply. Or build more farms to increase yearly food supplies.",
+  "th": "ชาวบ้านจะเผชิญการอดอาหารในไม่ช้า หากไม่เพิ่มปริมาณอาหาร! เก็บของป่าหรือสร้างกระท่อมนายพรานและกระท่อมชาวประมงเพิ่มเติมเพื่อเพิ่มอาหารอย่างรวดเร็ว หรือสร้างฟาร์มเพิ่มเพื่อเพิ่มอาหารรายปี"
+ },
+ "Blurb_LowFood_Title": {
+  "en": "Food Stocks are Low!",
+  "th": "อาหารสำรองเหลือน้อย!"
+ },
+ "Blurb_MaxKnowledgePoints_Desc01": {
+  "en": "Your scholars have made all of the possible discoveries.\n\nThe Academy has been retired until its services are needed once more.",
+  "th": "นักปราชญ์ได้ค้นพบทุกสิ่งเท่าที่เป็นไปได้แล้ว\n\nสถาบันได้หยุดให้บริการจนกว่าจะต้องใช้อีกครั้ง"
+ },
+ "Blurb_MaxKnowledgePoints_Desc01_C": {
+  "en": "Your scholars have made all of the possible discoveries.\n\nThe Academy has been retired until its services are needed once more.",
+  "th": "นักปราชญ์ได้ค้นพบทุกสิ่งเท่าที่เป็นไปได้แล้ว\n\nสถาบันได้หยุดให้บริการจนกว่าจะต้องใช้อีกครั้ง"
+ },
+ "Blurb_MaxKnowledgePoints_Title": {
+  "en": "Maximum Knowledge Reached!",
+  "th": "ความรู้ถึงขีดสูงสุดแล้ว!"
+ },
+ "Blurb_MaxKnowledgePoints_Title_C": {
+  "en": "Maximum Knowledge Reached!",
+  "th": "ความรู้ถึงขีดสูงสุดแล้ว!"
+ },
+ "Blurb_MineOutOfOre_Desc01": {
+  "en": "When a mine depletes its source of ore, it can be salvaged to reclaim some of the resources used in its construction.",
+  "th": "เมื่อเหมืองขุดแร่จนหมดแหล่งแล้ว สามารถรื้อถอนเพื่อนำทรัพยากรบางส่วนที่ใช้ก่อสร้างกลับคืนมาได้"
+ },
+ "Blurb_MineOutOfOre_Title": {
+  "en": "A mine is out of ore!",
+  "th": "เหมืองหมดแร่แล้ว!"
+ },
+ "Blurb_MineOutOfOre_Title_C": {
+  "en": "{0:N0} Mines are out of ore!",
+  "th": "เหมือง {0:N0} แห่งหมดแร่แล้ว!"
+ },
+ "Blurb_MissingManufacturingTools_Desc01": {
+  "en": "Some of the workers at a {0} do not have the tools they need to efficiently manufacture items. Tools significantly impact production speed, but wear out with use. More tools can be forged at the blacksmith, or purchased at the trading post.",
+  "th": "แรงงานบางส่วนใน{0}ไม่มีเครื่องมือที่จำเป็นสำหรับการผลิตสิ่งของอย่างมีประสิทธิภาพ เครื่องมือมีผลอย่างมากต่อความเร็วการผลิต แต่จะสึกหรอเมื่อใช้งาน สามารถตีเครื่องมือเพิ่มได้ที่ช่างตีเหล็ก หรือซื้อได้ที่สถานีการค้า"
+ },
+ "Blurb_MissingManufacturingTools_Title": {
+  "en": "A Building Needs Tools!",
+  "th": "สิ่งก่อสร้างต้องการเครื่องมือ!"
+ },
+ "Blurb_NewYear_Desc01": {
+  "en": "<i>\"For auld lang syne, my dear,\nFor auld lang syne.\nWe'll take a cup o' kindness yet,\nFor auld lang syne.\"</i>\n\n",
+  "th": "<i>\"เพื่อวันเวลาเก่าที่ผ่านมา ที่รักเอ๋ย\nเพื่อวันเวลาเก่าที่ผ่านมา\nจะยกถ้วยแห่งไมตรีดื่มร่วมกันอีกครั้ง\nเพื่อวันเวลาเก่าที่ผ่านมา\"</i>\n\n"
+ },
+ "Blurb_NewYear_Title": {
+  "en": "New Year - Year number {0}",
+  "th": "ปีใหม่ - ปีที่ {0}"
+ },
+ "Blurb_NoGoldStorage_Consolidated_Desc01": {
+  "en": "Gold Ingots from taxes could not be stored. Ensure you have buildings that can accept Gold Ingots into their storage.",
+  "th": "ไม่สามารถจัดเก็บทองแท่งจากภาษีได้ ตรวจสอบให้มีสิ่งก่อสร้างที่รับทองแท่งเข้าคลังเก็บของได้"
+ },
+ "Blurb_NoGoldStorage_Consolidated_Title": {
+  "en": "No Gold Storage!",
+  "th": "ไม่มีคลังเก็บทองแท่ง!"
+ },
+ "Blurb_NoGoldStorage_Desc01": {
+  "en": "Gold Ingot gains could not be stored. Ensure you have buildings that can accept Gold Ingots into their storage.",
+  "th": "ไม่สามารถจัดเก็บทองแท่งที่ได้รับ ตรวจสอบให้มีสิ่งก่อสร้างที่รับทองแท่งเข้าคลังเก็บของได้"
+ },
+ "Blurb_NoGoldStorage_Title": {
+  "en": "No Gold Storage!",
+  "th": "ไม่มีคลังเก็บทองแท่ง!"
+ },
+ "Blurb_NotEnoughLivestockFodderForWinter_Desc01": {
+  "en": "A livestock building doesn't have enough fodder stocked up to last through the winter.",
+  "th": "อาคารปศุสัตว์ 1 แห่งมีอาหารสัตว์กักตุนไม่เพียงพอสำหรับฤดูหนาว"
+ },
+ "Blurb_NotEnoughLivestockFodderForWinter_Desc01_C": {
+  "en": "{0:N0} livestock buildings don't have enough fodder stocked up to last through the winter.",
+  "th": "อาคารปศุสัตว์ {0:N0} แห่งมีอาหารสัตว์กักตุนไม่เพียงพอสำหรับฤดูหนาว"
+ },
+ "Blurb_NotEnoughLivestockFodderForWinter_Title": {
+  "en": "Not Enough Fodder For Winter!",
+  "th": "อาหารสัตว์ไม่พอสำหรับฤดูหนาว!"
+ },
+ "Blurb_NotEnoughLivestockFodderForWinter_Title_C": {
+  "en": "Not Enough Fodder For Winter!",
+  "th": "อาหารสัตว์ไม่พอสำหรับฤดูหนาว!"
+ },
+ "Blurb_NotEnoughPetFood_Desc01": {
+  "en": "A kennel doesn't have enough food stocked up!",
+  "th": "คอกสุนัข 1 แห่งมีอาหารกักตุนไม่เพียงพอ!"
+ },
+ "Blurb_NotEnoughPetFood_Desc01_C": {
+  "en": "{0:N0} kennels don't have enough food stocked up!",
+  "th": "คอกสุนัข {0:N0} แห่งมีอาหารกักตุนไม่เพียงพอ!"
+ },
+ "Blurb_NotEnoughPetFood_Title": {
+  "en": "Not Enough Pet Food!",
+  "th": "อาหารสัตว์เลี้ยงไม่เพียงพอ!"
+ },
+ "Blurb_NotEnoughPetFood_Title_C": {
+  "en": "Not Enough Pet Food!",
+  "th": "อาหารสัตว์เลี้ยงไม่เพียงพอ!"
+ },
+ "Blurb_RaidCamp_Title": {
+  "en": "A raid camp has attacked your villagers!",
+  "th": "ค่ายโจรได้โจมตีชาวบ้าน!"
+ },
+ "Blurb_RaidFinished_Desc01": {
+  "en": "Raid Size: {0}\nRaiders killed {1}\nVillagers killed: {2}\nStructures destroyed: {3}\n\nItems pillaged: {4}\n\nTrain guards and build towers to help fend off raiders and thieves from your town. Walls and gates are another valuable defensive measure, since guards alone may not always be enough.",
+  "th": "ขนาดการปล้น: {0}\nโจรที่ถูกสังหาร: {1}\nชาวบ้านที่เสียชีวิต: {2}\nสิ่งก่อสร้างที่ถูกทำลาย: {3}\n\nสิ่งของที่ถูกปล้น: {4}\n\nฝึกทหารยามและสร้างหอคอยเพื่อช่วยขับไล่โจรและหัวขโมยออกจากเมือง กำแพงและประตูเป็นมาตรการป้องกันที่มีคุณค่าอีกชั้น เพราะทหารยามเพียงอย่างเดียวอาจไม่เพียงพอเสมอ"
+ },
+ "Blurb_RaidFinished_NoItemsLost": {
+  "en": "None",
+  "th": "ไม่มี"
+ },
+ "Blurb_RaidFinished_Title": {
+  "en": "Village Was Raided!",
+  "th": "หมู่บ้านถูกปล้น!"
+ },
+ "Blurb_SicklyHerd_Desc01": {
+  "en": "Unless measures are taken to improve status, you are at risk of losing livestock!",
+  "th": "หากไม่มีการดำเนินมาตรการปรับปรุงสภาพ จะเสี่ยงต่อการสูญเสียปศุสัตว์!"
+ },
+ "Blurb_SicklyHerd_Title": {
+  "en": "Livestock Herd Has Become Sick!",
+  "th": "ฝูงปศุสัตว์ล้มป่วย!"
+ },
+ "Blurb_SicklyHerd_Title_C": {
+  "en": "{0:N0} Livestock Herds Have Become Sick!",
+  "th": "ฝูงปศุสัตว์ {0:N0} ฝูงล้มป่วย!"
+ },
+ "Blurb_SpoiledItems_SpoilReason_Rodents": {
+  "en": "{0} has been spoiled by rodents.",
+  "th": "{0} ถูกหนูทำให้เน่าเสีย"
+ },
+ "Blurb_SpoiledItems_SpoilReason_Time": {
+  "en": "{0} was not used and has gone to waste.",
+  "th": "{0} ไม่ได้ถูกนำไปใช้และเสียเปล่าไป"
+ },
+ "Blurb_TaxesCollected_Consolidated_Desc01": {
+  "en": "{0} Gold Ingots were collected over the last year. Increase the number of tax generating buildings to generate more yearly taxes.",
+  "th": "เก็บทองแท่งได้ {0} แท่งในช่วงปีที่ผ่านมา เพิ่มจำนวนสิ่งก่อสร้างที่สร้างรายได้จากภาษีเพื่อให้ได้ภาษีรายปีมากขึ้น"
+ },
+ "Blurb_TaxesCollected_Consolidated_Title": {
+  "en": "Yearly Taxes Collected",
+  "th": "ภาษีรายปีที่จัดเก็บได้"
+ },
+ "Blurb_TaxesCollected_Desc01": {
+  "en": "{0} Gold Ingots were collected over the last year. Increase the number of tax generating buildings to generate more yearly taxes.",
+  "th": "เก็บทองแท่งได้ {0} แท่งในช่วงปีที่ผ่านมา เพิ่มจำนวนสิ่งก่อสร้างที่สร้างรายได้จากภาษีเพื่อให้ได้ภาษีรายปีมากขึ้น"
+ },
+ "Blurb_TaxesCollected_Title": {
+  "en": "Yearly Taxes Collected",
+  "th": "ภาษีรายปีที่จัดเก็บได้"
+ },
+ "Blurb_TechTreeEvent_Title": {
+  "en": "Technology Acquired!",
+  "th": "ได้รับเทคโนโลยี!"
+ },
+ "Blurb_TechTreeEvent_Title_C": {
+  "en": "Technologies Acquired!",
+  "th": "ได้รับเทคโนโลยีใหม่!"
+ },
+ "Blurb_TechnologyAcquired_Desc01": {
+  "en": "The {0} technology has been acquired.",
+  "th": "ได้รับเทคโนโลยี {0} แล้ว"
+ },
+ "Blurb_TechnologyAcquired_Desc01_C": {
+  "en": "{0:N0} new technologies have been acquired.",
+  "th": "ได้รับเทคโนโลยีใหม่ {0:N0} รายการ"
+ },
+ "Blurb_TooMuchWaste_Desc01": {
+  "en": "Clearing homes of waste by employing a nightsoil man at a Compost Yard will prove critical to maintaining cleanliness. Likewise, a Rat Catcher can be constructed to keep homes clear of any pests that may be attracted to the mess.",
+  "th": "การกำจัดของเสียตามบ้านโดยจ้างคนเก็บของเสียที่ลานปุ๋ยหมักถือเป็นสิ่งสำคัญต่อการรักษาความสะอาด เช่นเดียวกัน สามารถสร้างอาคารคนดักหนูเพื่อให้บ้านเรือนปลอดจากสัตว์รบกวนที่อาจถูกสิ่งสกปรกดึงดูดมา"
+ },
+ "Blurb_TooMuchWaste_Desc01_C": {
+  "en": "{0:N0} residences are complaining of significant waste buildup. Clearing homes of waste by employing a nightsoil man at a Compost Yard will prove critical to maintaining cleanliness. Likewise, a Rat Catcher can be constructed to keep homes clear of any pests that may have been attracted to the mess.",
+  "th": "ที่อยู่อาศัย {0:N0} แห่งร้องเรียนว่ามีของเสียสะสมจำนวนมาก การกำจัดของเสียตามบ้านโดยจ้างคนเก็บของเสียที่ลานปุ๋ยหมักถือเป็นสิ่งสำคัญต่อการรักษาความสะอาด เช่นเดียวกัน สามารถสร้างอาคารคนดักหนูเพื่อให้บ้านเรือนปลอดจากสัตว์รบกวนที่อาจถูกสิ่งสกปรกดึงดูดมา"
+ },
+ "Blurb_TooMuchWaste_Title": {
+  "en": "A building has too much waste!",
+  "th": "สิ่งก่อสร้าง 1 แห่งมีของเสียมากเกินไป!"
+ },
+ "Blurb_TooMuchWaste_Title_C": {
+  "en": "{0:N0} buildings have too much waste!",
+  "th": "สิ่งก่อสร้าง {0:N0} แห่งมีของเสียมากเกินไป!"
+ },
+ "Blurb_ToolsLow_Desc01": {
+  "en": "Tools are needed for increased efficiency of villager tasks, including faster build times and chopping of trees.",
+  "th": "ต้องมีเครื่องมือเพื่อเพิ่มประสิทธิภาพของงานชาวบ้าน เช่น การก่อสร้างที่เร็วขึ้นและการตัดไม้"
+ },
+ "Blurb_ToolsLow_Title": {
+  "en": "Villagers Need More Tools!",
+  "th": "ชาวบ้านต้องการเครื่องมือเพิ่ม!"
+ },
+ "Blurb_TraderArrived_Desc01": {
+  "en": "{0} has arrived at the trading post, bearing goods for trade and an interest in spending gold for the settlement's wares.",
+  "th": "{0} มาถึงสถานีการค้าแล้ว พร้อมสินค้าสำหรับการค้าและความสนใจที่จะใช้ทองซื้อสินค้าของถิ่นฐาน"
+ },
+ "Blurb_TraderArrived_Desc01_C": {
+  "en": "Traveling merchants have arrived at the trading post, bearing goods for trade and an interest in spending gold for the settlement's wares.",
+  "th": "พ่อค้าเร่มาถึงสถานีการค้าแล้ว พร้อมสินค้าสำหรับการค้าและความสนใจที่จะใช้ทองซื้อสินค้าของถิ่นฐาน"
+ },
+ "Blurb_TraderArrived_Desc01_Premium": {
+  "en": "{0} has arrived at the trading post, offering a premium for {1}.",
+  "th": "{0} มาถึงสถานีการค้าแล้ว โดยเสนอราคาสูงเป็นพิเศษสำหรับ {1}"
+ },
+ "Blurb_TraderArrived_Desc01_Request": {
+  "en": "{0} has arrived at the trading post, bearing {1} for trade at your request.",
+  "th": "{0} มาถึงสถานีการค้าแล้ว พร้อมนำ {1} มาค้าตามคำร้องขอ"
+ },
+ "Blurb_TraderArrived_Desc01_Request_C": {
+  "en": "Traveling merchants have arrived at the trading post, bearing goods you requested for trade.",
+  "th": "พ่อค้าเร่มาถึงสถานีการค้าแล้ว พร้อมนำสินค้าที่ร้องขอมาค้าขาย"
+ },
+ "Blurb_TraderArrived_Title": {
+  "en": "A new traveling merchant has arrived!",
+  "th": "พ่อค้าเร่รายใหม่มาถึงแล้ว!"
+ },
+ "Blurb_TraderArrived_Title_C": {
+  "en": "New traveling merchants have arrived!",
+  "th": "พ่อค้าเร่รายใหม่มาถึงแล้ว!"
+ },
+ "Blurb_TraderArrived_Title_Premium": {
+  "en": "A merchant has arrived with a premium offer.",
+  "th": "มีพ่อค้ามาถึงพร้อมข้อเสนอราคาพิเศษ"
+ },
+ "Blurb_TraderArrived_Title_Request": {
+  "en": "A merchant has arrived with requested goods.",
+  "th": "มีพ่อค้ามาถึงพร้อมสินค้าที่ร้องขอ"
+ },
+ "Blurb_TraderArrived_Title_Request_C": {
+  "en": "New traveling merchants have arrived with requested goods!",
+  "th": "พ่อค้าเร่รายใหม่มาถึงพร้อมสินค้าที่ร้องขอ!"
+ },
+ "Blurb_TraderArrived_Warning_Desc_01": {
+  "en": "A traveling merchant is at the trading post, ready to trade goods in exchange for gold ingots.",
+  "th": "พ่อค้าเร่กำลังอยู่ที่สถานีการค้า พร้อมแลกเปลี่ยนสินค้ากับทองแท่ง"
+ },
+ "Blurb_TraderArrived_Warning_Desc_01_Premium": {
+  "en": "A traveling merchant is at the trading post, ready to trade {1} at a premium rate",
+  "th": "พ่อค้าเร่กำลังอยู่ที่สถานีการค้า พร้อมเสนอ {1} ในราคาพิเศษ"
+ },
+ "Blurb_TraderArrived_Warning_Desc_01_Request": {
+  "en": "A traveling merchant is at the trading post, ready to trade {1} at your request",
+  "th": "พ่อค้าเร่พักอยู่ที่สถานีการค้า พร้อมแลกเปลี่ยน {1} ตามคำขอ"
+ },
+ "Blurb_TraderArrived_Warning_Title": {
+  "en": "Trading Post has a visiting traveling merchant.",
+  "th": "สถานีการค้ามีพ่อค้าเร่มาเยือน"
+ },
+ "Blurb_TraderArrived_Warning_Title_Premium": {
+  "en": "Trading Post has a visiting traveling merchant with a special request",
+  "th": "สถานีการค้ามีพ่อค้าเร่มาเยือนพร้อมคำขอพิเศษ"
+ },
+ "Blurb_TraderArrived_Warning_Title_Request": {
+  "en": "Trading Post has a visiting traveling merchant with requested goods.",
+  "th": "สถานีการค้ามีพ่อค้าเร่มาเยือนพร้อมสินค้าตามคำขอ"
+ },
+ "Blurb_UnhealthyCatKennel_Desc01": {
+  "en": "A cat kennel has become unhealthy! Improve status or risk illness!",
+  "th": "คอกแมวแห่งหนึ่งอยู่ในสภาพไม่ถูกสุขอนามัย! ปรับปรุงสภาพหรือเสี่ยงต่อโรค!"
+ },
+ "Blurb_UnhealthyCatKennel_Desc01_C": {
+  "en": "{0:N0} cat kennels have become unhealthy! Improve status or risk illness!",
+  "th": "คอกแมว {0:N0} แห่งอยู่ในสภาพไม่ถูกสุขอนามัย! ปรับปรุงสภาพหรือเสี่ยงต่อโรค!"
+ },
+ "Blurb_UnhealthyCatKennel_Title": {
+  "en": "Unhealthy Cat Kennel!",
+  "th": "คอกแมวไม่ถูกสุขอนามัย!"
+ },
+ "Blurb_UnhealthyCatKennel_Title_C": {
+  "en": "{0:N0} Unhealthy Cat Kennels!",
+  "th": "คอกแมว {0:N0} แห่งไม่ถูกสุขอนามัย!"
+ },
+ "Blurb_UnhealthyDogKennel_Desc01": {
+  "en": "A dog kennel has become unhealthy! Improve status or risk illness!",
+  "th": "คอกสุนัขแห่งหนึ่งอยู่ในสภาพไม่ถูกสุขอนามัย! ปรับปรุงสภาพหรือเสี่ยงต่อโรค!"
+ },
+ "Blurb_UnhealthyDogKennel_Desc01_C": {
+  "en": "{0:N0} dog kennels have become unhealthy! Improve status or risk illness!",
+  "th": "คอกสุนัข {0:N0} แห่งอยู่ในสภาพไม่ถูกสุขอนามัย! ปรับปรุงสภาพหรือเสี่ยงต่อโรค!"
+ },
+ "Blurb_UnhealthyDogKennel_Title": {
+  "en": "Unhealthy Dog Kennel!",
+  "th": "คอกสุนัขไม่ถูกสุขอนามัย!"
+ },
+ "Blurb_UnhealthyDogKennel_Title_C": {
+  "en": "{0:N0} Unhealthy Dog Kennels!",
+  "th": "คอกสุนัข {0:N0} แห่งไม่ถูกสุขอนามัย!"
+ },
+ "Blurb_UnhealthyHerd_Desc01": {
+  "en": "A livestock herd has become unhealthy! Improve status or risk illness!",
+  "th": "ปศุสัตว์ฝูงหนึ่งมีสุขภาพไม่ดี! ปรับปรุงสภาพหรือเสี่ยงต่อโรค!"
+ },
+ "Blurb_UnhealthyHerd_Desc01_C": {
+  "en": "{0:N0} livestock herds have become unhealthy! Improve status or risk illness!",
+  "th": "ฝูงปศุสัตว์ {0:N0} ฝูงมีสุขภาพไม่ดี! ปรับปรุงสภาพหรือเสี่ยงต่อโรค!"
+ },
+ "Blurb_UnhealthyHerd_Title": {
+  "en": "Unhealthy Livestock Herd!",
+  "th": "ฝูงปศุสัตว์มีสุขภาพไม่ดี!"
+ },
+ "Blurb_UnhealthyHerd_Title_C": {
+  "en": "{0:N0} Unhealthy Livestock Herds!",
+  "th": "ฝูงปศุสัตว์ {0:N0} ฝูงมีสุขภาพไม่ดี!"
+ },
+ "Blurb_UnpaidSoldiers_Desc_Base": {
+  "en": "{0}",
+  "th": "{0}"
+ },
+ "Blurb_UnpaidSoldiers_Desc_None": {
+  "en": "Soldiers who continue to be unpaid may decide to leave the village.",
+  "th": "ทหารที่ไม่ได้รับค่าตอบแทนอย่างต่อเนื่องอาจตัดสินใจออกจากหมู่บ้าน"
+ },
+ "Blurb_UnpaidSoldiers_Desc_Plural": {
+  "en": "{0} soldiers have left the village after being unpaid. Continuing to fail to pay soldiers may result in further desertions.",
+  "th": "ทหาร {0} นายออกจากหมู่บ้านไปเพราะไม่ได้รับค่าตอบแทน หากยังไม่จ่ายค่าตอบแทนให้ทหารต่อไป อาจมีทหารหนีทัพเพิ่มขึ้นอีก"
+ },
+ "Blurb_UnpaidSoldiers_Desc_Singular": {
+  "en": "A soldier has left the village after being unpaid. Continuing to fail to pay soldiers may result in further desertions.",
+  "th": "มีทหารนายหนึ่งออกจากหมู่บ้านไปเพราะไม่ได้รับค่าตอบแทน หากยังไม่จ่ายค่าตอบแทนให้ทหารต่อไป อาจมีทหารหนีทัพเพิ่มขึ้นอีก"
+ },
+ "Blurb_UnpaidSoldiers_Title": {
+  "en": "Soldiers Are Unpaid!",
+  "th": "ทหารไม่ได้รับค่าตอบแทน!"
+ },
+ "Blurb_UnusedKnowledgePoints_Desc01": {
+  "en": "Your settlement has unused knowledge. Invest in in the technology tree to unlock new upgrades!",
+  "th": "ถิ่นฐานยังมีแต้มความรู้ที่ไม่ได้ใช้ ลงทุนในผังเทคโนโลยีเพื่อปลดล็อกอัปเกรดใหม่!"
+ },
+ "Blurb_UnusedKnowledgePoints_Desc01_C": {
+  "en": "Unused Knowledge!",
+  "th": "แต้มความรู้ที่ไม่ได้ใช้!"
+ },
+ "Blurb_UnusedKnowledgePoints_Title": {
+  "en": "Unused Knowledge!",
+  "th": "แต้มความรู้ที่ไม่ได้ใช้!"
+ },
+ "Blurb_UnusedKnowledgePoints_Title_C": {
+  "en": "Your settlement has unused knowledge. Invest it in the technology tree to unlock new upgrades!",
+  "th": "ถิ่นฐานยังมีแต้มความรู้ที่ไม่ได้ใช้ ลงทุนในผังเทคโนโลยีเพื่อปลดล็อกอัปเกรดใหม่!"
+ },
+ "Blurb_VillagerDeserted_Desc01": {
+  "en": "{0}\n\nThey take with them the following items:\n{1}\n\n{3}\n{2}",
+  "th": "{0}\n\nพวกเขานำสิ่งของต่อไปนี้ติดตัวไปด้วย:\n{1}\n\n{3}\n{2}"
+ },
+ "Blurb_VillagerDeserted_Title": {
+  "en": "Unhappy Villagers are Leaving",
+  "th": "ชาวบ้านที่ไม่มีความสุขกำลังจากไป"
+ },
+ "Blurb_VillagerSick_Desc01": {
+  "en": "<b>{0} has been stricken with {6}!</b>\n{7}",
+  "th": "<b>{0} ล้มป่วยด้วย{6}!</b>\n{7}"
+ },
+ "Blurb_VillagerSick_Desc01_C": {
+  "en": "{2}",
+  "th": "{2}"
+ },
+ "Blurb_VillagerSick_Title": {
+  "en": "Villager Stricken with {6}!",
+  "th": "ชาวบ้านล้มป่วยด้วย{6}!"
+ },
+ "Blurb_VillagerSick_Title_C": {
+  "en": "{0:N0} Villagers Stricken with {1}!",
+  "th": "ชาวบ้าน {0:N0} คนล้มป่วยด้วย{1}!"
+ },
+ "Blurb_VillagerWasAttackedByOtherVillager_Desc01": {
+  "en": "A villager has been attacked by another villager!",
+  "th": "มีชาวบ้านถูกชาวบ้านอีกคนทำร้าย!"
+ },
+ "Blurb_VillagerWasAttackedByOtherVillager_Desc01_C": {
+  "en": "{0:N0} villagers have been attacked in a brawl with another villager that has become violent!",
+  "th": "ชาวบ้าน {0:N0} คนถูกทำร้ายในเหตุตะลุมบอนกับชาวบ้านอีกคนที่อาละวาด!"
+ },
+ "Blurb_VillagerWasAttackedByOtherVillager_Title": {
+  "en": "Villager Has Become Violent!",
+  "th": "ชาวบ้านอาละวาด!"
+ },
+ "Blurb_VillagerWasAttackedByOtherVillager_Title_C": {
+  "en": "{0:N0} Villagers Attacked in a Brawl!",
+  "th": "ชาวบ้าน {0:N0} คนถูกทำร้ายในเหตุตะลุมบอน!"
+ },
+ "Blurb_VillagerWasAttackedByPredator_Desc01": {
+  "en": "One of your villagers was attacked by predators.",
+  "th": "ชาวบ้านคนหนึ่งถูกสัตว์นักล่าทำร้าย"
+ },
+ "Blurb_VillagerWasAttackedByPredator_Desc01_C": {
+  "en": "{0:N0} villagers have been attacked by predators!",
+  "th": "ชาวบ้าน {0:N0} คนถูกสัตว์นักล่าทำร้าย!"
+ },
+ "Blurb_VillagerWasAttackedByPredator_Title": {
+  "en": "Villager Attacked by Predator!",
+  "th": "ชาวบ้านถูกสัตว์นักล่าทำร้าย!"
+ },
+ "Blurb_VillagerWasAttackedByPredator_Title_C": {
+  "en": "{0:N0} Villagers Attacked by Predators!",
+  "th": "ชาวบ้าน {0:N0} คนถูกสัตว์นักล่าทำร้าย!"
+ },
+ "Blurb_VillagerWasAttacked_Desc01": {
+  "en": "One of your villagers was attacked by raiders.",
+  "th": "ชาวบ้านคนหนึ่งถูกโจรทำร้าย"
+ },
+ "Blurb_VillagerWasAttacked_Desc01_C": {
+  "en": "{0:N0} villagers have been attacked by raiders!",
+  "th": "ชาวบ้าน {0:N0} คนถูกโจรทำร้าย!"
+ },
+ "Blurb_VillagerWasAttacked_Title": {
+  "en": "Raiders are Attacking!",
+  "th": "โจรกำลังโจมตี!"
+ },
+ "Blurb_VillagerWasAttacked_Title_C": {
+  "en": "{0:N0} Villagers Attacked!",
+  "th": "ชาวบ้าน {0:N0} คนถูกโจมตี!"
+ },
+ "Blurb_Weather_Ending_Blizzard_Desc01": {
+  "en": "The snows have let up and temperatures have returned to normal. The harshness of this storm will be remembered and the town will do well to stay prepared for future winters.",
+  "th": "หิมะซาลงแล้วและอุณหภูมิกลับสู่ภาวะปกติ ความรุนแรงของพายุครั้งนี้จะยังเป็นที่จดจำ เมืองควรเตรียมพร้อมรับมือฤดูหนาวข้างหน้า"
+ },
+ "Blurb_Weather_Ending_Blizzard_Title": {
+  "en": "Winter Storm Has Passed",
+  "th": "พายุฤดูหนาวผ่านไปแล้ว"
+ },
+ "Blurb_Weather_Ending_Heatwave_Desc01": {
+  "en": "The unrelenting heat has finally ceased and your townsfolk can breathe a little easier.",
+  "th": "ในที่สุดความร้อนที่แผดเผาไม่หยุดหย่อนก็สิ้นสุดลง ชาวเมืองจึงหายใจได้สะดวกขึ้นบ้าง"
+ },
+ "Blurb_Weather_Ending_Heatwave_Title": {
+  "en": "Sweltering Temperatures Have Dissipated",
+  "th": "ความร้อนระอุได้คลายลงแล้ว"
+ },
+ "Blurb_Weather_Warning_Blizzard_Desc01": {
+  "en": "Temperatures are dropping as a severe winter storm approaches. Hopefully your town is well stocked with firewood as colder temperatures require villagers to burn more wood. Heavy snow can cause damage to buildings.",
+  "th": "อุณหภูมิกำลังลดต่ำลงเมื่อพายุฤดูหนาวที่รุนแรงกำลังเคลื่อนเข้ามา หวังว่าเมืองจะสำรองฟืนไว้อย่างเพียงพอ เพราะอุณหภูมิที่เย็นลงทำให้ชาวบ้านต้องเผาฟืนมากขึ้น หิมะที่ตกหนักอาจสร้างความเสียหายต่อสิ่งก่อสร้าง"
+ },
+ "Blurb_Weather_Warning_Blizzard_Title": {
+  "en": "Impending Blizzard!",
+  "th": "พายุหิมะกำลังจะมา!"
+ },
+ "Blurb_Weather_Warning_Drought_Desc01": {
+  "en": "Your town is experiencing a drought. Drought can stunt the growth of crops, resulting in a decline in the size and quality of produce.",
+  "th": "เมืองกำลังประสบภัยแล้ง ภัยแล้งอาจทำให้พืชผลเติบโตชะงัก ส่งผลให้ขนาดและคุณภาพของผลผลิตลดลง"
+ },
+ "Blurb_Weather_Warning_Drought_Title": {
+  "en": "Drought!",
+  "th": "ภัยแล้ง!"
+ },
+ "Blurb_Weather_Warning_Heatwave_Desc01": {
+  "en": "The winds have died down and a period of sweltering heat has set in that could last for weeks. Ensure your town has adequate water supply as villagers will need to draw more water from wells. Crops may be damaged, especially those sensitive to heat.",
+  "th": "ลมได้สงบลงและเข้าสู่ช่วงความร้อนระอุที่อาจกินเวลาหลายสัปดาห์ ต้องตรวจสอบให้เมืองมีน้ำใช้อย่างเพียงพอ เพราะชาวบ้านจะต้องตักน้ำจากบ่อมากขึ้น พืชผลอาจได้รับความเสียหาย โดยเฉพาะชนิดที่ไวต่อความร้อน"
+ },
+ "Blurb_Weather_Warning_Heatwave_Title": {
+  "en": "Impending Heat Wave!",
+  "th": "คลื่นความร้อนกำลังจะมา!"
+ }
+}
