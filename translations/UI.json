@@ -3673,7 +3673,7 @@
  },
  "UITradingPostWindow_NoWorkers": {
   "en": "Trades cannot be conducted without traders present.",
-  "th": "ไม่สามารถทำการค้าได้หากไม่มีพ่อค้าเร่อยู่"
+  "th": "ไม่สามารถทำการค้าได้หากไม่มีเจ้าหน้าที่การค้าอยู่"
  },
  "UITradingPostWindow_PremiumDesired": {
   "en": "Number desired at a premium rate",
@@ -4153,7 +4153,7 @@
  },
  "UIWidget_FishingProductivity_SquareMeters": {
   "en": "({0:N0} sq. meters)",
-  "th": "({0:N0} sq. meters)"
+  "th": "({0:N0} ตร.ม.)"
  },
  "UIWidget_ForagingProductivity_DevelopedLand": {
   "en": "Developed Land: {0:N0}%",

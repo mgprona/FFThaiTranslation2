@@ -73,11 +73,11 @@
  },
  "TechTree_DescriptionOverride_081": {
   "en": "Unlock Preservist Building",
-  "th": "ปลดล็อกอาคารช่างถนอมอาหาร"
+  "th": "ปลดล็อกอาคารถนอมอาหาร"
  },
  "TechTree_DescriptionOverride_082": {
   "en": "Foundry can upgrade to Smeltery",
-  "th": "โรงหลอมอัปเกรดเป็นโรงถลุงได้"
+  "th": "โรงหล่ออัปเกรดเป็นโรงถลุงได้"
  },
  "TechTree_DescriptionOverride_083": {
   "en": "Unlock Quarry",
@@ -93,7 +93,7 @@
  },
  "TechTree_DescriptionOverride_087": {
   "en": "Unlock Brewery",
-  "th": "ปลดล็อกโรงต้มเบียร์"
+  "th": "ปลดล็อกโรงเบียร์"
  },
  "TechTree_DescriptionOverride_088": {
   "en": "Unlock Cooper",
@@ -101,7 +101,7 @@
  },
  "TechTree_DescriptionOverride_089": {
   "en": "Trading Post can upgrade to Trading Center",
-  "th": "สถานีการค้าอัปเกรดเป็นศูนย์การค้าได้"
+  "th": "สถานีการค้าอัปเกรดเป็นศูนย์กลางการค้าได้"
  },
  "TechTree_DescriptionOverride_090": {
   "en": "Unlock Book Binder",
@@ -117,7 +117,7 @@
  },
  "TechTree_DescriptionOverride_093": {
   "en": "Unlock Cavalry Stable\nUnlock Stable",
-  "th": "ปลดล็อกคอกม้าทหาร\nปลดล็อกคอกม้า"
+  "th": "ปลดล็อกคอกม้าทหารม้า\nปลดล็อกคอกม้า"
  },
  "TechTree_DescriptionOverride_094": {
   "en": "Armory can upgrade to Arsenal",
@@ -149,7 +149,7 @@
  },
  "TechTree_DescriptionOverride_101": {
   "en": "Unlock Foundry",
-  "th": "ปลดล็อกโรงหลอม"
+  "th": "ปลดล็อกโรงหล่อ"
  },
  "TechTree_DescriptionOverride_103": {
   "en": "Market can upgrade to Market Square",

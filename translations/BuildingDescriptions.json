@@ -29,7 +29,7 @@
  },
  "BuildersData_Description_Bakery": {
   "en": "Bakers turn flour and water into dough, which is then baked into bread. The bakery requires a constant supply of firewood to operate.",
-  "th": "ช่างทำขนมปังนำแป้งสาลีและน้ำมาผสมเป็นโด แล้วนำไปอบเป็นขนมปัง โรงเบเกอรีต้องมีฟืนป้อนอย่างต่อเนื่องจึงจะทำงานได้"
+  "th": "ช่างทำขนมปังนำแป้งสาลีและน้ำมาผสมเป็นโด แล้วนำไปอบเป็นขนมปัง โรงอบขนมปังต้องมีฟืนป้อนอย่างต่อเนื่องจึงจะทำงานได้"
  },
  "BuildersData_Description_Bakery_Tier2": {
   "en": "The Pastry Shop turns flour and water into dough, which is then baked into bread. It also serves villagers with an assortment of luxurious baked treats. The pastry shop requires a constant supply of firewood to operate.",
@@ -149,7 +149,7 @@
  },
  "BuildersData_Description_Crypt": {
   "en": "A crypt offers villagers a place to bury their dead and lessen the grief of their household. Crypts must be constructed on a graveyard, but have significantly higher capacity.",
-  "th": "ห้องเก็บศพมอบสถานที่ให้ชาวบ้านฝังผู้ตายและบรรเทาความโศกเศร้าของครัวเรือน ต้องสร้างห้องเก็บศพบนสุสาน แต่มีความจุมากกว่าอย่างมาก"
+  "th": "สุสานใต้ดินมอบสถานที่ให้ชาวบ้านฝังผู้ตายและบรรเทาความโศกเศร้าของครัวเรือน ต้องสร้างสุสานใต้ดินบนสุสาน แต่มีความจุมากกว่าอย่างมาก"
  },
  "BuildersData_Description_Deco_Bush_Juniper": {
   "en": "A decorative small juniper bush.",

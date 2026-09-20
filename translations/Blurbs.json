@@ -929,7 +929,7 @@
  },
  "Blurb_Death_Predator_Desc01": {
   "en": "{0} was cut down by predators as {2} carried out {4} duties for the town as a {5}. Those who knew {3} well mourn the loss and fear who may be next unless something is done to better defend the town.",
-  "th": "{0} ถูกสัตว์นักล่าฆ่าขณะที่{2}ปฏิบัติหน้าที่{4}ของเมืองในฐานะ{5} ผู้ที่รู้จัก{3}เป็นอย่างดีต่างโศกเศร้าต่อการจากไป และหวาดกลัวว่าใครจะเป็นรายต่อไป หากไม่มีมาตรการป้องกันเมืองให้ดีขึ้น"
+  "th": "{0} ถูกสัตว์นักล่าฆ่าขณะปฏิบัติหน้าที่ให้เมืองในฐานะ {5} ผู้ที่รู้จัก {0} ดีต่างโศกเศร้าต่อการจากไป และหวาดกลัวว่าใครจะเป็นรายต่อไป หากไม่มีมาตรการป้องกันเมืองให้ดีขึ้น"
  },
  "Blurb_Death_Predator_Desc01_C": {
   "en": "{0:N0} villagers have been cut down by predators as they carried out their duties for the town. Those who knew them well will mourn the loss and fear that more will follow unless something is done to better defend the town.",
@@ -945,7 +945,7 @@
  },
  "Blurb_Death_Raider_Desc01": {
   "en": "{0} was cut down by savage raiders as {2} carried out {4} duties for the town as a {5}. Those who knew {3} well mourn the loss and fear who may be next unless something is done to better defend the town.",
-  "th": "{0} ถูกโจรโหดเหี้ยมฆ่าขณะที่{2}ปฏิบัติหน้าที่{4}ของเมืองในฐานะ{5} ผู้ที่รู้จัก{3}เป็นอย่างดีต่างโศกเศร้าต่อการจากไป และหวาดกลัวว่าใครจะเป็นรายต่อไป หากไม่มีมาตรการป้องกันเมืองให้ดีขึ้น"
+  "th": "{0} ถูกโจรโหดเหี้ยมฆ่าขณะปฏิบัติหน้าที่ให้เมืองในฐานะ {5} ผู้ที่รู้จัก {0} ดีต่างโศกเศร้าต่อการจากไป และหวาดกลัวว่าใครจะเป็นรายต่อไป หากไม่มีมาตรการป้องกันเมืองให้ดีขึ้น"
  },
  "Blurb_Death_Raider_Desc01_C": {
   "en": "{0:N0} villagers were cut down by savage raiders as they carried out their duties for the town. Those who knew them will mourn the loss and fear who may be next unless something is done to better defend the town.",
@@ -1025,7 +1025,7 @@
  },
  "Blurb_DiseaseUncured_NoTreatment_Desc01": {
   "en": "{7} {4} {5} has progressed to {6}.",
-  "th": "{7} {4} {5} ลุกลามถึงขั้น{6}"
+  "th": "โรค{5}ของ{7}ลุกลามถึงขั้น{6}"
  },
  "Blurb_DiseaseUncured_Title": {
   "en": "Villager Is Feeling Worse!",

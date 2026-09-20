@@ -1513,7 +1513,7 @@
  },
  "HoneyBonus": {
   "en": "Honey Bonus",
-  "th": "โบนัสนํ้าผึ้ง"
+  "th": "โบนัสน้ำผึ้ง"
  },
  "HotKey_ToggleFreeBuild": {
   "en": "Toggle Build Mode",
@@ -2281,7 +2281,7 @@
  },
  "ResidentPanel_N": {
   "en": "N",
-  "th": "N"
+  "th": "ไม่มี"
  },
  "ResidentPanel_NoResidentsLabel": {
   "en": "No residents live here.",
@@ -2289,7 +2289,7 @@
  },
  "ResidentPanel_ResidentStatusInside": {
   "en": "[exp: {0}, coat: {1}]",
-  "th": "[ภาวะหนาว: {0}, เสื้อกันหนาว: {1}]"
+  "th": "[หนาว: {0}, เสื้อ: {1}]"
  },
  "ResidentPanel_ResidentStatusOutside": {
   "en": "[outside]",
@@ -2313,7 +2313,7 @@
  },
  "ResidentPanel_Y": {
   "en": "Y",
-  "th": "Y"
+  "th": "มี"
  },
  "Resource Production": {
   "en": "Resource Production",
@@ -2733,7 +2733,7 @@
  },
  "SquareMeters": {
   "en": "sq. meters",
-  "th": "sq. meters"
+  "th": "ตร.ม."
  },
  "StartScenario_Confirm": {
   "en": "Confirm",
