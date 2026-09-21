@@ -35,3 +35,6 @@ tools/*-PUA*.ttf
 
 # Sarabun sources (fetch with tools/font/fetch_sarabun.py; pinned in tools/font/sarabun.lock.json)
 assets/sarabun/
+
+# Font intermediates (regenerate with tools/font/shape_clusters.py)
+tools/font/cluster_shapes.json
