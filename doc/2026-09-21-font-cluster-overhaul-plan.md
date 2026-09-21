@@ -164,7 +164,7 @@ git commit -m "feat(tools): fetch Sarabun 10 styles + S1 weight-table spike evid
 - Produces: `inventory.json` schema
 ```json
 {"version": 1, "corpus": ["ก", "กั", "..."], "exhaustive": ["..."], "clusters": ["..."],
- "max_len": 3, "excluded": [{"cluster": "ก+็+่", "why": "ไม่เกิดตามอักขรวิธี"}]}
+ "max_len": 3, "excluded": [{"pattern": "base+็+วรรณยุกต์", "why": "ไม่เกิดตามอักขรวิธี"}]}
 ```
 - `clusters` = union เรียงตามลำดับ codepoint (ใช้กำหนด PUA index)
 

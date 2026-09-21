@@ -47,7 +47,7 @@ def is_cluster(s):
         return True
     if a in TONES and b in (AM, NIK):
         return True
-    return a == AM and b in TONES
+    return a in (AM, NIK) and b in TONES
 
 
 def exhaustive():
@@ -77,7 +77,12 @@ def corpus_clusters():
         for text in texts:
             if isinstance(text, str):
                 found.update(CORPUS_RE.findall(text))
-    return sorted((c for c in found if is_cluster(c)), key=ord_key)
+    mirrors = {
+        c[0] + c[2] + c[1]
+        for c in found
+        if len(c) == 3 and c[1] in TONES and c[2] in (AM, NIK)
+    }
+    return sorted((c for c in found | mirrors if is_cluster(c)), key=ord_key)
 
 
 def build_inventory():
@@ -117,6 +122,9 @@ def self_test():
         "\u0e01\u0e07": False,
         "A": False,
         "\u0e19\u0e33\u0e49": True,
+        "\u0e19\u0e49\u0e33": True,
+        "\u0e01\u0e48\u0e4d": True,
+        "\u0e01\u0e4d\u0e48": True,
     }
     ok = all(is_cluster(c) == want for c, want in cases.items())
     bad = [c for c in exhaustive() if not is_cluster(c)]
