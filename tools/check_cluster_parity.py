@@ -59,6 +59,11 @@ EDGE_CASES = [
 
 BASES = set(range(0x0E01, 0x0E30)) - {0x0E24, 0x0E26, 0x0E2F}
 MARKS = {0x0E31, 0x0E33} | set(range(0x0E34, 0x0E3B)) | set(range(0x0E47, 0x0E4F))
+TONES = set(range(0x0E48, 0x0E4D))
+PATTERN_CLASSES = {
+    "base": lambda ch: ord(ch) in BASES,
+    "วรรณยุกต์": lambda ch: ord(ch) in TONES,
+}
 
 _HB_CACHE = {}
 
@@ -135,6 +140,41 @@ def coverage_issues(text, entries, max_len):
     ]
 
 
+def matches_pattern(pattern, spelling):
+    tokens = pattern.split("+")
+    if len(tokens) != len(spelling):
+        return False
+    return all(
+        PATTERN_CLASSES.get(t, lambda ch, lit=t: ch == lit)(ch)
+        for t, ch in zip(tokens, spelling)
+    )
+
+
+def skipped_spellings(text, entries, max_len):
+    """Raw Thai spellings the map cannot encode, incl. the cluster they follow."""
+    units, i = [], 0
+    while i < len(text):
+        for n in range(min(max_len, len(text) - i), 0, -1):
+            key = text[i : i + n]
+            if key in entries:
+                units.append((True, key, i))
+                i += n
+                break
+        else:
+            units.append((False, text[i], i))
+            i += 1
+    out = []
+    for pos, (is_cluster, value, start) in enumerate(units):
+        if is_cluster or ord(value) not in BASES | MARKS:
+            continue
+        j = pos
+        while j > 0 and not units[j - 1][0] and ord(units[j - 1][1]) in BASES | MARKS:
+            j -= 1
+        begin = units[j - 1][2] if j > 0 and units[j - 1][0] else units[j][2]
+        out.append(text[begin : start + len(value)])
+    return list(dict.fromkeys(out))
+
+
 def built_flat(font, text, entries, max_len):
     """TMP-style layout: each cluster = 1 PUA composite at cumulative pen."""
     best, hmtx = font.getBestCmap(), font["hmtx"]
@@ -183,8 +223,10 @@ def check_weight(weight):
             print(f"[FAIL] font not found: {path.relative_to(ROOT).as_posix()}")
             return 2
 
+    inv = load_json(INVENTORY)
     entries = load_json(CLUSTER_MAP)["entries"]
-    clusters = load_json(INVENTORY)["clusters"]
+    clusters = inv["clusters"]
+    excluded = [e["pattern"] for e in inv.get("excluded", [])]
     max_len = load_json(CLUSTER_MAP)["max_len"]
     font = TTFont(built_path)
     failures = []
@@ -219,24 +261,37 @@ def check_weight(weight):
             )
 
     corpus = corpus_texts()
-    compared, warnings = 0, []
+    edge_total = len(EDGE_CASES)
+    compared, compared_edges, warnings = 0, 0, []
     for text, strict in [(t, True) for t in corpus] + [(t, False) for t in EDGE_CASES]:
         bad_chars = coverage_issues(text, entries, max_len)
         if bad_chars:
             raw_bases = [c for c in bad_chars if ord(c) in BASES]
-            if strict or raw_bases:
+            undeclared = [
+                s
+                for s in skipped_spellings(text, entries, max_len)
+                if not any(matches_pattern(p, s) for p in excluded)
+            ]
+            if strict or raw_bases or undeclared:
+                detail = (
+                    f" | not declared in inventory.excluded: {esc(' '.join(undeclared))}"
+                    if undeclared
+                    else ""
+                )
                 failures.append(
-                    f"coverage {esc(text)}: raw Thai {esc(''.join(bad_chars))}"
+                    f"coverage {esc(text)}: raw Thai {esc(''.join(bad_chars))}{detail}"
                 )
             else:
-                # inventory.excluded: base+ํ/็+tone has no key by design -> raw fallback
-                warnings.append(f"unmapped spelling, fallback to raw Thai: {esc(text)}")
+                # inventory.excluded: declared spelling has no key by design
+                warnings.append(f"excluded spelling, raw fallback: {esc(text)}")
             continue
         diffs = compare_text(font, src, text, entries, max_len)
         if diffs:
             failures.append(f"text {esc(text)}: glyph {diffs[0]}")
         else:
             compared += 1
+            if not strict:
+                compared_edges += 1
 
     for line in warnings:
         print(f"[WARN] {line}")
@@ -248,12 +303,13 @@ def check_weight(weight):
         if len(failures) > 5:
             print(f"[FAIL] ... {len(failures) - 5} more")
         print(
-            f"[FAIL] geometric parity: {len(failures)} failures in {total} texts [{weight}]"
+            f"[FAIL] geometric parity: {len(failures)} failures in {total} texts"
+            f" | edge cases {compared_edges}/{edge_total} [{weight}]"
         )
         return 1
     print(
-        f"[PASS] geometric parity: {total} texts | coverage 100%"
-        f" ({len(clusters)} clusters) [{weight}]"
+        f"[PASS] geometric parity: {total} texts | edge cases {compared_edges}/{edge_total}"
+        f" | coverage 100% ({len(clusters)} clusters) [{weight}]"
     )
     return 0
 

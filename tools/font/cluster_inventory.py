@@ -24,7 +24,6 @@ TONE_LOWERS = ["\u0e38", "\u0e39"]
 AM, NIK = "\u0e33", "\u0e4d"
 EXCLUDED = [
     {"pattern": "base+็+วรรณยุกต์", "why": "ไม่เกิดตามอักขรวิธี"},
-    {"pattern": "base+ํ+วรรณยุกต์", "why": "แทนด้วย base+วรรณยุกต์+ํ/ำ"},
 ]
 CORPUS_RE = re.compile("[\u0e01-\u0e2e][\u0e31\u0e33\u0e34-\u0e3a\u0e47-\u0e4e]*")
 
@@ -60,6 +59,7 @@ def exhaustive():
         out += [b + u + t for u in STACKABLE for t in TONES]
         out += [b + l + t for l in TONE_LOWERS for t in TONES]
         out += [b + t + AM for t in TONES] + [b + t + NIK for t in TONES]
+        out += [b + AM + t for t in TONES] + [b + NIK + t for t in TONES]
         out += [b + AM, b + NIK]
     return sorted(set(out), key=ord_key)
 
@@ -125,6 +125,8 @@ def self_test():
         "\u0e19\u0e49\u0e33": True,
         "\u0e01\u0e48\u0e4d": True,
         "\u0e01\u0e4d\u0e48": True,
+        "\u0e1b\u0e4d\u0e48": True,
+        "\u0e1b\u0e33\u0e48": True,
     }
     ok = all(is_cluster(c) == want for c, want in cases.items())
     bad = [c for c in exhaustive() if not is_cluster(c)]
