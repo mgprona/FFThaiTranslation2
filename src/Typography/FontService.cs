@@ -123,10 +123,15 @@ namespace FFThaiTranslation2.Typography
             catch { return null; }
         }
 
+        // TMP maps FontWeight enum (100..900) to fontWeightTable index 0..8
+        // (see TMP_FontAssetUtilities.GetCharacterFromFontAsset switch)
+        private static int WeightTableIndex(TMPro.FontWeight w) => Math.Min(8, Math.Max(0, (int)w / 100 - 1));
+
         // ARCHITECTURE: TMP เจอ <b> → FontWeight.Bold → อ่าน m_FontWeightTable ช่อง 700
         public static void EnsureWeightTables(TMP_FontAsset boldAsset)
         {
             int updated = 0;
+            bool loggedFailure = false;
             foreach (var f in Resources.FindObjectsOfTypeAll<TMP_FontAsset>())
             {
                 if (f == null || f == boldAsset) continue;
@@ -142,14 +147,21 @@ namespace FFThaiTranslation2.Typography
                         table = resized;
                         fi?.SetValue(f, table);
                     }
-                    int idx = (int)TMPro.FontWeight.Bold;
+                    int idx = WeightTableIndex(TMPro.FontWeight.Bold);
                     var pair = (TMP_FontWeightPair)table.GetValue(idx);
                     pair.regularTypeface = boldAsset;
                     pair.italicTypeface = boldAsset;
                     table.SetValue(pair, idx);
                     updated++;
                 }
-                catch { }
+                catch (Exception e)
+                {
+                    if (!loggedFailure)
+                    {
+                        loggedFailure = true;
+                        ModLog.Error("[FONT] weight-table update failed: " + e.Message);
+                    }
+                }
             }
             ModLog.Font($"weight-table spike: Bold slot on {updated} TMP fonts");
         }
