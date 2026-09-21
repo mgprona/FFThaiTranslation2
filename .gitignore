@@ -32,3 +32,6 @@ _*.py
 # Font experiment variants (keep generators, ignore outputs)
 assets/*-PUA*.ttf
 tools/*-PUA*.ttf
+
+# Sarabun sources (fetch with tools/font/fetch_sarabun.py; pinned in tools/font/sarabun.lock.json)
+assets/sarabun/

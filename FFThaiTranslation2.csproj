@@ -62,6 +62,8 @@
     <EmbeddedResource Include="translations_by_key.json" LogicalName="FFThaiTranslation2.translations_by_key.json" />
     <EmbeddedResource Include="translations\_non_i2.json" LogicalName="FFThaiTranslation2._non_i2.json" />
     <EmbeddedResource Include="assets\thai_font.ttf" LogicalName="FFThaiTranslation2.thai_font.ttf" />
+    <!-- SPIKE S1 (throwaway): bold source for weight-table spike; remove with the spike call -->
+    <EmbeddedResource Include="assets\sarabun\Sarabun-Bold.ttf" LogicalName="FFThaiTranslation2.spike_bold.ttf" />
   </ItemGroup>
 
   <!-- ข้อมูล runtime ต้อง generate ก่อนตรวจ/ฝัง (AGENTS hard rule 3) -->
