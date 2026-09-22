@@ -1,5 +1,5 @@
 {
-  "comment": "known-accepted glyph-pair touches (reviewed 2026-09-20) — ทุกคู่เป็น 'tail touch' ระหว่าง glyph ข้างเคียง ไม่ใช่ mark ทับตัวอักษร; เกิดจาก TMP ไม่มี GPOS + mark advance=0 (parity กับ mod #1). คู่ใหม่ที่นอกลิสต์ = G4 แดง; px เกิน max = แดง (ทับมากขึ้น)",
+  "comment": "DEPRECATED (PUA-27 era, obsolete since the cluster font overhaul 2026-09-21): keys refer to the old F700+F70B PUA scheme, not the E000+ cluster map. G4' is now HarfBuzz-budget based (tools/check_font_collisions.py); this file survives only as the documented fallback for texts whose HB reference cannot be measured. Candidate for deletion with the PUA-27 cleanup (Task 7/9). Original note: known-accepted glyph-pair touches (reviewed 2026-09-20) — ทุกคู่เป็น 'tail touch' ระหว่าง glyph ข้างเคียง ไม่ใช่ mark ทับตัวอักษร; เกิดจาก TMP ไม่มี GPOS + mark advance=0 (parity กับ mod #1). คู่ใหม่ที่นอกลิสต์ = G4 แดง; px เกิน max = แดง (ทับมากขึ้น)",
   "rules": [
     { "pair": ["F70B", "0E43"], "max_px": 32, "why": "tone .low (เช่น ไม้โท) แตะหาง ใ ของพยางค์ถัดไป (ได้ใน)" },
     { "pair": ["F70B", "0E44"], "max_px": 30, "why": "tone .low แตะหาง ไ (ไว้ใกล้)" },

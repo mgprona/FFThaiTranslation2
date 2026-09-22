@@ -30,32 +30,15 @@ ROOT = Path(__file__).resolve().parents[1]
 FONT_DIR = ROOT / "tools" / "font"
 FONTS = ROOT / "assets" / "fonts"
 SARABUN = ROOT / "assets" / "sarabun"
+sys.path.insert(0, str(FONT_DIR))
+
+from edge_cases import EDGE_CASES  # noqa: E402
 
 INVENTORY = FONT_DIR / "inventory.json"
 CLUSTER_MAP = FONT_DIR / "cluster_map.json"
 
 FULL_FEATURES = {"kern": True, "liga": True}
 RUNTIME_FEATURES = {"kern": False, "liga": False}
-
-# copied from tools/check_shaper_parity.py (moves to tools/font/edge_cases.py in Task 6)
-EDGE_CASES = [
-    "",
-    "Hello {0}",
-    " น้ำ ",
-    "น้ำ\nป้ำ",
-    "กำ",
-    "ก้",
-    "ป้ำ",
-    "ป่ำ",
-    "ปํ่า",
-    "ปิ่",
-    "ปิ",
-    "เก่ง",
-    "ญุ",
-    "ฐุ",
-    "กิ\uf701",
-    "ก\uf700",
-]
 
 BASES = set(range(0x0E01, 0x0E30)) - {0x0E24, 0x0E26, 0x0E2F}
 MARKS = {0x0E31, 0x0E33} | set(range(0x0E34, 0x0E3B)) | set(range(0x0E47, 0x0E4F))

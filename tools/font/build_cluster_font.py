@@ -50,6 +50,18 @@ STRIP_TABLES = (
     "meta",
 )
 HEAD_EPOCH = 2082844800  # 1970-01-01 Mac epoch (fontTools warns below this)
+WEIGHTS = (
+    "Thin",
+    "ExtraLight",
+    "Light",
+    "Regular",
+    "Medium",
+    "SemiBold",
+    "Bold",
+    "ExtraBold",
+    "Italic",
+    "BoldItalic",
+)
 
 
 def load_json(path):
@@ -186,13 +198,26 @@ def self_test(style):
     return 0
 
 
+def build_all():
+    shapes = load_json(CLUSTER_SHAPES)
+    missing = [w for w in WEIGHTS if w not in shapes]
+    if missing:
+        raise SystemExit(f"[FAIL] cluster_shapes.json missing weights: {missing}")
+    for style in WEIGHTS:
+        build(style, out_path=OUT_DIR / f"Sarabun-{style}-thai.ttf")
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--style", default="Regular")
+    ap.add_argument("--all", action="store_true")
     ap.add_argument("--self-test", action="store_true")
     args = ap.parse_args()
     if args.self_test:
         return self_test(args.style)
+    if args.all:
+        return build_all()
     out = OUT_DIR / f"Sarabun-{args.style}-thai.ttf"
     build(args.style, out_path=out)
     return 0
