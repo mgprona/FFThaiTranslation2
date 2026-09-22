@@ -12,13 +12,14 @@ Policy:
   clusters per weight, e.g. `ปั`) are the font's design and are counted as
   `hb-designed`, never as failures. Bound measured: 0 clusters exceed 3 px.
 - cross-cluster: a built overlap is accepted only up to the pixel count the HB
-  reference itself produces for the same unit pair in the same text; over cap
-  = unexpected. Reference masks are inflated by `RASTER_ENVELOPE` px before
-  measurement: FreeType rasterizes a composite component (fractional offset,
-  1/65536 px) differently from a standalone glyph placed with Pillow's
-  sub-pixel `start` (1/64 px). Measured residual on real texts: <=8 px on
-  HB-intended contacts, <=2 px where the reference shows none; 2 px is also
-  the bound at which every one of the 3168 composites matches HB ink exactly.
+  reference itself produces at the same index pair (occurrence) in the same
+  text; over cap = unexpected. Reference masks are inflated by
+  `RASTER_ENVELOPE` px before measurement: FreeType rasterizes a composite
+  component (fractional offset, 1/65536 px) differently from a standalone
+  glyph placed with Pillow's sub-pixel `start` (1/64 px). Measured residual on
+  real texts: <=8 px on HB-intended contacts, <=2 px where the reference shows
+  none; 2 px is also the bound at which every one of the 3168 composites
+  matches HB ink exactly.
 - allowlist (`tools/font/collision_allowlist.json`, PUA-27 era) is a fallback
   only when a text's reference cannot be measured ([WARN]).
 
@@ -129,28 +130,25 @@ def pair_hits(placed, tol=OVERLAP_TOLERANCE):
     return hits
 
 
-def classify(hits, ref_hits, rules):
+def classify(hits, ref_hits, rules, text):
     """-> (unexpected, suppressed).
 
-    hits: [(char_a, char_b, built_px)] (encoded units); ref_hits:
-    {(char_a, char_b): ref_px} or None when the reference for the text could
-    not be measured (then the PUA-27 allowlist `rules`, keyed by codepoints,
-    applies as fallback).
+    hits: [(i, j, built_px)] index pairs into `text` (encoded units); ref_hits:
+    {(i, j): ref_px} for the same text, or None when its reference could not be
+    measured (then the PUA-27 allowlist `rules`, keyed by codepoints, applies as
+    fallback).
     """
     unexpected, suppressed = [], 0
-    for a, b, built_px in hits:
+    for i, j, built_px in hits:
         if ref_hits is not None:
-            cap = ref_hits.get((a, b), 0)
-            if built_px <= cap:
-                suppressed += 1
-            else:
-                unexpected.append((a, b, built_px, cap))
-            continue
-        rule = rules.get((ord(a), ord(b)), rules.get((ord(b), ord(a))))
-        if rule is not None and built_px <= rule:
+            cap = ref_hits.get((i, j), 0)
+        else:
+            a, b = text[i], text[j]
+            cap = rules.get((ord(a), ord(b)), rules.get((ord(b), ord(a))))
+        if cap is not None and built_px <= cap:
             suppressed += 1
         else:
-            unexpected.append((a, b, built_px, None))
+            unexpected.append((text[i], text[j], built_px, cap))
     return unexpected, suppressed
 
 
@@ -320,21 +318,21 @@ def check_weight(weight, max_report):
     fallback_texts = 0
     for n, text in enumerate(corpus, 1):
         built_placed = renderer.glyphs(text)
-        built_hits = [(text[i], text[j], px) for i, j, px in pair_hits(built_placed)]
+        built_hits = pair_hits(built_placed)
         if not built_hits:
             continue
         try:
             ref_placed = oracle.units_for_text(text)
             if len(ref_placed) != len(text):
                 raise ValueError(f"unit count {len(ref_placed)} != {len(text)}")
-            ref_hits = {(text[i], text[j]): px for i, j, px in pair_hits(ref_placed)}
+            ref_hits = {(i, j): px for i, j, px in pair_hits(ref_placed)}
         except Exception as exc:  # reference unmeasurable -> allowlist fallback
             print(
                 f"[WARN] [{weight}] reference failed for {' '.join(f'{ord(c):04X}' for c in text)}: {exc}"
             )
             ref_hits = None
             fallback_texts += 1
-        unexpected, suppressed = classify(built_hits, ref_hits, rules)
+        unexpected, suppressed = classify(built_hits, ref_hits, rules, text)
         suppressed_total += suppressed
         if unexpected:
             unexpected_texts.append((text, unexpected))
@@ -405,20 +403,30 @@ def check_weight(weight, max_report):
 def run_self_test():
     ok = True
     cases = [
-        ("hb-intended within cap", [("A", "B", 10)], {("A", "B"): 12}, {}, 0, 1),
-        ("over cap", [("A", "B", 20)], {("A", "B"): 12}, {}, 1, 0),
-        ("reference measured zero", [("A", "B", 3)], {}, {}, 1, 0),
+        ("hb-intended within cap", "AB", [(0, 1, 10)], {(0, 1): 12}, {}, 0, 1),
+        ("over cap", "AB", [(0, 1, 20)], {(0, 1): 12}, {}, 1, 0),
+        ("reference measured zero", "AB", [(0, 1, 3)], {}, {}, 1, 0),
+        (
+            "same pair twice: caps not shared across occurrences",
+            "ABAB",
+            [(0, 1, 20), (2, 3, 10)],
+            {(0, 1): 5, (2, 3): 25},
+            {},
+            1,
+            1,
+        ),
         (
             "allowlist fallback when unmeasurable",
-            [("A", "B", 20)],
+            "AB",
+            [(0, 1, 20)],
             None,
             {(ord("A"), ord("B")): 32},
             0,
             1,
         ),
     ]
-    for name, hits, ref_hits, rules, want_bad, want_suppressed in cases:
-        unexpected, suppressed = classify(hits, ref_hits, rules)
+    for name, text, hits, ref_hits, rules, want_bad, want_suppressed in cases:
+        unexpected, suppressed = classify(hits, ref_hits, rules, text)
         case_ok = len(unexpected) == want_bad and suppressed == want_suppressed
         print(
             f"[G4'-selftest] {name}: {'PASS' if case_ok else f'FAIL {unexpected} suppressed={suppressed}'}"
@@ -443,7 +451,7 @@ def run_self_test():
     ok &= env_ok
     if not ok:
         return 1
-    print("[OK] self-test: 4/4 policy cases + raster envelope detector")
+    print("[OK] self-test: 5/5 policy cases + raster envelope detector")
     return 0
 
 
