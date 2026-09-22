@@ -1,14 +1,18 @@
 using System.Text;
 using System.Text.Json;
+using FFThaiTranslation2.Typography;
 
 namespace FFThaiTranslation2.Tools;
 
 public class Program
 {
-    // ParityCheck <map.json> <input.json> <output.json>
+    // ParityCheck <map.json> <input.json> <output.json>  |  --self-test
     // Encodes a JSON string array with ThaiClusterEncoder. ASCII-only console output.
     public static void Main(string[] args)
     {
+        if (args.Length == 1 && args[0] == "--self-test")
+            Environment.Exit(GuardSelfTest() ? 0 : 1);
+
         if (args.Length < 3)
         {
             Console.Error.WriteLine("usage: ParityCheck <map.json> <input.json> <output.json>");
@@ -25,6 +29,37 @@ public class Program
         // UTF8 without BOM — Python's json loader would choke on a BOM
         File.WriteAllText(args[2], JsonSerializer.Serialize(output), new UTF8Encoding(false));
         Console.WriteLine($"Encoded {output.Count} strings ({map.Count} clusters, max {maxKeyLength})");
+    }
+
+    // IsEncoded/HasThai semantics: PUA guard covers the full BMP private-use
+    // range E000-F8FF; Thai range is 0E00-0E7F; literal "E000" text is not PUA.
+    private static bool GuardSelfTest()
+    {
+        var cases = new (string Label, bool Ok)[]
+        {
+            ("IsEncoded(\"\\uE000\")", ThaiClusterEncoder.IsEncoded("\uE000")),
+            ("IsEncoded(\"\\uF8FF\")", ThaiClusterEncoder.IsEncoded("\uF8FF")),
+            ("!IsEncoded(\"\\u0E01\")", !ThaiClusterEncoder.IsEncoded("\u0E01")),
+            ("!IsEncoded(\"E000\")", !ThaiClusterEncoder.IsEncoded("E000")),
+            ("HasThai(\"\\u0E01\")", ThaiClusterEncoder.HasThai("\u0E01")),
+            ("HasThai(\"\\u0E7F\")", ThaiClusterEncoder.HasThai("\u0E7F")),
+            ("!HasThai(\"\\uE000\")", !ThaiClusterEncoder.HasThai("\uE000")),
+            ("!HasThai(\"E000\")", !ThaiClusterEncoder.HasThai("E000")),
+            ("!IsEncoded(null)", !ThaiClusterEncoder.IsEncoded(null!)),
+            ("!HasThai(null)", !ThaiClusterEncoder.HasThai(null!)),
+        };
+        int failures = 0;
+        foreach (var (label, ok) in cases)
+        {
+            if (!ok) { failures++; Console.WriteLine($"[FAIL] guard {label}"); }
+        }
+        if (failures > 0)
+        {
+            Console.WriteLine($"[FAIL] guard self-test: {failures}/{cases.Length} failed");
+            return false;
+        }
+        Console.WriteLine($"[OK] guard self-test: {cases.Length} cases PASS");
+        return true;
     }
 
     // cluster_map.json: "E000" hex values -> PUA chars (what Encode appends verbatim)

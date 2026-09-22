@@ -13,7 +13,7 @@ namespace FFThaiTranslation2.Typography
     public static class ThaiClusterEncoder
     {
         private const char PuaFirst = '\uE000';
-        private const char PuaLast = '\uEC5F';
+        private const char PuaLast = '\uF8FF';
 
         public static string Encode(string text, IReadOnlyDictionary<string, string> map, int maxKeyLength)
         {
@@ -43,7 +43,8 @@ namespace FFThaiTranslation2.Typography
             return sb.ToString();
         }
 
-        // Any cluster PUA already present (idempotence guard for the TMP patch).
+        // Any cluster PUA already present — full BMP private-use range E000–F8FF
+        // (idempotence guard for the TMP patch; must cover future map growth).
         public static bool IsEncoded(string s)
         {
             if (s == null) return false;

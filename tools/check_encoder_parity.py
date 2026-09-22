@@ -124,6 +124,33 @@ def hexes(s):
     return [hex(ord(c)) for c in s]
 
 
+def run_csharp_guards():
+    """Run the C# IsEncoded/HasThai guard self-test in the parity harness."""
+    cmd = [
+        "dotnet",
+        "run",
+        "--project",
+        str(ROOT / "tools" / "parity_check"),
+        "--",
+        "--self-test",
+    ]
+    try:
+        res = subprocess.run(
+            cmd,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            cwd=str(ROOT),
+        )
+    except OSError as e:
+        print(f"[FAIL] self-test C# guards: dotnet unavailable: {e}")
+        return False
+    for line in (res.stdout + res.stderr).strip().splitlines():
+        print(f"  {line}")
+    return res.returncode == 0
+
+
 def self_test():
     cases = [
         ("", SELF_MAP, 3, ""),
@@ -155,7 +182,10 @@ def self_test():
             failures += 1
             print(f"[FAIL] self-test real map: {label}")
 
-    total = len(cases) + len(real_cases)
+    if not run_csharp_guards():
+        failures += 1
+
+    total = len(cases) + len(real_cases) + 1
     if failures:
         print(f"[FAIL] self-test: {failures}/{total} cases failed")
         return 1
