@@ -1,4 +1,7 @@
-"""G6 — release gate (RELEASE_PLAN §3): G1–G4 + deploy hash + version 3 จุด + workshop assets.
+"""G6 — release gate (RELEASE_PLAN §3): G1–G4′ + deploy hash + version 3 จุด + workshop assets.
+
+Gates: G1 build/13-resource completeness, G2′ encoder parity + cluster parity,
+G3 translations/glossary, G4′ font collisions (ทุกน้ำหนัก)
 
 หมายเหตุ: deploy hash = เทียบ bin ปัจจุบันกับ DLL ใน Mods — ต้อง build แล้ว deploy ก่อนรันเสมอ
 (SDK ฝัง git commit ใน InformationalVersion → hash เปลี่ยนทุกครั้งที่ HEAD เปลี่ยน)
@@ -53,6 +56,14 @@ def parse_meloninfo_version(text: str):
 def parse_log_version(text: str):
     m = re.search(r"FF Thai Translation 2 v(\d+\.\d+\.\d+)", text)
     return m.group(1) if m else None
+
+
+def expected_resource_count(csproj_text: str):
+    """จำนวน resource ที่ csproj สั่ง check_embedded ตรวจ (ปัจจุบัน 13)"""
+    m = re.search(r'check_embedded\.py([^"]*)', csproj_text)
+    if not m:
+        return None
+    return len(m.group(1).split())
 
 
 def versions_consistent(csproj_text: str, plugin_text: str):
@@ -155,6 +166,13 @@ def run_self_test() -> bool:
     all_ok &= size_ok
     png.unlink()
 
+    sample = (
+        '<Exec Command="python -X utf8 tools\\check_embedded.py a.json b.json c.ttf" />'
+    )
+    resources_ok = expected_resource_count(sample) == 3
+    print(f"[G6-selftest] resource count parse: {'PASS' if resources_ok else 'FAIL'}")
+    all_ok &= resources_ok
+
     return all_ok
 
 
@@ -182,6 +200,9 @@ def main():
             + (f" — {detail}" if detail else "")
         )
 
+    csproj_text = CSPROJ.read_text(encoding="utf-8")
+    resources = expected_resource_count(csproj_text)
+
     if args.build_output:
         build_out = args.build_output.read_text(encoding="utf-8", errors="replace")
         record("G1 build-output (given)", True, str(args.build_output))
@@ -192,13 +213,21 @@ def main():
         "G1 build succeeded / 0 warnings / G-03",
         "Build succeeded" in build_out
         and "0 Warning(s)" in build_out
-        and "[G-03] build completeness OK" in build_out,
+        and resources is not None
+        and f"[G-03] build completeness OK ({resources} resource(s))" in build_out,
+        f"G-03 expects {resources} resources"
+        if resources
+        else "resource list not found",
     )
 
     for step, cmd in (
         (
-            "G2 shaper parity",
-            [sys.executable, "-X", "utf8", "tools/check_shaper_parity.py"],
+            "G2' encoder parity",
+            [sys.executable, "-X", "utf8", "tools/check_encoder_parity.py"],
+        ),
+        (
+            "G2' cluster parity",
+            [sys.executable, "-X", "utf8", "tools/check_cluster_parity.py", "--all"],
         ),
         (
             "G3 check_translations",
@@ -209,8 +238,15 @@ def main():
             [sys.executable, "-X", "utf8", "tools/glossary_check.py"],
         ),
         (
-            "G4 font collisions",
-            [sys.executable, "-X", "utf8", "tools/check_font_collisions.py"],
+            "G4' font collisions",
+            [
+                sys.executable,
+                "-X",
+                "utf8",
+                "tools/check_font_collisions.py",
+                "--weight",
+                "all",
+            ],
         ),
     ):
         proc = run(cmd)
@@ -224,7 +260,6 @@ def main():
         sha256(DLL) if DLL.exists() else "",
     )
 
-    csproj_text = CSPROJ.read_text(encoding="utf-8")
     plugin_text = PLUGIN.read_text(encoding="utf-8")
     ok, got = versions_consistent(csproj_text, plugin_text)
     record("version 3 จุดตรงกัน", ok, str(got))

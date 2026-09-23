@@ -1,7 +1,9 @@
-"""G5 — runtime smoke log checker (QA_GATES §3).
+"""G5′ — runtime smoke log checker (QA_GATES §3).
 
-อ่าน MelonLoader Latest.log ของรอบ smoke แล้วตรวจ:
-- required lines (font/lang/I2/OK/PREF) — ตัวเลขเทียบกับข้อมูลจริงในเรโป (ไม่ hardcode)
+อ่าน MelonLoader Latest.log ของรอบ smoke แล้วตรวจ (ความหมายใหม่หลัง cluster overhaul):
+- required lines: asset registry (10 ฟอนต์), fallback, weight tables, encoder
+  `encoded groups ... unmapped: 0`, I2/LANG/PREF/OK — ตัวเลขเทียบกับข้อมูลจริง
+  ในเรโป (ไม่ hardcode)
 - forbidden patterns (นับเฉพาะบรรทัดของม็อด)
 - flood guard: บรรทัด normalize แล้วซ้ำ >= FLOOD_THRESHOLD = แดง (regression ของ crash 2026-09-20
   ที่ TMP setter เรียกซ้ำไม่จำกัด)
@@ -23,6 +25,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 TRANSLATIONS = ROOT / "translations"
 NON_I2 = TRANSLATIONS / "_non_i2.json"
+FONTS = ROOT / "assets" / "fonts"
 EVIDENCE_DIR = ROOT / "dump" / "gates"
 DEFAULT_LOG = Path(
     r"C:\Program Files (x86)\Steam\steamapps\common\Farthest Frontier"
@@ -40,8 +43,14 @@ FORBIDDEN_ANYWHERE = [
     "[I2] Required types not found",
     "[I2] No source available",
     "[FONT] No Thai font available",
+    "[CMP] cluster_map.json not found",
+    "[CMP] cluster_map.json invalid",
 ]
 MOD_EXCEPTION_RE = re.compile(r"Exception|\[ERROR\]|at FFThaiTranslation2\.")
+
+
+def expected_fonts():
+    return len(sorted(FONTS.glob("Sarabun-*-thai.ttf")))
 
 
 def expected_counts():
@@ -65,7 +74,7 @@ def session_slice(lines):
     return lines[start:]
 
 
-def evaluate(lines, by_key_expected, non_i2_expected):
+def evaluate(lines, by_key_expected, non_i2_expected, fonts_expected):
     session = session_slice(lines)
     reasons = []
 
@@ -76,12 +85,29 @@ def evaluate(lines, by_key_expected, non_i2_expected):
                 return m
         return None
 
-    if not any("[FONT] Extracted embedded Thai font" in l for l in session):
-        reasons.append("missing: [FONT] Extracted embedded Thai font")
+    m = find(r"\[FONT\] Thai assets ready: (\d+)")
+    if not m:
+        reasons.append("missing: [FONT] Thai assets ready: {n}")
+    elif int(m.group(1)) != fonts_expected:
+        reasons.append(
+            f"[FONT] Thai assets ready {m.group(1)} != embedded {fonts_expected}"
+        )
 
     m = find(r"\[FONT\] Thai fallback added to (\d+) TMP fonts")
     if not m or int(m.group(1)) <= 0:
         reasons.append("missing/invalid: [FONT] Thai fallback added to {n>0} TMP fonts")
+
+    m = find(r"\[FONT\] weight tables updated on (\d+) TMP fonts")
+    if not m or int(m.group(1)) <= 0:
+        reasons.append(
+            "missing/invalid: [FONT] weight tables updated on {n>0} TMP fonts"
+        )
+
+    m = find(r"\[CMP\] encoded groups: (\d+) \| unmapped: (\d+)")
+    if not m:
+        reasons.append("missing: [CMP] encoded groups: {x} | unmapped: {y}")
+    elif int(m.group(2)) != 0:
+        reasons.append(f"[CMP] unmapped {m.group(2)} != 0")
 
     m = find(
         r"\[I2\] TOTAL by-key (\d+) \| fallback (\d+) \| expanded (\d+) \| errors (\d+)"
@@ -142,18 +168,24 @@ def evaluate(lines, by_key_expected, non_i2_expected):
 
 def run_self_test():
     by_key, non_i2 = expected_counts()
+    fonts = expected_fonts()
+    if fonts == 0:
+        print("[G5-selftest] FAIL no fonts in assets/fonts/")
+        return False
     good = [
         "[12:00:00.000] [FF_Thai_Translation_2] FF Thai Translation 2 v9.9.9",
-        "[12:00:00.100] [FF_Thai_Translation_2] [FONT] Extracted embedded Thai font to X",
-        f"[12:00:01.000] [FF_Thai_Translation_2] [OK] {by_key} by-key + {non_i2} non-I2 translations",
-        "[12:00:01.100] [FF_Thai_Translation_2] [PREF] Last language: Thai",
+        f"[12:00:00.100] [FF_Thai_Translation_2] [FONT] Thai assets ready: {fonts}",
         "[12:00:05.000] [FF_Thai_Translation_2] [FONT] Thai fallback added to 36 TMP fonts",
+        "[12:00:05.100] [FF_Thai_Translation_2] [FONT] weight tables updated on 36 TMP fonts",
+        "[12:00:05.200] [FF_Thai_Translation_2] [CMP] cluster map: 3168 entries (max 3)",
+        "[12:00:30.000] [FF_Thai_Translation_2] [CMP] encoded groups: 812 | unmapped: 0",
         f"[12:00:06.000] [FF_Thai_Translation_2] [I2] TOTAL by-key {by_key} | fallback 642 | expanded 0 | errors 0",
         "[12:00:07.000] [FF_Thai_Translation_2] [LANG] Thai toggle added",
         "[12:00:08.000] [FF_Thai_Translation_2] [PREF] Applied saved language: Thai",
+        f"[12:00:01.000] [FF_Thai_Translation_2] [OK] {by_key} by-key + {non_i2} non-I2 translations",
     ]
 
-    ok, reasons = evaluate(good, by_key, non_i2)
+    ok, reasons = evaluate(good, by_key, non_i2, fonts)
     print("[G5-selftest] fixture A (clean):", "PASS" if ok else f"FAIL {reasons}")
     if not ok:
         return False
@@ -161,7 +193,7 @@ def run_self_test():
     flood = good + [
         f"[12:01:{i % 60:02d}.000] [FF_Thai_Translation_2] [I2] x" for i in range(150)
     ]
-    ok, reasons = evaluate(flood, by_key, non_i2)
+    ok, reasons = evaluate(flood, by_key, non_i2, fonts)
     flooded = any("line flood" in r for r in reasons)
     print(
         "[G5-selftest] fixture B (flood):",
@@ -172,23 +204,27 @@ def run_self_test():
 
     bad = [
         "[12:00:00.000] [FF_Thai_Translation_2] FF Thai Translation 2 v9.9.9",
-        "[12:00:00.100] [FF_Thai_Translation_2] [FONT] Extracted embedded Thai font to X",
+        f"[12:00:00.100] [FF_Thai_Translation_2] [FONT] Thai assets ready: {fonts - 1}",
         "[12:00:01.000] [FF_Thai_Translation_2] [I2] Required types not found",
         "[12:00:05.000] [FF_Thai_Translation_2] [FONT] Thai fallback added to 36 TMP fonts",
+        "[12:00:05.100] [FF_Thai_Translation_2] [FONT] weight tables updated on 36 TMP fonts",
+        "[12:00:30.000] [FF_Thai_Translation_2] [CMP] encoded groups: 12 | unmapped: 3",
         f"[12:00:06.000] [FF_Thai_Translation_2] [I2] TOTAL by-key {by_key} | fallback 0 | expanded 0 | errors 0",
         f"[12:00:06.500] [FF_Thai_Translation_2] [OK] {by_key} by-key + {non_i2} non-I2 translations",
         "[12:00:07.000] [FF_Thai_Translation_2] [PREF] Last language: Thai",
     ]
-    ok, reasons = evaluate(bad, by_key, non_i2)
-    has_missing_lang = any("[LANG] Thai toggle added" in r for r in reasons)
-    has_forbidden = any("Required types not found" in r for r in reasons)
+    ok, reasons = evaluate(bad, by_key, non_i2, fonts)
+    checks = {
+        "missing [LANG]": any("[LANG] Thai toggle added" in r for r in reasons),
+        "forbidden": any("Required types not found" in r for r in reasons),
+        "asset count": any("Thai assets ready" in r for r in reasons),
+        "unmapped != 0": any("unmapped 3 != 0" in r for r in reasons),
+    }
     print(
-        "[G5-selftest] fixture C (missing+forbidden):",
-        "PASS"
-        if (not ok and has_missing_lang and has_forbidden)
-        else f"FAIL {reasons}",
+        "[G5-selftest] fixture C (missing+forbidden+unmapped):",
+        "PASS" if (not ok and all(checks.values())) else f"FAIL {reasons}",
     )
-    if ok or not has_missing_lang or not has_forbidden:
+    if ok or not all(checks.values()):
         return False
     return True
 
@@ -202,16 +238,21 @@ def main():
     if args.self_test:
         sys.exit(0 if run_self_test() else 1)
 
+    fonts = expected_fonts()
+    if fonts == 0:
+        print("[G5] no fonts in assets/fonts/ — repo incomplete")
+        sys.exit(2)
+
     if not args.log.exists():
         print(f"[G5] log not found: {args.log}")
         sys.exit(2)
 
     by_key, non_i2 = expected_counts()
     text = args.log.read_text(encoding="utf-8", errors="replace")
-    ok, reasons = evaluate(text.splitlines(), by_key, non_i2)
+    ok, reasons = evaluate(text.splitlines(), by_key, non_i2, fonts)
 
     print(f"[G5] log: {args.log}")
-    print(f"[G5] embedded expected: by-key {by_key} | non-I2 {non_i2}")
+    print(f"[G5] embedded expected: fonts {fonts} | by-key {by_key} | non-I2 {non_i2}")
     if ok:
         print(
             "[G5] PASS — required lines present, no forbidden patterns, no line flood"
@@ -231,6 +272,7 @@ def main():
                 "log_mtime": datetime.fromtimestamp(
                     args.log.stat().st_mtime
                 ).isoformat(),
+                "fonts_expected": fonts,
                 "by_key_expected": by_key,
                 "non_i2_expected": non_i2,
                 "pass": ok,

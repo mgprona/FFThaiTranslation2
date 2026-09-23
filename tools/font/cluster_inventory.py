@@ -23,7 +23,10 @@ LOWERS = ["\u0e38", "\u0e39", "\u0e3a"]
 TONE_LOWERS = ["\u0e38", "\u0e39"]
 AM, NIK = "\u0e33", "\u0e4d"
 EXCLUDED = [
-    {"pattern": "base+็+วรรณยุกต์", "why": "ไม่เกิดตามอักขรวิธี"},
+    {
+        "pattern": "base+็+วรรณยุกต์",
+        "why": "ไม่สร้างใน exhaustive และไม่พบใน corpus (รูปไม่เกิดในอักขรวิธีไทย)",
+    },
 ]
 CORPUS_RE = re.compile("[\u0e01-\u0e2e][\u0e31\u0e33\u0e34-\u0e3a\u0e47-\u0e4e]*")
 

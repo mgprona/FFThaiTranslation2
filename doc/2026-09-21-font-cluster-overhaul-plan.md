@@ -164,7 +164,7 @@ git commit -m "feat(tools): fetch Sarabun 10 styles + S1 weight-table spike evid
 - Produces: `inventory.json` schema
 ```json
 {"version": 1, "corpus": ["ก", "กั", "..."], "exhaustive": ["..."], "clusters": ["..."],
- "max_len": 3, "excluded": [{"pattern": "base+็+วรรณยุกต์", "why": "ไม่เกิดตามอักขรวิธี"}]}
+ "max_len": 3, "excluded": [{"pattern": "base+็+วรรณยุกต์", "why": "ไม่สร้างใน exhaustive และไม่พบใน corpus (รูปไม่เกิดในอักขรวิธีไทย)"}]}
 ```
 - `clusters` = union เรียงตามลำดับ codepoint (ใช้กำหนด PUA index)
 
@@ -196,8 +196,8 @@ TONES = ["\u0e48","\u0e49","\u0e4a","\u0e4b","\u0e4c"]
 LOWERS = ["\u0e38","\u0e39","\u0e3a"]
 TONE_LOWERS = ["\u0e38","\u0e39"]
 AM, NIK = "\u0e33", "\u0e4d"
-EXCLUDED = [{"pattern": "base+็+วรรณยุกต์", "why": "ไม่เกิดตามอักขรวิธี"},
-            {"pattern": "base+ํ+วรรณยุกต์", "why": "แทนด้วย base+วรรณยุกต์+ํ/ำ"}]
+EXCLUDED = [{"pattern": "base+็+วรรณยุกต์",
+             "why": "ไม่สร้างใน exhaustive และไม่พบใน corpus (รูปไม่เกิดในอักขรวิธีไทย)"}]
 
 def exhaustive():
     out = []
@@ -207,19 +207,20 @@ def exhaustive():
         out += [b+u+t for u in STACKABLE for t in TONES]
         out += [b+l+t for l in TONE_LOWERS for t in TONES]
         out += [b+t+AM for t in TONES] + [b+t+NIK for t in TONES]
+        out += [b+AM+t for t in TONES] + [b+NIK+t for t in TONES]
         out += [b+AM, b+NIK]
     return sorted(set(out), key=lambda s: tuple(ord(c) for c in s))
 ```
-(หมายเหตุ: คีย์ "ำ ก่อนวรรณยุกต์" (`b+AM+t`) ถูกสร้างเป็น corpus variant ใน Step 4 แทน)
+(หมายเหตุ: ทั้ง "วรรณยุกต์+ำ/ํ" และ "ำ/ํ+วรรณยุกต์" ถูกสร้างใน exhaustive โดยตรง — corpus variant แยกไม่จำเป็น)
 
-`is_cluster(s)`: ยาว 1-3, ตัวแรกเป็น base, ที่เหลือเป็น mark ที่ถูกต้องตามลำดับ (upper→tone, lower→tone, tone→ำ/ํ)
+`is_cluster(s)`: ยาว 1-3, ตัวแรกเป็น base, ที่เหลือเป็น mark ที่ถูกต้องตามลำดับ (upper→tone, lower→tone, tone→ำ/ํ และ ำ/ํ→tone)
 
 - [ ] **Step 4: corpus loader + เขียนไฟล์**
 
 อ่าน `translations/*.json` (th) + `_non_i2.json` → สกัดกลุ่มด้วย regex `[\u0E01-\u0E2E][\u0E31\u0E34-\u0E3A\u0E47-\u0E4E]*` + เพิ่ม variant "ำ ก่อนวรรณยุกต์" (`b+AM+t`) จากคำจริง (เช่น `\u0e19\u0e33\u0e49`); merge กับ exhaustive → เขียน `inventory.json` (`ensure_ascii=False`, sorted `clusters`)
 
 Run: `python -X utf8 tools/font/cluster_inventory.py --write`
-Expected: `[OK] corpus 432± | exhaustive {N} | clusters {M}` (บันทึกตัวเลขจริงลง commit message)
+Expected: `[OK] corpus 456 | exhaustive 3168 | clusters 3168 | max_len 3` (บันทึกตัวเลขจริงลง commit message)
 
 - [ ] **Step 5: self-test ผ่าน + commit**
 

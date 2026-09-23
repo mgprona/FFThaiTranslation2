@@ -1,78 +1,123 @@
 # FONT_PIPELINE — FFThaiTranslation2
 
-**สถานะ:** APPROVED (2026-09-19)
-**หลักการ:** สร้าง pipeline ใหม่ทั้งหมด (โค้ด/โปรไฟล์/ชุดทดสอบ) แต่ใช้ *ความรู้* ที่พิสูจน์แล้วจาก mod #1 เป็นสมมติฐานตั้งต้น — ทุกค่าปรับต้องมีหลักฐานระดับพิกเซล ห้ามเดา
+**สถานะ:** REWRITTEN (2026-09-23) — ใช้ cluster pipeline แทน PUA-27 + rule engine
+(ดีไซน์: `doc/2026-09-21-font-cluster-overhaul-design.md`, แผน: `doc/2026-09-21-font-cluster-overhaul-plan.md`)
+**หลักการ:** ตำแหน่ง mark ทุกจุดมาจาก HarfBuzz (GPOS/GSUB ของฟอนต์เอง) — ไม่มีค่าจูนด้วยตา ไม่มี rule engine ใน runtime; ทุก artifact พิสูจน์ได้ด้วย gate พิกัดและพิกเซล
 
 ---
 
 ## 1. เป้าหมาย
 
-- ฟอนต์ไทย 1 ไฟล์ (ฝังใน DLL) ที่วางสระ/วรรณยุกต์ถูกต้องบน TMP 2022.3 (ไม่มี GPOS/shaping) ผ่าน PUA substitution
-- Pipeline reproducible: mapping + offsets เป็น data; build deterministic; ตรวจสอบได้อัตโนมัติ
-- รองรับหลาย base font ผ่าน profile (เริ่มที่ Sarabun; Noto เป็น profile ที่สองเมื่อจำเป็น)
+- ฟอนต์ไทย 10 ไฟล์ (8 น้ำหนัก Thin→ExtraBold + Italic/BoldItalic) ฝังใน DLL — TMP 2022.3 เรนเดอร์ระดับ codepoint ไม่มี shaping จึง **precompose cluster ไว้ตั้งแต่ build time** เป็น composite glyph ใน PUA
+- Runtime เหลือ `ThaiClusterEncoder` (longest-match string → PUA) ไม่มีโค้ดจัดตำแหน่ง mark
+- ตัวหนาแท้: เติม `m_FontWeightTable` ของทุก TMP font asset ให้ชี้ Sarabun น้ำหนักจริง (spike S1)
+- Pipeline reproducible: ทุกค่ามาจาก (แหล่งฟอนต์ + corpus + generator); `inventory.json`, `cluster_map.json`, `assets/fonts/*.ttf` commit ไว้ → clean build ไม่ต้องมี Python deps
 
 ## 2. องค์ประกอบ
 
 | ส่วน | ไฟล์ | หน้าที่ |
 |---|---|---|
-| Base font | `assets/Sarabun-*.ttf` + `assets/Sarabun-OFL.txt` | ฟอนต์ตั้งต้น (OFL) — asset ภายนอก ไม่ใช่ผลงานเรา; แนบ license เสมอ |
-| Mapping/dataset | `tools/font/profile_sarabun.json` | 27 PUA glyphs + shift presets + derivation comment (สร้างใหม่ ไม่คัดไฟล์เดิม) |
-| Font builder | `tools/build_pua_font.py` | FontTools: instantiate variable font, strip shaping tables, สร้าง PUA glyphs + default mark shifts |
-| Collision gate | `tools/check_font_collisions.py` | ชุดทดสอบ combinatorial + วัด overlap pixels |
-| Render sheets | `tools/render_sheets.py` | ภาพ preview ทุกกฎ + คำจริงจากคำแปล v2 |
-| Shaper ref | `tools/shaper_ref.py` | Python reference ของ `ThaiTextShaper.cs` (parity gate) |
+| Base fonts | `assets/sarabun/Sarabun-*.ttf` (gitignored) + `tools/font/fetch_sarabun.py` + `sarabun.lock.json` | ดาวน์โหลด 10 สไตล์จาก google/fonts (OFL) + pin sha256 — license แนบที่ต้นทาง Sarabun |
+| Cluster inventory | `tools/font/cluster_inventory.py` → `tools/font/inventory.json` | corpus จากคำแปล + exhaustive ตามอักขรวิธี; commit-frozen |
+| HB shaping | `tools/font/shape_clusters.py` → `tools/font/cluster_shapes.json` (gitignored) | shape ทุก cluster × 10 น้ำหนัก: glyph name + dx/dy/adv จาก uharfbuzz |
+| PUA map | `tools/font/shape_clusters.py --write-map` → `tools/font/cluster_map.json` | "ข้อความไทย → รหัส PUA" (เหมือนกันทุกน้ำหนัก); commit-frozen |
+| Font builder | `tools/font/build_cluster_font.py` | สร้าง composite glyph ต่อ cluster + strip GSUB/GPOS/GDEF/DSIG + deterministic save |
+| Built fonts | `assets/fonts/Sarabun-{Style}-thai.ttf` ×10 | commit-frozen; ฝังใน DLL |
+| Parity gate (ก) | `tools/check_cluster_parity.py` | G2′ geometric: composite ที่แตกแล้ว == HarfBuzz เป๊ะ ทุก cluster × ทุกน้ำหนัก |
+| Parity gate (ข) | `tools/check_encoder_parity.py` | G2′ encoder: `ThaiClusterEncoder` (C# net10 harness) ↔ Python 100% |
+| Collision gate | `tools/check_font_collisions.py` | G4′: เทียบ ink ที่ TMP จะวาดจริง กับ reference HB ต่อน้ำหนัก |
+| Reference renderer | `tools/font/render_reference.py` | render HB-shaped ด้วย PIL (patched cmap) — ใช้โดย gate + debug |
+| Render sheets | `tools/render_sheets.py` | ภาพตรวจตา `dump/font_test/{rules,words,long}_{style}.png` |
+| Runtime | `src/Typography/{ThaiClusterEncoder,ClusterMap,FontService}.cs` | encode + โหลด asset + weight table |
 
-## 3. Mapping model (data schema)
-
-```json
-{
-  "name": "sarabun",
-  "font_in": "...", "font_out": "assets/thai_font.ttf",
-  "variable": {"wght": 400},
-  "shifts": {
-    "default_shift_up": 0,
-    "left_x": 0, "mark_x": 0, "low_y": 0, "desc_y": 0, "gap": 40
-  },
-  "pua": [["0xF710", "0x0E31", "left_x", 0]],
-  "comment": "derivation ของทุกค่าที่ไม่ใช่ 0"
-}
-```
-
-- `pua`: [PUA codepoint, source codepoint, dx, dy] — dx/dy เป็น int หรือชื่อ preset ใน `shifts`
-- `default_shift_up` (ยกวรรณยุกต์ Unicode ปกติ): **ห้ามใช้ `--auto` เดี่ยวๆ** — derive จาก glyph ที่สูงสุดที่ใช้จริง (ี/ื) + gap − tone yMin แล้วยืนยันด้วย pixel test (บทเรียน mod #1: ค่าจาก ิ อย่างเดียวไม่พอ ทำให้ ี/ื ซ้อน)
-- `desc_y`: ค่าเฉพาะฐานมีหางล่าง (ฎ/ฏ) ตามหลัก typography ของ base font
-- ทุกค่าใน profile ต้องมี comment อ้าง derivation + หลักฐาน (ภาพ/sheet) — ค่าใหม่ที่ไม่มีหลักฐาน = ไม่รับ
-
-## 4. Collision test v2 (สร้างใหม่ — exhaustive กว่าชุดเดิม)
-
-- สร้างชุดทดสอบจาก combinatorics ที่มีความหมาย (ไม่ใช่ 88 เคสตายตัว):
-  - ฐาน: พยัญชนะทุกตัวที่รับ mark + ฐานพิเศษ (ญ ฐ ฎ ฏ ฤ ฦ ฯ)
-  - mark: วรรณยุกต์ 5 + สระบน 7 + สระล่าง 3 + ำ + ํ
-  - รูปแบบ: เดี่ยว, base+upper, base+tone, base+upper+tone, base+lower, base+tone(+ำ/ํ), คำจริงจาก dictionary
-- วิธีวัด (ตามบทเรียนที่พิสูจน์แล้ว): render 48px, padding ใหญ่กันการ clip ของ PUA ที่ถูกเลื่อน, paste mark ที่ตำแหน่ง advance ของ base, นับ overlap pixel — เกิน threshold = fail
-- output: รายงาน + ภาพเคสที่ fail; เกณฑ์ผ่าน: **0 collision ที่ไม่รู้จัก** (unexpected)
-- **Allowlist (2026-09-20):** คู่ glyph ที่รีวิวแล้วว่าเป็น "tail touch" ระหว่าง glyph ข้างเคียง (tone `.low` × สระนำ ไ/ใ/โ, สระอี × ใ) อยู่ใน `tools/font/collision_allowlist.json` พร้อม max px ต่อคู่ — เกิดจาก TMP ไม่มี GPOS + mark advance=0 (parity กับ mod #1). คู่ใหม่นอกลิสต์ หรือคู่เดิมที่เกิน max = gate แดง; หลักฐาน triage: `dump/triage/shots/overlay_*.png` + `doc/2026-09-20-phase5-result.md`
-- runtime: corpus เต็ม 8,600 clusters ~2s (fast crop เฉพาะ bbox ที่ทับ + cache ตาม hash(font+corpus+allowlist))
-
-## 5. Visual review (มนุษย์)
-
-- `render_sheets.py` สร้าง sheet: ทุกกฎของ shaper (B-62..B-67), คำจริงสุ่มจากคำแปล v2, ประโยคยาว
-- คุณตรวจ spot ตาม QA_GATES (ไม่ใช่ทุกครั้งของทุก commit — เฉพาะเมื่อแก้ font/profile)
-
-## 6. Workflow
+## 3. Pipeline (build time)
 
 ```text
-1. python -X utf8 tools/build_pua_font.py --profile sarabun     # → assets/thai_font.ttf
-2. python -X utf8 tools/check_font_collisions.py                # ต้อง 0 collision
-3. python -X utf8 tools/render_sheets.py                        # → dump/font_test/ (มนุษย์ตรวจ)
-4. python -X utf8 tools/check_shaper_parity.py                  # shaper C# ↔ Python 100%
-5. dotnet build -c Release                                      # ฝัง font เข้า DLL (build completeness gate)
-6. In-game smoke (QA_GATES G5)
+translations/*.json ─┐
+                     ├─> cluster_inventory.py ──> inventory.json
+อักขรวิธี/exhaustive ─┘         (corpus 456 | exhaustive 3168 | clusters 3168 | max_len 3)
+
+Sarabun 10 สไตล์ ──> shape_clusters.py ──> cluster_shapes.json (ต่อน้ำหนัก: glyph+offset จาก HB)
+                          │
+                          └──> cluster_map.json  (3168 keys → PUA E000–EC5F, max_len 3,
+                                                  เหมือนกันทุกน้ำหนัก)
+build_cluster_font.py ──> assets/fonts/Sarabun-<Style>-thai.ttf ×10
+                          • composite ต่อ cluster (component positions จาก HB)
+                          • strip GSUB/GPOS/GDEF/DSIG, head=1970, deterministic
+                          • self-check: PUA ครบ cmap + glyph count + sha256
+check_cluster_parity.py ──> G2′ (ก) แตก composite เทียบ HB ทุก cluster × ทุกน้ำหนัก
+check_encoder_parity.py ──> G2′ (ข) C# ↔ Python บน corpus + edge cases
+check_font_collisions.py ─> G4′ ink collision ต่อน้ำหนัก
+render_sheets.py ─────────> dump/font_test/ (มนุษย์ตรวจ)
 ```
 
-## 7. ข้อจำกัด
+**Runtime flow (C#):**
 
-- Strip `GSUB/GPOS/GDEF/...` ทุกตัว — TMP เรนเดอร์ระดับ codepoint ไม่มี shaping
-- ห้ามใช้ asset/โลโก้/ฟอนต์ของเกม; เฉพาะ OFL (Sarabun) หรือฟอนต์ที่แจกฟรีและแนบ license ได้
-- **ตัดสินแล้ว: commit binary `assets/thai_font.ttf`** เมื่อสร้างครั้งแรก (precedent: mod #1 commit ฟอนต์ไว้) — G1 ต้องเขียวจาก clean checkout โดยไม่ต้องมี fontTools; `build_pua_font.py` รันเฉพาะเมื่อแก้ profile แล้ว commit ทับ (profile ยังเป็น source of truth สำหรับ regenerate)
-- ขนาดฟอนต์ต้องไม่ทำให้ DLL บวมเกินจำเป็น (~หลักร้อย KB ยอมรับได้)
+```text
+Plugin.OnInitializeMelon:
+  FontService.ExtractBundledFonts()  → แตก 10 ฟอนต์ไป Mods/_FFThai2Cache → log "Thai assets ready: 10"
+  ClusterMap.Load(assembly)          → log "[CMP] cluster map: {n} entries (max 3)"
+  TranslationStore.Load …
+OnSceneWasLoaded → FontService.EnsureFallbackOnce → FixFontCoroutine:
+  CreateThaiAssets (10 TMP_FontAsset ชื่อ FFThai-{Style})
+  ApplyToAllFonts: เพิ่ม FFThai-Regular เป็น fallback + เติม m_FontWeightTable ทุก slot (+italic 400/700)
+    → log "Thai fallback added to {n}" / "weight tables updated on {n}"
+TMP text set (TmpTextPatch postfix):
+  IsThai → TryGetNonI2 → ThaiClusterEncoder.Encode(translated) …
+  ข้อความอื่น: HasThai && !IsEncoded → Encode; เปลี่ยน = encodedGroups++, ไม่เปลี่ยน = unmapped++
+  OnUpdate หลัง 30s → log "[CMP] encoded groups: {x} | unmapped: {y}" (y ต้อง 0)
+```
+
+## 4. โมเดล cluster
+
+| เรื่อง | ข้อกำหนด (artifact จริง) |
+|---|---|
+| หน่วย | ฐาน + mark ที่ตามหลัง (สูงสุด 3 ตัวอักษร: base + mark + mark) — ตัวสะกด/สระนำไม่กระทบตำแหน่ง mark (พิสูจน์ด้วย HB) |
+| ชั้น coverage | Corpus 456 (บังคับ 100%) + exhaustive generator 3168 → clusters 3168 |
+| การสะกดต่างแบบ | "น้ำ" (วรรณยุกต์ก่อน ำ → PUA E6F7) และ "น้ำ" (ำ ก่อนวรรณยุกต์ → PUA E6C9) มีคีย์ **คนละตัว** เพราะลำดับ glyph ที่ HB ให้ไม่เหมือนกัน (`น + ํ้ + า` เทียบกับ `น + ํ + า + ้`) |
+| รหัส | PUA U+E000–U+EC5F (3168 ตัว, ต่อเนื่อง), ชื่อ glyph `cluster_XXXX`, คงที่ทุกน้ำหนัก |
+| declared excluded | `base+็+วรรณยุกต์` — ไม่มีรูปนี้ในอักขรวิธี/corpus/exhaustive; ถ้าเจอในข้อความจริง coverage gate จะแดง |
+| tag/ข้อความผสม | สแกนเชิงเส้น; อังกฤษ/ตัวเลข/tag (`<b>`, `<color=…>`) ไม่มีอักษรไทยจึงผ่านไป; PUA (E000–F8FF) ไม่อยู่ใน map → ไม่ถูก encode ซ้ำ |
+| fallback | กลุ่มไม่รู้จัก → ปล่อยไทยดิบ; runtime นับเป็น `unmapped` (G5′ บังคับ = 0) |
+| กำไรแถม | ข้อความสั้นลง → layout/ตัดคำ TMP ดีขึ้น |
+
+> **One canonical truth:** `inventory.json` + `cluster_map.json` + `assets/fonts/*.ttf` เป็น generated artifact — ห้ามแก้มือ; แก้ที่ generator (corpus/อักขรวิธี/source font) แล้ว regenerate (AGENTS hard rule 3)
+
+## 5. ฟอนต์และน้ำหนัก
+
+- **10 ไฟล์:** Thin, ExtraLight, Light, Regular, Medium, SemiBold, Bold, ExtraBold, Italic, BoldItalic — Sarabun (OFL), commit binary เพื่อ clean build
+- **ขนาดจริง (วัด 2026-09-23):** ฟอนต์ละ ≈233 KB (จากต้นทาง ≈90 KB — composite 3168 ตัว) รวม ≈2.3 MB; **DLL ≈3.07 MB** (3,218,944 B) — สูงกว่าที่ดีไซน์ประเมิน (~1.5 MB) แต่รับได้เพราะแจกเป็น single DLL
+- **ตัวหนาแท้:** `FontService.EnsureWeightTables` เติม `m_FontWeightTable` (index 0–8 = FontWeight 100–900) จาก Sarabun น้ำหนักจริง + italic slot 400→Italic / 700→BoldItalic (เหตุผล: TMP กระตุ้นการอ่านตารางเมื่อ `isItalic`; ดู spike S1)
+- **atlas:** คง dynamic 1024² ต่อ asset; ปรับ 2048² เฉพาะถ้า smoke พบ clipping
+
+## 6. Gates และ visual review
+
+- **G2′ (ก) geometric:** `tools/check_cluster_parity.py --all` — ทุก composite แตกเป็น components แล้วเทียบ `(glyph name, x, y)` กับ HarfBuzz ของ Sarabun ต้นทางเป๊ะ; advance รวมตรง; corpus/inventory encodable 100%
+- **G2′ (ข) encoder:** `tools/check_encoder_parity.py` — C# ↔ Python byte-for-byte บน corpus + EDGE_CASES
+- **G4′ collision:** `tools/check_font_collisions.py --weight all` — intra-cluster ต้องไม่มี ink เกิน ±3px envelope ของ HB เอง (HB ซ้อน mark เอง 18–29 clusters/น้ำหนัก เช่น ปั — นับเป็น hb-designed); cross-cluster ยอมรับได้ไม่เกิน px ที่ HB ทำที่คู่/index เดียวกัน + raster envelope 2px; วัดไม่ได้ = strict ไม่มี cap สำรอง (ไม่มี allowlist แล้ว)
+- **Visual (มนุษย์):** `tools/render_sheets.py --weights Regular,Bold` → `dump/font_test/{rules,words,long}_{style}.png`; ตรวจคำเสี่ยง + คำจริงตัวอย่าง + ประโยคยาว
+- Runtime: G5′ (`tools/check_runtime_log.py`) ตรวจ `[CMP] … unmapped: 0` + asset/weight-table lines — นิยามใน `QA_GATES.md`
+
+## 7. Workflow
+
+```text
+1. python -X utf8 tools/font/fetch_sarabun.py                  # ครั้งแรก/เมื่อ lock เปลี่ยน
+2. python -X utf8 tools/font/cluster_inventory.py --write      # เมื่อ corpus/อักขรวิธีเปลี่ยน
+3. python -X utf8 tools/font/shape_clusters.py --self-test --write-map
+   python -X utf8 tools/font/shape_clusters.py --all           # cluster_shapes.json
+4. python -X utf8 tools/font/build_cluster_font.py --all       # → assets/fonts/*.ttf ×10
+5. python -X utf8 tools/check_cluster_parity.py --all          # G2′ (ก)
+6. python -X utf8 tools/check_encoder_parity.py                # G2′ (ข)
+7. python -X utf8 tools/check_font_collisions.py --weight all  # G4′
+8. python -X utf8 tools/render_sheets.py --weights Regular,Bold
+9. dotnet build -c Release                                     # ฝัง 13 resources (G-03)
+10. In-game smoke → python -X utf8 tools/check_runtime_log.py  # G5′
+```
+
+## 8. ข้อจำกัด / commit policy
+
+- TMP เรนเดอร์แบบ codepoint-level: ฟอนต์ที่สร้างไม่มี GSUB/GPOS โดยเจตนา — mark ถูก bake ไว้ใน composite แล้ว
+- PUA range ที่รองรับ: U+E000–U+F8FF; map ปัจจุบันใช้ E000–EC5F (เหลือที่ว่างอีกมากก่อนชน F000 reference range)
+- **Commit:** `inventory.json`, `cluster_map.json`, `assets/fonts/*.ttf`; `assets/sarabun/` และ `cluster_shapes.json` gitignored (regenerate ต้องมี `uharfbuzz` + `fontTools` — dev/tooling เท่านั้น)
+- ห้ามใช้ asset/ฟอนต์ของเกม; เฉพาะ OFL (Sarabun) หรือฟอนต์ที่แจกฟรีและแนบ license ได้
+- Known ceiling: cross-cluster raster envelope 2px เป็นค่าที่วัดจาก FreeType subpixel แตกต่าง (composite 1/65536 vs Pillow `start` 1/64) — ถ้าเปลี่ยน renderer/tolerance ต้องมีหลักฐาน pixel ใหม่

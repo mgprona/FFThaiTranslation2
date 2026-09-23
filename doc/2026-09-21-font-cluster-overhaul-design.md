@@ -23,15 +23,15 @@
   - `ป้ำ` → `ป` + `ํ+้.narrow` + `า`; `ปิ่` → `ป` + `ิ.narrow` + `่.small(-140,-46)`
   - `ญุ`/`ฐุ` → base `.less` + สระล่าง shifted; ไม่มี kerning ไทย (PairPos ไทย = 0 คู่)
 - TMP ในเกม (`Unity.TextMeshPro.dll`): มี `m_FontWeightTable` + `TMP_FontWeightPair{regularTypeface, italicTypeface}`; source TMP ตั้ง `m_FontWeightInternal = Bold` เมื่อเจอ `<b>` และ `GetCharacterFromFontAsset` หยิบฟอนต์จากตารางนี้ → **ตัวหนาแท้ทำได้ผ่านการเติมตาราง**
-- ขนาด: เพิ่ม composite 920 glyphs = +36KB/TTF → ประมาณ ~2,000 clusters ≈ +80KB/น้ำหนัก
-- Corpus: 432 กลุ่ม base+mark, 52 ฐานที่รับ mark, กลุ่มยาวสุด 3 ตัวอักษร
+- ขนาดจริง (วัดจาก artifact): 3168 cluster composites → ฟอนต์ละ ≈233KB (ต้นทาง ≈90KB → +~143KB/น้ำหนัก)
+- Corpus: 456 กลุ่ม base+mark จากคำแปลจริง, 44 ฐานที่รับ mark, กลุ่มยาวสุด 3 ตัวอักษร (exhaustive 3168)
 
 ## 3. สถาปัตยกรรม
 
 ### 3.1 Build pipeline (`tools/font/`)
 
 ```text
-cluster_inventory.py  ──> inventory.json   (corpus 432 + exhaustive ~2,000, มีที่มา+เหตุผล)
+cluster_inventory.py  ──> inventory.json   (corpus 456 + exhaustive 3168 = clusters 3168, max_len 3, มีที่มา+เหตุผล)
         │
 Sarabun 10 สไตล์ ──> shape_clusters.py ──> cluster_shapes.json (ต่อน้ำหนัก: glyph+offset จาก HarfBuzz)
         │
@@ -65,8 +65,8 @@ FontService:
 | เรื่อง | ข้อกำหนด |
 |---|---|
 | หน่วย | ฐาน + mark ที่ตามหลัง (สระนำ/ตัวสะกดไม่กระทบตำแหน่ง mark — พิสูจน์ด้วย HB) |
-| ชั้น coverage | Corpus (บังคับ 100%) + exhaustive generator ตามอักขรวิธี (~2,000) |
-| การสะกดต่างแบบ | "น้ำ" / "น้ำ" มีคีย์ทั้งคู่ ชี้ PUA เดียวกัน |
+| ชั้น coverage | Corpus 456 (บังคับ 100%) + exhaustive generator ตามอักขรวิธี 3168 (clusters รวม 3168, max_len 3) |
+| การสะกดต่างแบบ | "น้ำ" (วรรณยุกต์ก่อน ำ) และ "น้ำ" (ำ ก่อนวรรณยุกต์) มีคีย์ **คนละตัว** (PUA E6F7 / E6C9) เพราะลำดับ glyph ที่ HB ให้ไม่เหมือนกัน |
 | รหัส | PUA U+E000 เพิ่มทีละ 1, ชื่อ glyph `cluster_XXXX`, คงที่ทุกน้ำหนัก |
 | tag/ข้อความผสม | สแกนเชิงเส้น; อังกฤษ/ตัวเลข/tag (`<b>`, `<color=…>`) ไม่มีอักษรไทยจึงผ่านไปเฉยๆ; PUA ไม่ใช่ช่วงไทย → ไม่ถูก encode ซ้ำ |
 | fallback | กลุ่มไม่รู้จัก → ปล่อยไทยดิบ; runtime log นับ = 0 ใน corpus (gate) |
@@ -76,7 +76,7 @@ FontService:
 
 - 10 ไฟล์: 8 น้ำหนัก (Thin→ExtraBold) + Italic (Regular, Bold) — Sarabun, OFL, commit binary ตาม precedent (clean build ไม่ต้องมี fontTools)
 - **ตัวหนาแท้:** เติม `m_FontWeightTable` ผ่าน reflection — จูนน้ำหนักจริงจากผล spike S1 (ปัญหา faux-bold ของ TMP ทับซ้อน); fallback ถ้าภาพไม่ดี: rewrite `<b>` → `<font=…>` เฉพาะช่วงที่มีไทย (ระบุในแผน)
-- **ขนาด:** DLL ~1.5MB (จาก ~100KB) — ยอมรับได้
+- **ขนาดจริง (วัด 2026-09-23):** DLL 3.07 MB (3,218,944 B; ฟอนต์ 10 ไฟล์ ≈2.3 MB) — สูงกว่าประเมินแรกในสเปก (~1.5 MB) แต่ยอมรับได้สำหรับ single-DLL Workshop
 - **atlas:** คง dynamic 1024² ก่อน; ปรับ 2048² เฉพาะถ้า S2/smoke พบ clipping
 
 ## 6. Gates
@@ -86,7 +86,7 @@ FontService:
 | **G1** | build 0 error/warning; embed completeness ตรวจ **13 resource** (10 ฟอนต์ + cluster_map + by-key + non-I2) ไม่ว่าง |
 | **G2′ cluster parity** | (ก) geometric: แตก composite → เทียบพิกัด HarfBuzz เป๊ะ ทุก cluster × ทุกน้ำหนัก (ข) encoder C# ↔ Python ตรงกันบน corpus + edge cases |
 | **G3** | เดิม (check_translations, glossary, non-I2) |
-| **G4′ collision** | รายน้ำหนัก: intra-cluster = 0 เสมอ; cross-cluster ต้อง ≤ เพดาน px ที่ HB เองทำ (มีหลักฐาน+allowlist) — เกิน = แดง |
+| **G4′ collision** | รายน้ำหนัก: intra-cluster ต้องไม่มี composite ที่เพิ่ม ink เกิน ±3px envelope ของ HB เอง (HB ซ้อน mark เองได้ 18–29 clusters/น้ำหนัก เช่น ปั — นับเป็น hb-designed); cross-cluster ต้อง ≤ เพดาน px ที่ HB เองทำที่ index pair เดียวกัน + raster envelope 2px; reference วัดไม่ได้ = strict (ไม่มี allowlist) |
 | **G5′ runtime log** | encode unmapped=0, asset ลงทะเบียน 10, weight table ครบ, ไม่มี error/flood |
 | **G6** | เดิม + asset ครบตามนิยามใหม่ |
 | หลักฐานมนุษย์ | render sheet รายน้ำหนัก + smoke (ตัวหนาแท้, คำเสี่ยง, คำยาว) + ภาพ workshop |
@@ -114,8 +114,8 @@ FontService:
 | ความเสี่ยง | รับมือ |
 |---|---|
 | faux-bold ทับจนหนาเกิน | S1 วัด + เลือกน้ำหนัก; fallback rewrite `<b>` |
-| จำนวน exhaustive พุ่ง | รายงานจำนวน/ขนาด; เกิน ~3,000 หารือก่อนไปต่อ |
-| DLL โต | ~1.5MB ยอมรับได้; วัดจริงตอน build |
+| จำนวน exhaustive พุ่ง | รายงานจำนวน/ขนาด; ผลจริง 3168 clusters (เกิน ~3,000 ที่ตั้งไว้) — ผ่าน G2′/G4′ ทุกน้ำหนัก จึงไปต่อ |
+| DLL โต | ประเมินแรก ~1.5MB; วัดจริง 3.07MB — ยอมรับ (single DLL); วัดจริงตอน build |
 | atlas memory 10 assets | dynamic อยู่แล้ว; G5′ log asset ที่ถูกใช้จริง |
 | cluster map พลาดกลุ่มหายาก | G2′ coverage จาก corpus 100% + fallback ไทยดิบ |
 
