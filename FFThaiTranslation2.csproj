@@ -61,7 +61,8 @@
   <ItemGroup>
     <EmbeddedResource Include="translations_by_key.json" LogicalName="FFThaiTranslation2.translations_by_key.json" />
     <EmbeddedResource Include="translations\_non_i2.json" LogicalName="FFThaiTranslation2._non_i2.json" />
-    <EmbeddedResource Include="assets\thai_font.ttf" LogicalName="FFThaiTranslation2.thai_font.ttf" />
+    <EmbeddedResource Include="tools\font\cluster_map.json" LogicalName="FFThaiTranslation2.cluster_map.json" />
+    <EmbeddedResource Include="assets\fonts\*.ttf" LogicalName="FFThaiTranslation2.fonts.%(Filename)%(Extension)" />
   </ItemGroup>
 
   <!-- ข้อมูล runtime ต้อง generate ก่อนตรวจ/ฝัง (AGENTS hard rule 3) -->
@@ -69,9 +70,9 @@
     <Exec Command="python -X utf8 tools\build_translations.py" />
   </Target>
 
-  <!-- G-03 (B-85): build fail ถ้าข้อมูล/ฟอนต์ที่ฝังหาย/ว่าง/ผิดรูปแบบ -->
+  <!-- G-03 (B-85): build fail ถ้าข้อมูล/ฟอนต์ที่ฝังหาย/ว่าง/ผิดรูปแบบ (13 resources) -->
   <Target Name="VerifyEmbeddedResources" BeforeTargets="BeforeBuild">
-    <Exec Command="python -X utf8 tools\check_embedded.py translations_by_key.json translations\_non_i2.json assets\thai_font.ttf" />
+    <Exec Command="python -X utf8 tools\check_embedded.py translations_by_key.json translations\_non_i2.json tools\font\cluster_map.json assets\fonts\Sarabun-Thin-thai.ttf assets\fonts\Sarabun-ExtraLight-thai.ttf assets\fonts\Sarabun-Light-thai.ttf assets\fonts\Sarabun-Regular-thai.ttf assets\fonts\Sarabun-Medium-thai.ttf assets\fonts\Sarabun-SemiBold-thai.ttf assets\fonts\Sarabun-Bold-thai.ttf assets\fonts\Sarabun-ExtraBold-thai.ttf assets\fonts\Sarabun-Italic-thai.ttf assets\fonts\Sarabun-BoldItalic-thai.ttf" />
   </Target>
 
 </Project>

@@ -20,8 +20,8 @@ Policy:
   real texts: <=8 px on HB-intended contacts, <=2 px where the reference shows
   none; 2 px is also the bound at which every one of the 3168 composites
   matches HB ink exactly.
-- allowlist (`tools/font/collision_allowlist.json`, PUA-27 era) is a fallback
-  only when a text's reference cannot be measured ([WARN]).
+- reference unmeasurable: no fallback cap — every built overlap in that text is
+  reported as unexpected ([WARN]).
 
 Usage:
     python -X utf8 tools/check_font_collisions.py --weight Regular
@@ -59,7 +59,6 @@ SARABUN = ROOT / "assets" / "sarabun"
 INVENTORY = FONT_DIR / "inventory.json"
 CLUSTER_MAP = FONT_DIR / "cluster_map.json"
 CLUSTER_SHAPES = FONT_DIR / "cluster_shapes.json"
-ALLOWLIST = FONT_DIR / "collision_allowlist.json"
 MIN_CORPUS = 3000  # 3168 exhaustive clusters alone
 RASTER_ENVELOPE = 2  # px, cross-cluster budget bound
 INTRA_ENVELOPE = 3  # px, composite-fidelity bound (canvas origin + AA phase)
@@ -130,38 +129,21 @@ def pair_hits(placed, tol=OVERLAP_TOLERANCE):
     return hits
 
 
-def classify(hits, ref_hits, rules, text):
+def classify(hits, ref_hits, text):
     """-> (unexpected, suppressed).
 
     hits: [(i, j, built_px)] index pairs into `text` (encoded units); ref_hits:
     {(i, j): ref_px} for the same text, or None when its reference could not be
-    measured (then the PUA-27 allowlist `rules`, keyed by codepoints, applies as
-    fallback).
+    measured (then no cap applies — every hit is unexpected).
     """
     unexpected, suppressed = [], 0
     for i, j, built_px in hits:
-        if ref_hits is not None:
-            cap = ref_hits.get((i, j), 0)
-        else:
-            a, b = text[i], text[j]
-            cap = rules.get((ord(a), ord(b)), rules.get((ord(b), ord(a))))
-        if cap is not None and built_px <= cap:
+        cap = ref_hits.get((i, j), 0) if ref_hits is not None else 0
+        if built_px <= cap:
             suppressed += 1
         else:
             unexpected.append((text[i], text[j], built_px, cap))
     return unexpected, suppressed
-
-
-def load_allowlist(path):
-    """Fallback caps {(cp_a, cp_b): max_px}; PUA-27 era keys — see file comment."""
-    if not path.exists():
-        print(f"[WARN] allowlist not found: {path} — holding it empty")
-        return {}
-    rules = {}
-    for rule in load_json(path).get("rules", []):
-        a, b = (int(c, 16) for c in rule["pair"])
-        rules[(a, b)] = int(rule["max_px"])
-    return rules
 
 
 def extra_pixels(built, reference, tol=OVERLAP_TOLERANCE, envelope=RASTER_ENVELOPE):
@@ -286,7 +268,6 @@ def check_weight(weight, max_report):
     max_len = load_json(CLUSTER_MAP)["max_len"]
     clusters = load_json(INVENTORY)["clusters"]
     shapes = load_json(CLUSTER_SHAPES)[weight]
-    rules = load_allowlist(ALLOWLIST)
 
     corpus = build_corpus(entries, max_len)
     if len(corpus) < MIN_CORPUS:
@@ -326,13 +307,13 @@ def check_weight(weight, max_report):
             if len(ref_placed) != len(text):
                 raise ValueError(f"unit count {len(ref_placed)} != {len(text)}")
             ref_hits = {(i, j): px for i, j, px in pair_hits(ref_placed)}
-        except Exception as exc:  # reference unmeasurable -> allowlist fallback
+        except Exception as exc:  # reference unmeasurable -> no cap (strict)
             print(
                 f"[WARN] [{weight}] reference failed for {' '.join(f'{ord(c):04X}' for c in text)}: {exc}"
             )
             ref_hits = None
             fallback_texts += 1
-        unexpected, suppressed = classify(built_hits, ref_hits, rules, text)
+        unexpected, suppressed = classify(built_hits, ref_hits, text)
         suppressed_total += suppressed
         if unexpected:
             unexpected_texts.append((text, unexpected))
@@ -353,7 +334,7 @@ def check_weight(weight, max_report):
         f"unexpected cross-cluster texts: {len(unexpected_texts)}",
         f"hb-designed intra-cluster overlaps: {hb_designed} clusters / {hb_designed_px} px",
         f"unexpected intra-cluster composites: {len(intra_unexpected)}",
-        f"reference-fallback texts: {fallback_texts}",
+        f"reference-unmeasurable texts: {fallback_texts}",
     ]
     for text, hits in unexpected_texts[:max_report]:
         hexes = " ".join(f"{ord(c):04X}" for c in text)
@@ -403,30 +384,28 @@ def check_weight(weight, max_report):
 def run_self_test():
     ok = True
     cases = [
-        ("hb-intended within cap", "AB", [(0, 1, 10)], {(0, 1): 12}, {}, 0, 1),
-        ("over cap", "AB", [(0, 1, 20)], {(0, 1): 12}, {}, 1, 0),
-        ("reference measured zero", "AB", [(0, 1, 3)], {}, {}, 1, 0),
+        ("hb-intended within cap", "AB", [(0, 1, 10)], {(0, 1): 12}, 0, 1),
+        ("over cap", "AB", [(0, 1, 20)], {(0, 1): 12}, 1, 0),
+        ("reference measured zero", "AB", [(0, 1, 3)], {}, 1, 0),
         (
             "same pair twice: caps not shared across occurrences",
             "ABAB",
             [(0, 1, 20), (2, 3, 10)],
             {(0, 1): 5, (2, 3): 25},
-            {},
             1,
             1,
         ),
         (
-            "allowlist fallback when unmeasurable",
+            "unmeasurable reference: no fallback cap",
             "AB",
             [(0, 1, 20)],
             None,
-            {(ord("A"), ord("B")): 32},
-            0,
             1,
+            0,
         ),
     ]
-    for name, text, hits, ref_hits, rules, want_bad, want_suppressed in cases:
-        unexpected, suppressed = classify(hits, ref_hits, rules, text)
+    for name, text, hits, ref_hits, want_bad, want_suppressed in cases:
+        unexpected, suppressed = classify(hits, ref_hits, text)
         case_ok = len(unexpected) == want_bad and suppressed == want_suppressed
         print(
             f"[G4'-selftest] {name}: {'PASS' if case_ok else f'FAIL {unexpected} suppressed={suppressed}'}"
