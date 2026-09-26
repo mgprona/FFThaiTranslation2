@@ -27,7 +27,9 @@
 
 - **v0.x** = ภายใน (Phase 1–6) — ไม่เผยแพร่
 - **v1.0.0 / v1.0.1 / v1.0.2** = internal pre-public (tag เก็บเป็นประวัติ; ไม่เคยขึ้น Workshop)
-- **v4.0.0** = public release แรก — ต่อเลขจาก mod #1 (`3.7.1 → 4.0.0`) เพราะอัปทับ item เดิม; หลังจากนี้ SemVer บนสาย 4.x (feat = minor, fix = patch)
+- **v4.0.0** = public release แรก (tag + GitHub release) — pre-fix; **v4.0.1** = patch ที่ใช้อัป Workshop จริง (TMP weight-table off-by-one: Bold ถูกต้อง)
+- **กฎ tag:** tag ที่ push แล้วห้ามขยับ/ลบ — ถ้ามี src change หลัง tag ต้อง bump patch ใหม่เสมอ
+- หลังจากนี้ SemVer บนสาย 4.x (feat = minor, fix = patch)
 - Version string 3 จุด (csproj / MelonInfo / log) ต้องตรงกัน — G6 ตรวจ
 - Git tag `vX.Y.Z` บน commit ที่ build/deploy/G6 ผ่าน (build ต้องทำที่ commit เดียวกับ tag — InformationalVersion ผูก git commit); GitHub release notes จาก `translations/_changelog.md` (generated โดย `python -X utf8 tools/build_changelog.py`; ไฟล์ถูก gitignore — ห้ามแก้มือ)
 

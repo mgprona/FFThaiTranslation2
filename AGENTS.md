@@ -28,6 +28,7 @@ Greenfield rewrite (mod #2) of the Thai translation mod for Farthest Frontier. *
 - Toolchain: git 2.54, Python 3.14.7, .NET SDK 10.0.401.
 - **PowerShell console mangles Thai/UTF-8:** always run Python as `python -X utf8 ...`; never inline Thai text in `python -c`/`\x`/`\u` escapes — write a temp script file instead.
 - Build (mod): `dotnet build -c Release` — the only build flow. Deploy = copy DLL to game `Mods\`; verify deployed hash matches `bin\Release`.
+- **ทดสอบในเกม (subscriber-realistic):** deploy build เป็น `Mods\FFThaiTranslation.dll` ได้ (mod #1 พัก `Mods_disabled\`) — G6 (`release_check.py`) ตรวจ deploy hash ที่ชื่อ `FFThaiTranslation2.dll`; ให้รัน G6 ก่อนเปลี่ยนชื่อ หรือใช้ `--mods-dir` ชี้ staging dir
 
 ## Repo layout
 
