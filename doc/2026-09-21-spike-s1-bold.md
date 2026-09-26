@@ -1,6 +1,6 @@
 # SPIKE S1 — Thai bold via TMP weight table
 
-**สถานะ:** ✅ PASS (S1 core) — controller re-ran in-game แล้ว; visual heaviness (Bold vs SemiBold) **DEFERRED** ไป post-Task-8 smoke
+**สถานะ:** ✅ PASS (S1 core) — controller re-ran in-game แล้ว; visual heaviness (Bold vs SemiBold) **ตัดสินแล้ว 2026-09-26: คง Bold** (ดูภาคผนวก M4)
 **Branch:** `feat/font-cluster-overhaul`
 **Asset:** `spike_bold.ttf` (Sarabun-Bold, 89,804 B) — extract สำเร็จ
 
@@ -56,3 +56,13 @@ Controller: ยังไม่มี `<b>` string ที่เข้าถึง
 - ลบ SPIKE extraction block + `_cachedBoldPath` + SPIKE asset creation/`EnsureWeightTables` call ออกจาก `FontService.cs`
 - ลบ `EmbeddedResource` ของ `assets\sarabun\Sarabun-Bold.ttf` ออกจาก `FFThaiTranslation2.csproj`
 - **คง `EnsureWeightTables` + `WeightTableIndex` ไว้** (Task 8 ใช้จริง) — log line `weight-table spike: Bold slot on {n} TMP fonts` คือ implementation จริงของ Task 8
+
+## ภาคผนวก — M4 in-game decision (2026-09-26, Phase 6 smoke, v1.0.0)
+
+- ฉาก: การ์ดอาคาร `ที่พัก` (shelter) → hover ปุ่ม `อัปเกรด` → tooltip เงื่อนไขการอัปเกรด (`Other.json` keys 363/367)
+- ข้อความที่เห็น: `ที่พัก` (เหลือง, `<b>`) `ยังไม่` (แดง, `<b>`) + บรรทัดปกติ `ผ่าน เงื่อนไขการอัปเกรดในขณะนี้`
+- หลักฐาน (gitignored): `dump/gates/20260926-m4/shots2/shot_07.png` (full-res, OSD-free รอบ capture สะอาด) + `snip_bold_zoom2.png` (crop ×4); รอบแรก `shots/shot_17.png` + `snip_bold_zoom.png` (มี OSD ทับ)
+- ผลตรวจ:
+  - ตัวหนาเป็น glyph หนาจริงของ Sarabun Bold — หนักกว่าบรรทัดปกติใน tooltip เดียวกันอย่างชัดเจน ไม่มีรอยปาด/บวมแบบ faux bold ของ TMP
+  - ข้อความ Regular ในฉากเดียวกันไม่ถูกทำให้หนา (weight-table patch ไม่รั่วไปน้ำหนักอื่น)
+- **คำตัดสิน: คง slot 700 = Bold (Sarabun-Bold)** — น้ำหนักพอดีกับ UI; ไม่เลือก SemiBold → ไม่ต้องแก้ weight table / ไม่ต้องรัน gate ใหม่
