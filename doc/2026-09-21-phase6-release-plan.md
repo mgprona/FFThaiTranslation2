@@ -34,19 +34,19 @@
 **Interfaces:**
 - Produces: version `1.0.0` ตรงกัน 3 จุด (csproj `<Version>` / MelonInfo / log literal) — G6 ตรวจข้อ "version 3 จุดตรงกัน"
 
-- [ ] **Step 1: แก้ csproj** — `<Version>`, `<AssemblyVersion>`, `<FileVersion>`, `<InformationalVersion>` = `1.0.0`
-- [ ] **Step 2: แก้ Plugin.cs** — `MelonInfo(..., "0.3.0", ...)` → `"1.0.0"`; `ModLog.Raw("FF Thai Translation 2 v0.3.0")` → `v1.0.0`
-- [ ] **Step 3: ยืนยันไม่เหลือ 0.3.0 ในโค้ด**
+- [x] **Step 1: แก้ csproj** — `<Version>`, `<AssemblyVersion>`, `<FileVersion>`, `<InformationalVersion>` = `1.0.0`
+- [x] **Step 2: แก้ Plugin.cs** — `MelonInfo(..., "0.3.0", ...)` → `"1.0.0"`; `ModLog.Raw("FF Thai Translation 2 v0.3.0")` → `v1.0.0`
+- [x] **Step 3: ยืนยันไม่เหลือ 0.3.0 ในโค้ด**
 
 Run: `Select-String -Path FFThaiTranslation2.csproj,src\Plugin.cs -Pattern "0\.3\.0"`
 Expected: ไม่มีผลลัพธ์ (เอกสารเก่าใน `doc/` ไม่นับ)
 
-- [ ] **Step 4: build เขียว**
+- [x] **Step 4: build เขียว**
 
 Run: `dotnet build -c Release`
 Expected: `Build succeeded`, `0 Warning(s)`, `[G-03] build completeness OK (13 resource(s))`
 
-- [ ] **Step 5: commit**
+- [x] **Step 5: commit**
 
 ```powershell
 git add FFThaiTranslation2.csproj src/Plugin.cs
@@ -66,17 +66,17 @@ git commit -m "chore(release): bump version 0.3.0 -> 1.0.0 (G1 0 warnings)"
 - Consumes: M1 version `1.0.0`; ตัวเลขจาก `tools/build_changelog.py` (by-key 5,345 / non-I2 704 / glossary v8 326+11)
 - Produces: กระบวนความ description ที่ G6 ตรวจว่ามีไฟล์ (ยังไม่ตรวจเนื้อหา) + ใช้เป็น release notes ของ GitHub
 
-- [ ] **Step 1: generate changelog**
+- [x] **Step 1: generate changelog**
 
 Run: `python -X utf8 tools/build_changelog.py`
 Expected: `translations/_changelog.md` หัวข้อ `FF Thai Translation 2 v1.0.0`, by-key 5345, non-I2 704, glossary v8 (326 vocab + 11 proper)
 
-- [ ] **Step 2: ตรวจตัวเลขใน changelog ตรงกับ data จริง**
+- [x] **Step 2: ตรวจตัวเลขใน changelog ตรงกับ data จริง**
 
 Run: `python -X utf8 tools/check_translations.py`
 Expected: exit 0; summary by-key 5345, blockers=0 (ตัวเลขต้องตรงกับ changelog)
 
-- [ ] **Step 3: เขียน `workshop/DESCRIPTION_TH.md`** (เนื้อหาด้านล่าง — ตัวเลขคัดจาก Step 1 เท่านั้น)
+- [x] **Step 3: เขียน `workshop/DESCRIPTION_TH.md`** (เนื้อหาด้านล่าง — ตัวเลขคัดจาก Step 1 เท่านั้น)
 
 ```markdown
 # แปลไทย Farthest Frontier — FF Thai Translation 2
@@ -106,7 +106,7 @@ Expected: exit 0; summary by-key 5345, blockers=0 (ตัวเลขต้อ�
 - ม็อด/คำแปล: MennzKTR
 ```
 
-- [ ] **Step 4: เขียน `workshop/DESCRIPTION_EN.md`**
+- [x] **Step 4: เขียน `workshop/DESCRIPTION_EN.md`**
 
 ```markdown
 # Thai Translation for Farthest Frontier — FF Thai Translation 2
@@ -136,7 +136,7 @@ A from-scratch Thai translation mod for Farthest Frontier covering all in-game t
 - Mod & translation: MennzKTR
 ```
 
-- [ ] **Step 5: commit**
+- [x] **Step 5: commit**
 
 ```powershell
 git add workshop/DESCRIPTION_TH.md workshop/DESCRIPTION_EN.md
@@ -155,7 +155,7 @@ git commit -m "docs(workshop): TH/EN descriptions v1.0.0 (numbers from build_cha
 - Produces: `workshop/preview.png` 512×512 — G6 ข้อ "workshop assets" ตรวจขนาด PNG header
 - Consumes: `assets/Sarabun-Regular.ttf` (ไม่ใช่ PUA font — ข้อความไม่มี combining mark จึงไม่ต้องใช้ shaper)
 
-- [ ] **Step 1: เขียน `tools/make_preview.py`**
+- [x] **Step 1: เขียน `tools/make_preview.py`**
 
 ```python
 """สร้าง workshop/preview.png (512x512) — deterministic, ห้ามใช้ asset/โลโก้เกม
@@ -197,14 +197,14 @@ if __name__ == "__main__":
     main()
 ```
 
-- [ ] **Step 2: generate + ตรวจขนาด**
+- [x] **Step 2: generate + ตรวจขนาด**
 
 Run: `python -X utf8 tools/make_preview.py`
 Expected: `[preview] wrote ... (512, 512)`
 
-- [ ] **Step 3: ตรวจด้วยตา** — เปิด `workshop/preview.png` ดูว่าข้อความไทยคมชัด ไม่มีกล่อง tofu (ถ้าโมเดลดูภาพไม่ได้ ใช้ screen-reader subagent)
+- [x] **Step 3: ตรวจด้วยตา** — เปิด `workshop/preview.png` ดูว่าข้อความไทยคมชัด ไม่มีกล่อง tofu (ถ้าโมเดลดูภาพไม่ได้ ใช้ screen-reader subagent)
 
-- [ ] **Step 4: commit**
+- [x] **Step 4: commit**
 
 ```powershell
 git add tools/make_preview.py workshop/preview.png
