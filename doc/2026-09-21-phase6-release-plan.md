@@ -223,12 +223,12 @@ git commit -m "feat(workshop): preview.png 512x512 generator + asset (no game as
 - Consumes: `bin\Release\FFThaiTranslation2.dll` (build จาก M1); MelonLoader Latest.log
 - Produces: screenshots ให้ M5 commit + G6 ตรวจ; ผล G5 (runtime log) ให้ evidence doc
 
-- [ ] **Step 1: pre-flight (hard rule)**
+- [x] **Step 1: pre-flight (hard rule)**
 
 Run: `Test-Path "C:\Program Files (x86)\Steam\steamapps\common\Farthest Frontier\Farthest Frontier (Mono)\Mods\FFThaiTranslation.dll"`
 Expected: `False` (ถ้า `True` = mod #1 ยังอยู่ → หยุด)
 
-- [ ] **Step 2: deploy + verify hash**
+- [x] **Step 2: deploy + verify hash**
 
 ```powershell
 Copy-Item bin\Release\FFThaiTranslation2.dll "C:\Program Files (x86)\Steam\steamapps\common\Farthest Frontier\Farthest Frontier (Mono)\Mods\" -Force
@@ -272,13 +272,13 @@ print(p, img.size)
   - weight หนา: ข้อความ `<b>` ต้องหนาแบบ glyph จริง (Sarabun Bold) ไม่ใช่ faux bold
   - บันทึกคำตอบ slot 700 = Bold หรือ SemiBold (เทียบภาพ) ลง `doc/2026-09-21-spike-s1-bold.md` ภาคผนวก; ถ้าเลือก SemiBold ให้แก้ weight table แล้วรัน gate ใหม่
 - [x] **Step 7: ทดสอบสลับภาษา + persistence** — สลับเป็น English → ยืนยัน UI อังกฤษ → สลับกลับ ไทย → ปิดเกม → เปิดใหม่ → ยืนยันภาษาไทย persist (RELEASE_PLAN §3.4)
-- [ ] **Step 8: ปิดเกม → G5**
+- [x] **Step 8: ปิดเกม → G5**
 
 Run: `python -X utf8 tools/check_runtime_log.py`
 Expected: `[G5] PASS` — required ครบ (by-key 5345 | non-I2 704, `[FONT] Thai assets ready: 10`, `weight tables updated on {n>0}`, `[CMP] encoded groups: … | unmapped: 0`), forbidden=0, ไม่มี flood
 
 - [x] **Step 9: ย่อ/แปลงเป็น JPG ลง `workshop/screenshots/`** — 1920×1080 QUALITY 85 ชื่อ `01_main_menu.jpg`, `02_language_settings.jpg`, `03_town_hud.jpg`, `04_building_tooltip.jpg`, `05_build_menu.jpg` (ฉาก Build menu จริงในรอบนี้ — เดิมแผนเขียน 05_tech_tree), `06_bold_text.jpg` (สคริปต์ย่อ: `dump/make_jpgs.py` PIL `resize((1920,1080)).convert("RGB").save(..., quality=85)`)
-- [ ] **Step 10: commit**
+- [x] **Step 10: commit**
 
 ```powershell
 git add workshop/screenshots
@@ -297,7 +297,7 @@ git commit -m "docs(workshop): in-game Thai screenshots (G5 PASS, smoke checklis
 - Consumes: ทุก artifact จาก M1–M4; ผล G6/G5
 - Produces: release commit บน `main` + tag `v1.0.0` + GitHub release (notes จาก `translations/_changelog.md`)
 
-- [ ] **Step 1: build + deploy (HEAD ปัจจุบัน) + G6 เต็ม**
+- [x] **Step 1: build + deploy (HEAD ปัจจุบัน) + G6 เต็ม**
 
 ```powershell
 dotnet build -c Release | Tee-Object dump\gates\phase6-build.log
@@ -306,7 +306,7 @@ python -X utf8 tools/release_check.py --build-output dump\gates\phase6-build.log
 ```
 Expected: `[G6] PASS — พร้อม tag/อัปโหลด` ทุกข้อรวม `workshop assets` (preview 512×512, descriptions 2 ไฟล์, screenshots ≥3); บันทึก hash ที่พิมพ์
 
-- [ ] **Step 2: เขียน `doc/releases/v1.0.0.md`** — โครง:
+- [x] **Step 2: เขียน `doc/releases/v1.0.0.md`** — โครง:
 
 ```markdown
 # v1.0.0 — Release Evidence (2026-09-21)
@@ -342,8 +342,8 @@ Expected: `[G6] PASS — พร้อม tag/อัปโหลด` ทุกข
 - [ ] รอผล: <วันที่, ผล>
 ```
 
-- [ ] **Step 3: อัปเดต `README.md` Status** เป็น v1.0.0 released (Phase 6 complete)
-- [ ] **Step 4: commit**
+- [x] **Step 3: อัปเดต `README.md` Status** เป็น v1.0.0 released (Phase 6 complete)
+- [x] **Step 4: commit**
 
 ```powershell
 git add doc/releases/v1.0.0.md README.md
