@@ -267,7 +267,8 @@ PLACEHOLDER = re.compile(r"\{\d+(?::[^}]+)?\}")
 # คู่ที่ EN ตรงกับ term I2 แต่เจตนาใช้คำต่าง (คนละบริบท) — ตรวจเมื่อ 2026-09-20:
 #   Production: non-I2 ใช้ "การผลิต" (ป้าย UI ทั่วไป), I2 ใช้ "ฝ่ายผลิต"
 #   Trader: non-I2 ใช้ "พ่อค้าเร่" (พ่อค้าที่เดินทาง), I2 ใช้ "เจ้าหน้าที่การค้า" (อาชีพ)
-I2_MISMATCH_ALLOWLIST = {"Production", "Trader"}
+#   Controls (2026-09-26): non-I2 ใช้ "ปุ่มควบคุม" (ป้ายคีย์ลัดบนจอ), I2 ใช้ "การควบคุม" (แท็บ Settings/Game Guide)
+I2_MISMATCH_ALLOWLIST = {"Production", "Trader", "Controls"}
 
 
 def entry_errors(en, th):

@@ -285,7 +285,7 @@
  },
  "VillagerOccupation_Publican": {
   "en": "Publican",
-  "th": "เจ้าของผับ"
+  "th": "เจ้าของร้านเหล้า"
  },
  "VillagerOccupation_RatCatcher": {
   "en": "Rat Catcher",
@@ -801,7 +801,7 @@
  },
  "VillagerState_GatheringSimpleWeapons": {
   "en": "Gathering Crude Weapons",
-  "th": "กำลังเก็บอาวุธคุณภาพต่ำ"
+  "th": "กำลังเก็บอาวุธพื้นฐาน"
  },
  "VillagerState_GatheringSmokedFish": {
   "en": "Gathering Smoked Fish",
@@ -1273,7 +1273,7 @@
  },
  "VillagerState_StockingArmory": {
   "en": "Stocking Armory",
-  "th": "กำลังจัดเก็บคลังอาวุธ"
+  "th": "กำลังจัดเก็บโรงทำชุดเกราะ"
  },
  "VillagerState_StockingBakery": {
   "en": "Stocking Bakery",
@@ -1657,7 +1657,7 @@
  },
  "VillagerState_StockpilingSimpleWeapons": {
   "en": "Stockpiling Crude Weapons",
-  "th": "กำลังกักตุนอาวุธคุณภาพต่ำ"
+  "th": "กำลังกักตุนอาวุธพื้นฐาน"
  },
  "VillagerState_StockpilingSmokedFish": {
   "en": "Stockpiling Smoked Fish",

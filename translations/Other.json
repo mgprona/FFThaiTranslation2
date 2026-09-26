@@ -953,7 +953,7 @@
  },
  "EndOfRaidBanner_PyrrhicVictory": {
   "en": "Pyrrhic Victory",
-  "th": "ชัยชนะแบบไพร์ริก"
+  "th": "ชัยชนะที่แลกด้วยความสูญเสียใหญ่หลวง"
  },
  "EndOfRaidBanner_ResoundingVictory": {
   "en": "Resounding Victory",
@@ -2213,7 +2213,7 @@
  },
  "RaiderUnit_Horseman": {
   "en": "Raider Horseman",
-  "th": "พลขี่ม้าโจร"
+  "th": "ทหารม้าโจร"
  },
  "RaiderUnit_Pikeman": {
   "en": "Raider Pikeman",
@@ -2677,7 +2677,7 @@
  },
  "SoldierType_Horseman": {
   "en": "Horseman",
-  "th": "พลขี่ม้า"
+  "th": "ทหารม้า"
  },
  "SoldierType_Horseman_Desc": {
   "en": "Fast cavalry unit that excels at closing the distance to enemy archers and catapults.\n\nCan equip weapons, shields, and hauberks.",
@@ -2685,7 +2685,7 @@
  },
  "SoldierType_Horseman_Plural": {
   "en": "Horsemen",
-  "th": "พลขี่ม้า"
+  "th": "ทหารม้า"
  },
  "SoldierType_Lancer": {
   "en": "Lancer",
@@ -2693,7 +2693,7 @@
  },
  "SoldierType_Lancer_Desc": {
   "en": "Powerful cavalry unit that excels at shattering enemy ranks. Slower and heavier armored than Horsemen.\n\nCan equip weapons, heavy weapons, hauberks, and platemail.",
-  "th": "หน่วยม้าทรงพลัง โดดเด่นในการทำลายแนวรบของศัตรู ช้ากว่าและสวมเกราะหนักกว่าพลขี่ม้า\n\nสามารถติดตั้งอาวุธ อาวุธหนัก เสื้อเกราะโซ่ และเกราะแผ่นเหล็ก"
+  "th": "หน่วยม้าทรงพลัง โดดเด่นในการทำลายแนวรบของศัตรู ช้ากว่าและสวมเกราะหนักกว่าทหารม้า\n\nสามารถติดตั้งอาวุธ อาวุธหนัก เสื้อเกราะโซ่ และเกราะแผ่นเหล็ก"
  },
  "SoldierType_Lancer_Plural": {
   "en": "Lancers",

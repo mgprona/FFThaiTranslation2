@@ -73,7 +73,7 @@
  },
  "BuildersData_Description_Brewery": {
   "en": "The Brewery uses firewood, water, honey, and wheat to craft Beer, which can be stocked at pubs for villager consumption.",
-  "th": "โรงต้มเบียร์ใช้ฟืน น้ำ น้ำผึ้ง และข้าวสาลีผลิตเบียร์ ซึ่งนำไปเก็บสต็อกไว้ที่ผับเพื่อให้ชาวบ้านดื่มได้"
+  "th": "โรงต้มเบียร์ใช้ฟืน น้ำ น้ำผึ้ง และข้าวสาลีผลิตเบียร์ ซึ่งนำไปเก็บสต็อกไว้ที่ร้านเหล้าเพื่อให้ชาวบ้านดื่มได้"
  },
  "BuildersData_Description_Brickyard": {
   "en": "By drying clay in a kiln using coal, workers at the brickyard produce bricks.",
@@ -93,7 +93,7 @@
  },
  "BuildersData_Description_CavalryStable": {
   "en": "Horsemen and Lancers are trained and housed in the cavalry stable, which also serves as a defensive structure.",
-  "th": "พลขี่ม้าและทหารม้าหอกจะได้รับการฝึกฝนและพักอาศัยในคอกม้าทหารม้า ซึ่งยังใช้เป็นสิ่งก่อสร้างป้องกันได้ด้วย"
+  "th": "ทหารม้าและทหารม้าหอกจะได้รับการฝึกฝนและพักอาศัยในคอกม้าทหารม้า ซึ่งยังใช้เป็นสิ่งก่อสร้างป้องกันได้ด้วย"
  },
  "BuildersData_Description_CedarTree": {
   "en": "Plant a juniper bush.",
@@ -313,19 +313,19 @@
  },
  "BuildersData_Description_FishingDock": {
   "en": "The fishing dock allows villagers to launch boats and fish deeper waters away from shore.",
-  "th": "ท่าเรือประมงช่วยให้ชาวบ้านปล่อยเรือออกไปจับปลาในน้ำลึกที่ห่างจากฝั่งได้"
+  "th": "ท่าประมงช่วยให้ชาวบ้านปล่อยเรือออกไปจับปลาในน้ำลึกที่ห่างจากฝั่งได้"
  },
  "BuildersData_Description_FishingShack": {
   "en": "Placed along water's edge, the Fishing Shack gives villagers a place to fish from. Choosing a prime location will increase fishing production. ",
-  "th": "กระท่อมชาวประมงตั้งอยู่ริมน้ำ มอบจุดให้ชาวบ้านตกปลา การเลือกทำเลที่ดีที่สุดจะเพิ่มผลผลิตจากการประมง "
+  "th": "กระท่อมประมงตั้งอยู่ริมน้ำ มอบจุดให้ชาวบ้านตกปลา การเลือกทำเลที่ดีที่สุดจะเพิ่มผลผลิตจากการประมง "
  },
  "BuildersData_Description_FletcherBuilding": {
   "en": "A workshop where fletchers use logs to craft bows and arrows for use in hunting or defense of the village.",
-  "th": "โรงงานที่ช่างทำธนูใช้ท่อนไม้ประดิษฐ์ธนูและลูกศรสำหรับใช้ล่าสัตว์หรือป้องกันหมู่บ้าน"
+  "th": "โรงงานที่ช่างทำธนูใช้ท่อนไม้ประดิษฐ์ธนูและลูกธนูสำหรับใช้ล่าสัตว์หรือป้องกันหมู่บ้าน"
  },
  "BuildersData_Description_FletcherBuilding_Tier2": {
   "en": "A workshop where fletchers use logs and iron to craft bows, crossbows, and arrows for use in hunting or defense of the village.",
-  "th": "โรงงานที่ช่างทำธนูใช้ท่อนไม้และเหล็กประดิษฐ์ธนู หน้าไม้ และลูกศรสำหรับใช้ล่าสัตว์หรือป้องกันหมู่บ้าน"
+  "th": "โรงงานที่ช่างทำธนูใช้ท่อนไม้และเหล็กประดิษฐ์ธนู หน้าไม้ และลูกธนูสำหรับใช้ล่าสัตว์หรือป้องกันหมู่บ้าน"
  },
  "BuildersData_Description_ForagerShack": {
   "en": "A place for foragers to store food items collected from the environment around the village. Foragers can provide essential resources like fruit, to avoid scurvy, and herbs used in medicines or the preparation of food.",
@@ -337,11 +337,11 @@
  },
  "BuildersData_Description_Foundry": {
   "en": "Using coal as an energy source, foundrymen turn iron ore into iron and gold ore into gold ingots.",
-  "th": "ช่างหลอมโลหะใช้ถ่านหินเป็นเชื้อเพลิงในการหลอมแร่เหล็กเป็นเหล็ก และแร่ทองเป็นทองแท่ง"
+  "th": "ช่างหล่อโลหะใช้ถ่านหินเป็นเชื้อเพลิงในการหลอมแร่เหล็กเป็นเหล็ก และแร่ทองเป็นทองแท่ง"
  },
  "BuildersData_Description_Foundry_Tier2": {
   "en": "Using coal as an energy source, foundrymen turn iron ore into iron and gold ore into gold ingots.",
-  "th": "ช่างหลอมโลหะใช้ถ่านหินเป็นเชื้อเพลิงในการหลอมแร่เหล็กเป็นเหล็ก และแร่ทองเป็นทองแท่ง"
+  "th": "ช่างหล่อโลหะใช้ถ่านหินเป็นเชื้อเพลิงในการหลอมแร่เหล็กเป็นเหล็ก และแร่ทองเป็นทองแท่ง"
  },
  "BuildersData_Description_FurnitureWorkshop": {
   "en": "Craftsmen at the furniture workshop use wood planks to build sturdy, functional furniture, a fine luxury during such trying times.",
@@ -525,7 +525,7 @@
  },
  "BuildersData_Description_Pub": {
   "en": "In the pub a publican serves beer to thirsty villagers in need of a good libation. Pubs provide entertainment and generate tax revenue based on beer sold. While beer and socialization at the pub can boost villagers happiness, very unhappy villagers who drink too much can become violent.",
-  "th": "ในผับ เจ้าของผับจะเสิร์ฟเบียร์ให้ชาวบ้านที่กระหายและต้องการเครื่องดื่มชั้นดีสักแก้ว ผับมอบความบันเทิงและสร้างรายได้จากภาษีตามปริมาณเบียร์ที่ขายได้ แม้เบียร์และการสังสรรค์ในผับจะช่วยเพิ่มความสุขของชาวบ้าน แต่ชาวบ้านที่มีความสุขต่ำมากและดื่มมากเกินไปอาจกลายเป็นคนก้าวร้าว"
+  "th": "ในร้านเหล้า เจ้าของร้านเหล้าจะเสิร์ฟเบียร์ให้ชาวบ้านที่กระหายและต้องการเครื่องดื่มชั้นดีสักแก้ว ร้านเหล้ามอบความบันเทิงและสร้างรายได้จากภาษีตามปริมาณเบียร์ที่ขายได้ แม้เบียร์และการสังสรรค์ในร้านเหล้าจะช่วยเพิ่มความสุขของชาวบ้าน แต่ชาวบ้านที่มีความสุขต่ำมากและดื่มมากเกินไปอาจกลายเป็นคนก้าวร้าว"
  },
  "BuildersData_Description_Quarry": {
   "en": "When constructed on top of a stone deposit, the quarry gives laborers a place to gather stone indefinitely.",
@@ -681,11 +681,11 @@
  },
  "BuildersData_Description_Stable": {
   "en": "With a stable, horses can be raised for the training of Horsemen and Lancers. Horses must be purchased from a visiting trader at the trading post.",
-  "th": "เมื่อมีคอกม้า จะสามารถเลี้ยงม้าเพื่อฝึกพลขี่ม้าและทหารม้าหอกได้ ต้องซื้อม้าจากพ่อค้าเร่ที่มาเยือน ณ สถานีการค้า"
+  "th": "เมื่อมีคอกม้า จะสามารถเลี้ยงม้าเพื่อฝึกทหารม้าและทหารม้าหอกได้ ต้องซื้อม้าจากพ่อค้าเร่ที่มาเยือน ณ สถานีการค้า"
  },
  "BuildersData_Description_Stable_Tier2": {
   "en": "With a stable, horses can be raised for the training of Horsemen and Lancers. Horses must be purchased from a visiting trader at the trading post.",
-  "th": "เมื่อมีคอกม้า จะสามารถเลี้ยงม้าเพื่อฝึกพลขี่ม้าและทหารม้าหอกได้ ต้องซื้อม้าจากพ่อค้าเร่ที่มาเยือน ณ สถานีการค้า"
+  "th": "เมื่อมีคอกม้า จะสามารถเลี้ยงม้าเพื่อฝึกทหารม้าและทหารม้าหอกได้ ต้องซื้อม้าจากพ่อค้าเร่ที่มาเยือน ณ สถานีการค้า"
  },
  "BuildersData_Description_Stockyard": {
   "en": "A place for villagers to stockpile building materials such as logs, stone, and wood planks.",

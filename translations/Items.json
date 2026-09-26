@@ -161,7 +161,7 @@
  },
  "ItemDescriptionSingular_HealthyCarcass": {
   "en": "Healthy Carcass",
-  "th": "ซากสัตว์แข็งแรง"
+  "th": "ซากสัตว์สมบูรณ์"
  },
  "ItemDescriptionSingular_HeavyTool": {
   "en": "Heavy Tool",
@@ -281,7 +281,7 @@
  },
  "ItemDescriptionSingular_SimpleWeapon": {
   "en": "Crude Weapon",
-  "th": "อาวุธคุณภาพต่ำ"
+  "th": "อาวุธพื้นฐาน"
  },
  "ItemDescriptionSingular_SmallCarcass": {
   "en": "Small Carcass",
@@ -317,7 +317,7 @@
  },
  "ItemDescriptionSingular_UnhealthyCarcass": {
   "en": "Unhealthy Carcass",
-  "th": "ซากสัตว์อ่อนแอ"
+  "th": "ซากสัตว์ไม่สมบูรณ์"
  },
  "ItemDescriptionSingular_Water": {
   "en": "Water",
@@ -509,7 +509,7 @@
  },
  "ItemDescription_HealthyCarcass": {
   "en": "Healthy Carcass",
-  "th": "ซากสัตว์แข็งแรง"
+  "th": "ซากสัตว์สมบูรณ์"
  },
  "ItemDescription_HeavyTool": {
   "en": "Heavy Tools",
@@ -641,7 +641,7 @@
  },
  "ItemDescription_SimpleWeapon": {
   "en": "Crude Weapons",
-  "th": "อาวุธคุณภาพต่ำ"
+  "th": "อาวุธพื้นฐาน"
  },
  "ItemDescription_SmallCarcass": {
   "en": "Small Carcass",
@@ -681,7 +681,7 @@
  },
  "ItemDescription_UnhealthyCarcass": {
   "en": "Unhealthy Carcass",
-  "th": "ซากสัตว์อ่อนแอ"
+  "th": "ซากสัตว์ไม่สมบูรณ์"
  },
  "ItemDescription_Water": {
   "en": "Water",

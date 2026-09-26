@@ -453,7 +453,7 @@
  },
  "ACH057_NAME": {
   "en": "Conscientious Diet",
-  "th": "โภชนาการอย่างมีสำนึก"
+  "th": "มังสวิรัติเคร่งครัด"
  },
  "ACH058_DESC": {
   "en": "Upgrade the Town Center to Tier 4 while never building crop fields on Vanquisher Difficulty.",
@@ -469,7 +469,7 @@
  },
  "ACH059_NAME": {
   "en": "Barely a Scratch",
-  "th": "แทบไม่มีรอยข่วน"
+  "th": "แค่แผลถลอก"
  },
  "ACH060_DESC": {
   "en": "Crush raiders in 3 consecutive Flawless Victories in a row on non-pacifist Vanquisher Difficulty.",
@@ -501,7 +501,7 @@
  },
  "ACH063_NAME": {
   "en": "Most Dangerous Game",
-  "th": "เกมอันตรายที่สุด"
+  "th": "เหยื่อที่อันตรายที่สุด"
  },
  "ACH064_DESC": {
   "en": "Destroy a wolf den on Vanquisher, using only villagers.",
@@ -509,7 +509,7 @@
  },
  "ACH064_NAME": {
   "en": "Cry Wolf",
-  "th": "ร้องหมาป่า"
+  "th": "หมาป่ามาแล้ว!"
  },
  "ACH065_DESC": {
   "en": "Survive for 10 consecutive years while the Ark of the Vengeful Dead is active within your Temple in non-pacifist mode.",
@@ -589,7 +589,7 @@
  },
  "ACH074_NAME": {
   "en": "Bearly Tried",
-  "th": "แค่ลองหมี"
+  "th": "เรื่องหมี ๆ"
  },
  "NEW_ACHIEVEMENT_11_0_DESC": {
   "en": "Complete all Research in the Technology Tree.",
@@ -773,7 +773,7 @@
  },
  "NEW_ACHIEVEMENT_11_2_NAME": {
   "en": "Bearly Tried",
-  "th": "แค่ลองหมี"
+  "th": "เรื่องหมี ๆ"
  },
  "NEW_ACHIEVEMENT_11_30_DESC": {
   "en": "Bury 100 dead.",
@@ -853,7 +853,7 @@
  },
  "NEW_ACHIEVEMENT_12_0_NAME": {
   "en": "Conscientious Diet",
-  "th": "โภชนาการอย่างมีสำนึก"
+  "th": "มังสวิรัติเคร่งครัด"
  },
  "NEW_ACHIEVEMENT_12_10_DESC": {
   "en": "Reach 100% overall happiness in a Tier 4 Settlement on Vanquisher difficulty.",
@@ -941,7 +941,7 @@
  },
  "NEW_ACHIEVEMENT_12_1_NAME": {
   "en": "Cry Wolf",
-  "th": "ร้องหมาป่า"
+  "th": "หมาป่ามาแล้ว!"
  },
  "NEW_ACHIEVEMENT_12_20_DESC": {
   "en": "Earn 25 Knowledge Points in a single settlement.",
@@ -965,7 +965,7 @@
  },
  "NEW_ACHIEVEMENT_12_22_NAME": {
   "en": "Most Dangerous Game",
-  "th": "เกมอันตรายที่สุด"
+  "th": "เหยื่อที่อันตรายที่สุด"
  },
  "NEW_ACHIEVEMENT_12_23_DESC": {
   "en": "Survive to 500 population without building a single defensive wall in non-pacifist mode.",
@@ -1077,7 +1077,7 @@
  },
  "NEW_ACHIEVEMENT_12_6_NAME": {
   "en": "Barely a Scratch",
-  "th": "แทบไม่มีรอยข่วน"
+  "th": "แค่แผลถลอก"
  },
  "NEW_ACHIEVEMENT_12_7_DESC": {
   "en": "Crush raiders in 3 consecutive Flawless Victories in a row on non-pacifist Vanquisher Difficulty.",
