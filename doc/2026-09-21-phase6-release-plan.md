@@ -44,7 +44,7 @@ Expected: ไม่มีผลลัพธ์ (เอกสารเก่า�
 - [ ] **Step 4: build เขียว**
 
 Run: `dotnet build -c Release`
-Expected: `Build succeeded`, `0 Warning(s)`, `[G-03] build completeness OK (3 resource(s))`
+Expected: `Build succeeded`, `0 Warning(s)`, `[G-03] build completeness OK (13 resource(s))`
 
 - [ ] **Step 5: commit**
 
@@ -216,7 +216,7 @@ git commit -m "feat(workshop): preview.png 512x512 generator + asset (no game as
 ### M4: Deploy + in-game screenshots + G5 smoke
 
 **Files:**
-- Create: `workshop/screenshots/0N_*.jpg` (≥3, target 5 — 1920×1080 QUALITY 85)
+- Create: `workshop/screenshots/0N_*.jpg` (≥3, target 6 — 1920×1080 QUALITY 85)
 - Create (gitignored, หลักฐานดิบ): `dump/gates/<ts>/shots/*.png`, `dump/capture.py`
 
 **Interfaces:**
@@ -260,20 +260,24 @@ img.save(p)
 print(p, img.size)
 ```
 
-- [ ] **Step 5: เก็บ 5 ฉาก** (screenshot ก่อน/หลังคลิกทุกครั้ง; คลิกโดยหาพิกัดจาก full-res ตาม AGENTS.md)
+- [ ] **Step 5: เก็บ 6 ฉาก** (screenshot ก่อน/หลังคลิกทุกครั้ง; คลิกโดยหาพิกัดจาก full-res ตาม AGENTS.md)
   1. เมนูหลัก (ไทย)
   2. Settings → Language (ไทยติ๊กถูก, native toggle ไม่ติ๊ก)
   3. อินเกม — HUD เมือง (โหลดเซฟเดิม; ถ้าไม่มีใช้ New Game ค่า default)
   4. tooltip สิ่งก่อสร้าง/ไอเทม (non-I2)
   5. Build menu / Tech tree (คำยาว + tooltip)
+  6. ข้อความ `<b>` ไทย (ตัวหนาแท้) — เลือกฉากที่มี `<b>` จริง (เช่น tooltip ความบันเทิง/ผลผลิต) ถ่ายคำเดียวกับที่ปรากฏแบบ Regular เพื่อเทียบ
 - [ ] **Step 6: ตรวจภาพด้วยตา** — Thai ครบทุกฉาก, ไม่มี tofu/กล่อง, ไม่มีอังกฤษหลุดในจุดที่แปลแล้ว (ใช้ screen-reader ถ้าดูภาพเองไม่ได้); ตรวจคำเสี่ยงตาม QA_GATES §4 ข้อ 4 ที่ปรากฏในฉาก (`น้ำ`/`ป้ำ`/`ญุ`/`ฐุ` — คลัสเตอร์เหล่านี้ถูกคุมด้วย G2/G4 แล้ว)
+  - weight ปกติ: ข้อความ Regular ต้องหน้าตาเหมือนก่อน overhaul (ไม่ถูกเปลี่ยนเป็น Bold)
+  - weight หนา: ข้อความ `<b>` ต้องหนาแบบ glyph จริง (Sarabun Bold) ไม่ใช่ faux bold
+  - บันทึกคำตอบ slot 700 = Bold หรือ SemiBold (เทียบภาพ) ลง `doc/2026-09-21-spike-s1-bold.md` ภาคผนวก; ถ้าเลือก SemiBold ให้แก้ weight table แล้วรัน gate ใหม่
 - [ ] **Step 7: ทดสอบสลับภาษา + persistence** — สลับเป็น English → ยืนยัน UI อังกฤษ → สลับกลับ ไทย → ปิดเกม → เปิดใหม่ → ยืนยันภาษาไทย persist (RELEASE_PLAN §3.4)
 - [ ] **Step 8: ปิดเกม → G5**
 
 Run: `python -X utf8 tools/check_runtime_log.py`
-Expected: `[G5] PASS` — required ครบ (by-key 5345 | non-I2 704), forbidden=0, ไม่มี flood
+Expected: `[G5] PASS` — required ครบ (by-key 5345 | non-I2 704, `[FONT] Thai assets ready: 10`, `weight tables updated on {n>0}`, `[CMP] encoded groups: … | unmapped: 0`), forbidden=0, ไม่มี flood
 
-- [ ] **Step 9: ย่อ/แปลงเป็น JPG ลง `workshop/screenshots/`** — 1920×1080 QUALITY 85 ชื่อ `01_main_menu.jpg`, `02_language_settings.jpg`, `03_town_hud.jpg`, `04_building_tooltip.jpg`, `05_tech_tree.jpg` (สคริปต์ย่อ: PIL `resize((1920,1080)).convert("RGB").save(..., quality=85)`)
+- [ ] **Step 9: ย่อ/แปลงเป็น JPG ลง `workshop/screenshots/`** — 1920×1080 QUALITY 85 ชื่อ `01_main_menu.jpg`, `02_language_settings.jpg`, `03_town_hud.jpg`, `04_building_tooltip.jpg`, `05_tech_tree.jpg`, `06_bold_text.jpg` (สคริปต์ย่อ: PIL `resize((1920,1080)).convert("RGB").save(..., quality=85)`)
 - [ ] **Step 10: commit**
 
 ```powershell
@@ -314,10 +318,11 @@ Expected: `[G6] PASS — พร้อม tag/อัปโหลด` ทุกข
 ## Gates
 | Gate | ผล | หลักฐาน |
 |---|---|---|
-| G1 build | ✅ 0 warnings, G-03 OK | dump/gates/phase6-build.log |
-| G2 shaper parity | ✅ 100% (6,065 strings) | dump/gates/<ts>/ |
+| G1 build | ✅ 0 warnings, G-03 OK (13 resources) | dump/gates/phase6-build.log |
+| G2' encoder parity | ✅ 100% (6,065 strings) | dump/gates/<ts>/ |
+| G2' cluster parity | ✅ 10/10 weights (9,233 texts × 3,168 clusters, edge 16/16) | dump/gates/<ts>/ |
 | G3 translations/glossary/non-I2 | ✅ blockers=0 / 5345 + 704 | dump/gates/<ts>/ |
-| G4 font collision | ✅ 0 unexpected (8,600 clusters) | dump/gates/<ts>/ |
+| G4' font collision | ✅ 0 unexpected (9,081 clusters × 10 weights) | dump/gates/<ts>/ |
 | G5 runtime log | ✅ PASS | dump/gates/<ts>/g5_result.json |
 | G6 release | ✅ PASS (incl. assets) | ด้านบน |
 
@@ -325,7 +330,7 @@ Expected: `[G6] PASS — พร้อม tag/อัปโหลด` ทุกข
 1. ติดตั้ง (ไม่มี mod #1) — ✅
 2. Language UI — ✅ (ภาพ 02)
 3. สลับภาษา + persist หลัง restart — ✅
-4. Typography คำเสี่ยง — ✅ (ภาพ 01/03/04/05)
+4. Typography คำเสี่ยง — ✅ (ภาพ 01/03/04/05); weight ปกติไม่เปลี่ยน + ตัวหนาแท้จาก `<b>` — ✅ (ภาพ 06)
 5. เนื้อหา 5-10 หน้าจอ — ✅
 6. Log G5 — ✅
 7. หลักฐานภาพ — workshop/screenshots/01–05
