@@ -13,7 +13,7 @@
 - **Coroutines:** `MelonCoroutines.Start` throw `NotSupportedException` ถ้า support module ยังไม่ init → เริ่ม coroutine จาก `OnInitializeMelon` เป็นต้นไป (mod #1 เริ่มจาก lifecycle เดียวกัน — ปลอดภัย)
 - **Lifecycle order:** `OnEarlyInitializeMelon` → `OnInitializeMelon` → `OnLateInitializeMelon` → per-frame → scene events → `OnDeinitializeMelon`
 - **Identity:** MelonLoader de-dup ด้วย `Assembly.FullName` และปฏิเสธ Melon ที่ `MelonInfo` name+author ซ้ำ → mod คนละชื่อจะรันพร้อมกันได้ (จึงต้องมี hard rule ห้ามติดตั้ง mod #1 + #2 พร้อมกัน)
-- **`_FF` suffix:** ไม่พบ logic นี้ใน MelonLoader source — หลักฐานชี้ว่าเป็นพฤติกรรมของ Steam Workshop sync ของเกม (rebuild `Mods/` จาก workshop folders) หรือ convention ของผู้โพสต์; **สถานะ: ยังไม่ยืนยัน** — v2 ห้ามออกแบบใดๆ ให้พึ่งพา suffix นี้
+- **`_FF` suffix:** ไม่พบ logic นี้ใน MelonLoader source — หลักฐานชี้ว่าเป็นพฤติกรรมของ Steam Workshop sync ของเกม (rebuild `Mods/` จาก workshop folders) หรือ convention ของผู้โพสต์; **สถานะ: ยังไม่ยืนยัน** — v2 ห้ามออกแบบใดๆ ให้พึ่งพา suffix นี้ (v4.0.0 ลดความเสี่ยงด้วยการอัป payload ชื่อเดิม `FFThaiTranslation.dll`; ยังต้องยืนยันกับผู้ใช้จริงหลังอัป)
 - **net35 vs net472:** 0.7.0 มี runtime ทั้ง net35/net472; มี log ชุมชนของ FF แสดง `Runtime Type: net35` แม้ Unity 2022.3 → mod ยังคง target `net472` และ reference `MelonLoader\net35\MelonLoader.dll` ตาม mod #1 ที่ใช้งานจริง (parity)
 - **Breaking 0.7.0:** obsolete members กลายเป็น compile error; console encoding เป็น UTF8 (ดีต่อ log ไทย)
 

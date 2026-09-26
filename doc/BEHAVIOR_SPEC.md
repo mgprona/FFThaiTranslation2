@@ -115,10 +115,10 @@
 - **B-84** resource หาย → load ว่าง + ถ้า by-key ว่างให้ bail ก่อน preferences/Harmony
 - **B-85** (v2 ต้องแก้) build ฝั่ง mod #1 มี conditional embed + clean checkout เสี่ยง DLL ไม่มีคำแปล — v2 ต้อง fail build ถ้าข้อมูลหาย
 - **B-86** (v2 ต้องแก้) OutputPath/deploy ของเดิม fix เป็น bin\Release เสมอรวม Debug — v2 แยก config ให้ถูก
-- **B-87** ชื่อ deploy/upload = ชื่อ assembly ตรงๆ; ชื่อที่มี suffix แปลกๆ ใน Mods คือของ Workshop ไม่ใช่ deploy name (หมายเหตุ: ที่มาของ `_FF` ไม่ยืนยัน — ดู RESEARCH_NOTES)
+- **B-87** ชื่อ deploy (sideload) = ชื่อ assembly ตรงๆ (`FFThaiTranslation2.dll`); **ชื่อไฟล์ upload Workshop = `FFThaiTranslation.dll`** (ชื่อเดิมของ mod #1 เพื่อทับไฟล์ผู้ใช้เดิม — ดู RELEASE_PLAN §1); ชื่อที่มี suffix แปลกๆ ใน Mods คือของ Workshop ไม่ใช่ deploy name (หมายเหตุ: ที่มาของ `_FF` ไม่ยืนยัน — ดู RESEARCH_NOTES)
 - **B-88** version string มี 3 จุด (csproj, MelonInfo, log) — v2 คงหลักการเดิม
 - **B-89** `MelonGame("Crate Entertainment", "Farthest Frontier")`; Harmony ID ของ v2 ต้องไม่ชนกับ mod #1 (`com.mennz.ffthai` เดิม)
-- **B-90** Workshop: item ใหม่ของ v2; อัปโหลด manual ผ่าน Mod Uploader; เตรียม description/preview/screenshots
+- **B-90** Workshop: **อัปทับ item เดิม `3721110458`** (v4.0.0 in-place replacement); อัปโหลด manual ผ่าน Mod Uploader (select existing mod); metadata คงเดิม; rollback = อัป DLL mod #1 v3.7.1 กลับ
 - **B-91** coverage claim ต้อง derive จาก `progress.py` เสมอ ห้าม hardcode ในเอกสารหลายที่โดยไม่มี source
 - **B-92** runtime ต้อง self-sufficient จาก DLL เท่านั้น (ผู้เล่นไม่จัดการไฟล์)
 

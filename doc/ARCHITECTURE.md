@@ -11,7 +11,8 @@
 
 | ค่า | v2 | หมายเหตุ |
 |---|---|---|
-| Assembly / deploy name | `FFThaiTranslation2` | ห้ามใช้ชื่อ mod #1 (กัน MelonLoader de-dup + Workshop ชน) |
+| Assembly / deploy name | `FFThaiTranslation2` | ห้ามใช้ชื่อ assembly ของ mod #1 (กัน MelonLoader de-dup) |
+| Workshop item | `3721110458` (item เดิมของ mod #1) | อัปทับ payload ชื่อ `FFThaiTranslation.dll` (ชื่อเดิม เพื่อทับไฟล์ผู้ใช้) |
 | MelonInfo name | `FF Thai Translation 2` | แสดงผลใน console |
 | Harmony ID | `com.mennz.ffthai2` | คนละตัวกับ mod #1 |
 | Pref category | `FFThaiTranslation2` | entry `LastLanguage` |
