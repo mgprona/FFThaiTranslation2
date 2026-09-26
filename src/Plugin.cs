@@ -6,7 +6,7 @@ using FFThaiTranslation2.Typography;
 using MelonLoader;
 using UnityEngine;
 
-[assembly: MelonInfo(typeof(FFThaiTranslation2.Plugin), "FF Thai Translation 2", "1.0.2", "MennzKTR")]
+[assembly: MelonInfo(typeof(FFThaiTranslation2.Plugin), "FF Thai Translation 2", "4.0.0", "MennzKTR")]
 [assembly: MelonGame("Crate Entertainment", "Farthest Frontier")]
 
 namespace FFThaiTranslation2
@@ -19,7 +19,7 @@ namespace FFThaiTranslation2
         public override void OnInitializeMelon()
         {
             ModLog.Init(LoggerInstance);
-            ModLog.Raw("FF Thai Translation 2 v1.0.2"); // B-88: version 3 จุด (csproj/MelonInfo/log)
+            ModLog.Raw("FF Thai Translation 2 v4.0.0"); // B-88: version 3 จุด (csproj/MelonInfo/log)
 
             FontService.ExtractBundledFonts(); // B-01 ลำดับ init
             ClusterMap.Load(Assembly.GetExecutingAssembly());
