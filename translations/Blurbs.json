@@ -485,7 +485,7 @@
  },
  "Blurb_Combat_BuildingAttacked_Predator_Entry": {
   "en": "1 predator is attacking buildings!",
-  "th": "สัตว์นักล่า 1 ตัวกำลังโจมตีสิ่งก่อสร้าง!"
+  "th": "สัตว์นักล่ากำลังโจมตีสิ่งก่อสร้าง!"
  },
  "Blurb_Combat_BuildingAttacked_Predator_Entry_C": {
   "en": "{0:N0} predators are attacking buildings!",
@@ -501,7 +501,7 @@
  },
  "Blurb_Combat_DeadVillagers_Entry": {
   "en": "1 villager has been killed in combat!",
-  "th": "ชาวบ้าน 1 คนถูกสังหารในการต่อสู้!"
+  "th": "ชาวบ้านถูกสังหารในการต่อสู้!"
  },
  "Blurb_Combat_DeadVillagers_Entry_C": {
   "en": "{0:N0} villagers have been killed in combat!",
@@ -509,7 +509,7 @@
  },
  "Blurb_Combat_EnemyKilled_Predator_Entry": {
   "en": "1 predator has been killed!",
-  "th": "สัตว์นักล่าถูกสังหาร 1 ตัว!"
+  "th": "สัตว์นักล่าถูกสังหาร!"
  },
  "Blurb_Combat_EnemyKilled_Predator_Entry_C": {
   "en": "{0:N0} predators have been killed!",
@@ -541,7 +541,7 @@
  },
  "Blurb_Combat_EnemySighted_Predator_Entry": {
   "en": "1 predator has been sighted!",
-  "th": "พบสัตว์นักล่า 1 ตัว!"
+  "th": "พบสัตว์นักล่า!"
  },
  "Blurb_Combat_EnemySighted_Predator_Entry_C": {
   "en": "{0:N0} predators have been sighted!",
@@ -557,7 +557,7 @@
  },
  "Blurb_Combat_LivestockAttacked_Predator_Entry": {
   "en": "1 Predator is attacking livestock!",
-  "th": "สัตว์นักล่า 1 ตัวกำลังโจมตีปศุสัตว์!"
+  "th": "สัตว์นักล่ากำลังโจมตีปศุสัตว์!"
  },
  "Blurb_Combat_LivestockAttacked_Predator_Entry_C": {
   "en": "{0:N0} Predators are attacking livestock!",
@@ -581,7 +581,7 @@
  },
  "Blurb_Combat_VillagerAttacked_Predator_Entry": {
   "en": "1 predator is attacking villagers!",
-  "th": "สัตว์นักล่า 1 ตัวกำลังโจมตีชาวบ้าน!"
+  "th": "สัตว์นักล่ากำลังโจมตีชาวบ้าน!"
  },
  "Blurb_Combat_VillagerAttacked_Predator_Entry_C": {
   "en": "{0:N0} predators are attacking villagers!",
@@ -597,7 +597,7 @@
  },
  "Blurb_Combat_VillagerAttacking_Predator_Entry": {
   "en": "1 villager is fighting predators!",
-  "th": "ชาวบ้าน 1 คนกำลังต่อสู้กับสัตว์นักล่า!"
+  "th": "ชาวบ้านกำลังต่อสู้กับสัตว์นักล่า!"
  },
  "Blurb_Combat_VillagerAttacking_Predator_Entry_C": {
   "en": "{0:N0} Villagers are attacking predators!",
@@ -605,7 +605,7 @@
  },
  "Blurb_Combat_VillagerAttacking_Raider_Entry": {
   "en": "1 villager is fighting raiders!",
-  "th": "ชาวบ้าน 1 คนกำลังต่อสู้กับโจร!"
+  "th": "ชาวบ้านกำลังต่อสู้กับโจร!"
  },
  "Blurb_Combat_VillagerAttacking_Raider_Entry_C": {
   "en": "{0:N0} Villagers are attacking raiders!",
@@ -793,7 +793,7 @@
  },
  "Blurb_Death_Consolidated_Entry_Age": {
   "en": "1 villager has died from old age!",
-  "th": "ชาวบ้าน 1 คนเสียชีวิตจากวัยชรา!"
+  "th": "ชาวบ้านเสียชีวิตจากวัยชรา!"
  },
  "Blurb_Death_Consolidated_Entry_Age_C": {
   "en": "{0:N0} villagers have died from old age!",
@@ -801,7 +801,7 @@
  },
  "Blurb_Death_Consolidated_Entry_Childbirth": {
   "en": "1 villager has died during childbirth!",
-  "th": "ชาวบ้าน 1 คนเสียชีวิตระหว่างคลอดบุตร!"
+  "th": "ชาวบ้านเสียชีวิตระหว่างคลอดบุตร!"
  },
  "Blurb_Death_Consolidated_Entry_Childbirth_C": {
   "en": "{0:N0} villagers have died during childbirth",
@@ -809,7 +809,7 @@
  },
  "Blurb_Death_Consolidated_Entry_Coatless": {
   "en": "1 villager has died from exposure due to lack of coat!",
-  "th": "ชาวบ้าน 1 คนเสียชีวิตจากความหนาวเนื่องจากไม่มีเสื้อกันหนาว!"
+  "th": "ชาวบ้านเสียชีวิตจากความหนาวเนื่องจากไม่มีเสื้อกันหนาว!"
  },
  "Blurb_Death_Consolidated_Entry_Coatless_C": {
   "en": "{0:N0} villagers have died from exposure due to lack of coats!",
@@ -817,7 +817,7 @@
  },
  "Blurb_Death_Consolidated_Entry_Combat": {
   "en": "1 villager has died in combat!",
-  "th": "ชาวบ้าน 1 คนเสียชีวิตในการต่อสู้!"
+  "th": "ชาวบ้านเสียชีวิตในการต่อสู้!"
  },
  "Blurb_Death_Consolidated_Entry_Combat_C": {
   "en": "{0:N0} villagers have died in combat!",
@@ -825,7 +825,7 @@
  },
  "Blurb_Death_Consolidated_Entry_Disease": {
   "en": "1 villager has succumbed to illness!",
-  "th": "ชาวบ้าน 1 คนเสียชีวิตจากอาการป่วย!"
+  "th": "ชาวบ้านเสียชีวิตจากอาการป่วย!"
  },
  "Blurb_Death_Consolidated_Entry_Disease_C": {
   "en": "{0:N0} villagers have succumbed to illness!",
@@ -833,7 +833,7 @@
  },
  "Blurb_Death_Consolidated_Entry_Exposure": {
   "en": "1 villager has died from exposure!",
-  "th": "ชาวบ้าน 1 คนเสียชีวิตจากความหนาว!"
+  "th": "ชาวบ้านเสียชีวิตจากความหนาว!"
  },
  "Blurb_Death_Consolidated_Entry_Exposure_C": {
   "en": "{0:N0} villagers have died from exposure!",
@@ -841,7 +841,7 @@
  },
  "Blurb_Death_Consolidated_Entry_Firewood": {
   "en": "1 villager has died from exposure due to lack of firewood in their shelter!",
-  "th": "ชาวบ้าน 1 คนเสียชีวิตจากความหนาวเนื่องจากขาดแคลนฟืนในที่พัก!"
+  "th": "ชาวบ้านเสียชีวิตจากความหนาวเนื่องจากขาดแคลนฟืนในที่พัก!"
  },
  "Blurb_Death_Consolidated_Entry_Firewood_C": {
   "en": "{0:N0} villagers have died from exposure due to lack of firewood in their shelter!",
@@ -849,7 +849,7 @@
  },
  "Blurb_Death_Consolidated_Entry_GenericExposure": {
   "en": "1 villager has died from exposure while traveling long distances!",
-  "th": "ชาวบ้าน 1 คนเสียชีวิตจากความหนาวระหว่างเดินทางไกล!"
+  "th": "ชาวบ้านเสียชีวิตจากความหนาวระหว่างเดินทางไกล!"
  },
  "Blurb_Death_Consolidated_Entry_GenericExposure_C": {
   "en": "{0:N0} villagers have died from exposure while traveling long distances!",
@@ -857,7 +857,7 @@
  },
  "Blurb_Death_Consolidated_Entry_Predator": {
   "en": "1 villager has been killed by predators!",
-  "th": "ชาวบ้าน 1 คนถูกสัตว์นักล่าฆ่า!"
+  "th": "ชาวบ้านถูกสัตว์นักล่าฆ่า!"
  },
  "Blurb_Death_Consolidated_Entry_Predator_C": {
   "en": "{0:N0} villagers have been killed by predators!",
@@ -865,7 +865,7 @@
  },
  "Blurb_Death_Consolidated_Entry_Raider": {
   "en": "1 villager has been killed by raiders!",
-  "th": "ชาวบ้าน 1 คนถูกโจรฆ่า!"
+  "th": "ชาวบ้านถูกโจรฆ่า!"
  },
  "Blurb_Death_Consolidated_Entry_Raider_C": {
   "en": "{0:N0} villagers have been killed by raiders!",
@@ -873,7 +873,7 @@
  },
  "Blurb_Death_Consolidated_Entry_Starvation": {
   "en": "1 villager has died of starvation!",
-  "th": "ชาวบ้าน 1 คนเสียชีวิตจากการอดอาหาร!"
+  "th": "ชาวบ้านเสียชีวิตจากการอดอาหาร!"
  },
  "Blurb_Death_Consolidated_Entry_Starvation_C": {
   "en": "{0:N0} villagers have died of starvation!",
@@ -881,7 +881,7 @@
  },
  "Blurb_Death_Consolidated_Entry_Wounds": {
   "en": "1 villager has succumbed to wounds from battle!",
-  "th": "ชาวบ้าน 1 คนเสียชีวิตจากบาดแผลจากการต่อสู้!"
+  "th": "ชาวบ้านเสียชีวิตจากบาดแผลจากการต่อสู้!"
  },
  "Blurb_Death_Consolidated_Entry_Wounds_C": {
   "en": "{0:N0} villagers have succumbed to wounds from battle!",
@@ -1053,7 +1053,7 @@
  },
  "Blurb_Disease_Added_Title": {
   "en": "A villager is sick!",
-  "th": "ชาวบ้าน 1 คนล้มป่วย!"
+  "th": "ชาวบ้านล้มป่วย!"
  },
  "Blurb_Disease_Added_Title_C": {
   "en": "{0} villagers are sick!",
@@ -1077,7 +1077,7 @@
  },
  "Blurb_Disease_Cured_Title": {
   "en": "A villager has been cured!",
-  "th": "ชาวบ้าน 1 คนหายป่วยแล้ว!"
+  "th": "ชาวบ้านหายป่วยแล้ว!"
  },
  "Blurb_Disease_Cured_Title_C": {
   "en": "{0:N0} villagers have been cured!",
@@ -1097,7 +1097,7 @@
  },
  "Blurb_DogBorn_Desc01": {
   "en": "A new puppy was born and was added to your kennel!",
-  "th": "ลูกสุนัขเกิดใหม่ 1 ตัวถูกเพิ่มเข้าคอกสุนัขแล้ว!"
+  "th": "ลูกสุนัขเกิดใหม่ถูกเพิ่มเข้าคอกสุนัขแล้ว!"
  },
  "Blurb_DogBorn_Desc01_C": {
   "en": "{0:N0} new puppies were born and added to your kennel!",
@@ -1113,7 +1113,7 @@
  },
  "Blurb_DogCombat_Desc01": {
   "en": "A Dog was viciously killed in combat!",
-  "th": "สุนัข 1 ตัวถูกฆ่าอย่างโหดร้ายในการต่อสู้!"
+  "th": "สุนัขถูกฆ่าอย่างโหดร้ายในการต่อสู้!"
  },
  "Blurb_DogCombat_Desc01_C": {
   "en": "{0:N0} Dogs have been viciously killed in combat!",
@@ -1129,7 +1129,7 @@
  },
  "Blurb_DogDead_Desc01": {
   "en": "A Dog has died due to poor kennel conditions.",
-  "th": "สุนัข 1 ตัวเสียชีวิตเนื่องจากสภาพคอกสุนัขที่ย่ำแย่"
+  "th": "สุนัขเสียชีวิตเนื่องจากสภาพคอกสุนัขที่ย่ำแย่"
  },
  "Blurb_DogDead_Desc01_C": {
   "en": "{0:N0} Dogs have died due to poor kennel conditions.",
@@ -1297,7 +1297,7 @@
  },
  "Blurb_LivestockAnimalBorn_Desc01": {
   "en": "A new animal was born to one of your herds!",
-  "th": "มีสัตว์เกิดใหม่ 1 ตัวในฝูงปศุสัตว์!"
+  "th": "มีสัตว์เกิดใหม่ในฝูงปศุสัตว์!"
  },
  "Blurb_LivestockAnimalBorn_Desc01_C": {
   "en": "{0:N0} new animals were born in your livestock herds!",
@@ -1313,7 +1313,7 @@
  },
  "Blurb_LivestockAnimalCombat_Desc01": {
   "en": "A Livestock Animal was viciously killed in combat!",
-  "th": "ปศุสัตว์ 1 ตัวถูกฆ่าอย่างโหดร้ายในการต่อสู้!"
+  "th": "ปศุสัตว์ถูกฆ่าอย่างโหดร้ายในการต่อสู้!"
  },
  "Blurb_LivestockAnimalCombat_Desc01_C": {
   "en": "{0:N0} Livestock Animals have been viciously killed in combat!",
@@ -1329,7 +1329,7 @@
  },
  "Blurb_LivestockAnimalDead_Desc01": {
   "en": "A Livestock Animal has died due to poor herd health.",
-  "th": "ปศุสัตว์ 1 ตัวเสียชีวิตเนื่องจากสุขภาพฝูงที่ย่ำแย่"
+  "th": "ปศุสัตว์เสียชีวิตเนื่องจากสุขภาพฝูงที่ย่ำแย่"
  },
  "Blurb_LivestockAnimalDead_Desc01_C": {
   "en": "{0:N0} Livestock Animals have died due to poor herd health.",
@@ -1361,7 +1361,7 @@
  },
  "Blurb_LowFood_Desc01": {
   "en": "Your villagers will soon face starvation unless food supplies are increased! Forage or build additional hunter and fisher cabins to quickly boost supply. Or build more farms to increase yearly food supplies.",
-  "th": "ชาวบ้านจะเผชิญการอดอาหารในไม่ช้า หากไม่เพิ่มปริมาณอาหาร! เก็บของป่าหรือสร้างกระท่อมนายพรานและกระท่อมชาวประมงเพิ่มเติมเพื่อเพิ่มอาหารอย่างรวดเร็ว หรือสร้างฟาร์มเพิ่มเพื่อเพิ่มอาหารรายปี"
+  "th": "ชาวบ้านจะเผชิญการอดอาหารในไม่ช้า หากไม่เพิ่มปริมาณอาหาร! เก็บของป่าหรือสร้างกระท่อมนายพรานและกระท่อมประมงเพิ่มเติมเพื่อเพิ่มอาหารอย่างรวดเร็ว หรือสร้างฟาร์มเพิ่มเพื่อเพิ่มอาหารรายปี"
  },
  "Blurb_LowFood_Title": {
   "en": "Food Stocks are Low!",
@@ -1429,7 +1429,7 @@
  },
  "Blurb_NotEnoughLivestockFodderForWinter_Desc01": {
   "en": "A livestock building doesn't have enough fodder stocked up to last through the winter.",
-  "th": "อาคารปศุสัตว์ 1 แห่งมีอาหารสัตว์กักตุนไม่เพียงพอสำหรับฤดูหนาว"
+  "th": "อาคารปศุสัตว์มีอาหารสัตว์กักตุนไม่เพียงพอสำหรับฤดูหนาว"
  },
  "Blurb_NotEnoughLivestockFodderForWinter_Desc01_C": {
   "en": "{0:N0} livestock buildings don't have enough fodder stocked up to last through the winter.",
@@ -1445,7 +1445,7 @@
  },
  "Blurb_NotEnoughPetFood_Desc01": {
   "en": "A kennel doesn't have enough food stocked up!",
-  "th": "คอกสุนัข 1 แห่งมีอาหารกักตุนไม่เพียงพอ!"
+  "th": "คอกสุนัขมีอาหารกักตุนไม่เพียงพอ!"
  },
  "Blurb_NotEnoughPetFood_Desc01_C": {
   "en": "{0:N0} kennels don't have enough food stocked up!",
@@ -1537,7 +1537,7 @@
  },
  "Blurb_TooMuchWaste_Title": {
   "en": "A building has too much waste!",
-  "th": "สิ่งก่อสร้าง 1 แห่งมีของเสียมากเกินไป!"
+  "th": "อาคารมีของเสียสะสมมากเกินไป!"
  },
  "Blurb_TooMuchWaste_Title_C": {
   "en": "{0:N0} buildings have too much waste!",

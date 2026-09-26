@@ -209,7 +209,7 @@
  },
  "BuildingInfo_NeedsDisplay_Tooltip_Entertainment_Pub": {
   "en": "\nAlso, if this <b>Pub</b> runs out of <b>Beer</b> for more than <b>{0}</b> day(s), it will stop generating entertainment value. Keep producing beer and keep your patrons happy!",
-  "th": "\nนอกจากนี้ หาก<b>ผับ</b>นี้มี<b>เบียร์</b>ไม่พอเป็นเวลานานกว่า <b>{0}</b> วัน จะหยุดสร้างค่าความบันเทิง ผลิตเบียร์ต่อไปเพื่อให้ลูกค้ามีความสุข!"
+  "th": "\nนอกจากนี้ หาก<b>ร้านเหล้า</b>นี้มี<b>เบียร์</b>ไม่พอเป็นเวลานานกว่า <b>{0}</b> วัน จะหยุดสร้างค่าความบันเทิง ผลิตเบียร์ต่อไปเพื่อให้ลูกค้ามีความสุข!"
  },
  "BuildingInfo_NeedsDisplay_Tooltip_Firewood": {
   "en": "Firewood: {0:N0}/{1:N0}\n\nFirewood is used to keep villagers warm when indoors during cold weather. A healthy supply is recommended to get through the winter.",
@@ -2241,7 +2241,7 @@
  },
  "ResourcesWindow_Description_healthyCarcasses": {
   "en": "Healthy Carcasses",
-  "th": "ซากสัตว์แข็งแรง"
+  "th": "ซากสัตว์สมบูรณ์"
  },
  "ResourcesWindow_Description_heavyTools": {
   "en": "Heavy Tools",
@@ -2333,7 +2333,7 @@
  },
  "ResourcesWindow_Description_simpleWeapons": {
   "en": "Crude Weapons",
-  "th": "อาวุธคุณภาพต่ำ"
+  "th": "อาวุธพื้นฐาน"
  },
  "ResourcesWindow_Description_smallCarcasses": {
   "en": "Small Carcasses",
@@ -2369,7 +2369,7 @@
  },
  "ResourcesWindow_Description_unhealthyCarcasses": {
   "en": "Unhealthy Carcasses",
-  "th": "ซากสัตว์อ่อนแอ"
+  "th": "ซากสัตว์ไม่สมบูรณ์"
  },
  "ResourcesWindow_Description_villagers": {
   "en": "Villagers",
@@ -3849,7 +3849,7 @@
  },
  "UITriggeredImmigrationEventWindow_WindowText_Custom_00": {
   "en": "More people are on their way to join your settlement. (Custom 00)",
-  "th": "มีผู้คนกำลังเดินทางมาเข้าร่วมถิ่นฐาน (กำหนดเอง 00)"
+  "th": "มีผู้คนกำลังเดินทางมาเข้าร่วมถิ่นฐาน"
  },
  "UITriggeredImmigrationEventWindow_WindowText_Custom_01": {
   "en": "A bustling market would help generate gold and attract new settlers to our growing town. Markets stock houses and generate gold based on the number of houses in their work area.",
@@ -3865,31 +3865,31 @@
  },
  "UITriggeredImmigrationEventWindow_WindowText_Custom_04": {
   "en": "More people are on their way to join your settlement. (Custom 04)",
-  "th": "มีผู้คนกำลังเดินทางมาเข้าร่วมถิ่นฐาน (กำหนดเอง 04)"
+  "th": "มีผู้คนกำลังเดินทางมาเข้าร่วมถิ่นฐาน"
  },
  "UITriggeredImmigrationEventWindow_WindowText_Custom_05": {
   "en": "More people are on their way to join your settlement. (Custom 05)",
-  "th": "มีผู้คนกำลังเดินทางมาเข้าร่วมถิ่นฐาน (กำหนดเอง 05)"
+  "th": "มีผู้คนกำลังเดินทางมาเข้าร่วมถิ่นฐาน"
  },
  "UITriggeredImmigrationEventWindow_WindowText_Custom_06": {
   "en": "More people are on their way to join your settlement. (Custom 06)",
-  "th": "มีผู้คนกำลังเดินทางมาเข้าร่วมถิ่นฐาน (กำหนดเอง 06)"
+  "th": "มีผู้คนกำลังเดินทางมาเข้าร่วมถิ่นฐาน"
  },
  "UITriggeredImmigrationEventWindow_WindowText_Custom_07": {
   "en": "More people are on their way to join your settlement. (Custom 07)",
-  "th": "มีผู้คนกำลังเดินทางมาเข้าร่วมถิ่นฐาน (กำหนดเอง 07)"
+  "th": "มีผู้คนกำลังเดินทางมาเข้าร่วมถิ่นฐาน"
  },
  "UITriggeredImmigrationEventWindow_WindowText_Custom_08": {
   "en": "More people are on their way to join your settlement. (Custom 08)",
-  "th": "มีผู้คนกำลังเดินทางมาเข้าร่วมถิ่นฐาน (กำหนดเอง 08)"
+  "th": "มีผู้คนกำลังเดินทางมาเข้าร่วมถิ่นฐาน"
  },
  "UITriggeredImmigrationEventWindow_WindowText_Custom_09": {
   "en": "More people are on their way to join your settlement. (Custom 09)",
-  "th": "มีผู้คนกำลังเดินทางมาเข้าร่วมถิ่นฐาน (กำหนดเอง 09)"
+  "th": "มีผู้คนกำลังเดินทางมาเข้าร่วมถิ่นฐาน"
  },
  "UITriggeredImmigrationEventWindow_WindowText_Custom_10": {
   "en": "More people are on their way to join your settlement. (Custom 10)",
-  "th": "มีผู้คนกำลังเดินทางมาเข้าร่วมถิ่นฐาน (กำหนดเอง 10)"
+  "th": "มีผู้คนกำลังเดินทางมาเข้าร่วมถิ่นฐาน"
  },
  "UITriggeredImmigrationEventWindow_WindowText_FoodOnly": {
   "en": "More people await word to join your settlement. Amass a {0} month supply of food to attract them.",

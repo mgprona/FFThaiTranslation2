@@ -193,7 +193,7 @@
  },
  "ResourceInfo_Description_Cow": {
   "en": "Cows became domesticated as a reliable source of nutrient-rich milk and meat. Provides meat, hides, and tallow if slaughtered at the barn.",
-  "th": "วัวถูกนำมาเลี้ยงเป็นปศุสัตว์เพื่อเป็นแหล่งที่เชื่อถือได้ของน้ำนมและเนื้อสัตว์ที่อุดมด้วยสารอาหาร ให้เนื้อสัตว์ หนังสัตว์ และไขมันสัตว์เมื่อเชือดที่โรงนา"
+  "th": "วัวถูกนำมาเลี้ยงเป็นปศุสัตว์เพื่อเป็นแหล่งที่เชื่อถือได้ของน้ำนมและเนื้อสัตว์ที่อุดมด้วยสารอาหาร ให้เนื้อสัตว์ หนังสัตว์ และไขมันสัตว์เมื่อเชือดที่โรงวัว"
  },
  "ResourceInfo_Description_Crossbow": {
   "en": "A crossbow used for hunting animals and defending the town.",
@@ -301,7 +301,7 @@
  },
  "ResourceInfo_Description_Goat": {
   "en": "Goats became domesticated as a hardy source of nutrient-rich milk and meat. Provides meat, hides, and tallow if slaughtered at the goat barn.",
-  "th": "แพะถูกนำมาเลี้ยงเป็นปศุสัตว์ที่ทนทานและเป็นแหล่งน้ำนมและเนื้อสัตว์ที่อุดมด้วยสารอาหาร ให้เนื้อสัตว์ หนังสัตว์ และไขมันสัตว์เมื่อเชือดที่โรงนาแพะ"
+  "th": "แพะถูกนำมาเลี้ยงเป็นปศุสัตว์ที่ทนทานและเป็นแหล่งน้ำนมและเนื้อสัตว์ที่อุดมด้วยสารอาหาร ให้เนื้อสัตว์ หนังสัตว์ และไขมันสัตว์เมื่อเชือดที่โรงแพะ"
  },
  "ResourceInfo_Description_Gold": {
   "en": "A gathered supply of gold ore.",
@@ -549,7 +549,7 @@
  },
  "ResourceInfo_Description_SimpleWeapon": {
   "en": "A crude weapon, but better than nothing.",
-  "th": "อาวุธทำหยาบๆ แต่ยังดีกว่าไม่มีเลย"
+  "th": "อาวุธพื้นฐาน แต่ยังดีกว่าไม่มีเลย"
  },
  "ResourceInfo_Description_SmallCarcass": {
   "en": "Carcass of a small animal.",
@@ -1189,7 +1189,7 @@
  },
  "ResourceInfo_Title_SimpleWeapon": {
   "en": "Crude Weapons",
-  "th": "อาวุธคุณภาพต่ำ"
+  "th": "อาวุธพื้นฐาน"
  },
  "ResourceInfo_Title_SmallCarcass": {
   "en": "Small Carcass",

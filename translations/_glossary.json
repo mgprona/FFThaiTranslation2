@@ -1,7 +1,7 @@
 {
-  "version": 9,
+  "version": 10,
   "status": "locked",
-  "comment": "v9 2026-09-26: เพิ่ม Fishing Shack=กระท่อมประมง, Frontier=ชายแดน (1.0.1 drift cleanup) — v8 2026-09-19: canonicalize Waste/Poop=ของเสีย vs Manure=มูลสัตว์ + คำ Villagers — v7 เกษตร/สมาคม; v6 ทหาร/UI; v5 items; v1 corpus",
+  "comment": "v10 2026-09-26: audit v1.0.2 — Armory=โรงทำชุดเกราะ/Arsenal=โรงงานชุดเกราะ, Canning=การถนอมอาหาร, Pub=ร้านเหล้า, Horseman=ทหารม้า, Carcass=ซากสัตว์สมบูรณ์/ไม่สมบูรณ์, Simple/Crude Weapon=อาวุธพื้นฐาน, Glass Recycling/Beacon of Culture + ชื่อ achievements — v9 2026-09-26: เพิ่ม Fishing Shack=กระท่อมประมง, Frontier=ชายแดน (1.0.1 drift cleanup) — v8 2026-09-19: canonicalize Waste/Poop=ของเสีย vs Manure=มูลสัตว์ + คำ Villagers — v7 เกษตร/สมาคม; v6 ทหาร/UI; v5 items; v1 corpus",
   "vocabulary": [
     {
       "en": "Town Center",
@@ -675,8 +675,14 @@
       "note": "ปิด defer เดิม"
     },
     {
+      "en": "Horseman",
+      "th": "ทหารม้า",
+      "note": "ทหารม้า (เอกพจน์) — audit v1.0.2: เลิกใช้ 'พลขี่ม้า'; Raider = ทหารม้าโจร"
+    },
+    {
       "en": "Horsemen",
-      "th": "พลขี่ม้า"
+      "th": "ทหารม้า",
+      "note": "พหูพจน์ใช้รูปเดียว (Cavalry = ทหารม้า)"
     },
     {
       "en": "Lancers",
@@ -1375,6 +1381,105 @@
       "en": "Frontier",
       "th": "ชายแดน",
       "note": "generic — ชื่อ achievement ใช้ตามนี้; Farthest Frontier = ชื่อเกม (proper noun)"
+    },
+    {
+      "en": "Armory",
+      "th": "โรงทำชุดเกราะ",
+      "note": "ผลิตเฉพาะเกราะ (โล่/Hauberk/Platemail) ไม่ผลิตอาวุธ — audit v1.0.2; Arsenal = โรงงานชุดเกราะ"
+    },
+    {
+      "en": "Arsenal",
+      "th": "โรงงานชุดเกราะ",
+      "note": "Tier 2 ของ Armory — เลิกใช้ 'คลังแสง'"
+    },
+    {
+      "en": "Arms Production",
+      "th": "การผลิตชุดเกราะ",
+      "note": "Tech099 — เกราะ ไม่ใช่อาวุธ"
+    },
+    {
+      "en": "Canning",
+      "th": "การถนอมอาหาร",
+      "note": "Tech081 — ถนอมด้วย Glassware/โหลแก้ว; ห้ามใช้ 'กระป๋อง'"
+    },
+    {
+      "en": "Pub",
+      "th": "ร้านเหล้า",
+      "note": "อาคาร — เลิกใช้ 'ผับ'; อาชีพ Publican = เจ้าของร้านเหล้า"
+    },
+    {
+      "en": "Publican",
+      "th": "เจ้าของร้านเหล้า"
+    },
+    {
+      "en": "Foundryman",
+      "th": "ช่างหล่อโลหะ",
+      "note": "อาชีพประจำโรงหล่อ (Foundry = โรงหล่อ)"
+    },
+    {
+      "en": "Healthy Carcass",
+      "th": "ซากสัตว์สมบูรณ์",
+      "note": "audit v1.0.2 — ห้ามใช้ 'แข็งแรง' กับซาก"
+    },
+    {
+      "en": "Unhealthy Carcass",
+      "th": "ซากสัตว์ไม่สมบูรณ์",
+      "note": "แยกจาก Sickly Carcass = ซากสัตว์ป่วย (มีอยู่แล้ว)"
+    },
+    {
+      "en": "Simple Weapon",
+      "th": "อาวุธพื้นฐาน",
+      "note": "key non-I2 ภายใน; ตรงกับ I2 'Crude Weapon(s)'"
+    },
+    {
+      "en": "Crude Weapon",
+      "th": "อาวุธพื้นฐาน",
+      "note": "audit v1.0.2 — unify 'อาวุธคุณภาพต่ำ'/'อาวุธทำหยาบ ๆ'"
+    },
+    {
+      "en": "Glass Recycling",
+      "th": "การนำแก้วกลับมาใช้ใหม่",
+      "note": "Tech067 — เลี่ยงศัพท์ 'รีไซเคิล'"
+    },
+    {
+      "en": "Beacon of Culture",
+      "th": "ประทีปแห่งวัฒนธรรม",
+      "note": "Tech075 (Civic Monument)"
+    },
+    {
+      "en": "Fishing Dock",
+      "th": "ท่าประมง",
+      "note": "Fishing Shack = กระท่อมประมง"
+    },
+    {
+      "en": "Cry Wolf",
+      "th": "หมาป่ามาแล้ว!",
+      "note": "achievement — ล้อเด็กเลี้ยงแกะ"
+    },
+    {
+      "en": "Most Dangerous Game",
+      "th": "เหยื่อที่อันตรายที่สุด",
+      "note": "achievement — Game = สัตว์ล่า/เหยื่อ"
+    },
+    {
+      "en": "Conscientious Diet",
+      "th": "มังสวิรัติเคร่งครัด",
+      "note": "achievement"
+    },
+    {
+      "en": "Bearly Tried",
+      "th": "เรื่องหมี ๆ",
+      "note": "achievement — มุก Bear/Barely"
+    },
+    {
+      "en": "Barely a Scratch",
+      "th": "แค่แผลถลอก",
+      "note": "achievement — มุก Monty Python 'just a scratch'"
+    },
+    {
+      "en": "Pyrrhic Victory",
+      "th": "ชัยชนะที่แลกด้วยความสูญเสียใหญ่หลวง",
+      "note": "แบนเนอร์จบการบุก — เลี่ยงทับศัพท์ 'ไพร์ริก'"
     }
   ],
   "proper_nouns": [
@@ -1491,6 +1596,150 @@
       "good": "ที่ทำการเมือง",
       "auto": true,
       "note": "แทนคำชั่วคราวจาก dev fixture; ปลอดภัยเพราะไม่มีคำประสมที่มี substring นี้"
+    },
+    {
+      "bad": "คลังอาวุธ",
+      "good": "โรงทำชุดเกราะ",
+      "auto": true,
+      "note": "audit v1.0.2 — Armory"
+    },
+    {
+      "bad": "คลังแสง",
+      "good": "โรงงานชุดเกราะ",
+      "auto": true,
+      "note": "audit v1.0.2 — Arsenal Tier 2"
+    },
+    {
+      "bad": "การผลิตอาวุธ",
+      "good": "การผลิตชุดเกราะ",
+      "auto": true,
+      "note": "audit v1.0.2 — Arms Production"
+    },
+    {
+      "bad": "การทำอาหารกระป๋อง",
+      "good": "การถนอมอาหาร",
+      "auto": true,
+      "note": "audit v1.0.2 — Canning"
+    },
+    {
+      "bad": "ผับ",
+      "good": "ร้านเหล้า",
+      "auto": true,
+      "note": "audit v1.0.2 — Pub/Publican"
+    },
+    {
+      "bad": "ช่างหลอมโลหะ",
+      "good": "ช่างหล่อโลหะ",
+      "auto": true,
+      "note": "audit v1.0.2 — Foundryman drift"
+    },
+    {
+      "bad": "พลขี่ม้า",
+      "good": "ทหารม้า",
+      "auto": true,
+      "note": "audit v1.0.2 — Horseman"
+    },
+    {
+      "bad": "ซากสัตว์แข็งแรง",
+      "good": "ซากสัตว์สมบูรณ์",
+      "auto": true,
+      "note": "audit v1.0.2 — Healthy Carcass"
+    },
+    {
+      "bad": "ซากสัตว์อ่อนแอ",
+      "good": "ซากสัตว์ไม่สมบูรณ์",
+      "auto": true,
+      "note": "audit v1.0.2 — Unhealthy Carcass"
+    },
+    {
+      "bad": "อาวุธคุณภาพต่ำ",
+      "good": "อาวุธพื้นฐาน",
+      "auto": true,
+      "note": "audit v1.0.2 — Crude/Simple Weapon"
+    },
+    {
+      "bad": "อาวุธทำหยาบๆ",
+      "good": "อาวุธพื้นฐาน",
+      "auto": true,
+      "note": "audit v1.0.2"
+    },
+    {
+      "bad": "อาวุธหยาบ ๆ",
+      "good": "อาวุธพื้นฐาน",
+      "auto": true,
+      "note": "audit v1.0.2"
+    },
+    {
+      "bad": "ท่าเรือประมง",
+      "good": "ท่าประมง",
+      "auto": true,
+      "note": "audit v1.0.2 — Fishing Dock"
+    },
+    {
+      "bad": "กระท่อมชาวประมง",
+      "good": "กระท่อมประมง",
+      "auto": true,
+      "note": "audit v1.0.2 — Fishing Shack"
+    },
+    {
+      "bad": "โรงนาแพะ",
+      "good": "โรงแพะ",
+      "auto": true,
+      "note": "audit v1.0.2 — Goat Barn; ต้องมาก่อน 'โรงนา'"
+    },
+    {
+      "bad": "โรงนา",
+      "good": "โรงวัว",
+      "auto": true,
+      "note": "audit v1.0.2 — Barn; อยู่อันดับท้ายสุดของกลุ่มโรงนา"
+    },
+    {
+      "bad": "ร้องหมาป่า",
+      "good": "หมาป่ามาแล้ว!",
+      "auto": true,
+      "note": "audit v1.0.2 — Cry Wolf"
+    },
+    {
+      "bad": "เกมอันตรายที่สุด",
+      "good": "เหยื่อที่อันตรายที่สุด",
+      "auto": true,
+      "note": "audit v1.0.2 — Most Dangerous Game"
+    },
+    {
+      "bad": "โภชนาการอย่างมีสำนึก",
+      "good": "มังสวิรัติเคร่งครัด",
+      "auto": true,
+      "note": "audit v1.0.2 — Conscientious Diet"
+    },
+    {
+      "bad": "แค่ลองหมี",
+      "good": "เรื่องหมี ๆ",
+      "auto": true,
+      "note": "audit v1.0.2 — Bearly Tried"
+    },
+    {
+      "bad": "แทบไม่มีรอยข่วน",
+      "good": "แค่แผลถลอก",
+      "auto": true,
+      "note": "audit v1.0.2 — Barely a Scratch"
+    },
+    {
+      "bad": "ชัยชนะแบบไพร์ริก",
+      "good": "ชัยชนะที่แลกด้วยความสูญเสียใหญ่หลวง",
+      "auto": true,
+      "note": "audit v1.0.2 — Pyrrhic Victory"
+    },
+    {
+      "bad": "การรีไซเคิลแก้ว",
+      "good": "การนำแก้วกลับมาใช้ใหม่",
+      "auto": true,
+      "note": "audit v1.0.2 — Glass Recycling"
+    },
+    {
+      "bad": "ประภาคารวัฒนธรรม",
+      "good": "ประทีปแห่งวัฒนธรรม",
+      "auto": true,
+      "note": "audit v1.0.2 — Beacon of Culture"
     }
   ],
   "forbidden_fixes": [

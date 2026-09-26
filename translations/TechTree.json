@@ -121,7 +121,7 @@
  },
  "TechTree_DescriptionOverride_094": {
   "en": "Armory can upgrade to Arsenal",
-  "th": "คลังอาวุธอัปเกรดเป็นคลังแสงได้"
+  "th": "โรงทำชุดเกราะอัปเกรดเป็นโรงงานชุดเกราะได้"
  },
  "TechTree_DescriptionOverride_095": {
   "en": "Blacksmith Forge can upgrade to Blacksmith Workshop",
@@ -141,7 +141,7 @@
  },
  "TechTree_DescriptionOverride_099": {
   "en": "Unlock Armory",
-  "th": "ปลดล็อกคลังอาวุธ"
+  "th": "ปลดล็อกโรงทำชุดเกราะ"
  },
  "TechTree_DescriptionOverride_100": {
   "en": "Unlock Blacksmith Forge",
@@ -505,7 +505,7 @@
  },
  "TechTree_Tech067": {
   "en": "Glass Recycling",
-  "th": "การรีไซเคิลแก้ว"
+  "th": "การนำแก้วกลับมาใช้ใหม่"
  },
  "TechTree_Tech068": {
   "en": "Border Policies",
@@ -537,7 +537,7 @@
  },
  "TechTree_Tech075": {
   "en": "Beacon of Culture",
-  "th": "ประภาคารวัฒนธรรม"
+  "th": "ประทีปแห่งวัฒนธรรม"
  },
  "TechTree_Tech076": {
   "en": "Gates of Valor",
@@ -561,7 +561,7 @@
  },
  "TechTree_Tech081": {
   "en": "Canning",
-  "th": "การทำอาหารกระป๋อง"
+  "th": "การถนอมอาหาร"
  },
  "TechTree_Tech082": {
   "en": "Blast Furnace",
@@ -633,7 +633,7 @@
  },
  "TechTree_Tech099": {
   "en": "Arms Production",
-  "th": "การผลิตอาวุธ"
+  "th": "การผลิตชุดเกราะ"
  },
  "TechTree_Tech100": {
   "en": "Smithing",
