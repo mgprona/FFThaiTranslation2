@@ -66,6 +66,14 @@ def expected_resource_count(csproj_text: str):
     return len(m.group(1).split())
 
 
+def read_build_log(path: Path) -> str:
+    """อ่าน build log — PS 5.1 Tee-Object เขียน UTF-16LE ต้องถอด BOM ก่อน"""
+    raw = path.read_bytes()
+    if raw[:2] in (b"\xff\xfe", b"\xfe\xff"):
+        return raw.decode("utf-16")
+    return raw.decode("utf-8", errors="replace")
+
+
 def versions_consistent(csproj_text: str, plugin_text: str):
     got = {
         "csproj": parse_csproj_version(csproj_text),
@@ -173,6 +181,15 @@ def run_self_test() -> bool:
     print(f"[G6-selftest] resource count parse: {'PASS' if resources_ok else 'FAIL'}")
     all_ok &= resources_ok
 
+    log = ROOT / "dump" / "_selftest_build.log"
+    log.write_bytes("[G-03] build completeness OK (13 resource(s))".encode("utf-16"))
+    log_ok = "[G-03] build completeness OK (13 resource(s))" in read_build_log(log)
+    log.write_bytes("[G-03] build completeness OK (13 resource(s))".encode("utf-8"))
+    log_ok &= "[G-03] build completeness OK (13 resource(s))" in read_build_log(log)
+    print(f"[G6-selftest] build log UTF-16/UTF-8: {'PASS' if log_ok else 'FAIL'}")
+    all_ok &= log_ok
+    log.unlink()
+
     return all_ok
 
 
@@ -204,7 +221,7 @@ def main():
     resources = expected_resource_count(csproj_text)
 
     if args.build_output:
-        build_out = args.build_output.read_text(encoding="utf-8", errors="replace")
+        build_out = read_build_log(args.build_output)
         record("G1 build-output (given)", True, str(args.build_output))
     else:
         proc = run(["dotnet", "build", "-c", "Release"])
