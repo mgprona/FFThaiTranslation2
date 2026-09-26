@@ -1,7 +1,8 @@
 # ARCHITECTURE — FFThaiTranslation2
 
-**สถานะ:** APPROVED (2026-09-19)
-**อ้างอิง:** `BEHAVIOR_SPEC.md` (B-01..B-104, G-01..G-06)
+**สถานะ:** UPDATED (2026-09-23) — Typography เปลี่ยนเป็น cluster pipeline
+(ดีไซน์: `doc/2026-09-21-font-cluster-overhaul-design.md`; pipeline: `FONT_PIPELINE.md`)
+**อ้างอิง:** `BEHAVIOR_SPEC.md` (B-01..B-104, G-01..G-06) — B-59..B-70 (PUA-27 rule engine) ถูกแทนด้วย cluster encoder
 **หลักการ:** modules ชัดเจน + เจ้าของ state คนเดียว + reflection จำกัดจุด + QA รวมในโครงสร้าง — **ไม่มี DI container / interface เพื่อความสวย** (interface ใช้เฉพาะรอยต่อที่พิสูจน์ได้ว่าจำเป็น)
 
 ---
@@ -32,8 +33,9 @@ src/
 │   ├── TranslationStore.cs       โหลด/ถือข้อมูล 2 ชั้น + lookup (B-02, B-22, B-78)
 │   └── LanguageState.cs          เจ้าของ CurrentLanguage handle + cache IsThai (B-29/B-50)
 ├── Typography/
-│   ├── ThaiTextShaper.cs         PURE PUA shaper — portable C# (ห้ามอ้าง Unity/ML) (B-59..B-70)
-│   └── FontService.cs            แตกฟอนต์ + TMP fallback + late-font guard (B-51..B-58, G-02)
+│   ├── ThaiClusterEncoder.cs     PURE longest-match ไทย → PUA (ห้ามอ้าง Unity/ML) — แทน ThaiTextShaper (B-59..B-70)
+│   ├── ClusterMap.cs             โหลด `cluster_map.json` (embedded, generated) → Map + MaxKeyLength
+│   └── FontService.cs            แตก 10 ฟอนต์ + TMP fallback + weight tables + late-font guard (B-51..B-58, G-02)
 ├── Localization/
 │   ├── I2Injector.cs             coroutine: readiness → stability → inject → watcher (B-03..B-30)
 │   └── MissingTermDumper.cs      dump missing keys + exclusions (B-79..B-82)
@@ -41,7 +43,7 @@ src/
 │   └── LanguageToggle.cs         สร้าง/ซิงก์ toggle ไทย + dropdown handling (B-38..B-49)
 └── Patches/
     ├── PatchRegistrar.cs         resolve target ผ่าน GameBridge + ติดตั้งแบบ guard (B-38)
-    ├── TmpTextPatch.cs           postfix: non-I2 + [EN?] + shaper (B-71..B-77)
+    ├── TmpTextPatch.cs           postfix: non-I2 + [EN?] + cluster encoder (B-71..B-77)
     ├── SettingsPanelPatch.cs     postfix: SetInitialState / SetLanguageToggles (B-40..B-43, B-49)
     └── LanguageDropdownPatch.cs  postfix: SetLanguageDropdown.OnValueChanged (B-39)
 ```
@@ -54,13 +56,15 @@ Patches ──> Typography, Core (รวม TranslationStore), Ui (LanguageToggl
 Ui ──> Core
 Localization ──> Core
 Typography/FontService ──> Core (ModLog) + Unity
+Typography/ClusterMap ──> Core (ModLog) + Newtonsoft.Json (MelonLoader มีให้) + System.Reflection
+ThaiClusterEncoder ──> System.Text เท่านั้น (portable — ใช้ร่วมกับ parity harness)
 Core/GameBridge ──> (ไม่มี dependency ในโปรเจกต์ — reflection ล้วน)
-ThaiTextShaper ──> System.Text เท่านั้น (portable — ใช้ร่วมกับ parity harness)
 ```
 
 **กฎเหล็ก:**
 - Module ห้ามอ้าง `Plugin` (ห้าม callback กลับ)
-- `ThaiTextShaper` ห้ามอ้าง Unity/MelonLoader/Harmony — เพื่อให้คอมไพล์เข้า net10 harness ได้ตรงๆ
+- `ThaiClusterEncoder` ห้ามอ้าง Unity/MelonLoader/Harmony/Newtonsoft — เพื่อให้คอมไพล์เข้า net10 harness ได้ตรงๆ (parity gate G2′ ข)
+- `ClusterMap` เป็นจุดเดียวที่อ่าน `cluster_map.json` (generated — ห้ามแก้มือ) + แปลง "E000" hex → char จริงก่อนส่งเข้า encoder
 - `GameBridge` เป็นจุดเดียวที่ใช้ `AccessTools.TypeByName`/reflection กับ type ของเกม (ยกเว้น `PatchRegistrar` ที่ขอ target จาก GameBridge) — patch target ที่หาไม่เจอ = log แล้วข้าม (degrade ไม่ crash, B-30/B-38)
 
 ## 4. State ownership (แก้ปัญหา static กระจายของ mod #1)
@@ -72,8 +76,9 @@ ThaiTextShaper ──> System.Text เท่านั้น (portable — ใช
 | MelonPreferences entry + SettingsManager sync | `PreferencesStore` | Injector (apply), Toggle (save) |
 | `_injectRunning`, `_injectedTermTotal`, timers, stability loop | `I2Injector` | Plugin (ผ่าน API เท่านั้น) |
 | toggle ไทย + native field list | `LanguageToggle` | SettingsPanelPatch |
-| cached font path, late-font registry | `FontService` | Plugin |
-| `[EN?]` seen-set | `TmpTextPatch` (private) | — |
+| `_assets` (10 TMP asset), `_regular`, `_cacheDir`, late-font scan | `FontService` | Plugin |
+| `Map` (string→PUA char), `MaxKeyLength` | `ClusterMap` | TmpTextPatch |
+| `_encodedGroups`, `_unmapped`, `[EN?]` seen-set | `TmpTextPatch` (private) | Plugin (อ่านผ่าน property สำหรับ log) |
 
 **ห้าม:** มี static flag ซ้ำซ้อนระหว่าง module; ทุก state ที่แชร์ต้องมีเจ้าของเดียวตามตารางนี้
 
@@ -94,7 +99,8 @@ ThaiTextShaper ──> System.Text เท่านั้น (portable — ใช
 
 ```text
 OnInitializeMelon:
-  ModLog.Init → FontService.ExtractBundledFont → log version → TranslationStore.Load (ว่าง → bail ก่อน prefs/patches — B-01/B-84/B-103)
+  ModLog.Init → FontService.ExtractBundledFonts (10 ไฟล์) → ClusterMap.Load → log version
+  → TranslationStore.Load (ว่าง → bail ก่อน prefs/patches — B-01/B-84/B-103)
   → PreferencesStore.Setup (try/catch) → PatchRegistrar.ApplyAll
 
 OnSceneWasLoaded:
@@ -108,35 +114,38 @@ I2Injector coroutine:
 
 OnUpdate:
   I2Injector.Tick (5s): term growth → re-inject
-  FontService.Tick: ลงทะเบียน fallback ให้ฟอนต์ที่เกิดใหม่หลังรอบแรก (G-02)
+  FontService.Tick: ลงทะเบียน fallback + weight table ให้ฟอนต์ที่เกิดใหม่หลังรอบแรก (G-02)
+  หลัง 30s ครั้งเดียว: [CMP] encoded groups | unmapped (G5′)
 
 TMP text set (patch postfix):
-  LanguageState.IsThai? → TranslationStore.TryGetNonI2 → ThaiTextShaper.Adjust → set
+  LanguageState.IsThai? → TranslationStore.TryGetNonI2 → ThaiClusterEncoder.Encode → set
   ไม่มีไทย → [EN?] diagnostic (ครั้งเดียวต่อข้อความ)
-  มีไทยแต่ยังไม่ adjusted → shaper เขียนกลับ
+  มีไทยแต่ยังไม่ encoded → encoder เขียนกลับ (PUA แล้ว = IsEncoded → ข้าม)
 ```
 
 ## 8. QA ที่ฝังในสถาปัตยกรรม
 
 | Gate | ที่อยู่ | บังคับใช้ |
 |---|---|---|
-| Shaper parity (C#↔Python) | `tools/parity_check/` (C# harness — compile `ThaiTextShaper.cs` เข้า net10) + `tools/shaper_ref.py` (Python ref) + `tools/check_shaper_parity.py` (gate) | ทุก commit ที่แตะ shaper/font |
-| Build completeness (G-03) | csproj target ตรวจว่า `translations_by_key.json` + non-I2 + font มีจริง/ไม่ว่าง ก่อน embed | ทุก build |
+| Cluster geometric parity (G2′ ก) | `tools/check_cluster_parity.py` — composite ↔ HarfBuzz ทุก cluster × 10 น้ำหนัก | ทุก commit ที่แตะฟอนต์/cluster pipeline |
+| Encoder parity (G2′ ข) | `tools/parity_check/` (C# harness — compile `ThaiClusterEncoder.cs` เข้า net10) + `tools/check_encoder_parity.py` (Python ref) | ทุก commit ที่แตะ encoder/map/corpus |
+| Build completeness (G-03) | csproj target ตรวจ 13 resource (10 ฟอนต์ + cluster_map + by-key + non-I2) ก่อน embed | ทุก build |
 | Translation QA | `tools/check_translations.py` (blockers=0) + coverage tool | ทุก batch แปล / ก่อน commit translations |
-| Font pixel collision | `tools/check_font_collisions.py` (all-clean) | ทุกครั้งที่แก้ฟอนต์/profile |
-| Runtime smoke | checklist ใน `QA_GATES.md` + `tools/check_runtime_log.py` อ่าน `MelonLoader\Latest.log` ตรวจ log/จำนวน/ข้อความต้องห้าม | ทุก milestone |
-| Release gate | `tools/release_check.py` รวมทั้งหมด + hash deployed DLL | ก่อน tag/Workshop |
+| Font pixel collision (G4′) | `tools/check_font_collisions.py --weight all` (intra ±3px / cross HB-cap + 2px) | ทุกครั้งที่แก้ฟอนต์/cluster pipeline |
+| Runtime smoke (G5′) | checklist ใน `QA_GATES.md` + `tools/check_runtime_log.py` อ่าน `MelonLoader\Latest.log` (รวม `[CMP] … unmapped: 0`) | ทุก milestone |
+| Release gate (G6) | `tools/release_check.py` รวมทั้งหมด + hash deployed DLL | ก่อน tag/Workshop |
 
 ## 9. ADR (decisions)
 
-1. **Static modules ไม่ใช้ DI** — ขนาดโปรเจกต์ ~1,000 บรรทัด + Unity/Mono; DI เพิ่มต้นทุนไม่คืนทุน (จุดที่ต้องการทดสอบนอกเกมมีจุดเดียว: shaper ซึ่ง portable อยู่แล้ว)
+1. **Static modules ไม่ใช้ DI** — ขนาดโปรเจกต์ ~1,000 บรรทัด + Unity/Mono; DI เพิ่มต้นทุนไม่คืนทุน (จุดที่ต้องการทดสอบนอกเกมมีจุดเดียว: encoder ซึ่ง portable อยู่แล้ว)
 2. **Reflection กับ type เกม** — resilience ข้าม patch ของเกม (B-30/B-100) แม้ csproj reference `Assembly-CSharp.dll` ได้
 3. **Manual patch registration** — เลือก degrade ไม่ crash (B-38) และกัน auto-PatchAll ซ้ำ
 4. **Single-DLL + embedded resources** — ข้อกำหนด Workshop (B-83)
 5. **net472 + `MelonLoader\net35` reference** — ตาม mod #1 ที่รันจริง; ห้ามเดา net runtime ใหม่
-6. **ห้ามแก้ `ThaiTextShaper.cs` ให้พึ่ง Unity** — จะทำ parity harness พัง (G-06)
+6. **ห้ามแก้ `ThaiClusterEncoder.cs` ให้พึ่ง Unity** — จะทำ parity harness พัง (G-06/G2′ ข)
 7. **Version 3 จุดเท่านั้น** (csproj / MelonInfo / log) — ตาม B-88
-8. **ชื่อ log prefix คงเดิม** `[I2] [PREF] [LANG] [FONT] [DUMP] [EN?]` — เพื่อเทียบ log กับ mod #1 ได้ตรงๆ ตอน smoke/switchover
+8. **ชื่อ log prefix คงเดิม** `[I2] [PREF] [LANG] [FONT] [DUMP] [EN?]` + `[CMP]` (encoder) — เพื่อเทียบ log กับ mod #1 ได้ตรงๆ ตอน smoke/switchover
+9. **Bake cluster ที่ build time ไม่มี rule engine ใน runtime** — TMP ไม่มี shaping; composite ที่ HB คำนวณถูก bake ต่อน้ำหนัก + encoder longest-match; แลกกับ DLL ~3.07MB (ยอมรับ) เพื่อให้ตำแหน่ง mark แม่นตามเจตนาฟอนต์และพิสูจน์ด้วย G2′/G4′
 
 ## 10. Traceability (B → module)
 
@@ -145,7 +154,7 @@ TMP text set (patch postfix):
 | B-01..B-30 | I2Injector, GameBridge, TranslationStore, LanguageState |
 | B-31..B-50 | PreferencesStore, LanguageToggle, SettingsPanelPatch, LanguageDropdownPatch, GameBridge |
 | B-51..B-58 | FontService |
-| B-59..B-70 | ThaiTextShaper |
+| B-59..B-70 | **แทนที่**ด้วย cluster pipeline: ThaiClusterEncoder + ClusterMap (B-59/B-60 semantics = `HasThai`/`IsEncoded`/`Encode`; B-62..B-70 rule engine ลบทั้งชุด — ดีไซน์ `2026-09-21-font-cluster-overhaul-design.md`) |
 | B-71..B-78 | TmpTextPatch, TranslationStore, LanguageState |
 | B-79..B-82 | MissingTermDumper |
 | B-83..B-92 | csproj + RELEASE_PLAN + QA_GATES |
@@ -155,4 +164,4 @@ TMP text set (patch postfix):
 | G-03 | csproj build target |
 | G-04 | QA tools (นิยาม coverage เดียว) |
 | G-05 | TranslationStore + TRANSLATION_SYSTEM |
-| G-06 | ThaiTextShaper + parity harness |
+| G-06 | ThaiClusterEncoder + encoder parity harness (G2′ ข) + cluster parity (G2′ ก) |

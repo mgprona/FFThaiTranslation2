@@ -6,6 +6,6 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Include="..\..\src\Typography\ThaiTextShaper.cs" Link="ThaiTextShaper.cs" />
+    <Compile Include="..\..\src\Typography\ThaiClusterEncoder.cs" Link="ThaiClusterEncoder.cs" />
   </ItemGroup>
 </Project>

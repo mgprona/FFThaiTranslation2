@@ -10,35 +10,57 @@ using UnityEngine;
 
 namespace FFThaiTranslation2.Typography
 {
-    // แตกฟอนต์ embedded + TMP fallback + late-font guard (B-51..B-58, G-02)
+    // แตกฟอนต์ embedded 10 น้ำหนัก + TMP fallback + weight table + late-font guard (B-51..B-58, G-02)
     internal static class FontService
     {
-        private static string _cachedPath;
-        private static TMP_FontAsset _thaiFont;
+        private static readonly string[] Styles =
+        {
+            "Thin", "ExtraLight", "Light", "Regular", "Medium",
+            "SemiBold", "Bold", "ExtraBold", "Italic", "BoldItalic",
+        };
+
+        // slot 0..8 = fontWeightTable ของ FontWeight 100..900 (WeightTableIndex); ไม่มี Black → ExtraBold
+        private static readonly TMPro.FontWeight[] WeightSlots =
+        {
+            TMPro.FontWeight.Thin, TMPro.FontWeight.ExtraLight, TMPro.FontWeight.Light,
+            TMPro.FontWeight.Regular, TMPro.FontWeight.Medium, TMPro.FontWeight.SemiBold,
+            TMPro.FontWeight.Bold, TMPro.FontWeight.Heavy, TMPro.FontWeight.Black,
+        };
+        private static readonly string[] SlotStyles =
+            { "Thin", "ExtraLight", "Light", "Regular", "Medium", "SemiBold", "Bold", "ExtraBold", "ExtraBold" };
+        private static readonly string[] SlotItalicStyles =
+            { null, null, null, "Italic", null, null, "BoldItalic", null, null };
+
+        private static readonly Dictionary<string, TMP_FontAsset> _assets = new Dictionary<string, TMP_FontAsset>();
+        private static readonly FieldInfo WeightTableField = typeof(TMP_FontAsset).GetField(
+            "m_FontWeightTable", BindingFlags.NonPublic | BindingFlags.Instance);
+        private static TMP_FontAsset _regular;
+        private static string _cacheDir;
         private static bool _coroutineStarted;
+        private static bool _weightFailureLogged;
         private static float _nextLateScan;
 
-        public static void ExtractBundledFont() // B-51, C7: อิง Assembly.Location
+        public static void ExtractBundledFonts() // B-51, C7: อิง Assembly.Location
         {
             try
             {
                 string modDir = Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location);
-                string cacheDir = Path.Combine(modDir, "_FFThai2Cache");
-                Directory.CreateDirectory(cacheDir);
-                string dest = Path.Combine(cacheDir, "thai_font.ttf");
+                _cacheDir = Path.Combine(modDir, "_FFThai2Cache");
+                Directory.CreateDirectory(_cacheDir);
 
-                using (var stream = Assembly.GetExecutingAssembly().GetManifestResourceStream("FFThaiTranslation2.thai_font.ttf"))
+                int ready = 0;
+                foreach (string style in Styles)
                 {
-                    if (stream == null)
+                    string name = "Sarabun-" + style + "-thai.ttf";
+                    using (var stream = Assembly.GetExecutingAssembly().GetManifestResourceStream("FFThaiTranslation2.fonts." + name))
                     {
-                        ModLog.Font("Embedded font not found — OS fallbacks only"); // B-52
-                        return;
+                        if (stream == null) { ModLog.Error("[FONT] embedded asset missing: " + name); continue; }
+                        using (var fs = File.Create(Path.Combine(_cacheDir, name)))
+                            stream.CopyTo(fs);
+                        ready++;
                     }
-                    using (var fs = File.Create(dest))
-                        stream.CopyTo(fs);
                 }
-                _cachedPath = dest;
-                ModLog.Font("Extracted embedded Thai font to " + dest);
+                ModLog.Font($"Thai assets ready: {ready}");
             }
             catch (Exception e) { ModLog.Error("[FONT] Extract failed: " + e.Message); }
         }
@@ -53,39 +75,46 @@ namespace FFThaiTranslation2.Typography
         private static IEnumerator FixFontCoroutine()
         {
             yield return new WaitForSeconds(2f);
-            TMP_FontAsset font = null;
-            if (!string.IsNullOrEmpty(_cachedPath) && File.Exists(_cachedPath)) font = CreateFontFromFile(_cachedPath);
-            if (font == null) font = CreateFontFromFile(@"C:\Windows\Fonts\Garuda.ttf"); // B-55
-            if (font == null) font = CreateFontFromFile(@"C:\Windows\Fonts\tahoma.ttf");
-            if (font == null) font = CreateFontFromFile("/usr/share/fonts/truetype/tlwg/Garuda.ttf");
-            if (font == null) font = CreateFontFromFile("/usr/share/fonts/TTF/tahoma.ttf");
-            if (font == null) { ModLog.Font("No Thai font available"); yield break; }
-
-            font.name = "ThaiFallback"; // B-57
-            UnityEngine.Object.DontDestroyOnLoad(font);
-            _thaiFont = font;
-            RegisterOnAllFonts(font); // B-58
+            CreateThaiAssets();
+            if (_regular == null) { ModLog.Font("No Thai font available"); yield break; }
+            ApplyToAllFonts();
         }
 
-        // G-02 (audit §5.1): ฟอนต์ที่ถูกสร้างหลังรอบแรกต้องได้ fallback ด้วย — เรียกจาก OnUpdate
+        private static void CreateThaiAssets()
+        {
+            if (string.IsNullOrEmpty(_cacheDir)) return;
+            foreach (string style in Styles)
+            {
+                var font = CreateFontFromFile(Path.Combine(_cacheDir, "Sarabun-" + style + "-thai.ttf"));
+                if (font == null) { ModLog.Error("[FONT] create failed: Sarabun-" + style); continue; }
+                font.name = "FFThai-" + style; // B-57
+                UnityEngine.Object.DontDestroyOnLoad(font);
+                _assets[style] = font;
+            }
+            _assets.TryGetValue("Regular", out _regular);
+        }
+
+        // G-02 (audit §5.1): ฟอนต์ที่ถูกสร้างหลังรอบแรกต้องได้ fallback + weight table ด้วย — เรียกจาก OnUpdate
         public static void Tick()
         {
-            if (_thaiFont == null) return;
+            if (_regular == null) return;
             if (Time.unscaledTime < _nextLateScan) return;
             _nextLateScan = Time.unscaledTime + 5f;
-            RegisterOnAllFonts(_thaiFont);
+            ApplyToAllFonts();
         }
 
-        private static void RegisterOnAllFonts(TMP_FontAsset thaiFont)
+        public static void ApplyToAllFonts()
         {
-            int added = 0;
+            int fallbackAdded = 0, weightsUpdated = 0;
             foreach (var f in Resources.FindObjectsOfTypeAll<TMP_FontAsset>())
             {
-                if (f == null || f == thaiFont) continue;
+                if (f == null || IsThaiAsset(f)) continue;
                 if (f.fallbackFontAssetTable == null) f.fallbackFontAssetTable = new List<TMP_FontAsset>();
-                if (!f.fallbackFontAssetTable.Contains(thaiFont)) { f.fallbackFontAssetTable.Add(thaiFont); added++; }
+                if (!f.fallbackFontAssetTable.Contains(_regular)) { f.fallbackFontAssetTable.Add(_regular); fallbackAdded++; } // B-58
+                if (EnsureWeightTables(f)) weightsUpdated++;
             }
-            if (added > 0) ModLog.Font($"Thai fallback added to {added} TMP fonts");
+            if (fallbackAdded > 0) ModLog.Font($"Thai fallback added to {fallbackAdded} TMP fonts");
+            if (weightsUpdated > 0) ModLog.Font($"weight tables updated on {weightsUpdated} TMP fonts");
         }
 
         private static TMP_FontAsset CreateFontFromFile(string path) // B-56
@@ -99,6 +128,58 @@ namespace FFThaiTranslation2.Typography
                     UnityEngine.TextCore.LowLevel.GlyphRenderMode.SDFAA, 1024, 1024, AtlasPopulationMode.Dynamic);
             }
             catch { return null; }
+        }
+
+        // TMP maps FontWeight enum (100..900) to fontWeightTable index 0..8
+        // (see TMP_FontAssetUtilities.GetCharacterFromFontAsset switch)
+        private static int WeightTableIndex(TMPro.FontWeight w) => Math.Min(8, Math.Max(0, (int)w / 100 - 1));
+
+        // ARCHITECTURE: TMP เจอ <b> → FontWeight.Bold → อ่าน m_FontWeightTable ช่อง 700 (index 6)
+        // เติมทุก slot 0-8 จากฟอนต์ไทยจริง + italic slot 400 (Italic) / 700 (BoldItalic) — คืนค่า true เมื่อมีการเปลี่ยน
+        private static bool EnsureWeightTables(TMP_FontAsset f)
+        {
+            try
+            {
+                if (WeightTableField == null) { LogWeightFailure("m_FontWeightTable not found"); return false; }
+                var table = WeightTableField.GetValue(f) as Array;
+                if (table == null || table.Length < 10)
+                {
+                    var resized = Array.CreateInstance(typeof(TMP_FontWeightPair), 10);
+                    if (table != null) Array.Copy(table, resized, table.Length);
+                    table = resized;
+                    WeightTableField.SetValue(f, table);
+                }
+
+                bool changed = false;
+                for (int i = 0; i < WeightSlots.Length; i++)
+                {
+                    int idx = WeightTableIndex(WeightSlots[i]);
+                    var pair = (TMP_FontWeightPair)table.GetValue(idx);
+                    var regular = AssetFor(SlotStyles[i]);
+                    var italic = AssetFor(SlotItalicStyles[i]);
+                    if (regular != null && pair.regularTypeface != regular) { pair.regularTypeface = regular; changed = true; }
+                    if (italic != null && pair.italicTypeface != italic) { pair.italicTypeface = italic; changed = true; }
+                    table.SetValue(pair, idx);
+                }
+                return changed;
+            }
+            catch (Exception e) { LogWeightFailure(e.Message); return false; }
+        }
+
+        private static TMP_FontAsset AssetFor(string style)
+        {
+            if (style != null && _assets.TryGetValue(style, out var asset)) return asset;
+            return null;
+        }
+
+        private static bool IsThaiAsset(TMP_FontAsset f) =>
+            f.name != null && f.name.StartsWith("FFThai-", StringComparison.Ordinal);
+
+        private static void LogWeightFailure(string message)
+        {
+            if (_weightFailureLogged) return;
+            _weightFailureLogged = true;
+            ModLog.Error("[FONT] weight-table update failed: " + message);
         }
     }
 }

@@ -1,5 +1,6 @@
 # G-03 (B-85): fail build when an embedded resource is missing, empty, or invalid JSON.
-# Phase 1 spike: checks spike_test.txt. Phase 2 adds translations_by_key.json, _non_i2.json, thai_font.ttf.
+# Current resources (13): translations_by_key.json, _non_i2.json, cluster_map.json,
+# assets/fonts/Sarabun-*-thai.ttf ×10.
 import json
 import sys
 

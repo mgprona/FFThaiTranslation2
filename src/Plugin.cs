@@ -4,6 +4,7 @@ using FFThaiTranslation2.Localization;
 using FFThaiTranslation2.Patches;
 using FFThaiTranslation2.Typography;
 using MelonLoader;
+using UnityEngine;
 
 [assembly: MelonInfo(typeof(FFThaiTranslation2.Plugin), "FF Thai Translation 2", "1.0.0", "MennzKTR")]
 [assembly: MelonGame("Crate Entertainment", "Farthest Frontier")]
@@ -13,12 +14,15 @@ namespace FFThaiTranslation2
     // Entry + composition root (ARCHITECTURE §7) — ไม่มี business logic
     public class Plugin : MelonMod
     {
+        private static float _nextCmpSummary = 30f;
+
         public override void OnInitializeMelon()
         {
             ModLog.Init(LoggerInstance);
             ModLog.Raw("FF Thai Translation 2 v1.0.0"); // B-88: version 3 จุด (csproj/MelonInfo/log)
 
-            FontService.ExtractBundledFont(); // B-01 ลำดับ init
+            FontService.ExtractBundledFonts(); // B-01 ลำดับ init
+            ClusterMap.Load(Assembly.GetExecutingAssembly());
             if (!TranslationStore.Load(Assembly.GetExecutingAssembly())) return; // B-84: by-key ว่าง = bail ก่อน prefs/patches
             PreferencesStore.Init();
             PatchRegistrar.ApplyAll();
@@ -35,6 +39,11 @@ namespace FFThaiTranslation2
         {
             I2Injector.Tick(); // B-11
             FontService.Tick(); // G-02
+            if (Time.unscaledTime >= _nextCmpSummary) // G5': สรุปครั้งเดียวหลัง 30s
+            {
+                _nextCmpSummary = float.MaxValue;
+                ModLog.Cmp($"encoded groups: {TmpTextPatch.EncodedGroups} | unmapped: {TmpTextPatch.Unmapped}");
+            }
         }
     }
 }
