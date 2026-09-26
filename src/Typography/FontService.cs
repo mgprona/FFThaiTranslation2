@@ -19,7 +19,7 @@ namespace FFThaiTranslation2.Typography
             "SemiBold", "Bold", "ExtraBold", "Italic", "BoldItalic",
         };
 
-        // slot 0..8 = fontWeightTable ของ FontWeight 100..900 (WeightTableIndex); ไม่มี Black → ExtraBold
+        // slot ของ fontWeightTable = TmpFontWeights.TableIndex (index 1..9); ไม่มี Black → ExtraBold
         private static readonly TMPro.FontWeight[] WeightSlots =
         {
             TMPro.FontWeight.Thin, TMPro.FontWeight.ExtraLight, TMPro.FontWeight.Light,
@@ -130,12 +130,12 @@ namespace FFThaiTranslation2.Typography
             catch { return null; }
         }
 
-        // TMP maps FontWeight enum (100..900) to fontWeightTable index 0..8
-        // (see TMP_FontAssetUtilities.GetCharacterFromFontAsset switch)
-        private static int WeightTableIndex(TMPro.FontWeight w) => Math.Min(8, Math.Max(0, (int)w / 100 - 1));
+        // TMP maps FontWeight enum (100..900) to fontWeightTable index 1..9
+        // (TMP_FontAssetUtilities.GetCharacterFromFontAsset_Internal switch) — pure + guard-tested
+        private static int WeightTableIndex(TMPro.FontWeight w) => TmpFontWeights.TableIndex((int)w);
 
-        // ARCHITECTURE: TMP เจอ <b> → FontWeight.Bold → อ่าน m_FontWeightTable ช่อง 700 (index 6)
-        // เติมทุก slot 0-8 จากฟอนต์ไทยจริง + italic slot 400 (Italic) / 700 (BoldItalic) — คืนค่า true เมื่อมีการเปลี่ยน
+        // ARCHITECTURE: TMP เจอ <b> → FontWeight.Bold → อ่าน m_FontWeightTable ช่อง 700 (index 7)
+        // เติมทุก slot 1-9 จากฟอนต์ไทยจริง + italic slot 400 (Italic) / 700 (BoldItalic) — คืนค่า true เมื่อมีการเปลี่ยน
         private static bool EnsureWeightTables(TMP_FontAsset f)
         {
             try

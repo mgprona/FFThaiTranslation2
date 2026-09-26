@@ -87,7 +87,7 @@ TMP text set (TmpTextPatch postfix):
 
 - **10 ไฟล์:** Thin, ExtraLight, Light, Regular, Medium, SemiBold, Bold, ExtraBold, Italic, BoldItalic — Sarabun (OFL), commit binary เพื่อ clean build
 - **ขนาดจริง (วัด 2026-09-23):** ฟอนต์ละ ≈233 KB (จากต้นทาง ≈90 KB — composite 3168 ตัว) รวม ≈2.3 MB; **DLL ≈3.07 MB** (3,218,944 B) — สูงกว่าที่ดีไซน์ประเมิน (~1.5 MB) แต่รับได้เพราะแจกเป็น single DLL
-- **ตัวหนาแท้:** `FontService.EnsureWeightTables` เติม `m_FontWeightTable` (index 0–8 = FontWeight 100–900) จาก Sarabun น้ำหนักจริง + italic slot 400→Italic / 700→BoldItalic (เหตุผล: TMP กระตุ้นการอ่านตารางเมื่อ `isItalic`; ดู spike S1)
+- **ตัวหนาแท้:** `FontService.EnsureWeightTables` เติม `m_FontWeightTable` (index 1–9 = FontWeight 100–900; Regular=4, Bold=7) จาก Sarabun น้ำหนักจริง + italic slot 400→Italic / 700→BoldItalic (เหตุผล: TMP กระตุ้นการอ่านตารางเมื่อ `isItalic`; ดู spike S1)
 - **atlas:** คง dynamic 1024² ต่อ asset; ปรับ 2048² เฉพาะถ้า smoke พบ clipping
 
 ## 6. Gates และ visual review

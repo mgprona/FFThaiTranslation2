@@ -547,7 +547,7 @@ csproj: embed 10 ฟอนต์ (`assets/fonts/*.ttf` → `FFThaiTranslation2.f
 
 - `ExtractBundledFonts()`: loop 10 resource names → `_FFThai2Cache/{name}`; log `Thai assets ready: 10`
 - `CreateThaiAssets()`: `CreateFontFromFile` ต่อไฟล์; ตั้งชื่อ `FFThai-{Style}` (เช่น `FFThai-BoldItalic`); `DontDestroyOnLoad`
-- `ApplyToAllFonts()`: ทุก TMP font asset → (ก) เติม `FFThai-Regular` เข้า fallback list (ข) เติม weight table ตาม Task 1 `EnsureWeightTables` (ทุก slot 0-8 + italic slots 3/6) — log `weight tables updated on {n} TMP fonts`
+- `ApplyToAllFonts()`: ทุก TMP font asset → (ก) เติม `FFThai-Regular` เข้า fallback list (ข) เติม weight table ตาม Task 1 `EnsureWeightTables` (ทุก slot 1-9 + italic slots 4/7) — log `weight tables updated on {n} TMP fonts`
 - `Tick()` เรียก `ApplyToAllFonts()` เหมือนเดิม (late fonts)
 
 - [ ] **Step 3: TmpTextPatch + Plugin**

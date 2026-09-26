@@ -7,5 +7,6 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="..\..\src\Typography\ThaiClusterEncoder.cs" Link="ThaiClusterEncoder.cs" />
+    <Compile Include="..\..\src\Typography\TmpFontWeights.cs" Link="TmpFontWeights.cs" />
   </ItemGroup>
 </Project>

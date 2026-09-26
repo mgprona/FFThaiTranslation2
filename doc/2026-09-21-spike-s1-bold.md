@@ -16,7 +16,7 @@
 `TMPro.FontWeight` เป็นค่า CSS weight ไม่ใช่ array index:
 `Thin=100, ExtraLight=200, Light=300, Regular=400, Medium=500, SemiBold=600, Bold=700, Heavy=800, Black=900`.
 
-โค้ดเดิม `int idx = (int)TMPro.FontWeight.Bold;` → 700 → `table.GetValue(700)` โยน `IndexOutOfRangeException`, ถูก `catch { }` กลืน → 0 updates. TMP เอง (`TMP_FontAssetUtilities.GetCharacterFromFontAsset`) map enum → index 0..8 ด้วย switch (Thin→0 … Black→8).
+โค้ดเดิม `int idx = (int)TMPro.FontWeight.Bold;` → 700 → `table.GetValue(700)` โยน `IndexOutOfRangeException`, ถูก `catch { }` กลืน → 0 updates. TMP เอง (`TMP_FontAssetUtilities.GetCharacterFromFontAsset`) map enum → **index 1..9** ด้วย switch (Thin→1 … Regular→4 … Bold→7 … Black→9; index 0 ไม่ใช้) — ⚠️ เอกสารนี้เคยระบุ 0..8 ซึ่ง**ผิด** ดูภาคผนวก 2
 
 ## Fix (`src/Typography/FontService.cs`, commit `dedeaeb`)
 
@@ -66,3 +66,12 @@ Controller: ยังไม่มี `<b>` string ที่เข้าถึง
   - ตัวหนาเป็น glyph หนาจริงของ Sarabun Bold — หนักกว่าบรรทัดปกติใน tooltip เดียวกันอย่างชัดเจน ไม่มีรอยปาด/บวมแบบ faux bold ของ TMP
   - ข้อความ Regular ในฉากเดียวกันไม่ถูกทำให้หนา (weight-table patch ไม่รั่วไปน้ำหนักอื่น)
 - **คำตัดสิน: คง slot 700 = Bold (Sarabun-Bold)** — น้ำหนักพอดีกับ UI; ไม่เลือก SemiBold → ไม่ต้องแก้ weight table / ไม่ต้องรัน gate ใหม่
+
+## ภาคผนวก 2 — OFF-BY-ONE index fix (2026-09-26)
+
+- **บั๊ก:** `WeightTableIndex` เขียน `(int)w / 100 - 1` → slot 0..8 แต่ TMP 3.0.6 อ่าน slot **1..9** (Regular=4, Bold=7, index 0 ไม่ใช้) → ทุกน้ำหนักเลื่อนลง 1 ช่อง: Medium→SemiBold, **Bold→ExtraBold**
+- **อาการที่ผู้ใช้เจอ (2026-09-26):** "ฟอนต์กลายเป็นตัวหนา" ทั้ง UI — main menu/tooltip หนากว่า mod #1 ชัดเจน
+- **หลักฐานเทียบภาพ** (gitignored): `dump/gates/20260926-fontweight-fix/tooltip_bold_before_extraBold.png` (ก่อน fix = ExtraBold) เทียบ `tooltip_bold_after.png` (หลัง fix = Bold จริง); `menu_after.png` = main menu หลัง fix
+- **fix:** แยก mapping เป็น pure class `src/Typography/TmpFontWeights.cs` ตาม switch ของ TMP + guard self-test 9 น้ำหนักใน parity harness (ถูกรันใน G2′ข) — `FontService` เรียกผ่าน class นี้เท่านั้น
+- **ผลต่อคำตัดสิน M4 ด้านบน:** ภาพที่ใช้ตัดสิน "slot 700 = Bold" จริงๆ คือ Sarabun ExtraBold; หลัง fix ตรวจในเกมแล้ว: `<b>` = Sarabun Bold (หนากว่าปกติแบบพอดี ไม่บวม), Regular/Medium ไม่ถูกทำให้หนา
+- **ตามต่อ:** `workshop/screenshots/06_bold_text.jpg` ยังเป็นภาพยุค ExtraBold — ถ่ายใหม่ก่อนใช้โปรโมต

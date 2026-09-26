@@ -55,7 +55,7 @@
 
 ## 4. ตัวหนาแท้ผ่าน `m_FontWeightTable` (TMP trick)
 
-- TMP เลือกฟอนต์ตามน้ำหนักจาก `TMP_FontAsset.m_FontWeightTable` (array ของ `TMP_FontWeightPair`; index 0–8 = FontWeight 100–900; slot italic อยู่ index 3/6)
+- TMP เลือกฟอนต์ตามน้ำหนักจาก `TMP_FontAsset.m_FontWeightTable` (array ของ `TMP_FontWeightPair`; **index 1–9** = FontWeight 100–900 — Regular=4, Bold=7; index 0 ไม่ใช้; slot italic อยู่ index 4/7 — ดู §6 กับดัก off-by-one)
 - เมื่อเจอ `<b>` source จะตั้ง `m_FontWeightInternal = Bold` แล้ว `GetCharacterFromFontAsset` หยิบจากตาราง → ถ้าเติมตารางด้วย Sarabun-Bold จริง = ตัวหนาแท้ ไม่ใช่ faux-bold ทับ
 - เติมผ่าน reflection (`m_FontWeightTable` เป็น private field) จากนั้นเซ็ต `regularTypeface`/`italicTypeface`
 - **ต้องเติม italic slots ด้วย**: TMP กระตุ้นการอ่าน italic pair เมื่อ `isItalic`; ถ้าไม่เติม อาจได้ faux-italic

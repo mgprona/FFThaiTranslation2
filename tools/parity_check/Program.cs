@@ -47,6 +47,17 @@ public class Program
             ("!HasThai(\"E000\")", !ThaiClusterEncoder.HasThai("E000")),
             ("!IsEncoded(null)", !ThaiClusterEncoder.IsEncoded(null!)),
             ("!HasThai(null)", !ThaiClusterEncoder.HasThai(null!)),
+            // TMP_FontAssetUtilities.GetCharacterFromFontAsset_Internal (TMP 3.0.6)
+            // maps CSS weight -> m_FontWeightTable slot via switch: Thin=1 .. Black=9.
+            ("TableIndex(100) == 1", TmpFontWeights.TableIndex(100) == 1),
+            ("TableIndex(200) == 2", TmpFontWeights.TableIndex(200) == 2),
+            ("TableIndex(300) == 3", TmpFontWeights.TableIndex(300) == 3),
+            ("TableIndex(400) == 4", TmpFontWeights.TableIndex(400) == 4),
+            ("TableIndex(500) == 5", TmpFontWeights.TableIndex(500) == 5),
+            ("TableIndex(600) == 6", TmpFontWeights.TableIndex(600) == 6),
+            ("TableIndex(700) == 7", TmpFontWeights.TableIndex(700) == 7),
+            ("TableIndex(800) == 8", TmpFontWeights.TableIndex(800) == 8),
+            ("TableIndex(900) == 9", TmpFontWeights.TableIndex(900) == 9),
         };
         int failures = 0;
         foreach (var (label, ok) in cases)

@@ -202,6 +202,8 @@ def main():
 
     entries, max_len = load_map(CLUSTER_MAP)
     corpus = build_corpus()
+    if not run_csharp_guards():
+        return 1
     cs = run_csharp(corpus)
 
     if len(cs) != len(corpus):
