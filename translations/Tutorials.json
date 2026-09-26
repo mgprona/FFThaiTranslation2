@@ -21,7 +21,7 @@
  },
  "DF_PlayerTip_Diet_05": {
   "en": "Starving villagers, driven mad by hunger, will occasionally ingest inedible objecs, which can cause bowel obstruction. It may pass on its own but can often prove deadly unless treated by a healer.",
-  "th": "ชาวบ้านที่หิวโหยจนเสียสติอาจเผลอกลืนสิ่งที่ไม่ใช่อาหาร ซึ่งอาจทำให้ลำไส้อุดตัน อาการนี้อาจหลุดออกได้เอง แต่ก็มักเป็นอันตรายถึงชีวิตหากไม่ได้รับการรักษาจากหมอ"
+  "th": "ชาวบ้านที่หิวโหยจนคลุ้มคลั่งเป็นครั้งคราวจะกินสิ่งที่ไม่ใช่อาหารเข้าไป ซึ่งอาจทำให้ลำไส้อุดตัน อาการอาจทุเลาได้เอง แต่บ่อยครั้งอาจถึงตายได้หากไม่ได้รับการรักษาจากหมอ"
  },
  "DF_PlayerTip_Exposure": {
   "en": "Villagers are suffering exposure to the elements and could experience frostbite or even death. Be sure to supply coats and firewood.",
@@ -85,7 +85,7 @@
  },
  "DF_PlayerTip_RecentlyConsumed_RawMeat": {
   "en": "Food poisoning often arises from consuming raw or undercooked meat or fish. This can be avoided by providing firewood to cook with and smoking meat or fish. Food poisoning is not usually fatal but a healer can help ensure a fast recovery.",
-  "th": "อาหารเป็นพิษมักเกิดจากการกินเนื้อหรือปลาดิบหรือปรุงไม่สุก สามารถหลีกเลี่ยงได้โดยจัดหาฟืนสำหรับทำอาหารและรมควันเนื้อหรือปลา อาหารเป็นพิษมักไม่ถึงตาย แต่หมอสามารถช่วยให้หายเร็วขึ้นได้"
+  "th": "อาหารเป็นพิษมักเกิดจากการกินเนื้อสัตว์หรือปลาดิบหรือปรุงไม่สุก หลีกเลี่ยงได้ด้วยการจัดหาฟืนสำหรับปรุงอาหาร และการรมควันเนื้อสัตว์หรือปลา อาหารเป็นพิษมักไม่ถึงตาย แต่หมอจะช่วยให้หายเร็วขึ้นได้"
  },
  "DF_PlayerTip_Scurvy_FoodStocked": {
   "en": "Try stocking fruits, nuts, and vegetables.",
@@ -297,7 +297,7 @@
  },
  "TutorialScreen_Food_02": {
   "en": "All food eventually spoils, so it is not enough to overproduce and expect your stockpiles to last forever. Manage your village's food supplies by building a combination of Crop Fields, Fishing Shacks, Forager Shacks, and Hunter Cabins, then progress to Arborists, Barns, and Chicken Coops.",
-  "th": "อาหารทั้งหมดย่อมเน่าเสียในที่สุด จึงไม่พอที่จะผลิตเกินความจำเป็นและหวังให้คลังสำรองอยู่ได้ตลอดไป จัดการอาหารของหมู่บ้านโดยสร้างแปลงเพาะปลูก กระท่อมตกปลา กระท่อมเก็บของป่า และกระท่อมนายพรานรวมกัน จากนั้นพัฒนาต่อไปสู่ผู้ดูแลไม้ผล โรงวัว และเล้าไก่"
+  "th": "อาหารทั้งหมดย่อมเน่าเสียในที่สุด จึงไม่พอที่จะผลิตเกินความจำเป็นและหวังให้คลังสำรองอยู่ได้ตลอดไป จัดการอาหารของหมู่บ้านโดยสร้างแปลงเพาะปลูก กระท่อมประมง กระท่อมเก็บของป่า และกระท่อมนายพรานรวมกัน จากนั้นพัฒนาต่อไปสู่ผู้ดูแลไม้ผล โรงวัว และเล้าไก่"
  },
  "TutorialScreen_Food_03": {
   "en": "A balanced diet with a variety of foods is required for your villagers to upgrade their shelters, which in turn allows you to upgrade your settlement to higher tiers. Building a Market close to your shelters will help speed up deliveries and ensure all shelters are stocked.",
@@ -457,7 +457,7 @@
  },
  "TutorialScreen_WorkAreas_01": {
   "en": "     Some buildings have a work area in order to function. This circle defines where villagers will seek resources in the world. For example, a Hunter Cabin’s work area defines where a hunter will go to seek out game to hunt. A Fishing Shack’s work area defines what coastline a fisherman will fish from.\n     By default, a work area is centered on the structure, but that is likely not the best setup. To relocate a work area, Left-Click the Work Area button and then move the cursor to the desired location. The tooltip will give you insight into the resources within the work area before you confirm placement.\n     Setting work areas properly can help improve the efficiency of a building.",
-  "th": "     สิ่งก่อสร้างบางอย่างมีพื้นที่ทำงานจึงจะทำงานได้ วงกลมนี้กำหนดว่าชาวบ้านจะไปหาทรัพยากรที่ใด ตัวอย่างเช่น พื้นที่ทำงานของกระท่อมนายพรานกำหนดว่านายพรานจะไปล่าสัตว์ที่ใด พื้นที่ทำงานของกระท่อมตกปลากำหนดว่าชาวประมงจะตกปลาจากชายฝั่งใด\n     โดยค่าเริ่มต้น พื้นที่ทำงานจะอยู่กึ่งกลางสิ่งก่อสร้าง แต่นั่นมักไม่ใช่ตำแหน่งที่ดีที่สุด การย้ายพื้นที่ทำงานให้คลิกซ้ายที่ปุ่มพื้นที่ทำงานแล้วเลื่อนเคอร์เซอร์ไปยังตำแหน่งที่ต้องการ คำอธิบายป๊อปอัปจะให้ข้อมูลเกี่ยวกับทรัพยากรภายในพื้นที่ทำงานก่อนยืนยันการวาง\n     การกำหนดพื้นที่ทำงานอย่างเหมาะสมช่วยเพิ่มประสิทธิภาพของสิ่งก่อสร้างได้"
+  "th": "     สิ่งก่อสร้างบางอย่างมีพื้นที่ทำงานจึงจะทำงานได้ วงกลมนี้กำหนดว่าชาวบ้านจะไปหาทรัพยากรที่ใด ตัวอย่างเช่น พื้นที่ทำงานของกระท่อมนายพรานกำหนดว่านายพรานจะไปล่าสัตว์ที่ใด พื้นที่ทำงานของกระท่อมประมงกำหนดว่าชาวประมงจะตกปลาจากชายฝั่งใด\n     โดยค่าเริ่มต้น พื้นที่ทำงานจะอยู่กึ่งกลางสิ่งก่อสร้าง แต่นั่นมักไม่ใช่ตำแหน่งที่ดีที่สุด การย้ายพื้นที่ทำงานให้คลิกซ้ายที่ปุ่มพื้นที่ทำงานแล้วเลื่อนเคอร์เซอร์ไปยังตำแหน่งที่ต้องการ คำอธิบายป๊อปอัปจะให้ข้อมูลเกี่ยวกับทรัพยากรภายในพื้นที่ทำงานก่อนยืนยันการวาง\n     การกำหนดพื้นที่ทำงานอย่างเหมาะสมช่วยเพิ่มประสิทธิภาพของสิ่งก่อสร้างได้"
  },
  "TutorialScreen_WorkAreas_Title": {
   "en": "Work Areas",

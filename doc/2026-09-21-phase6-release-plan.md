@@ -350,12 +350,12 @@ git add doc/releases/v1.0.0.md README.md
 git commit -m "docs(release): v1.0.0 evidence + README status"
 ```
 
-- [ ] **Step 5: build → deploy → G6 ซ้ำบน HEAD สุดท้าย** (HEAD เปลี่ยนจาก commit เอกสาร; hash จะเปลี่ยน — ถ้า FAIL ให้แก้แล้วรายงาน ไม่ commit ทับเงียบๆ)
+- [x] **Step 5: build → deploy → G6 ซ้ำบน HEAD สุดท้าย** (HEAD เปลี่ยนจาก commit เอกสาร; hash จะเปลี่ยน — ถ้า FAIL ให้แก้แล้วรายงาน ไม่ commit ทับเงียบๆ)
 
 Run: `dotnet build -c Release; Copy-Item ... ; python -X utf8 tools/release_check.py`
 Expected: `[G6] PASS`
 
-- [ ] **Step 6: merge เข้า main + tag + push**
+- [x] **Step 6: merge เข้า main + tag + push**
 
 ```powershell
 git checkout main
@@ -365,7 +365,7 @@ git push -u origin main
 git push origin v1.0.0
 ```
 
-- [ ] **Step 7: GitHub release** (notes จาก changelog)
+- [x] **Step 7: GitHub release** (notes จาก changelog)
 
 Run: `gh auth status` → ถ้า login อยู่: `gh release create v1.0.0 --title "FF Thai Translation 2 v1.0.0" --notes-file translations/_changelog.md`
 ถ้าไม่ login: รายงานให้ user login แล้วรันซ้ำ (ห้ามใส่ credential เอง)
@@ -381,8 +381,8 @@ Run: `gh auth status` → ถ้า login อยู่: `gh release create v1.0.
 - Consumes: v1.0.0 บน main + หลักฐาน M5
 - Produces: acceptance record; user อัปโหลด Workshop (manual ผ่าน Mod Uploader — AI ทำแทนไม่ได้)
 
-- [ ] **Step 1: ส่ง checklist ให้ user เล่น 30 นาที** (ครอบคลุม QA_GATES §4 ข้อ 3-5): อินเกมจริง สร้าง/โหลดเมือง, tooltip, ไอเทม, เทคโนโลยี, บทเรียน; สังเกตคำผิด/อังกฤษหลุด/ฟอนต์เพี้ยน
-- [ ] **Step 2: บันทึกผลลง `doc/releases/v1.0.0.md` + commit** (`docs(release): v1.0.0 user acceptance`) — ถ้าเจอบั๊ก: หยุด, รายงาน, ไม่แก้เงียบ; บั๊กจริงแก้เป็น patch (1.0.1) ตาม protocol เดิม
+- [x] **Step 1: ส่ง checklist ให้ user เล่น 30 นาที** (ครอบคลุม QA_GATES §4 ข้อ 3-5): อินเกมจริง สร้าง/โหลดเมือง, tooltip, ไอเทม, เทคโนโลยี, บทเรียน; สังเกตคำผิด/อังกฤษหลุด/ฟอนต์เพี้ยน
+- [x] **Step 2: บันทึกผลลง `doc/releases/v1.0.0.md` + commit** (`docs(release): v1.0.0 user acceptance`) — ถ้าเจอบั๊ก: หยุด, รายงาน, ไม่แก้เงียบ; บั๊กจริงแก้เป็น patch (1.0.1) ตาม protocol เดิม
 - [ ] **Step 3: Workshop upload (user)** — ใช้ `workshop/preview.png` + `workshop/screenshots/*` + `workshop/DESCRIPTION_TH.md`/`_EN.md`; ชื่อแสดงผล `Thai Translation 2 / แปลไทย 2`; visibility Friends → ทดสอบ subscribe → Public
 - [ ] **Step 4: ปิด Phase 6** — ยืนยัน Workshop public + แนบ link ใน `doc/releases/v1.0.0.md` + commit ปิด
 

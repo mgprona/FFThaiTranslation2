@@ -337,7 +337,7 @@
  },
  "ResourceInfo_Description_Hay": {
   "en": "Hay is grown solely as feed for animals, such as chickens, cows, goats, and horses.",
-  "th": "หญ้าแห้งปลูกขึ้นเพื่อใช้เป็นอาหารสัตว์เท่านั้น เช่น ไก่ วัว แพะ และม้า"
+  "th": "หญ้าแห้งปลูกเพื่อใช้เป็นอาหารสัตว์เท่านั้น เช่น ไก่ วัว แพะ และม้า"
  },
  "ResourceInfo_Description_HazelnutBush": {
   "en": "Hazel bushes produce nuts, which can be gathered by foragers.",
@@ -1301,7 +1301,7 @@
  },
  "ResourceInfo_Toggle_Prioritized": {
   "en": "Prioritized",
-  "th": "ให้ความสำคัญ"
+  "th": "จัดลำดับความสำคัญ"
  },
  "ResourceInfo_Tooltip_FishSchool": {
   "en": "+{0:N0}% Fish Yield",

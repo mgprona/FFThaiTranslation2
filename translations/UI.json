@@ -393,7 +393,7 @@
  },
  "BuildingWindow_CondemnedText": {
   "en": "This building is condemned.",
-  "th": "สิ่งก่อสร้างนี้ถูกตัดสินให้รื้อถอน"
+  "th": "สิ่งก่อสร้างนี้ถูกประกาศชำรุด"
  },
  "BuildingWindow_HarvestedItems": {
   "en": "Harvested Items",
@@ -689,7 +689,7 @@
  },
  "CropFieldSubWidget_Empty": {
   "en": "EMPTY",
-  "th": "ว่างเปล่า"
+  "th": "ว่าง"
  },
  "CropFieldSubWidget_Growing": {
   "en": "GROWING",
@@ -1353,7 +1353,7 @@
  },
  "FoodStoresWindow_MonthsOfFoodRemaining": {
   "en": "Months of Food in Public Storage:",
-  "th": "อาหารในคลังสาธารณะพอใช้ได้อีกกี่เดือน:"
+  "th": "จำนวนเดือนของอาหารในคลังสาธารณะ:"
  },
  "FoodStoresWindow_MonthsOfSpoilage": {
   "en": "Months of food lost to spoilage over\n the next 12 months:",
@@ -1437,7 +1437,7 @@
  },
  "HappinessEntry_Food_2": {
   "en": "Your villagers are concerned about their food supply.",
-  "th": "ชาวบ้านกังวลเรื่องอาหารสำรอง"
+  "th": "ชาวบ้านกังวลเกี่ยวกับปริมาณอาหารของพวกเขา"
  },
  "HappinessEntry_Food_3": {
   "en": "Food supplies are low and your villagers are malnourished.",
@@ -2217,7 +2217,7 @@
  },
  "ResourcesWindow_Description_glass": {
   "en": "Glass",
-  "th": "เครื่องแก้ว"
+  "th": "แก้ว"
  },
  "ResourcesWindow_Description_goldIngot": {
   "en": "Gold Ingot",
@@ -2597,7 +2597,7 @@
  },
  "ResourcesWindow_ProductionDetails_Status_Halted": {
   "en": "Production Halted",
-  "th": "การผลิตหยุดชั่วคราว"
+  "th": "การผลิตหยุดชะงัก"
  },
  "ResourcesWindow_ProductionDetails_Status_NoWorkers": {
   "en": "Production Unavailable",
@@ -2837,7 +2837,7 @@
  },
  "SettingsMenu_EnableAdvancedBuildingWidgets_Tooltip": {
   "en": "Enable Detailed Widget Info for Buildings.\n\nNote: detailed widgets parse a significant amount of game data and can have a dramatic impact on your framerate and performance.",
-  "th": "เปิดใช้ข้อมูลวิดเจ็ตแบบละเอียดสำหรับสิ่งก่อสร้าง\n\nหมายเหตุ: วิดเจ็ตแบบละเอียดอ่านข้อมูลเกมจำนวนมาก และอาจส่งผลกระทบอย่างมากต่ออัตราเฟรมและประสิทธิภาพ"
+  "th": "เปิดใช้ข้อมูลวิดเจ็ตแบบละเอียดสำหรับสิ่งก่อสร้าง\n\nหมายเหตุ: วิดเจ็ตแบบละเอียดประมวลผลข้อมูลเกมจำนวนมาก และอาจส่งผลกระทบอย่างมากต่ออัตราเฟรมและประสิทธิภาพ"
  },
  "SettingsMenu_EnableAdvancedUnitWidgets": {
   "en": "Enable Detailed Unit Widgets",
@@ -2845,7 +2845,7 @@
  },
  "SettingsMenu_EnableAdvancedUnitWidgets_Tooltip": {
   "en": "Enable Detailed Widget Info for Units.\n\nNote: detailed widgets parse a significant amount of game data and can have a dramatic impact on your framerate and performance.",
-  "th": "เปิดใช้ข้อมูลวิดเจ็ตแบบละเอียดสำหรับหน่วย\n\nหมายเหตุ: วิดเจ็ตแบบละเอียดอ่านข้อมูลเกมจำนวนมาก และอาจส่งผลกระทบอย่างมากต่ออัตราเฟรมและประสิทธิภาพ"
+  "th": "เปิดใช้ข้อมูลวิดเจ็ตแบบละเอียดสำหรับหน่วย\n\nหมายเหตุ: วิดเจ็ตแบบละเอียดประมวลผลข้อมูลเกมจำนวนมาก และอาจส่งผลกระทบอย่างมากต่ออัตราเฟรมและประสิทธิภาพ"
  },
  "SettingsMenu_EnableEdgeScrollToggle": {
   "en": "Enable Edge Scroll",

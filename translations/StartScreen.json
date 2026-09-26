@@ -545,11 +545,11 @@
  },
  "StartScreen_Settings_Enable_Advance_Building_Widgets_Tooltip": {
   "en": "Enable Detailed Widget Info for Buildings.\n\nNote: detailed widgets parse a significant amount of game data and can have a dramatic impact on your framerate and performance.",
-  "th": "เปิดข้อมูลวิดเจ็ตแบบละเอียดสำหรับสิ่งก่อสร้าง\n\nหมายเหตุ: วิดเจ็ตแบบละเอียดประมวลผลข้อมูลเกมจำนวนมาก และอาจส่งผลกระทบอย่างมากต่ออัตราเฟรมและประสิทธิภาพ"
+  "th": "เปิดใช้ข้อมูลวิดเจ็ตแบบละเอียดสำหรับสิ่งก่อสร้าง\n\nหมายเหตุ: วิดเจ็ตแบบละเอียดประมวลผลข้อมูลเกมจำนวนมาก และอาจส่งผลกระทบอย่างมากต่ออัตราเฟรมและประสิทธิภาพ"
  },
  "StartScreen_Settings_Enable_Advance_Unit_Widgets_Tooltip": {
   "en": "Enable Detailed Widget Info for Units.\n\nNote: detailed widgets parse a significant amount of game data and can have a dramatic impact on your framerate and performance.",
-  "th": "เปิดข้อมูลวิดเจ็ตแบบละเอียดสำหรับหน่วย\n\nหมายเหตุ: วิดเจ็ตแบบละเอียดประมวลผลข้อมูลเกมจำนวนมาก และอาจส่งผลกระทบอย่างมากต่ออัตราเฟรมและประสิทธิภาพ"
+  "th": "เปิดใช้ข้อมูลวิดเจ็ตแบบละเอียดสำหรับหน่วย\n\nหมายเหตุ: วิดเจ็ตแบบละเอียดประมวลผลข้อมูลเกมจำนวนมาก และอาจส่งผลกระทบอย่างมากต่ออัตราเฟรมและประสิทธิภาพ"
  },
  "StartScreen_Settings_GameSpeed_Tooltip": {
   "en": "Enable 5x game speed.\n\nNote: running the game at 5x speed can have a drastic impact on your framerate and performance.",

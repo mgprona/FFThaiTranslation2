@@ -121,7 +121,7 @@
  },
  "BuildersData_Description_CobbledBridge": {
   "en": "Bridges allow pathing over water to other landmasses. Costs are per bridge segment.",
-  "th": "สะพานช่วยให้เดินทางข้ามน้ำไปยังผืนดินอื่นได้ ค่าใช้จ่ายคิดต่อหนึ่งช่วงสะพาน"
+  "th": "สะพานช่วยให้เดินทางข้ามน้ำไปยังผืนแผ่นดินอื่นได้ ค่าใช้จ่ายคิดต่อช่วงสะพาน"
  },
  "BuildersData_Description_CobbledRoad": {
   "en": "Cobbled roads allow your villagers to travel faster, with a bigger bonus than dirt roads.",

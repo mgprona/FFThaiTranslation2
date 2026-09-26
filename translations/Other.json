@@ -45,7 +45,7 @@
  },
  "AgeBracket_06": {
   "en": "Elderly",
-  "th": "วัยชรา"
+  "th": "ผู้สูงอายุ"
  },
  "AllowableItemsPanel_TitleText": {
   "en": "Allowable Items",
@@ -249,7 +249,7 @@
  },
  "BuildingToolTip_RequirementsLabel": {
   "en": "Requires:",
-  "th": "ต้องใช้:"
+  "th": "ต้องมี:"
  },
  "BuildingTooltip_Bell": {
   "en": "Toggle Garrison Villagers",
@@ -369,7 +369,7 @@
  },
  "Buildsite_ConstructionEnabled": {
   "en": "Construction Enabled",
-  "th": "เปิดใช้งานการก่อสร้าง"
+  "th": "เปิดใช้การก่อสร้าง"
  },
  "Buildsite_Deconstruction_Title_01": {
   "en": "{0} Deconstruction Site",
@@ -381,7 +381,7 @@
  },
  "Buildsite_Title_01": {
   "en": "{0} Build Site",
-  "th": "พื้นที่ก่อสร้าง{0}"
+  "th": "พื้นที่ก่อสร้าง {0}"
  },
  "Buildsite_Title_02": {
   "en": "Crop Field Build Site",
@@ -733,7 +733,7 @@
  },
  "Controls_Title": {
   "en": "Controls",
-  "th": "ปุ่มควบคุม"
+  "th": "การควบคุม"
  },
  "CriticalControlDisplay_AddAnchor": {
   "en": "Add Anchor",
@@ -1165,7 +1165,7 @@
  },
  "GameSettings_UI": {
   "en": "UI",
-  "th": "ส่วนติดต่อผู้ใช้"
+  "th": "UI"
  },
  "GameSettings_Video": {
   "en": "Video",
@@ -1541,7 +1541,7 @@
  },
  "InterfaceSettings_EnableControlsDisplay": {
   "en": "Enable Controls Display",
-  "th": "เปิดใช้การแสดงการควบคุม"
+  "th": "เปิดใช้การแสดงปุ่มควบคุม"
  },
  "InterfaceSettings_EnableCriticalControlsDisplay": {
   "en": "Enable Building Controls Display",
@@ -2465,7 +2465,7 @@
  },
  "RuinsPanel_Clear": {
   "en": "Clear",
-  "th": "เคลียร์"
+  "th": "รื้อ"
  },
  "RuinsPanel_Destroyed": {
   "en": "Destroyed",
@@ -2501,15 +2501,15 @@
  },
  "SelectSoldier_All": {
   "en": "Select All Military Units",
-  "th": "เลือกหน่วยทั้งหมด"
+  "th": "เลือกหน่วยทหารทั้งหมด"
  },
  "SelectSoldier_Cavalry": {
   "en": "Select Cavalry Units",
-  "th": "เลือกหน่วยม้า"
+  "th": "เลือกหน่วยทหารม้า"
  },
  "SelectSoldier_Infantry": {
   "en": "Select Infantry Units",
-  "th": "เลือกหน่วยราบ"
+  "th": "เลือกหน่วยทหารราบ"
  },
  "SelectSoldier_Ranged": {
   "en": "Select Archer Units",
@@ -2793,7 +2793,7 @@
  },
  "ToolbarBottomRight_Clear": {
   "en": "Clear",
-  "th": "เคลียร์"
+  "th": "รื้อ"
  },
  "ToolbarBottomRight_Filter": {
   "en": "Filter HUD Widgets",
@@ -2973,7 +2973,7 @@
  },
  "TransportWagon_ItemsTitle": {
   "en": "Transfer Items",
-  "th": "โอนย้ายไอเทม"
+  "th": "ย้ายไอเทม"
  },
  "TransportWagon_MaxStops": {
   "en": "Maximum stops have been added.",
@@ -3353,11 +3353,11 @@
  },
  "UIPetState_Retreating": {
   "en": "Retreating",
-  "th": "ถอยหนี"
+  "th": "กำลังล่าถอย"
  },
  "UIPetState_SeekingFood": {
   "en": "Seeking Food",
-  "th": "หาอาหาร"
+  "th": "กำลังหาอาหาร"
  },
  "UIPetState_Wandering": {
   "en": "Wandering",
@@ -3569,7 +3569,7 @@
  },
  "UITradingPost_StockItemsTitle": {
   "en": "Transfer Items To and From Trading Post",
-  "th": "ย้ายสินค้าเข้าและออกจากสถานีการค้า"
+  "th": "ย้ายไอเทมเข้าและออกจากสถานีการค้า"
  },
  "UIVictory_VictoryText_Civic": {
   "en": "You Have Attained A Civic Victory!",

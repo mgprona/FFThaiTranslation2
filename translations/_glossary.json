@@ -1,7 +1,7 @@
 {
-  "version": 8,
+  "version": 9,
   "status": "locked",
-  "comment": "v8 2026-09-19: canonicalize Waste/Poop=ของเสีย vs Manure=มูลสัตว์ + คำ Villagers — v7 เกษตร/สมาคม; v6 ทหาร/UI; v5 items; v1 corpus",
+  "comment": "v9 2026-09-26: เพิ่ม Fishing Shack=กระท่อมประมง, Frontier=ชายแดน (1.0.1 drift cleanup) — v8 2026-09-19: canonicalize Waste/Poop=ของเสีย vs Manure=มูลสัตว์ + คำ Villagers — v7 เกษตร/สมาคม; v6 ทหาร/UI; v5 items; v1 corpus",
   "vocabulary": [
     {
       "en": "Town Center",
@@ -1366,6 +1366,15 @@
     {
       "en": "Snake Oil",
       "th": "ยาหลอก"
+    },
+    {
+      "en": "Fishing Shack",
+      "th": "กระท่อมประมง"
+    },
+    {
+      "en": "Frontier",
+      "th": "ชายแดน",
+      "note": "generic — ชื่อ achievement ใช้ตามนี้; Farthest Frontier = ชื่อเกม (proper noun)"
     }
   ],
   "proper_nouns": [

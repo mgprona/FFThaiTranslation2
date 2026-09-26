@@ -1,7 +1,7 @@
 {
  "DiseaseDesc_BeeSting": {
   "en": "On rare occasion, a bee sting can cause a villager to have an allergic reaction and go into shock. They may recover on their own but treatment by a healer will greatly improve their chance of recovery.",
-  "th": "ในบางครั้งที่พบได้ยาก ผึ้งต่อยอาจทำให้ชาวบ้านเกิดอาการแพ้และช็อกได้ อาจหายได้เอง แต่การรักษาโดยหมอจะช่วยเพิ่มโอกาสหายได้มาก"
+  "th": "ในบางโอกาสที่หายาก การถูกผึ้งต่อยอาจทำให้ชาวบ้านเกิดอาการแพ้และช็อกได้ อาจหายได้เอง แต่การรักษาจากหมอจะเพิ่มโอกาสหายอย่างมาก"
  },
  "DiseaseDesc_BowelObstruction": {
   "en": "Starving villagers, driven mad by hunger, will occasionally ingest inedible objecs, which can cause bowel obstruction. It may pass on its own but can often prove deadly unless treated by a healer.",
@@ -9,7 +9,7 @@
  },
  "DiseaseDesc_BrokenBone": {
   "en": "Villagers undertaking more hazardous jobs such as mining or labor in a work camp are prone to be injured on the job. Fractured bones can lead to improper healing and infection unless treated by a healer.",
-  "th": "ชาวบ้านที่ทำงานเสี่ยงอันตราย เช่น งานเหมืองหรือการใช้แรงงานในค่ายงาน มักได้รับบาดเจ็บจากการทำงาน กระดูกหักอาจหายผิดรูปและติดเชื้อได้หากไม่ได้รับการรักษาจากหมอ"
+  "th": "ชาวบ้านที่ทำงานเสี่ยงอันตราย เช่น งานเหมืองหรือใช้แรงงานในค่ายงาน มีแนวโน้มได้รับบาดเจ็บจากการทำงาน กระดูกหักอาจรักษาไม่ถูกวิธีและติดเชื้อได้หากไม่ได้รับการรักษาจากหมอ"
  },
  "DiseaseDesc_BrokenLeg": {
   "en": "Broken legs incapacitate villagers for a time. A healer can help ensure broken legs don't lead to infection or long-term disability. Making sure villagers are outfit with shoes can help reduce chances of breaking a leg.",
@@ -49,7 +49,7 @@
  },
  "DiseaseDesc_EagleAttack": {
   "en": "Sometimes eagles attack. When they do, its best to have a healer treat any wounds lest they become infected.",
-  "th": "บางครั้งนกอินทรีก็โจมตี เมื่อเกิดเหตุ ควรให้หมอรักษาบาดแผลไม่ให้ติดเชื้อ"
+  "th": "บางครั้งนกอินทรีก็โจมตี เมื่อเกิดขึ้น ควรให้หมอรักษาบาดแผลทันทีเพื่อไม่ให้ติดเชื้อ"
  },
  "DiseaseDesc_Flu": {
   "en": "Influenza is a moderate seasonal illness that can progress to pneumonia if left untreated. Villagers treated with herbs can continue working and have a good chance of recovery. Having open beds at a healer can help villagers recover while reducing the spread of the disease.",
@@ -73,7 +73,7 @@
  },
  "DiseaseDesc_Gout": {
   "en": "Frequent beer consumption can lead to gout. Initially gout causes joint pain and stiffness but can progress to kidney failure. Happy villagers tend to drink less and a healer may help but typically gout flare ups will pass in time.",
-  "th": "การดื่มเบียร์บ่อย ๆ อาจนำไปสู่โรคเกาต์ เริ่มแรกเกาต์ทำให้ปวดและตึงตามข้อ แต่สามารถลุกลามเป็นไตวายได้ ชาวบ้านที่มีความสุขมักดื่มน้อยลง และหมออาจช่วยได้ แต่อาการกำเริบของเกาต์มักทุเลาลงเองตามเวลา"
+  "th": "การดื่มเบียร์บ่อย ๆ อาจนำไปสู่โรคเกาต์ เริ่มแรกเกาต์ทำให้ข้อปวดและแข็ง แต่สามารถลุกลามถึงไตวายได้ ชาวบ้านที่มีความสุขมักดื่มน้อยลง และหมออาจช่วยได้ แต่อาการกำเริบของเกาต์มักจะบรรเทาลงเองตามเวลา"
  },
  "DiseaseDesc_Infection": {
   "en": "Sepsis can occur when an open fracture or wound is left untreated and infection sets in. At this stage, it may be too late but a skilled healer can have some success in keeping the patient alive long enough for the body to fight off the infection.",
@@ -81,7 +81,7 @@
  },
  "DiseaseDesc_MushroomPoisoning": {
   "en": "Many varieties of edible mushrooms have similar looking poisonous counterparts and occassionally, even an experieced forager can make a mistake. A healer with medicine can help but often mushroom poisoning is fatal.",
-  "th": "เห็ดที่กินได้หลายชนิดมีเห็ดมีพิษที่หน้าตาคล้ายกัน และบางครั้งแม้แต่คนเก็บของป่าที่มีประสบการณ์ก็อาจเข้าใจผิดได้ หมอที่มียาจะช่วยได้ แต่เห็ดเป็นพิษมักถึงตาย"
+  "th": "เห็ดที่กินได้หลายชนิดมีเห็ดพิษหน้าตาคล้ายกัน และบางครั้งแม้แต่คนเก็บของป่าที่มากประสบการณ์ก็พลาดได้ หมอที่มียาสามารถช่วยได้ แต่บ่อยครั้งพิษเห็ดก็เป็นอันตรายถึงชีวิต"
  },
  "DiseaseDesc_Pneumonia": {
   "en": "An inflammatory condition of the lungs usually caused by infection with viruses or bacteria. Pneumonia can be lethal if not treated.",

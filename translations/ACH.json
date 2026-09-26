@@ -21,7 +21,7 @@
  },
  "ACH003_NAME": {
   "en": "Heart of the Frontier",
-  "th": "หัวใจแห่งพรมแดน"
+  "th": "หัวใจแห่งชายแดน"
  },
  "ACH004_DESC": {
   "en": "Upgrade the Town Center to Tier 4.",
@@ -29,7 +29,7 @@
  },
  "ACH004_NAME": {
   "en": "Master of the Frontier",
-  "th": "เจ้าแห่งพรมแดน"
+  "th": "เจ้าแห่งชายแดน"
  },
  "ACH005_DESC": {
   "en": "Construct 6 Shelters in a single settlement.",
@@ -121,7 +121,7 @@
  },
  "ACH016_DESC": {
   "en": "Reach 500 population in the Arid Highlands on non-pacifist Vanquisher Difficulty.",
-  "th": "มีประชากรถึง 500 คนบนที่ราบสูงแห้งแล้ง ในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+  "th": "มีประชากรถึง 500 คนบนที่ราบสูงแห้งแล้งในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
  },
  "ACH016_NAME": {
   "en": "Jewel in the Desert",
@@ -129,7 +129,7 @@
  },
  "ACH017_DESC": {
   "en": "Survive the first winter without losing a villager.",
-  "th": "รอดชีวิตจากฤดูหนาวแรกโดยไม่สูญเสียชาวบ้านสักคน"
+  "th": "อยู่รอดในฤดูหนาวแรกโดยไม่เสียชาวบ้านแม้แต่คนเดียว"
  },
  "ACH017_NAME": {
   "en": "The First Winter",
@@ -137,7 +137,7 @@
  },
  "ACH018_DESC": {
   "en": "Survive the first winter without losing a villager on Vanquisher difficulty.",
-  "th": "รอดชีวิตจากฤดูหนาวแรกโดยไม่สูญเสียชาวบ้านสักคนในระดับความยากผู้พิชิต"
+  "th": "อยู่รอดในฤดูหนาวแรกโดยไม่เสียชาวบ้านแม้แต่คนเดียวในระดับความยากผู้พิชิต"
  },
  "ACH018_NAME": {
   "en": "The First Winter Vanquished",
@@ -157,7 +157,7 @@
  },
  "ACH020_NAME": {
   "en": "True Devotion",
-  "th": "ศรัทธาแท้"
+  "th": "ศรัทธาแท้จริง"
  },
  "ACH021_DESC": {
   "en": "Discover all Martyr Relics.",
@@ -165,7 +165,7 @@
  },
  "ACH021_NAME": {
   "en": "Faith through Sacrifice",
-  "th": "ศรัทธาด้วยการเสียสละ"
+  "th": "ศรัทธาผ่านการเสียสละ"
  },
  "ACH022_DESC": {
   "en": "Discover all Warrior Relics.",
@@ -173,15 +173,15 @@
  },
  "ACH022_NAME": {
   "en": "Faith through Conquest",
-  "th": "ศรัทธาด้วยการพิชิต"
+  "th": "ศรัทธาผ่านการพิชิต"
  },
  "ACH023_DESC": {
   "en": "Discover all Wilds Relics.",
-  "th": "ค้นพบวัตถุโบราณแห่งถิ่นไพรทั้งหมด"
+  "th": "ค้นพบวัตถุโบราณไพรทั้งหมด"
  },
  "ACH023_NAME": {
   "en": "Faith through Harmony",
-  "th": "ศรัทธาด้วยความกลมกลืน"
+  "th": "ศรัทธาผ่านความกลมกลืน"
  },
  "ACH024_DESC": {
   "en": "Earn 5 Knowledge Points in a single settlement.",
@@ -261,7 +261,7 @@
  },
  "ACH033_NAME": {
   "en": "Beautification",
-  "th": "การประดับประดา"
+  "th": "การตกแต่งให้สวยงาม"
  },
  "ACH034_DESC": {
   "en": "Construct 10 Deep Mines of any kind in a single settlement.",
@@ -329,7 +329,7 @@
  },
  "ACH042_DESC": {
   "en": "Generate 1,000,000 Gold Ingots in total on non-pacifist Vanquisher Difficulty.",
-  "th": "ผลิตทองแท่งให้ได้รวม 1,000,000 แท่ง ในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+  "th": "ผลิตทองแท่งให้ได้รวม 1,000,000 แท่งในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
  },
  "ACH042_NAME": {
   "en": "Stocks Only Go Up",
@@ -341,7 +341,7 @@
  },
  "ACH043_NAME": {
   "en": "Rainy Day Fund",
-  "th": "เงินสำรองยามจำเป็น"
+  "th": "เงินสำรองยามฉุกเฉิน"
  },
  "ACH044_DESC": {
   "en": "Accumulate 100,000 Gold Ingots in a single settlement on non-pacifist Vanquisher Difficulty.",
@@ -397,7 +397,7 @@
  },
  "ACH050_NAME": {
   "en": "Raider Invasion",
-  "th": "การบุกครั้งใหญ่ของโจร"
+  "th": "การรุกรานของโจร"
  },
  "ACH051_DESC": {
   "en": "Defeat 2000 Raiders on non-pacifist difficulty.",
@@ -433,11 +433,11 @@
  },
  "ACH055_DESC": {
   "en": "Recover all loot after getting robbed by raiders on non-pacifist Vanquisher Difficulty.",
-  "th": "ชิงของที่ถูกโจรปล้นไปคืนมาให้ครบ ในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+  "th": "กู้คืนของที่โจรปล้นไปให้ครบทั้งหมดในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
  },
  "ACH055_NAME": {
   "en": "Not on My Watch",
-  "th": "ไม่มีทางรอด"
+  "th": "ไม่มีวันหลุดรอด"
  },
  "ACH056_DESC": {
   "en": "Defeat all raider camps on the map on non-pacifist Vanquisher Difficulty without training any tier 2 or cavalry units.",
@@ -445,7 +445,7 @@
  },
  "ACH056_NAME": {
   "en": "Elite Squad",
-  "th": "หน่วยชั้นยอด"
+  "th": "หน่วยรบชั้นยอด"
  },
  "ACH057_DESC": {
   "en": "Upgrade the Town Center to Tier 4 without producing or consuming any meat on Vanquisher Difficulty.",
@@ -465,7 +465,7 @@
  },
  "ACH059_DESC": {
   "en": "Crush raiders in 3 consecutive Flawless Victories in a row on non-pacifist difficulty.",
-  "th": "กำจัดโจรด้วยชัยชนะสมบูรณ์แบบ 3 ครั้งติดต่อกันในระดับความยากแบบเปิดการต่อสู้"
+  "th": "บดขยี้โจรด้วยชัยชนะแบบไร้ที่ติ 3 ครั้งติดต่อกันในระดับความยากแบบเปิดการต่อสู้"
  },
  "ACH059_NAME": {
   "en": "Barely a Scratch",
@@ -473,7 +473,7 @@
  },
  "ACH060_DESC": {
   "en": "Crush raiders in 3 consecutive Flawless Victories in a row on non-pacifist Vanquisher Difficulty.",
-  "th": "กำจัดโจรด้วยชัยชนะสมบูรณ์แบบ 3 ครั้งติดต่อกันในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+  "th": "บดขยี้โจรด้วยชัยชนะแบบไร้ที่ติ 3 ครั้งติดต่อกันในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
  },
  "ACH060_NAME": {
   "en": "Finish Them!",
@@ -481,7 +481,7 @@
  },
  "ACH061_DESC": {
   "en": "Survive to 500 population without building a single defensive wall in non-pacifist mode.",
-  "th": "รอดชีวิตจนมีประชากร 500 คนโดยไม่สร้างกำแพงป้องกันแม้แต่แห่งเดียวในโหมดเปิดการต่อสู้"
+  "th": "อยู่รอดจนมีประชากร 500 คนโดยไม่สร้างกำแพงป้องกันแม้แต่แนวเดียวในโหมดเปิดการต่อสู้"
  },
  "ACH061_NAME": {
   "en": "Highlanders",
@@ -489,7 +489,7 @@
  },
  "ACH062_DESC": {
   "en": "Survive to 500 population without building a single defensive wall or gate on non-pacifist Vanquisher Difficulty.",
-  "th": "รอดชีวิตจนมีประชากร 500 คนโดยไม่สร้างกำแพงป้องกันหรือประตูแม้แต่แห่งเดียวในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+  "th": "อยู่รอดจนมีประชากร 500 คนโดยไม่สร้างกำแพงป้องกันหรือประตูเลยแม้แต่บานเดียวในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
  },
  "ACH062_NAME": {
   "en": "There can only be 500",
@@ -505,15 +505,15 @@
  },
  "ACH064_DESC": {
   "en": "Destroy a wolf den on Vanquisher, using only villagers.",
-  "th": "ทำลายถ้ำหมาป่าในระดับความยากผู้พิชิตโดยใช้เพียงชาวบ้าน"
+  "th": "ทำลายรังหมาป่าในระดับความยากผู้พิชิตโดยใช้ชาวบ้านเท่านั้น"
  },
  "ACH064_NAME": {
   "en": "Cry Wolf",
-  "th": "หมาป่ามาแล้ว"
+  "th": "ร้องหมาป่า"
  },
  "ACH065_DESC": {
   "en": "Survive for 10 consecutive years while the Ark of the Vengeful Dead is active within your Temple in non-pacifist mode.",
-  "th": "รอดชีวิตติดต่อกัน 10 ปีในโหมดเปิดการต่อสู้ ขณะที่หีบแห่งผู้ตายอาฆาตทำงานอยู่ในวิหาร"
+  "th": "อยู่รอดติดต่อกัน 10 ปีในโหมดเปิดการต่อสู้ ขณะที่หีบแห่งผู้ตายอาฆาตทำงานอยู่ในวิหาร"
  },
  "ACH065_NAME": {
   "en": "Vengeful Survivor",
@@ -521,7 +521,7 @@
  },
  "ACH066_DESC": {
   "en": "Survive for 10 consecutive years on non-pacifist Vanquisher Difficulty while the Ark of the Vengeful Dead is active within your Temple.",
-  "th": "รอดชีวิตติดต่อกัน 10 ปีในระดับความยากผู้พิชิตแบบเปิดการต่อสู้ ขณะที่หีบแห่งผู้ตายอาฆาตทำงานอยู่ในวิหาร"
+  "th": "อยู่รอดติดต่อกัน 10 ปีในระดับความยากผู้พิชิตแบบเปิดการต่อสู้ ขณะที่หีบแห่งผู้ตายอาฆาตทำงานอยู่ในวิหาร"
  },
  "ACH066_NAME": {
   "en": "Vengeful Vanquisher",
@@ -529,11 +529,11 @@
  },
  "ACH067_DESC": {
   "en": "Reach 100% overall happiness in a Tier 4 Settlement on Vanquisher difficulty.",
-  "th": "มีความสุขโดยรวมถึง 100% ในถิ่นฐานระดับ 4 ด้วยระดับความยากผู้พิชิต"
+  "th": "ทำให้ความสุขโดยรวมถึง 100% ในถิ่นฐานระดับ 4 ด้วยระดับความยากผู้พิชิต"
  },
  "ACH067_NAME": {
   "en": "My Happy Place",
-  "th": "ที่แห่งความสุข"
+  "th": "สถานที่แห่งความสุข"
  },
  "ACH068_DESC": {
   "en": "Have a bubonic plague outbreak that sickens 50 villagers at once.",
@@ -725,7 +725,7 @@
  },
  "NEW_ACHIEVEMENT_11_24_NAME": {
   "en": "Heart of the Frontier",
-  "th": "หัวใจแห่งพรมแดน"
+  "th": "หัวใจแห่งชายแดน"
  },
  "NEW_ACHIEVEMENT_11_25_DESC": {
   "en": "Upgrade the Town Center to Tier 4.",
@@ -733,7 +733,7 @@
  },
  "NEW_ACHIEVEMENT_11_25_NAME": {
   "en": "Master of the Frontier",
-  "th": "เจ้าแห่งพรมแดน"
+  "th": "เจ้าแห่งชายแดน"
  },
  "NEW_ACHIEVEMENT_11_26_DESC": {
   "en": "Construct the Temple and upgrade it to Tier 2.",
@@ -805,15 +805,15 @@
  },
  "NEW_ACHIEVEMENT_11_4_NAME": {
   "en": "Academia",
-  "th": "วงวิชาการ"
+  "th": "โลกวิชาการ"
  },
  "NEW_ACHIEVEMENT_11_5_DESC": {
   "en": "Construct 10 Deep Mines of any kind in a single settlement.",
-  "th": "สร้างเหมืองลึกทุกชนิดรวม 10 แห่งในถิ่นฐานเดียว"
+  "th": "สร้างเหมืองลึกชนิดใดก็ได้ 10 แห่งในถิ่นฐานเดียว"
  },
  "NEW_ACHIEVEMENT_11_5_NAME": {
   "en": "Dig Greedily and Deeply",
-  "th": "ขุดลึกอย่างละโมบ"
+  "th": "ขุดอย่างละโมบและลึก"
  },
  "NEW_ACHIEVEMENT_11_6_DESC": {
   "en": "Construct the Guild Hall.",
@@ -821,7 +821,7 @@
  },
  "NEW_ACHIEVEMENT_11_6_NAME": {
   "en": "Guild Dues",
-  "th": "ค่าบำรุงสมาคม"
+  "th": "ค่าบำรุงหอสมาคม"
  },
  "NEW_ACHIEVEMENT_11_7_DESC": {
   "en": "Construct the Civic Monument.",
@@ -829,7 +829,7 @@
  },
  "NEW_ACHIEVEMENT_11_7_NAME": {
   "en": "Era of Civility",
-  "th": "ยุคแห่งอารยะ"
+  "th": "ยุคแห่งอารยธรรม"
  },
  "NEW_ACHIEVEMENT_11_8_DESC": {
   "en": "Construct the Civic Monument on non-pacifist Vanquisher Difficulty.",
@@ -837,7 +837,7 @@
  },
  "NEW_ACHIEVEMENT_11_8_NAME": {
   "en": "Monumental Era of Civility",
-  "th": "ยุคอารยะอันยิ่งใหญ่"
+  "th": "ยุคแห่งอารยธรรมอันยิ่งใหญ่"
  },
  "NEW_ACHIEVEMENT_11_9_DESC": {
   "en": "Construct the Economic Monument.",
@@ -849,15 +849,15 @@
  },
  "NEW_ACHIEVEMENT_12_0_DESC": {
   "en": "Upgrade the Town Center to Tier 4 without producing or consuming any meat on Vanquisher Difficulty.",
-  "th": "อัปเกรดที่ทำการเมืองเป็นระดับ 4 โดยไม่ผลิตหรือบริโภคเนื้อเลยในระดับความยากผู้พิชิต"
+  "th": "อัปเกรดที่ทำการเมืองเป็นระดับ 4 โดยไม่ผลิตหรือบริโภคเนื้อใด ๆ ในระดับความยากผู้พิชิต"
  },
  "NEW_ACHIEVEMENT_12_0_NAME": {
   "en": "Conscientious Diet",
-  "th": "การกินอย่างมีสำนึก"
+  "th": "โภชนาการอย่างมีสำนึก"
  },
  "NEW_ACHIEVEMENT_12_10_DESC": {
   "en": "Reach 100% overall happiness in a Tier 4 Settlement on Vanquisher difficulty.",
-  "th": "ทำให้ความสุขโดยรวมถึง 100% ในถิ่นฐานระดับ 4 ในระดับความยากผู้พิชิต"
+  "th": "ทำให้ความสุขโดยรวมถึง 100% ในถิ่นฐานระดับ 4 ด้วยระดับความยากผู้พิชิต"
  },
  "NEW_ACHIEVEMENT_12_10_NAME": {
   "en": "My Happy Place",
@@ -917,7 +917,7 @@
  },
  "NEW_ACHIEVEMENT_12_17_NAME": {
   "en": "Raider Incursion",
-  "th": "การล่วงล้ำของโจร"
+  "th": "การบุกของโจร"
  },
  "NEW_ACHIEVEMENT_12_18_DESC": {
   "en": "Defeat 5000 Raiders on non-pacifist Vanquisher Difficulty.",
@@ -929,7 +929,7 @@
  },
  "NEW_ACHIEVEMENT_12_19_DESC": {
   "en": "Earn 10 Knowledge Points in a single settlement.",
-  "th": "รับ 10 แต้มความรู้ในถิ่นฐานเดียว"
+  "th": "ได้ 10 แต้มความรู้ในถิ่นฐานเดียว"
  },
  "NEW_ACHIEVEMENT_12_19_NAME": {
   "en": "Intellectual Scholar",
@@ -945,7 +945,7 @@
  },
  "NEW_ACHIEVEMENT_12_20_DESC": {
   "en": "Earn 25 Knowledge Points in a single settlement.",
-  "th": "รับ 25 แต้มความรู้ในถิ่นฐานเดียว"
+  "th": "ได้ 25 แต้มความรู้ในถิ่นฐานเดียว"
  },
  "NEW_ACHIEVEMENT_12_20_NAME": {
   "en": "Distinguished Scholar",
@@ -953,7 +953,7 @@
  },
  "NEW_ACHIEVEMENT_12_21_DESC": {
   "en": "Earn 5 Knowledge Points in a single settlement.",
-  "th": "รับ 5 แต้มความรู้ในถิ่นฐานเดียว"
+  "th": "ได้ 5 แต้มความรู้ในถิ่นฐานเดียว"
  },
  "NEW_ACHIEVEMENT_12_21_NAME": {
   "en": "Scholar",
@@ -981,11 +981,11 @@
  },
  "NEW_ACHIEVEMENT_12_24_NAME": {
   "en": "There can only be 500",
-  "th": "มีได้เพียง 500 เท่านั้น"
+  "th": "มีได้เพียง 500"
  },
  "NEW_ACHIEVEMENT_12_25_DESC": {
   "en": "Reach 100 population in a single settlement.",
-  "th": "มีประชากรมากถึง 100 คนในถิ่นฐานเดียว"
+  "th": "มีประชากรถึง 100 คนในถิ่นฐานเดียว"
  },
  "NEW_ACHIEVEMENT_12_25_NAME": {
   "en": "Town",
@@ -993,7 +993,7 @@
  },
  "NEW_ACHIEVEMENT_12_26_DESC": {
   "en": "Reach 250 population in a single settlement.",
-  "th": "มีประชากรมากถึง 250 คนในถิ่นฐานเดียว"
+  "th": "มีประชากรถึง 250 คนในถิ่นฐานเดียว"
  },
  "NEW_ACHIEVEMENT_12_26_NAME": {
   "en": "City",
@@ -1001,7 +1001,7 @@
  },
  "NEW_ACHIEVEMENT_12_27_DESC": {
   "en": "Reach 500 population in a single settlement.",
-  "th": "มีประชากรมากถึง 500 คนในถิ่นฐานเดียว"
+  "th": "มีประชากรถึง 500 คนในถิ่นฐานเดียว"
  },
  "NEW_ACHIEVEMENT_12_27_NAME": {
   "en": "Metropolis",
@@ -1009,7 +1009,7 @@
  },
  "NEW_ACHIEVEMENT_12_28_DESC": {
   "en": "Reach 500 population in the Arid Highlands on non-pacifist Vanquisher Difficulty.",
-  "th": "มีประชากรมากถึง 500 คนในที่ราบสูงแห้งแล้งในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+  "th": "มีประชากรถึง 500 คนบนที่ราบสูงแห้งแล้งในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
  },
  "NEW_ACHIEVEMENT_12_28_NAME": {
   "en": "Jewel in the Desert",
@@ -1077,7 +1077,7 @@
  },
  "NEW_ACHIEVEMENT_12_6_NAME": {
   "en": "Barely a Scratch",
-  "th": "ไร้รอยขีดข่วน"
+  "th": "แทบไม่มีรอยข่วน"
  },
  "NEW_ACHIEVEMENT_12_7_DESC": {
   "en": "Crush raiders in 3 consecutive Flawless Victories in a row on non-pacifist Vanquisher Difficulty.",
@@ -1085,19 +1085,19 @@
  },
  "NEW_ACHIEVEMENT_12_7_NAME": {
   "en": "Finish Them!",
-  "th": "จัดการให้จบ!"
+  "th": "จัดการให้สิ้นซาก!"
  },
  "NEW_ACHIEVEMENT_12_8_DESC": {
   "en": "Generate 1,000,000 Gold Ingots in total.",
-  "th": "สร้างทองแท่งรวม 1,000,000 แท่ง"
+  "th": "ผลิตทองแท่งให้ได้รวม 1,000,000 แท่ง"
  },
  "NEW_ACHIEVEMENT_12_8_NAME": {
   "en": "Playing the Market",
-  "th": "เล่นตลาด"
+  "th": "เก็งกำไรตลาด"
  },
  "NEW_ACHIEVEMENT_12_9_DESC": {
   "en": "Generate 1,000,000 Gold Ingots in total on non-pacifist Vanquisher Difficulty.",
-  "th": "สร้างทองแท่งรวม 1,000,000 แท่งในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
+  "th": "ผลิตทองแท่งให้ได้รวม 1,000,000 แท่งในระดับความยากผู้พิชิตแบบเปิดการต่อสู้"
  },
  "NEW_ACHIEVEMENT_12_9_NAME": {
   "en": "Stocks Only Go Up",
@@ -1105,7 +1105,7 @@
  },
  "NEW_ACHIEVEMENT_13_0_DESC": {
   "en": "Find or purchase 10 relics in a single settlement.",
-  "th": "พบหรือซื้อวัตถุโบราณ 10 ชิ้นในถิ่นฐานเดียว"
+  "th": "ค้นพบหรือซื้อวัตถุโบราณ 10 ชิ้นในถิ่นฐานเดียว"
  },
  "NEW_ACHIEVEMENT_13_0_NAME": {
   "en": "The Collector",
@@ -1137,7 +1137,7 @@
  },
  "NEW_ACHIEVEMENT_13_4_DESC": {
   "en": "Discover all Wilds Relics.",
-  "th": "ค้นพบวัตถุโบราณแห่งป่าทั้งหมด"
+  "th": "ค้นพบวัตถุโบราณไพรทั้งหมด"
  },
  "NEW_ACHIEVEMENT_13_4_NAME": {
   "en": "Faith through Harmony",
@@ -1169,7 +1169,7 @@
  },
  "NEW_ACHIEVEMENT_13_8_DESC": {
   "en": "Survive for 10 consecutive years while the Ark of the Vengeful Dead is active within your Temple in non-pacifist mode.",
-  "th": "อยู่รอดติดต่อกัน 10 ปีขณะที่หีบแห่งผู้ตายอาฆาตเปิดใช้งานอยู่ภายในวิหารในโหมดเปิดการต่อสู้"
+  "th": "อยู่รอดติดต่อกัน 10 ปีในโหมดเปิดการต่อสู้ ขณะที่หีบแห่งผู้ตายอาฆาตทำงานอยู่ในวิหาร"
  },
  "NEW_ACHIEVEMENT_13_8_NAME": {
   "en": "Vengeful Survivor",
@@ -1177,7 +1177,7 @@
  },
  "NEW_ACHIEVEMENT_13_9_DESC": {
   "en": "Survive for 10 consecutive years on non-pacifist Vanquisher Difficulty while the Ark of the Vengeful Dead is active within your Temple.",
-  "th": "อยู่รอดติดต่อกัน 10 ปีในระดับความยากผู้พิชิตแบบเปิดการต่อสู้ขณะที่หีบแห่งผู้ตายอาฆาตเปิดใช้งานอยู่ภายในวิหาร"
+  "th": "อยู่รอดติดต่อกัน 10 ปีในระดับความยากผู้พิชิตแบบเปิดการต่อสู้ ขณะที่หีบแห่งผู้ตายอาฆาตทำงานอยู่ในวิหาร"
  },
  "NEW_ACHIEVEMENT_13_9_NAME": {
   "en": "Vengeful Vanquisher",
