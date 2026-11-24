@@ -1,11 +1,11 @@
-Thai Translation for Farthest Frontier — FF Thai Translation 2 (v4.0.1)
+Thai Translation for Farthest Frontier — FF Thai Translation 2 (v4.0.2)
 
 A from-scratch Thai translation mod for Farthest Frontier covering all in-game text, with a 10-weight Thai font and a HarfBuzz-baked cluster system built for the game.
 
 Coverage
 - Core I2 strings (menus, town building, tutorials, tech tree, UI): 5,345 entries — 100%
-- Non-I2 runtime strings (items, occupations, proper nouns, etc.): 704 entries
-- Total: 6,049 strings
+- Non-I2 runtime strings (items, occupations, proper nouns, etc.): 707 entries
+- Total: 6,052 strings
 - Domain glossary: 349 terms + 11 proper nouns (v10)
 
 Highlights

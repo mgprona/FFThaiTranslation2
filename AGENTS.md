@@ -2,9 +2,9 @@
 
 Greenfield rewrite (mod #2) of the Thai translation mod for Farthest Frontier. **Parity scope** with mod #1 (`C:\Users\MennzKTR\repo\FFThaiTranslation`) — same feature set, rebuilt architecture, QA built in from day one. Everything is written from scratch: runtime C#, toolchain, glossary, translations, font pipeline. Mod #1 is archived (reference only); v2 replaces it on the same Workshop item (`3721110458`) as of v4.0.0 — see `doc/RELEASE_PLAN.md` §4.
 
-## Current status (v4.0.1) — maintenance & patch updates
+## Current status (v4.0.2) — maintenance & patch updates
 
-- Runtime (`src/`), 10-weight cluster font pipeline (`tools/font/`), and full translations (`translations/`) are complete and shipped as v4.0.1.
+- Runtime (`src/`), 10-weight cluster font pipeline (`tools/font/`), and full translations (`translations/`) are complete (v4.0.2).
 - Specs live in `doc/`: `BEHAVIOR_SPEC.md`, `ARCHITECTURE.md`, `TRANSLATION_SYSTEM.md`, `FONT_PIPELINE.md`, `QA_GATES.md`, `RELEASE_PLAN.md`. Keep specs in sync when behavior or gates change.
 
 ## Hard rules
@@ -13,7 +13,7 @@ Greenfield rewrite (mod #2) of the Thai translation mod for Farthest Frontier. *
 2. **No copying from mod #1.** Code: write fresh (old code is reference-only for behavior archaeology). Translations: **blind** — translate from the EN source without reading mod #1's Thai; old translations may only be used as a *post-hoc diff signal* after a batch is reviewed and locked, never as input.
 3. **One canonical truth per topic.** Never edit generated files by hand (`translations_by_key.json`-equivalents). Glossary is the terminology truth; changes go through it.
 4. **QA gates before every commit** that touches runtime, translations, or font. A red gate blocks the commit. Gates are defined in `doc/QA_GATES.md`.
-5. **Identity:** assembly `FFThaiTranslation2` (MelonInfo display name: `FF Thai Translation 2`) — ห้ามใช้ assembly name ของ mod #1 (MelonLoader de-dup). Workshop: อัปทับ **item เดิม `3721110458`** (`Thai Translation / แปลไทย`) ด้วย payload ชื่อไฟล์ `FFThaiTranslation.dll`; ห้ามสร้าง item ใหม่; metadata หน้า Workshop คงเดิม (user จัดการ manual). เลข public ต่อจาก mod #1: `3.7.1 → 4.0.0 → 4.0.1`.
+5. **Identity:** assembly `FFThaiTranslation2` (MelonInfo display name: `FF Thai Translation 2`) — ห้ามใช้ assembly name ของ mod #1 (MelonLoader de-dup). Workshop: อัปทับ **item เดิม `3721110458`** (`Thai Translation / แปลไทย`) ด้วย payload ชื่อไฟล์ `FFThaiTranslation.dll`; ห้ามสร้าง item ใหม่; metadata หน้า Workshop คงเดิม (user จัดการ manual). เลข public ต่อจาก mod #1: `3.7.1 → 4.0.0 → 4.0.1 → 4.0.2`.
 6. **Runtime constraints (parity with mod #1):** `net472`, MelonLoader 0.7.0 (Unity 2022.3 Mono), single-file DLL distribution, all resources embedded (font + translation data). No new runtime dependencies.
 7. **Commits:** concise conventional style (`feat:`, `fix:`, `docs:`, `chore:`, `test:`), Thai/EN mix ok. No empty commits.
 8. **Never commit secrets.** Steam credentials etc. stay out of the repo.
