@@ -23,7 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(ROOT / "tools" / "font"))
-from _common import encode_clusters as encode_ref, load_translation_texts  # noqa: E402
+from corpus_lib import encode_clusters as encode_ref, load_translation_texts  # noqa: E402
 from edge_cases import EDGE_CASES  # noqa: E402
 
 TRANSLATIONS = ROOT / "translations"

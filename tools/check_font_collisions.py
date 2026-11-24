@@ -42,7 +42,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(ROOT / "tools" / "font"))
 
-from _common import load_translation_texts  # noqa: E402
+from corpus_lib import load_translation_texts  # noqa: E402
 from check_cluster_parity import encode  # noqa: E402
 from edge_cases import EDGE_CASES  # noqa: E402
 from render_lib import OVERLAP_TOLERANCE, SIZE, ClusterRenderer  # noqa: E402

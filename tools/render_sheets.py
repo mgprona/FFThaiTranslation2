@@ -19,7 +19,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _common import encode_clusters, load_translation_texts  # noqa: E402
+from corpus_lib import encode_clusters, load_translation_texts  # noqa: E402
 
 from PIL import Image, ImageDraw, ImageFont
 
