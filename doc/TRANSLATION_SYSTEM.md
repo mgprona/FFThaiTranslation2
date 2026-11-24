@@ -12,7 +12,7 @@ translations/
 ├── _glossary.json        # คำศัพท์มาตรฐาน + style rules + proper nouns + fix rules (มีเวอร์ชัน)
 ├── _non_i2.json          # EN text → TH สำหรับข้อความ non-I2 (schema ใหม่ กัน duplicate — G-05)
 ├── ACH.json              # entry: { "<Key>": { "en": "...", "th": "..." } }
-├── Builders.json
+├── Buildings.json
 └── ...                   # หมวดตาม key prefix; ชื่อไฟล์/การจัดหมวดมาจาก tools/term_categories.json
 ```
 
@@ -85,19 +85,19 @@ translations/
 | `extract_terms.py` | แงะ EN จาก binary | feed pipeline |
 | `plan_batches.py` | แบ่ง batch + คงบริบท | — |
 | `check_translations.py` | blockers/infos ตาม §5 | blockers = 0 |
-| `glossary_check.py` | ตรวจ adherence + auto-fix (`fixes`) | flags triage แล้ว |
-| `progress.py` | coverage ต่อหมวด/รวม (นิยามเดียว) | ใช้ในทุกเอกสาร |
+| `glossary_check.py` | ตรวจ adherence + flag `fixes` (read-only) | flags triage แล้ว |
+| `ingest_non_i2.py` | ตรวจ/merge `_non_i2.json` | `--check` ผ่าน |
 | `diff_vs_mod1.py` | เทียบกับ mod #1 หลังล็อก | รายงานเท่านั้น |
-| `build_translations.py` | รวม → `translations_by_key.json` + ตรวจ non-I2 | build (ฝังใน csproj target) |
-| `import/export batches` | JSON ↔ ไฟล์งาน agent | — |
+| `build_translations.py` | รวม by-key → `translations_by_key.json` | build (ฝังใน csproj target) |
+| `import_batch.py` / `plan_batches.py` | JSON ↔ ไฟล์งาน agent (`--delta` สำหรับแพตช์) | — |
 
-## 7. Milestones
+## 7. Milestones (T-M1..T-M5 COMPLETED — อ้างอิงประวัติ)
 
-1. **T-M1 Glossary v1 ล็อก** (คุณอนุมัติคำหลัก ~50-80 คำ + style)
-2. **T-M2 Batch pilot** 2-3 batches → วัดคุณภาพ protocol → ปรับก่อนลุย
-3. **T-M3 Coverage 25% → 50% → 75%** (แต่ละขั้น: blockers=0 + review ครบ)
-4. **T-M4 Coverage 100%** + diff-vs-mod1 รอบแรก → triage
-5. **T-M5 Final QA** (gates ทั้งหมด + non-I2 dict) → freeze คำแปล v1
+1. **T-M1 Glossary v1 ล็อก** (อนุมัติแล้ว; ปัจจุบัน v10)
+2. **T-M2 Batch pilot** (เสร็จแล้ว)
+3. **T-M3 Coverage 25% → 50% → 75%** (เสร็จแล้ว)
+4. **T-M4 Coverage 100%** + diff-vs-mod1 รอบแรก → triage (เสร็จแล้ว)
+5. **T-M5 Final QA** (gates ทั้งหมด + non-I2 dict) → freeze คำแปล (5,345 by-key + 704 non-I2)
 
 ## 8. Decisions (ล็อกแล้ว 2026-09-19)
 

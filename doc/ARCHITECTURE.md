@@ -35,6 +35,7 @@ src/
 │   └── LanguageState.cs          เจ้าของ CurrentLanguage handle + cache IsThai (B-29/B-50)
 ├── Typography/
 │   ├── ThaiClusterEncoder.cs     PURE longest-match ไทย → PUA (ห้ามอ้าง Unity/ML) — แทน ThaiTextShaper (B-59..B-70)
+│   ├── TmpFontWeights.cs         PURE map CSS weight → m_FontWeightTable index 1..9 (ห้ามอ้าง Unity/ML)
 │   ├── ClusterMap.cs             โหลด `cluster_map.json` (embedded, generated) → Map + MaxKeyLength
 │   └── FontService.cs            แตก 10 ฟอนต์ + TMP fallback + weight tables + late-font guard (B-51..B-58, G-02)
 ├── Localization/
@@ -100,9 +101,9 @@ Core/GameBridge ──> (ไม่มี dependency ในโปรเจกต�
 
 ```text
 OnInitializeMelon:
-  ModLog.Init → FontService.ExtractBundledFonts (10 ไฟล์) → ClusterMap.Load → log version
+  ModLog.Init → log version (G5′ session marker) → FontService.ExtractBundledFonts (10 ไฟล์) → ClusterMap.Load
   → TranslationStore.Load (ว่าง → bail ก่อน prefs/patches — B-01/B-84/B-103)
-  → PreferencesStore.Setup (try/catch) → PatchRegistrar.ApplyAll
+  → PreferencesStore.Init (try/catch) → PatchRegistrar.ApplyAll
 
 OnSceneWasLoaded:
   I2Injector.Start()  +  FontService.EnsureFallback (guard ภายใน)

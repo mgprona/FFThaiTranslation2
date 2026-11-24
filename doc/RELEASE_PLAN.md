@@ -1,7 +1,7 @@
 # RELEASE_PLAN — FFThaiTranslation2
 
-**สถานะ:** UPDATED (2026-09-26) — เปลี่ยนจาก "สร้าง Workshop item ใหม่" เป็น **อัปทับ item เดิม `3721110458`** (v4.0.0)
-**ขอบเขต:** การปล่อย v4.0.0 แบบ in-place replacement, การดูแลหลังปล่อย, และ rollback
+**สถานะ:** UPDATED (2026-09-26) — เปลี่ยนจาก "สร้าง Workshop item ใหม่" เป็น **อัปทับ item เดิม `3721110458`** (v4.0.1)
+**ขอบเขต:** การปล่อย v4.0.1 แบบ in-place replacement, การดูแลหลังปล่อย, และ rollback
 
 ---
 
@@ -21,7 +21,7 @@
 - `preview.png` 512×512 = **หน้าปกเดิมของ mod #1** (ก๊อปจาก `FFThaiTranslation\workshop\preview.png`; generator เดิมถูกลบแล้ว)
 - `screenshots/` — คงของเดิมบน Workshop (ไม่อัปใหม่)
 - metadata หน้า Workshop (ชื่อ/description/preview/screenshots) **คงเดิมทั้งหมด** — user จัดการเอง; ไม่มีขั้นตอน "ถอน mod #1" ใน description อีก
-- change note ตอนอัป (ถ้าใส่): ระบุ v4.0.0 rewrite + อาจต้องเลือก "ไทย" ใหม่ 1 ครั้ง (pref คนละ category กับ mod #1)
+- change note ตอนอัป (ถ้าใส่): ระบุ v4.0.1 — แก้ความหนาฟอนต์ตัวหนา (Bold) ให้ถูกต้อง + rewrite ใหม่ทั้งหมด; ถ้าภาษาไทยรีเซ็ตให้เลือกใหม่ 1 ครั้ง
 
 ## 2. Versioning
 
@@ -41,22 +41,22 @@
 4. Rollback พร้อม: DLL mod #1 v3.7.1 — `FFThaiTranslation\bin\Release\FFThaiTranslation.dll` (780,288 B, sha256 `62A5CDE68FB4445F7931090C568FD8992FD06AAA396397A9A3FCDCEA6E107D1B`); ห้ามลบ repo mod #1
 5. อัปโหลด manual: Mod Uploader → select `Thai Translation / แปลไทย` (`3721110458`) → modFile = upload artifact → คง metadata เดิม → upload
 6. ตรวจหลังอัป: subscribe เครื่องตัวเอง (ลบ sideload ออกจาก `Mods\` ก่อน — กันโหลดซ้ำ) → launch ผ่าน Steam Play → log ต้องเป็น version ใหม่ + G5 PASS
-7. เฝ้า comments 48 ชม.; พบ DLL เก่าค้าง/ชน → patch `4.0.1` เพิ่ม conflict guard; ถ้าวิกฤต → rollback (ข้อ 4)
+7. เฝ้า comments 48 ชม.; พบ DLL เก่าค้าง/ชน → patch `4.0.2` เพิ่ม conflict guard; ถ้าวิกฤต → rollback (ข้อ 4)
 
 ## 4. แผนแทนที่ mod #1 (in-place) + Rollback
 
 | ระยะ | การกระทำ |
 |---|---|
 | R0 (done) | mod #1 = archived/reference เท่านั้น; maintenance ทั้งหมดที่ v2 |
-| แทนที่ | อัป v4.0.0 ทับ item `3721110458` → ผู้ใช้เดิม (~725 subs) ได้อัตโนมัติ — ไม่มีช่วง Friends บน item จริง; gates + rollback ต้องพร้อมก่อนอัป |
-| เฝ้า | 48 ชม.แรก; ปัญหาไฟล์เก่าค้าง/โหลดซ้ำ → conflict guard ใน 4.0.1 |
+| แทนที่ | อัป v4.0.1 ทับ item `3721110458` → ผู้ใช้เดิม (~725 subs) ได้อัตโนมัติ — ไม่มีช่วง Friends บน item จริง; gates + rollback ต้องพร้อมก่อนอัป |
+| เฝ้า | 48 ชม.แรก; ปัญหาไฟล์เก่าค้าง/โหลดซ้ำ → conflict guard ใน 4.0.2 |
 | Rollback | อัป DLL mod #1 v3.7.1 กลับเข้า item เดิมได้ทันที (ข้อ 3.4) |
 
 ## 5. การดูแลหลังปล่อย (game patch)
 
 ```text
-เกมแพตช์ → extract_terms.py → plan_batches.py → แปล/รีวิว batch ใหม่ (protocol เดิม)
-→ G1–G4 → smoke → bump version (patch/minor) → tags + อัปทับ item 3721110458
+เกมแพตช์ → extract_terms.py → plan_batches.py --delta → แปล/รีวิว batch ใหม่ (protocol เดิม)
+→ G1–G4′ → smoke → bump version (patch/minor) → tags + อัปทับ item 3721110458
 ```
 
 - เนื้อหาใหม่เข้า protocol §4 ของ TRANSLATION_SYSTEM โดยอัตโนมัติ (มติล็อกแล้ว)

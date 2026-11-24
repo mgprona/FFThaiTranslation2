@@ -11,7 +11,7 @@
 
 ## 1. Injection เข้า I2 และการโหลดแบบ async
 
-- **B-01** ลำดับ init ต้องตายตัว: เตรียมฟอนต์ → log version → โหลดข้อมูลคำแปล (ถ้า by-key ว่างให้ bail) → ตั้งค่า preferences (ห้าม throw) → ลง Harmony patches
+- **B-01** ลำดับ init ต้องตายตัว: log version (session marker สำหรับ G5′) → เตรียมฟอนต์ + โหลด cluster map → โหลดข้อมูลคำแปล (ถ้า by-key ว่างให้ bail) → ตั้งค่า preferences (ห้าม throw) → ลง Harmony patches
 - **B-02** runtime data 2 ชั้น: by-key (I2 term→ไทย) และ legacy EN→ไทย สำหรับข้อความ non-I2 เท่านั้น — ห้ามป้อนข้อความ I2 เข้า legacy (บั๊ก v3.6.0→v3.7.0)
 - **B-03** ทุก scene load ต้อง re-inject เสมอ; injection ต้อง idempotent
 - **B-04** มี coroutine injection ได้ทีละ 1 ตัว (`_injectRunning` guard)
@@ -67,16 +67,16 @@
 
 ## 3. ฟอนต์และ TMP fallback
 
-- **B-51** แตกฟอนต์จาก embedded resource ทุก launch ไปที่ `Mods/_FFThai2Cache/thai_font.ttf` (อิง `Assembly.Location`) — เขียนทับเสมอ; *(mod #1 ใช้ `_FFThaiCache` — v2 ต้องแยกเพื่อ coexistence)*
+- **B-51** แตกฟอนต์ embedded 10 น้ำหนัก (`Sarabun-{Style}-thai.ttf`) ทุก launch ไปที่ `Mods/_FFThai2Cache/` (อิง `Assembly.Location`) — เขียนทับเสมอ; *(mod #1 ใช้ `_FFThaiCache` — v2 ต้องแยกเพื่อ coexistence)*
 - **B-52** resource หาย/แตกพลาด = log + ไม่ fatal
 - **B-53** cache อยู่กับ DLL (ไม่ใช่ UserData) เพื่อกันผู้ใช้แก้และให้ Workshop update มีผลทันที
-- **B-54** coroutine ฟอนต์เริ่มครั้งเดียวต่อ session (guard ก่อน spawn) รอ 2s แล้วสแกน; **ช่องโหว่ที่ v2 ต้องแก้: ฟอนต์ที่ถูกสร้างหลังรอบสแกนไม่ได้รับ fallback** (audit §5.1)
-- **B-55** ลำดับ fallback: cache → Garuda (Windows) → tahoma → Garuda (Linux) → tahoma (Linux); หมด → `[FONT] No Thai font available`
+- **B-54** coroutine ฟอนต์เริ่มครั้งเดียวต่อ session (guard ก่อน spawn) รอ 2s แล้วสแกน + late-font scan ใน `OnUpdate` (`FontService.Tick`) เพื่อจับฟอนต์ที่สร้างภายหลัง
+- **B-55** ไม่มี system font fallback (ใช้ 10 น้ำหนักที่ฝังใน DLL เท่านั้น); ถ้าไม่มี Regular → `[FONT] No Thai font available`
 - **B-56** สร้าง asset: `new Font(path)` → `TMP_FontAsset.CreateFontAsset(f, 90, 9, SDFAA, 1024, 1024, Dynamic)`; sampling 90 เป็นค่าวิกฤต (สูงกว่า = เบลอ)
-- **B-57** ตั้งชื่อ `ThaiFallback` + `DontDestroyOnLoad`
+- **B-57** ตั้งชื่อ `FFThai-{Style}` + `DontDestroyOnLoad`
 - **B-58** ลงทะเบียน fallback กับ `Resources.FindObjectsOfTypeAll<TMP_FontAsset>()` ทุกตัว (ไม่ใช่ `TMP_Settings.fallbackFontAssets`) + log จำนวน
 
-## 4. PUA Shaper (ตรรกะห้ามคลาดเคลื่อนแม้แต่ตัวอักษร)
+## 4. PUA Shaper *(SUPERSEDED — ถูกแทนด้วย HarfBuzz cluster pipeline ใน `doc/2026-09-21-font-cluster-overhaul-design.md` และ `doc/FONT_PIPELINE.md`; คงข้อด้านล่างไว้เป็นประวัติอ้างอิงเทียบ mod #1)*
 
 - **B-59** `ContainsThai` = U+0E00–0E7F; `AlreadyAdjusted` = U+F700–F71A
 - **B-60** ไม่มีไทย = คืนเดิม; ไม่งั้น single-pass StringBuilder
@@ -118,8 +118,8 @@
 - **B-87** ชื่อ deploy (sideload) = ชื่อ assembly ตรงๆ (`FFThaiTranslation2.dll`); **ชื่อไฟล์ upload Workshop = `FFThaiTranslation.dll`** (ชื่อเดิมของ mod #1 เพื่อทับไฟล์ผู้ใช้เดิม — ดู RELEASE_PLAN §1); ชื่อที่มี suffix แปลกๆ ใน Mods คือของ Workshop ไม่ใช่ deploy name (หมายเหตุ: ที่มาของ `_FF` ไม่ยืนยัน — ดู RESEARCH_NOTES)
 - **B-88** version string มี 3 จุด (csproj, MelonInfo, log) — v2 คงหลักการเดิม
 - **B-89** `MelonGame("Crate Entertainment", "Farthest Frontier")`; Harmony ID ของ v2 ต้องไม่ชนกับ mod #1 (`com.mennz.ffthai` เดิม)
-- **B-90** Workshop: **อัปทับ item เดิม `3721110458`** (v4.0.0 in-place replacement); อัปโหลด manual ผ่าน Mod Uploader (select existing mod); metadata คงเดิม; rollback = อัป DLL mod #1 v3.7.1 กลับ
-- **B-91** coverage claim ต้อง derive จาก `progress.py` เสมอ ห้าม hardcode ในเอกสารหลายที่โดยไม่มี source
+- **B-90** Workshop: **อัปทับ item เดิม `3721110458`** (in-place replacement, v4.0.1+); อัปโหลด manual ผ่าน Mod Uploader (select existing mod); metadata คงเดิม; rollback = อัป DLL mod #1 v3.7.1 กลับ
+- **B-91** coverage claim ต้อง derive จากเครื่องมือใน `tools/` เสมอ ห้าม hardcode ในเอกสารหลายที่โดยไม่มี source
 - **B-92** runtime ต้อง self-sufficient จาก DLL เท่านั้น (ผู้เล่นไม่จัดการไฟล์)
 
 ## 8. ข้อจำกัดจากเวอร์ชันเกม / แพลตฟอร์ม

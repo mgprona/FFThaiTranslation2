@@ -1561,7 +1561,7 @@
     },
     {
       "id": "S-05",
-      "rule": "ห้าม PUA U+F700–F71A ในข้อมูลคำแปล (shaper ทำตอน runtime)",
+      "rule": "ห้าม PUA U+E000–F8FF ในข้อมูลคำแปล (ThaiClusterEncoder ทำตอน runtime)",
       "enforce": "checker"
     },
     {
