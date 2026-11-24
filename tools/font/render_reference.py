@@ -17,6 +17,7 @@ Usage:
 """
 
 import argparse
+import math
 import sys
 from io import BytesIO
 from pathlib import Path
@@ -35,6 +36,7 @@ PUA_BASE = 0xF000
 DEFAULT_FEATURES = {"kern": True, "liga": True}
 
 _SHAPE_CACHE = {}
+_HB_FONTS = {}
 
 
 class ReferenceFont:
@@ -89,11 +91,15 @@ def shape_text(ref, text, features=None):
     feats = dict(features or DEFAULT_FEATURES)
     key = (str(ref.path), text, tuple(sorted(feats.items())))
     if key not in _SHAPE_CACHE:
-        blob = hb.Blob.from_file_path(str(ref.path))
+        font_key = str(ref.path)
+        hb_font = _HB_FONTS.get(font_key)
+        if hb_font is None:
+            hb_font = hb.Font(hb.Face(hb.Blob.from_file_path(font_key)))
+            _HB_FONTS[font_key] = hb_font
         buf = hb.Buffer()
         buf.add_str(text)
         buf.guess_segment_properties()
-        hb.shape(hb.Font(hb.Face(blob)), buf, feats)
+        hb.shape(hb_font, buf, feats)
         scale = ref.size / ref.upem  # HB positions are font units; PIL is pixels
         out, pen = [], 0.0
         for info, pos in zip(buf.glyph_infos, buf.glyph_positions):
@@ -119,7 +125,7 @@ def placed_glyphs(ref, glyphs):
     """
     placed = []
     for name, x, y, _adv in glyphs:
-        ix, iy = int(x), int(y)
+        ix, iy = math.floor(x), math.floor(y)
         mask, ox, oy = ref.mask(name, x - ix, y - iy)
         placed.append((ix + ox, iy + oy, mask))
     return placed
@@ -133,7 +139,7 @@ def merge_placed(placed):
     y0 = min(y for _, y, _ in placed)
     x1 = max(x + m.size[0] for x, _, m in placed)
     y1 = max(y + m.size[1] for _, y, m in placed)
-    canvas = Image.new("L", (int(x1 - x0), int(y1 - y0)), 0)
+    canvas = Image.new("L", (math.ceil(x1 - x0), math.ceil(y1 - y0)), 0)
     for x, y, mask in placed:
         bx, by = int(x - x0), int(y - y0)
         box = (bx, by, bx + mask.size[0], by + mask.size[1])
@@ -242,9 +248,10 @@ def main():
     x0, y0, mask = merged
     bbox = mask.getbbox()
     print(f"glyphs: {[g[0] for g in glyphs]}")
-    print(
-        f"ink bbox: x={x0 + bbox[0]}..{x0 + bbox[2]} y={y0 + bbox[1]}..{y0 + bbox[3]}"
-    )
+    if bbox is not None:
+        print(
+            f"ink bbox: x={x0 + bbox[0]}..{x0 + bbox[2]} y={y0 + bbox[1]}..{y0 + bbox[3]}"
+        )
     try:
         shown = out.relative_to(ROOT).as_posix()
     except ValueError:
