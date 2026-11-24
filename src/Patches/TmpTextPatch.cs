@@ -10,6 +10,7 @@ namespace FFThaiTranslation2.Patches
     internal static class TmpTextPatch
     {
         private static readonly HashSet<string> SeenEnglish = new HashSet<string>();
+        private static readonly char[] IgnoredEnChars = { '{', '<', '\n' };
         private static int _encodedGroups;
         private static int _unmapped;
 
@@ -35,7 +36,7 @@ namespace FFThaiTranslation2.Patches
 
                 // B-74: [EN?] เก็บข้อความอังกฤษที่ยังไม่มีในทั้ง 2 ชั้น (ครั้งเดียวต่อข้อความ)
                 if (LanguageState.IsThai && !ThaiClusterEncoder.HasThai(text) && text.Length >= 3 && text.Length < 64
-                    && text.IndexOfAny(new[] { '{', '<', '\n' }) < 0 && HasLetter(text) && AllowedChars(text))
+                    && text.IndexOfAny(IgnoredEnChars) < 0 && HasLetter(text) && AllowedChars(text))
                 {
                     if (SeenEnglish.Add(text)) ModLog.EnQuestion(text.TrimEnd());
                 }
