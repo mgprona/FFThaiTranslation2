@@ -21,7 +21,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(ROOT / "tools" / "font"))
+from _common import encode_clusters as encode_ref, load_translation_texts  # noqa: E402
 from edge_cases import EDGE_CASES  # noqa: E402
 
 TRANSLATIONS = ROOT / "translations"
@@ -36,25 +38,6 @@ SELF_MAP = {
 }
 
 
-def encode_ref(text, entries, max_len):
-    """Longest-match encode: matched key -> one PUA char, everything else verbatim.
-
-    Same walk as check_cluster_parity.encode (Task 3), flattened to a string.
-    """
-    out, i = [], 0
-    while i < len(text):
-        for n in range(min(max_len, len(text) - i), 0, -1):
-            key = text[i : i + n]
-            if key in entries:
-                out.append(chr(int(entries[key], 16)))
-                i += n
-                break
-        else:
-            out.append(text[i])
-            i += 1
-    return "".join(out)
-
-
 def is_single_pua(s):
     return len(s) == 1 and 0xE000 <= ord(s) <= 0xF8FF
 
@@ -65,20 +48,7 @@ def load_map(path):
 
 
 def build_corpus():
-    corpus = []
-    for path in sorted(TRANSLATIONS.glob("*.json")):
-        if path.name.startswith("_") and path.name != "_non_i2.json":
-            continue
-        with open(path, encoding="utf-8") as f:
-            data = json.load(f)
-        values = (
-            data.values()
-            if path.name == "_non_i2.json"
-            else (v.get("th", "") for v in data.values() if isinstance(v, dict))
-        )
-        corpus += [t for t in values if isinstance(t, str) and t]
-    corpus += EDGE_CASES
-    return corpus
+    return load_translation_texts(TRANSLATIONS) + EDGE_CASES
 
 
 def run_csharp(corpus):

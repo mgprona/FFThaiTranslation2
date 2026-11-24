@@ -18,6 +18,9 @@ import json
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _common import encode_clusters, load_translation_texts  # noqa: E402
+
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -92,22 +95,11 @@ def load_map():
 
 
 def encode_text(text, entries, max_len):
-    return "".join(
-        chr(int(entries[value], 16)) if is_cluster else value
-        for is_cluster, value in encode(text, entries, max_len)
-    )
+    return encode_clusters(text, entries, max_len)
 
 
 def load_words():
-    words = []
-    for path in sorted((ROOT / "translations").glob("*.json")):
-        if path.name.startswith("_"):
-            if path.name == "_non_i2.json":
-                data = json.loads(path.read_text(encoding="utf-8"))
-                words += [v for v in data.values() if isinstance(v, str)]
-            continue
-        data = json.loads(path.read_text(encoding="utf-8"))
-        words += [e.get("th", "") for e in data.values() if isinstance(e, dict)]
+    words = load_translation_texts(ROOT / "translations")
     words = [
         cleaned
         for cleaned in (" ".join(w.split()) for w in words)

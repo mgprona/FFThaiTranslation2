@@ -42,6 +42,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(ROOT / "tools" / "font"))
 
+from _common import load_translation_texts  # noqa: E402
 from check_cluster_parity import encode  # noqa: E402
 from edge_cases import EDGE_CASES  # noqa: E402
 from render_lib import OVERLAP_TOLERANCE, SIZE, ClusterRenderer  # noqa: E402
@@ -77,16 +78,7 @@ def build_corpus(entries, max_len):
     clusters = load_json(INVENTORY)["clusters"]
     raw = list(clusters)
 
-    words = list(EDGE_CASES)
-    if TRANSLATIONS.exists():
-        for path in sorted(TRANSLATIONS.glob("*.json")):
-            if path.name.startswith("_"):
-                if path.name == "_non_i2.json":
-                    data = load_json(path)
-                    words += [v for v in data.values() if isinstance(v, str)]
-                continue
-            data = load_json(path)
-            words += [e.get("th", "") for e in data.values() if isinstance(e, dict)]
+    words = list(EDGE_CASES) + load_translation_texts(TRANSLATIONS)
 
     for text in words:
         for segment in text.split():  # whitespace breaks layout contact

@@ -411,12 +411,45 @@ def normalize(th):
     return th.replace("\u0e4d\u0e32", "\u0e33")
 
 
-def do_worklist(path: Path) -> int:
+DEFAULT_LOG = Path(
+    r"C:\Program Files (x86)\Steam\steamapps\common\Farthest Frontier"
+    r"\Farthest Frontier (Mono)\MelonLoader\Latest.log"
+)
+_EN_Q_RE = re.compile(r"\[EN\?\]\s+(.+)$")
+_NOISE_RES = (
+    re.compile(r"^\d+x\d+$"),
+    re.compile(r"^\d+%\s*\(.*\)$"),
+    re.compile(r"^\d+x\s+MSAA$"),
+    re.compile(r"^\d{1,2}:\d{2}\s*(?:AM|PM)$"),
+    re.compile(r"^v\d+\.\d+"),
+    re.compile(r"^[0-9A-Fa-f]{8,}$"),
+)
+
+
+def extract_en_questions(log_path: Path, existing: dict) -> list[str]:
+    if not log_path.exists():
+        return []
+    seen, out = set(), []
+    for line in log_path.read_text(encoding="utf-8", errors="replace").splitlines():
+        m = _EN_Q_RE.search(line)
+        if not m:
+            continue
+        text = m.group(1).strip()
+        if not text or len(text) >= 64 or text in existing or text in seen:
+            continue
+        if any(rx.match(text) for rx in _NOISE_RES):
+            continue
+        seen.add(text)
+        out.append(text)
+    return out
+
+
+def do_worklist(path: Path, log_terms: list[str] | None = None) -> int:
     current = json.loads(NON_I2.read_text(encoding="utf-8"))
     vocab, proper, canonical = load_mod2_sources()
     resolve = make_resolver(vocab, proper, canonical)
 
-    keys = sorted(set(current.keys()) | set(RUNTIME_LOG_TERMS))
+    keys = sorted(set(current.keys()) | set(RUNTIME_LOG_TERMS) | set(log_terms or ()))
     kept, unresolved = {}, []
     for k in keys:
         if len(k) >= 64 or not k.strip():
@@ -478,6 +511,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--worklist", type=Path, default=None)
     ap.add_argument("--merge", type=Path, default=None)
+    ap.add_argument("--from-log", nargs="?", const=DEFAULT_LOG, type=Path, default=None)
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--self-test", action="store_true")
     args = ap.parse_args()
@@ -485,11 +519,23 @@ def main():
         return 0 if run_self_test() else 1
     if args.check:
         return do_check()
+    log_terms = []
+    if args.from_log is not None:
+        if not args.from_log.exists():
+            print(f"[FAIL] log not found: {args.from_log}")
+            return 2
+        current = json.loads(NON_I2.read_text(encoding="utf-8"))
+        log_terms = extract_en_questions(args.from_log, current)
+        print(f"[EN?] {len(log_terms)} new candidate(s) in {args.from_log.name}")
+        for t in log_terms[:30]:
+            print(f"  {t!r}")
+        if not args.worklist:
+            return 0
     if args.worklist:
-        return do_worklist(args.worklist)
+        return do_worklist(args.worklist, log_terms)
     if args.merge:
         return do_merge(args.merge)
-    print("usage: --worklist PATH | --merge PATH | --check | --self-test")
+    print("usage: --worklist PATH | --merge PATH | --from-log [PATH] | --check | --self-test")
     return 2
 
 

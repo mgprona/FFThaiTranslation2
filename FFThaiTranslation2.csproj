@@ -65,8 +65,14 @@
     <EmbeddedResource Include="assets\fonts\*.ttf" LogicalName="FFThaiTranslation2.fonts.%(Filename)%(Extension)" />
   </ItemGroup>
 
+  <ItemGroup>
+    <TranslationSourceFiles Include="translations\*.json" Exclude="translations\_*.json" />
+  </ItemGroup>
+
   <!-- ข้อมูล runtime ต้อง generate ก่อนตรวจ/ฝัง (AGENTS hard rule 3) -->
-  <Target Name="BuildTranslations" BeforeTargets="VerifyEmbeddedResources">
+  <Target Name="BuildTranslations" BeforeTargets="VerifyEmbeddedResources"
+          Inputs="@(TranslationSourceFiles);tools\build_translations.py"
+          Outputs="translations_by_key.json">
     <Exec Command="python -X utf8 tools\build_translations.py" />
   </Target>
 
