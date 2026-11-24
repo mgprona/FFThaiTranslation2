@@ -38,3 +38,6 @@ assets/sarabun/
 
 # Font intermediates (regenerate with tools/font/shape_clusters.py)
 tools/font/cluster_shapes.json
+
+# FFmcp local build output
+tools/ffmcp/build/
