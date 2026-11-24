@@ -27,7 +27,7 @@ namespace FFThaiTranslation2.Typography
             TMPro.FontWeight.Bold, TMPro.FontWeight.Heavy, TMPro.FontWeight.Black,
         };
         private static readonly string[] SlotStyles =
-            { "Thin", "ExtraLight", "Light", "Regular", "Medium", "SemiBold", "Bold", "ExtraBold", "ExtraBold" };
+            { "Light", "Light", "Regular", "Regular", "Medium", "SemiBold", "Bold", "ExtraBold", "ExtraBold" };
         private static readonly string[] SlotItalicStyles =
             { null, null, null, "Italic", null, null, "BoldItalic", null, null };
 
@@ -85,7 +85,7 @@ namespace FFThaiTranslation2.Typography
             if (string.IsNullOrEmpty(_cacheDir)) return;
             foreach (string style in Styles)
             {
-                var font = CreateFontFromFile(Path.Combine(_cacheDir, "Sarabun-" + style + "-thai.ttf"));
+                var font = CreateFontFromFile(Path.Combine(_cacheDir, "Sarabun-" + style + "-thai.ttf"), style);
                 if (font == null) { ModLog.Error("[FONT] create failed: Sarabun-" + style); continue; }
                 font.name = "FFThai-" + style; // B-57
                 UnityEngine.Object.DontDestroyOnLoad(font);
@@ -117,15 +117,34 @@ namespace FFThaiTranslation2.Typography
             if (weightsUpdated > 0) ModLog.Font($"weight tables updated on {weightsUpdated} TMP fonts");
         }
 
-        private static TMP_FontAsset CreateFontFromFile(string path) // B-56
+        private static TMP_FontAsset CreateFontFromFile(string path, string style) // B-56
         {
             try
             {
                 if (!File.Exists(path)) return null;
                 Font f = new Font(path);
                 if (f == null) return null;
-                return TMP_FontAsset.CreateFontAsset(f, 90, 9,
+                var asset = TMP_FontAsset.CreateFontAsset(f, 90, 9,
                     UnityEngine.TextCore.LowLevel.GlyphRenderMode.SDFAA, 1024, 1024, AtlasPopulationMode.Dynamic);
+                if (asset == null) return null;
+
+                if (asset.material != null)
+                {
+                    if (asset.material.HasProperty("_Sharpness"))
+                        asset.material.SetFloat("_Sharpness", 0.35f);
+                    if (asset.material.HasProperty("_FaceDilate"))
+                    {
+                        bool isLight = style == "Thin" || style == "ExtraLight" || style == "Light" ||
+                                       style == "Regular" || style == "Italic";
+                        asset.material.SetFloat("_FaceDilate", isLight ? 0.06f : 0.03f);
+                    }
+                }
+                if (asset.atlasTexture != null)
+                {
+                    asset.atlasTexture.anisoLevel = 4;
+                    asset.atlasTexture.mipMapBias = -0.5f;
+                }
+                return asset;
             }
             catch { return null; }
         }

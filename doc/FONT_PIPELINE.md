@@ -28,7 +28,7 @@
 | Collision gate | `tools/check_font_collisions.py` | G4′: เทียบ ink ที่ TMP จะวาดจริง กับ reference HB ต่อน้ำหนัก |
 | Reference renderer | `tools/font/render_reference.py` | render HB-shaped ด้วย PIL (patched cmap) — ใช้โดย gate + debug |
 | Render sheets | `tools/render_sheets.py` | ภาพตรวจตา `dump/font_test/{rules,words,long}_{style}.png` |
-| Runtime | `src/Typography/{ThaiClusterEncoder,TmpFontWeights,ClusterMap,FontService}.cs` | encode + map weight index + โหลด asset + weight table |
+| Runtime | `src/Typography/{ThaiClusterEncoder,TmpFontWeights,ClusterMap,FontService}.cs` | encode + map weight index + โหลด asset + weight table + SDF sharpness (`_Sharpness`/`_FaceDilate`) |
 
 ## 3. Pipeline (build time)
 
