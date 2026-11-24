@@ -421,6 +421,8 @@ def do_worklist(path: Path) -> int:
         th = resolve(k)
         if th is not None:
             kept[k] = normalize(th)
+        elif isinstance(current.get(k), str) and current[k].strip():
+            kept[k] = normalize(current[k])
         else:
             unresolved.append(k)
 

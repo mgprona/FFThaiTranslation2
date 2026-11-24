@@ -20,19 +20,25 @@ Usage:
 
 import argparse
 import json
+import os
 import re
 import sys
 from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_MOD1 = Path(r"C:\Users\MennzKTR\repo\FFThaiTranslation\translations_by_key.json")
+DEFAULT_MOD1 = Path(
+    os.environ.get(
+        "FFTHAI_MOD1_BY_KEY",
+        r"C:\Users\MennzKTR\repo\FFThaiTranslation\translations_by_key.json",
+    )
+)
 MOD2_KEY_FILE = ROOT / "translations_by_key.json"
 TRANSLATIONS_DIR = ROOT / "translations"
 
 PH_RE = re.compile(r"\{\d+(?::[^}]+)?\}")
 TAG_RE = re.compile(r"</?[a-zA-Z]+[^>]*>")
-NUM_RE = re.compile(r"\b\d+(?:\.\d+)?%?\b")
+NUM_RE = re.compile(r"\b\d+(?:\.\d+)?%(?!\w)|\b\d+(?:\.\d+)?\b")
 NEG_RE = re.compile(r"(?:ไม่|ห้าม|มิได้|ไร้|ขาด)")
 
 
@@ -126,7 +132,6 @@ def run_diff(mod1_path: Path, mod2_path: Path, report_path: Path | None = None, 
         print(f"[ERROR] Mod 2 file not found: {mod2_path}")
         return 1
 
-    keys_all = sorted(set(mod1.keys()) | set(mod2.keys()))
     keys_shared = sorted(set(mod1.keys()) & set(mod2.keys()))
     keys_mod1_only = sorted(set(mod1.keys()) - set(mod2.keys()))
     keys_mod2_only = sorted(set(mod2.keys()) - set(mod1.keys()))

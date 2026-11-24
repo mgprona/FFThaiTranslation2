@@ -49,7 +49,10 @@ def main() -> int:
     if not th_path.exists():
         print(f"[FAIL] not found: {th_path}")
         return 2
-    en_path = Path(str(th_path).replace("_th.json", "_en.json"))
+    if not th_path.name.endswith("_th.json"):
+        print(f"[FAIL] expected *_th.json filename: {th_path.name}")
+        return 2
+    en_path = th_path.with_name(th_path.name[: -len("_th.json")] + "_en.json")
     if not en_path.exists():
         print(f"[FAIL] missing EN file: {en_path}")
         return 2

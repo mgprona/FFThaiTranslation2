@@ -17,7 +17,20 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 TERMS = ROOT / "dump" / "i2_terms.json"
 CATEGORIES = ROOT / "tools" / "term_categories.json"
+TRANSLATIONS = ROOT / "translations"
 OUT_DIR = ROOT / "dump" / "translate"
+
+
+def load_existing():
+    existing = {}
+    for path in sorted(TRANSLATIONS.glob("*.json")):
+        if path.name.startswith("_"):
+            continue
+        data = json.loads(path.read_text(encoding="utf-8"))
+        for key, entry in data.items():
+            if isinstance(entry, dict):
+                existing[key] = entry
+    return existing
 
 
 def assign_category(key, rules, fallback):
@@ -29,33 +42,50 @@ def assign_category(key, rules, fallback):
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--target", type=int, default=200)
+    ap.add_argument("--target", type=int, default=None)
+    ap.add_argument("--delta", action="store_true", help="only new/changed-EN/empty-TH keys vs translations/*.json")
     args = ap.parse_args()
 
     if not TERMS.exists():
         print(f"[FAIL] {TERMS} not found — run tools/extract_terms.py first")
         return 2
     cfg = json.loads(CATEGORIES.read_text(encoding="utf-8"))
+    target = args.target if args.target is not None else cfg.get("batching", {}).get("target_size", 200)
     terms = json.loads(TERMS.read_text(encoding="utf-8"))["terms"]
 
+    existing = load_existing() if args.delta else {}
     by_cat = {}
+    selected = 0
     for key, value in terms.items():
+        en = value["en"]
+        if args.delta:
+            cur = existing.get(key)
+            if cur is None:
+                if not en.strip():
+                    continue
+            elif cur.get("en", "") == en and cur.get("th", "").strip():
+                continue
         cat = assign_category(key, cfg["rules"], cfg["fallback"])
-        by_cat.setdefault(cat, []).append((key, value["en"]))
+        by_cat.setdefault(cat, []).append((key, en))
+        selected += 1
+
+    if args.delta and selected == 0:
+        print("[OK] 0 delta terms — translations up to date")
+        return 0
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     manifest = []
     batch_no = 0
     for cat in sorted(by_cat):
         entries = by_cat[cat]
-        for start in range(0, len(entries), args.target):
-            chunk = entries[start : start + args.target]
+        for start in range(0, len(entries), target):
+            chunk = entries[start : start + target]
             batch_no += 1
             name = f"batch_{batch_no:02d}"
             payload = {
                 "batch": batch_no,
                 "category": cat,
-                "chunk": start // args.target + 1,
+                "chunk": start // target + 1,
                 "count": len(chunk),
                 "entries": {k: en for k, en in chunk},
             }
@@ -77,13 +107,13 @@ def main() -> int:
 
     (OUT_DIR / "manifest.json").write_text(
         json.dumps(
-            {"target": args.target, "total_terms": len(terms), "batches": manifest},
+            {"target": target, "delta": args.delta, "total_terms": selected, "batches": manifest},
             ensure_ascii=False,
             indent=1,
         ),
         encoding="utf-8",
     )
-    print(f"[OK] {len(manifest)} batches / {len(terms)} terms → {OUT_DIR}")
+    print(f"[OK] {len(manifest)} batches / {selected} terms → {OUT_DIR}")
     for m in manifest:
         print(f"  {m['name']:10s} {m['category']:20s} {m['count']:4d}")
     return 0
