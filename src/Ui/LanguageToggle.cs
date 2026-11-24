@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using FFThaiTranslation2.Core;
 using TMPro;
 using UnityEngine;
@@ -58,15 +59,14 @@ namespace FFThaiTranslation2.Ui
                 });
 
                 // B-46: listener ของม็อดรันก่อนของเกม → ห้ามอ่าน CurrentLanguage; ใช้ชื่อ toggle
-                foreach (var field in NativeFields)
+                foreach (var t in EnumerateNativeToggles(panel))
                 {
-                    var t = GameBridge.GetPanelToggle(panel, field);
-                    if (t == null) continue;
-                    t.onValueChanged.AddListener(on =>
+                    var picked = t;
+                    picked.onValueChanged.AddListener(on =>
                     {
                         if (!on) return;
-                        LanguageState.NoteExplicitPick(t.gameObject.name);
-                        PreferencesStore.SaveLanguage(t.gameObject.name);
+                        LanguageState.NoteExplicitPick(picked.gameObject.name);
+                        PreferencesStore.SaveLanguage(picked.gameObject.name);
                     });
                 }
 
@@ -105,13 +105,30 @@ namespace FFThaiTranslation2.Ui
                 _thaiToggle.SetIsOnWithoutNotify(LanguageState.IsThai);
                 if (!LanguageState.IsThai || panel == null) return;
 
-                foreach (var field in NativeFields)
-                {
-                    var t = GameBridge.GetPanelToggle(panel, field);
-                    if (t != null) t.SetIsOnWithoutNotify(false);
-                }
+                foreach (var t in EnumerateNativeToggles(panel))
+                    t.SetIsOnWithoutNotify(false);
             }
             catch (Exception e) { ModLog.Error("[LANG] " + e); }
+        }
+
+        private static IEnumerable<Toggle> EnumerateNativeToggles(object panel)
+        {
+            var seen = new HashSet<Toggle>();
+            foreach (var field in NativeFields)
+            {
+                var t = GameBridge.GetPanelToggle(panel, field);
+                if (t != null && t != _thaiToggle && seen.Add(t))
+                    yield return t;
+            }
+            var english = GameBridge.GetEnglishToggle(panel);
+            var group = GameBridge.GetLanguageToggleGroup(panel);
+            if (english == null || english.transform.parent == null) yield break;
+            foreach (var t in english.transform.parent.GetComponentsInChildren<Toggle>(true))
+            {
+                if (t == null || t == _thaiToggle) continue;
+                if (group != null && t.group != group) continue;
+                if (seen.Add(t)) yield return t;
+            }
         }
     }
 }
