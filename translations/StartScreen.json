@@ -1,666 +1,666 @@
 {
- "StartScreen_Confirmation_Cancel": {
-  "en": "Cancel",
-  "th": "ยกเลิก"
- },
- "StartScreen_Confirmation_Confirm": {
-  "en": "Confirm",
-  "th": "ยืนยัน"
- },
- "StartScreen_Confirmation_DeleteGame": {
-  "en": "Are you sure you want to <b><color=#FF1C00>delete</color></b> this settlement?",
-  "th": "แน่ใจหรือไม่ว่าต้องการ <b><color=#FF1C00>ลบ</color></b> ถิ่นฐานนี้?"
- },
- "StartScreen_Confirmation_Exit": {
-  "en": "Quit to desktop?",
-  "th": "ออกจากเกมไปเดสก์ท็อปหรือไม่?"
- },
- "StartScreen_Confirmation_LoadGame": {
-  "en": "Are you sure you want to load this settlement?",
-  "th": "แน่ใจหรือไม่ว่าต้องการโหลดถิ่นฐานนี้?"
- },
- "StartScreen_Confirmation_OverwriteExistingSave": {
-  "en": "A save file with that name already exists. Would you like to overwrite it?",
-  "th": "มีไฟล์บันทึกชื่อนี้อยู่แล้ว ต้องการเขียนทับหรือไม่?"
- },
- "StartScreen_Confirmation_RestartGame": {
-  "en": "Are you sure you want to <color=#FFC83D>restart</color> this settlement?",
-  "th": "แน่ใจหรือไม่ว่าต้องการ <color=#FFC83D>เริ่มถิ่นฐานนี้ใหม่</color>?"
- },
- "StartScreen_Custom_Boar_Multiplier": {
-  "en": "Boar Multiplier",
-  "th": "ตัวคูณหมูป่า"
- },
- "StartScreen_Custom_Boar_Multiplier_TT": {
-  "en": "Modify the frequency of Boar spawns on the map, multiplicative with the map's settings.",
-  "th": "ปรับความถี่การเกิดของหมูป่าบนแผนที่ โดยคูณร่วมกับการตั้งค่าของแผนที่"
- },
- "StartScreen_Custom_Clay_Deposit_Multiplier": {
-  "en": "Clay Multiplier",
-  "th": "ตัวคูณดินเหนียว"
- },
- "StartScreen_Custom_Clay_Deposit_Multiplier_TT": {
-  "en": "Modify the frequency of Clay Deposits on the map, multiplicative with the map's settings.",
-  "th": "ปรับความถี่ของแหล่งดินเหนียวบนแผนที่ โดยคูณร่วมกับการตั้งค่าของแผนที่"
- },
- "StartScreen_Custom_Coal_Deposit_Multiplier": {
-  "en": "Coal Multiplier",
-  "th": "ตัวคูณถ่านหิน"
- },
- "StartScreen_Custom_Coal_Deposit_Multiplier_TT": {
-  "en": "Modify the frequency of Coal Deposits on the map, multiplicative with the map's settings.",
-  "th": "ปรับความถี่ของแหล่งถ่านหินบนแผนที่ โดยคูณร่วมกับการตั้งค่าของแผนที่"
- },
- "StartScreen_Custom_Deer_Multiplier": {
-  "en": "Deer Multiplier",
-  "th": "ตัวคูณกวาง"
- },
- "StartScreen_Custom_Deer_Multiplier_TT": {
-  "en": "Modify the frequency of Deer Spawns on the map, multiplicative with the map's settings.",
-  "th": "ปรับความถี่การเกิดของกวางบนแผนที่ โดยคูณร่วมกับการตั้งค่าของแผนที่"
- },
- "StartScreen_Custom_Disable_Animal_Attacks": {
-  "en": "Disable Animal Attacks",
-  "th": "ปิดการโจมตีของสัตว์"
- },
- "StartScreen_Custom_Disable_Animal_Attacks_TT": {
-  "en": "Toggle to disable hostile animal spawns on the map. This overrides the Boar and Wolf Multiplier custom settings.",
-  "th": "เลือกเพื่อปิดการเกิดสัตว์ศัตรูบนแผนที่ การตั้งค่านี้จะแทนที่ตัวคูณหมูป่าและหมาป่าในการตั้งค่ากำหนดเอง"
- },
- "StartScreen_Custom_Disable_Crop_Diseases": {
-  "en": "Disable Crop Diseases",
-  "th": "ปิดโรคพืช"
- },
- "StartScreen_Custom_Disable_Crop_Diseases_TT": {
-  "en": "Toggle to disable crop diseases, which can reduce the yield of Crop Fields.",
-  "th": "เลือกเพื่อปิดโรคพืช ซึ่งสามารถลดผลผลิตของแปลงเพาะปลูก"
- },
- "StartScreen_Custom_Disable_Desirability": {
-  "en": "Disable Desirabilty",
-  "th": "ปิดความน่าอยู่"
- },
- "StartScreen_Custom_Disable_Desirability_TT": {
-  "en": "Toggle to disable the Desirability mechanic, making villagers 100% satisfied with the settlement's desirability.\n\nDesirability upgrade requirements are automatically fulfilled.",
-  "th": "เลือกเพื่อปิดกลไกความน่าอยู่ ทำให้ชาวบ้านพึงพอใจกับความน่าอยู่ของถิ่นฐาน 100%\n\nข้อกำหนดการอัปเกรดด้านความน่าอยู่จะผ่านโดยอัตโนมัติ"
- },
- "StartScreen_Custom_Disable_Diseases": {
-  "en": "Disable Villager Diseases",
-  "th": "ปิดโรคของชาวบ้าน"
- },
- "StartScreen_Custom_Disable_Diseases_TT": {
-  "en": "Toggle to disable villager diseases, which can be fatal to villagers.",
-  "th": "เลือกเพื่อปิดโรคของชาวบ้าน ซึ่งอาจถึงแก่ชีวิตได้"
- },
- "StartScreen_Custom_Disable_Hunger": {
-  "en": "Disable Hunger",
-  "th": "ปิดความหิว"
- },
- "StartScreen_Custom_Disable_Hunger_TT": {
-  "en": "Toggle to disable the hunger mechanic, making villagers 100% satisfied with the settlement's food supply and allowing villagers to survive without food.",
-  "th": "เลือกเพื่อปิดกลไกความหิว ทำให้ชาวบ้านพึงพอใจกับปริมาณอาหารของถิ่นฐาน 100% และสามารถอยู่รอดได้โดยไม่มีอาหาร"
- },
- "StartScreen_Custom_Disable_Raider_Attacks": {
-  "en": "Disable Raider Attacks",
-  "th": "ปิดการโจมตีของโจร"
- },
- "StartScreen_Custom_Disable_Raider_Attacks_TT": {
-  "en": "Toggle to disable Invading Armies and Raiders from assaulting your settlement. Raider Camps will not appear on the map.\n\nUse this setting instead of the Pacifist game option if you wish to disable raiders but still play with aggressive animals.",
-  "th": "เลือกเพื่อปิดการโจมตีถิ่นฐานจากกองทัพรุกรานและโจร ค่ายโจรจะไม่ปรากฏบนแผนที่\n\nใช้การตั้งค่านี้แทนตัวเลือกเกมสันติภาพ หากต้องการปิดโจรแต่ยังเล่นกับสัตว์ดุร้าย"
- },
- "StartScreen_Custom_Disable_Spirituality": {
-  "en": "Disable Spirituality",
-  "th": "ปิดจิตวิญญาณ"
- },
- "StartScreen_Custom_Disable_Spirituality_TT": {
-  "en": "Toggle to disable the Spirituality mechanic, making villagers 100% satisfied with the settlement's spirituality.\n\nRelics will no longer be sold by merchants or drop from raiders. Excavation Sites will not appear on the map.",
-  "th": "เลือกเพื่อปิดกลไกจิตวิญญาณ ทำให้ชาวบ้านพึงพอใจกับจิตวิญญาณของถิ่นฐาน 100%\n\nพ่อค้าจะไม่ขายและโจรจะไม่ทิ้งวัตถุโบราณอีกต่อไป แหล่งขุดค้นจะไม่ปรากฏบนแผนที่"
- },
- "StartScreen_Custom_Enable_Free_Buildings": {
-  "en": "Enable Free Buildings",
-  "th": "เปิดใช้สิ่งก่อสร้างฟรี"
- },
- "StartScreen_Custom_Enable_Free_Buildings_TT": {
-  "en": "Toggle to enable free build mode, which removes all costs from placing buildings.\n\nAll buildings are immediately unlocked and upgrade requirements are automatically fulfilled.",
-  "th": "เปิดเพื่อใช้โหมดสร้างฟรี ซึ่งยกเลิกค่าใช้จ่ายทั้งหมดในการวางสิ่งก่อสร้าง\n\nสิ่งก่อสร้างทั้งหมดจะถูกปลดล็อกทันที และข้อกำหนดการอัปเกรดจะผ่านโดยอัตโนมัติ"
- },
- "StartScreen_Custom_Fish_Multiplier": {
-  "en": "Fish Multiplier",
-  "th": "ตัวคูณปลา"
- },
- "StartScreen_Custom_Fish_Multiplier_TT": {
-  "en": "Modify the density of Fish on the map, multiplicative with the map's settings.",
-  "th": "ปรับความหนาแน่นของปลาบนแผนที่ โดยคูณร่วมกับการตั้งค่าของแผนที่"
- },
- "StartScreen_Custom_Forageables_Multiplier": {
-  "en": "Forageables Multiplier",
-  "th": "ตัวคูณทรัพยากรของป่า"
- },
- "StartScreen_Custom_Forageables_Multiplier_TT": {
-  "en": "Modify the frequency of Forageable Resources on the map, multiplicative with the map's settings.",
-  "th": "ปรับความถี่ของทรัพยากรของป่าบนแผนที่ โดยคูณร่วมกับการตั้งค่าของแผนที่"
- },
- "StartScreen_Custom_Gold_Deposit_Multiplier": {
-  "en": "Gold Multiplier",
-  "th": "ตัวคูณทอง"
- },
- "StartScreen_Custom_Gold_Deposit_Multiplier_TT": {
-  "en": "Modify the frequency of Gold Deposits on the map, multiplicative with the map's settings.",
-  "th": "ปรับความถี่ของแหล่งแร่ทองบนแผนที่ โดยคูณร่วมกับการตั้งค่าของแผนที่"
- },
- "StartScreen_Custom_Iron_Deposit_Multiplier": {
-  "en": "Iron Multiplier",
-  "th": "ตัวคูณแร่เหล็ก"
- },
- "StartScreen_Custom_Iron_Deposit_Multiplier_TT": {
-  "en": "Modify the frequency of Iron Deposits on the map, multiplicative with the map's settings.",
-  "th": "ปรับความถี่ของแหล่งแร่เหล็กบนแผนที่ โดยคูณร่วมกับการตั้งค่าของแผนที่"
- },
- "StartScreen_Custom_KPU_Multiplier": {
-  "en": "Knowledge Multiplier",
-  "th": "ตัวคูณแต้มความรู้"
- },
- "StartScreen_Custom_Option_Level_Fast": {
-  "en": "Fast",
-  "th": "เร็ว"
- },
- "StartScreen_Custom_Option_Level_High": {
-  "en": "High",
-  "th": "สูง"
- },
- "StartScreen_Custom_Option_Level_Low": {
-  "en": "Low",
-  "th": "ต่ำ"
- },
- "StartScreen_Custom_Option_Level_None": {
-  "en": "None",
-  "th": "ไม่มี"
- },
- "StartScreen_Custom_Option_Level_Normal": {
-  "en": "Normal",
-  "th": "ปกติ"
- },
- "StartScreen_Custom_Option_Level_Slow": {
-  "en": "Slow",
-  "th": "ช้า"
- },
- "StartScreen_Custom_Sand_Deposit_Multiplier": {
-  "en": "Sand Multiplier",
-  "th": "ตัวคูณทราย"
- },
- "StartScreen_Custom_Sand_Deposit_Multiplier_TT": {
-  "en": "Modify the frequency of Sand Deposits on the map, multiplicative with the map's settings.",
-  "th": "ปรับความถี่ของแหล่งทรายบนแผนที่ โดยคูณร่วมกับการตั้งค่าของแผนที่"
- },
- "StartScreen_Custom_Toggle": {
-  "en": "Enable Custom Settings",
-  "th": "เปิดใช้การตั้งค่ากำหนดเอง"
- },
- "StartScreen_Custom_Warning": {
-  "en": "<size=30>Warning:</size>\n\nEnabling custom game options can adversely affect gameplay/performance.\nAchievement progress will be disabled in games that use custom settings.",
-  "th": "<size=30>คำเตือน:</size>\n\nการเปิดตัวเลือกเกมกำหนดเองอาจส่งผลเสียต่อการเล่นเกม/ประสิทธิภาพ\nความคืบหน้าของความสำเร็จจะถูกปิดในเกมที่ใช้การตั้งค่ากำหนดเอง"
- },
- "StartScreen_Custom_WarningTooltip": {
-  "en": "Warning:\n\nEnabling custom game options can adversely affect gameplay/performance.\nAchievement progress will be disabled in games that use custom settings.",
-  "th": "คำเตือน:\n\nการเปิดตัวเลือกเกมกำหนดเองอาจส่งผลเสียต่อการเล่นเกม/ประสิทธิภาพ\nความคืบหน้าของความสำเร็จจะถูกปิดในเกมที่ใช้การตั้งค่ากำหนดเอง"
- },
- "StartScreen_Custom_Wolf_Multiplier": {
-  "en": "Wolf Multiplier",
-  "th": "ตัวคูณหมาป่า"
- },
- "StartScreen_Custom_Wolf_Multiplier_TT": {
-  "en": "Modify the frequency of Wolf Spawns on the map, multiplicative with the map's settings.",
-  "th": "ปรับความถี่การเกิดของหมาป่าบนแผนที่ โดยคูณร่วมกับการตั้งค่าของแผนที่"
- },
- "StartScreen_Difficulty_Detail_Combat": {
-  "en": "Hostile Forces",
-  "th": "กองกำลังศัตรู"
- },
- "StartScreen_Difficulty_Detail_Combat_Tooltip": {
-  "en": "Higher combat challenge results in larger, more frequent raids, with tougher attacker types. In late-stage towns, on difficulties above Pioneer, invading armies can appear demanding tribute.",
-  "th": "ความท้าทายด้านการต่อสู้ที่สูงขึ้นส่งผลให้การปล้นมีขนาดใหญ่ขึ้นและบ่อยขึ้น พร้อมด้วยศัตรูประเภทที่แข็งแกร่งกว่า ในช่วงท้ายของเมือง ในระดับความยากที่สูงกว่าผู้บุกเบิก กองทัพรุกรานอาจปรากฏตัวเพื่อเรียกส่วย"
- },
- "StartScreen_Difficulty_Detail_Disease": {
-  "en": "Healthcare Adversity",
-  "th": "อุปสรรคด้านสุขภาพ"
- },
- "StartScreen_Difficulty_Detail_Disease_Easy_Tooltip": {
-  "en": "Rates of disease and injury scale up from a reduced level to become more frequent. With proper hygiene and healthcare management, most diseases can be avoided or significantly mitigated.\n\n<color=\"#66FF66\">-Lowers the chance for diseases to spread to other villagers by {0:N0}%</color>",
-  "th": "อัตราการเกิดโรคและการบาดเจ็บจะเริ่มจากอัตราที่ลดลงแล้วค่อยๆ บ่อยขึ้น หากดูแลสุขอนามัยและการรักษาพยาบาลอย่างเหมาะสม โรคส่วนใหญ่สามารถหลีกเลี่ยงหรือบรรเทาได้อย่างมาก\n\n<color=\"#66FF66\">-ลดโอกาสที่โรคจะแพร่ไปยังชาวบ้านคนอื่นลง {0:N0}%</color>"
- },
- "StartScreen_Difficulty_Detail_Disease_Hard_Tooltip": {
-  "en": "Rates of disease and injury scale up from a reduced level to become more frequent. With proper hygiene and healthcare management, most diseases can be avoided or significantly mitigated.\n\n<color=\"#FF6666\">-The chance for diseases to spread to other villagers is NOT lowered.</color>",
-  "th": "อัตราการเกิดโรคและการบาดเจ็บจะเริ่มจากอัตราที่ลดลงแล้วค่อยๆ บ่อยขึ้น หากดูแลสุขอนามัยและการรักษาพยาบาลอย่างเหมาะสม โรคส่วนใหญ่สามารถหลีกเลี่ยงหรือบรรเทาได้อย่างมาก\n\n<color=\"#FF6666\">-โอกาสที่โรคจะแพร่ไปยังชาวบ้านคนอื่นจะไม่ถูกลดลง</color>"
- },
- "StartScreen_Difficulty_Detail_Disease_Normal_Tooltip": {
-  "en": "Rates of disease and injury scale up from a reduced level to become more frequent. With proper hygiene and healthcare management, most diseases can be avoided or significantly mitigated.\n\n<color=\"#66FF66\">-Lowers the chance for diseases to spread to other villagers by {0:N0}%</color>",
-  "th": "อัตราการเกิดโรคและการบาดเจ็บจะเริ่มจากอัตราที่ลดลงแล้วค่อยๆ บ่อยขึ้น หากดูแลสุขอนามัยและการรักษาพยาบาลอย่างเหมาะสม โรคส่วนใหญ่สามารถหลีกเลี่ยงหรือบรรเทาได้อย่างมาก\n\n<color=\"#66FF66\">-ลดโอกาสที่โรคจะแพร่ไปยังชาวบ้านคนอื่นลง {0:N0}%</color>"
- },
- "StartScreen_Difficulty_Detail_Disease_Tooltip": {
-  "en": "Rates of disease and injury scale up from a reduced level to become more frequent. With proper hygiene and healthcare management though, most diseases can be avoided or significantly mitigated even on Vanquisher difficulty.",
-  "th": "อัตราการเกิดโรคและการบาดเจ็บจะเริ่มจากอัตราที่ลดลงแล้วค่อยๆ บ่อยขึ้น อย่างไรก็ตาม ด้วยการดูแลสุขอนามัยและการรักษาพยาบาลที่เหมาะสม โรคส่วนใหญ่สามารถหลีกเลี่ยงหรือบรรเทาได้อย่างมากแม้ในระดับความยากผู้พิชิต"
- },
- "StartScreen_Difficulty_Detail_Raiders_Easy_Tooltip": {
-  "en": "Higher combat challenge results in larger, more frequent raids, with tougher attacker types.\n\n<color=\"#FF6666\">-Raiders will occasionally invade your settlement, wreak havoc, and steal goods.</color>",
-  "th": "ความท้าทายด้านการต่อสู้ที่สูงขึ้นส่งผลให้การปล้นมีขนาดใหญ่ขึ้นและบ่อยขึ้น พร้อมด้วยศัตรูประเภทที่แข็งแกร่งกว่า\n\n<color=\"#FF6666\">-โจรจะบุกถิ่นฐานเป็นครั้งคราว ก่อความเสียหาย และขโมยสินค้า</color>"
- },
- "StartScreen_Difficulty_Detail_Raiders_Hard_Tooltip": {
-  "en": "Higher combat challenge results in larger, more frequent battles, with tougher attacker types.\n\n<color=\"#FF6666\">-Organized groups of elite raiders have been seen in the area, and have been known to attack with reckless abandon, seeking glory on the battlefield.\n-The local Lords in the area are particularly brutal, and do not take kindly to those that would squat on their lands. Do not expect your presence to go unnoticed.</color>",
-  "th": "ความท้าทายด้านการต่อสู้ที่สูงขึ้นส่งผลให้การต่อสู้มีขนาดใหญ่ขึ้นและบ่อยขึ้น พร้อมด้วยศัตรูประเภทที่แข็งแกร่งกว่า\n\n<color=\"#FF6666\">-กลุ่มโจรชั้นยอดที่มีการจัดตั้งถูกพบเห็นในพื้นที่ และขึ้นชื่อว่าโจมตีอย่างไม่เกรงกลัวเพื่อแสวงหาเกียรติในสนามรบ\n-ขุนนางท้องถิ่นในพื้นที่โหดร้ายเป็นพิเศษ และไม่พอใจผู้ที่เข้ามาบุกรุกที่ดินของตน อย่าคาดหวังว่าการเข้ามาตั้งถิ่นฐานจะไม่มีใครสังเกตเห็น</color>"
- },
- "StartScreen_Difficulty_Detail_Raiders_Normal_Tooltip": {
-  "en": "Higher combat challenge results in larger, more frequent raids, with tougher attacker types.\n\n<color=\"#FF6666\">-Raiders will occasionally invade your settlement, wreak havoc, and steal goods.\n-The Invading Armies of local Lords may demand a payment for settling on their lands, lest your settlement be razed.</color>",
-  "th": "ความท้าทายด้านการต่อสู้ที่สูงขึ้นส่งผลให้การปล้นมีขนาดใหญ่ขึ้นและบ่อยขึ้น พร้อมด้วยศัตรูประเภทที่แข็งแกร่งกว่า\n\n<color=\"#FF6666\">-โจรจะบุกถิ่นฐานเป็นครั้งคราว ก่อความเสียหาย และขโมยสินค้า\n-กองทัพรุกรานของขุนนางท้องถิ่นอาจเรียกเงินบรรณาการจากการที่ถิ่นฐานของคุณตั้งอยู่ในดินแดนของพวกเขา มิฉะนั้นถิ่นฐานอาจถูกเผาทำลาย</color>"
- },
- "StartScreen_Difficulty_Detail_StartingResources": {
-  "en": "Starting Resources",
-  "th": "ทรัพยากรเริ่มต้น"
- },
- "StartScreen_Difficulty_Detail_StartingResources_Easy_Tooltip": {
-  "en": "Scales the number of villagers, months of food and initial stocks of other essential items you begin with.\n<color=\"#66FF66\">\nInitial Villager Count: {0:N0}\nMonths of Food: {1:N0}\n\nItems In Stock:\n{2}\n</color>",
-  "th": "ปรับจำนวนชาวบ้าน จำนวนเดือนของอาหาร และสต็อกเริ่มต้นของไอเทมจำเป็นอื่นๆ ที่มีเมื่อเริ่มเกม\n<color=\"#66FF66\">\nจำนวนชาวบ้านเริ่มต้น: {0:N0}\nจำนวนเดือนของอาหาร: {1:N0}\n\nไอเทมในสต็อก:\n{2}\n</color>"
- },
- "StartScreen_Difficulty_Detail_StartingResources_Hard_Tooltip": {
-  "en": "Scales the number of villagers, months of food and initial stocks of other essential items you begin with.\n<color=\"#66FF66\">\nInitial Villager Count: {0:N0}\nMonths of Food: {1:N0}\n\nItems In Stock:\n{2}\n</color>",
-  "th": "ปรับจำนวนชาวบ้าน จำนวนเดือนของอาหาร และสต็อกเริ่มต้นของไอเทมจำเป็นอื่นๆ ที่มีเมื่อเริ่มเกม\n<color=\"#66FF66\">\nจำนวนชาวบ้านเริ่มต้น: {0:N0}\nจำนวนเดือนของอาหาร: {1:N0}\n\nไอเทมในสต็อก:\n{2}\n</color>"
- },
- "StartScreen_Difficulty_Detail_StartingResources_Normal_Tooltip": {
-  "en": "Scales the number of villagers, months of food and initial stocks of other essential items you begin with.\n<color=\"#66FF66\">\nInitial Villager Count: {0:N0}\nMonths of Food: {1:N0}\n\nItems In Stock:\n{2}\n</color>",
-  "th": "ปรับจำนวนชาวบ้าน จำนวนเดือนของอาหาร และสต็อกเริ่มต้นของไอเทมจำเป็นอื่นๆ ที่มีเมื่อเริ่มเกม\n<color=\"#66FF66\">\nจำนวนชาวบ้านเริ่มต้น: {0:N0}\nจำนวนเดือนของอาหาร: {1:N0}\n\nไอเทมในสต็อก:\n{2}\n</color>"
- },
- "StartScreen_Difficulty_Detail_StartingResources_Tooltip": {
-  "en": "Scales the number of villagers, months of food and initial stocks of other essential items you begin with.",
-  "th": "ปรับจำนวนชาวบ้าน จำนวนเดือนของอาหาร และสต็อกเริ่มต้นของไอเทมจำเป็นอื่นๆ ที่มีเมื่อเริ่มเกม"
- },
- "StartScreen_Difficulty_Detail_Wildlife": {
-  "en": "Hunting and Wildlife",
-  "th": "การล่าสัตว์และสัตว์ป่า"
- },
- "StartScreen_Difficulty_Detail_Wildlife_Hard_Tooltip": {
-  "en": "As challenge level increases, more aggressive animals will spawn more often, while deer populations decline slightly.\n<color=\"#66FF66\">\nDeer: Average\nBoar: Average\nWolves: Average\nBears: Rare\n</color>",
-  "th": "เมื่อระดับความท้าทายสูงขึ้น สัตว์ดุร้ายจะปรากฏตัวบ่อยขึ้น ขณะที่จำนวนกวางลดลงเล็กน้อย\n<color=\"#66FF66\">\nกวาง: ปานกลาง\nหมูป่า: ปานกลาง\nหมาป่า: ปานกลาง\nหมี: หายาก\n</color>"
- },
- "StartScreen_Difficulty_Detail_Wildlife_Normal_Tooltip": {
-  "en": "As challenge level increases, more aggressive animals will spawn more often, while deer populations decline slightly.\n<color=\"#66FF66\">\nDeer: Plentiful\nBoar: Rare\nWolves: Rare\nBears: Extremely Rare\n</color>",
-  "th": "เมื่อระดับความท้าทายสูงขึ้น สัตว์ดุร้ายจะปรากฏตัวบ่อยขึ้น ขณะที่จำนวนกวางลดลงเล็กน้อย\n<color=\"#66FF66\">\nกวาง: อุดมสมบูรณ์\nหมูป่า: หายาก\nหมาป่า: หายาก\nหมี: หายากมาก\n</color>"
- },
- "StartScreen_Difficulty_Detail_Wildlife_Tooltip": {
-  "en": "As challenge level increases, more aggressive animals such as boars, wolves and bears spawn, while deer populations decline slightly.",
-  "th": "เมื่อระดับความท้าทายสูงขึ้น สัตว์ดุร้าย เช่น หมูป่า หมาป่า และหมี จะเกิดมากขึ้น ขณะที่จำนวนกวางลดลงเล็กน้อย"
- },
- "StartScreen_Difficulty_Detail_Wildlife_VeryHard_Tooltip": {
-  "en": "As challenge level increases, more aggressive animals will spawn more often, while deer populations decline slightly.\n<color=\"#66FF66\">\nDeer: Rare\nBoar: Plentiful\nWolves: Plentiful\nBears: Average\n</color>",
-  "th": "เมื่อระดับความท้าทายสูงขึ้น สัตว์ดุร้ายจะปรากฏตัวบ่อยขึ้น ขณะที่จำนวนกวางลดลงเล็กน้อย\n<color=\"#66FF66\">\nกวาง: หายาก\nหมูป่า: อุดมสมบูรณ์\nหมาป่า: อุดมสมบูรณ์\nหมี: ปานกลาง\n</color>"
- },
- "StartScreen_Difficulty_Easy": {
-  "en": "Pioneer",
-  "th": "ผู้บุกเบิก"
- },
- "StartScreen_Difficulty_GuidedStartEnabled": {
-  "en": "Guided Journey",
-  "th": "การเดินทางแนะนำ"
- },
- "StartScreen_Difficulty_Hard": {
-  "en": "Vanquisher",
-  "th": "ผู้พิชิต"
- },
- "StartScreen_Difficulty_Normal": {
-  "en": "Trailblazer",
-  "th": "ผู้เบิกทาง"
- },
- "StartScreen_Difficulty_PacifistMode": {
-  "en": "Pacifist Mode?",
-  "th": "โหมดสันติภาพ?"
- },
- "StartScreen_Difficulty_PacifistModePetDLC": {
-  "en": "Disable Pests?",
-  "th": "ปิดสัตว์รบกวน?"
- },
- "StartScreen_Difficulty_PacifistMode_InGame": {
-  "en": "Pacifist Mode",
-  "th": "โหมดสันติภาพ"
- },
- "StartScreen_Difficulty_Title_BasicSettings": {
-  "en": "Basic Settings",
-  "th": "การตั้งค่าพื้นฐาน"
- },
- "StartScreen_Difficulty_Title_CustomSettings": {
-  "en": "Custom Settings",
-  "th": "การตั้งค่ากำหนดเอง"
- },
- "StartScreen_Difficulty_Title_Diseases": {
-  "en": "Maladies:",
-  "th": "โรคภัย:"
- },
- "StartScreen_Difficulty_Title_EnterSeed": {
-  "en": "Enter seed...",
-  "th": "ป้อนซีด..."
- },
- "StartScreen_Difficulty_Title_MainWindow": {
-  "en": "Start New Game",
-  "th": "เริ่มเกมใหม่"
- },
- "StartScreen_Difficulty_Title_MapSeed": {
-  "en": "Map Seed:",
-  "th": "ซีดแผนที่:"
- },
- "StartScreen_Difficulty_Title_MapSize": {
-  "en": "Map Size:",
-  "th": "ขนาดแผนที่:"
- },
- "StartScreen_Difficulty_Title_MapType": {
-  "en": "Terrain:",
-  "th": "ภูมิประเทศ:"
- },
- "StartScreen_Difficulty_Title_Raiders": {
-  "en": "Raiders:",
-  "th": "โจร:"
- },
- "StartScreen_Difficulty_Title_StartGame": {
-  "en": "Start",
-  "th": "เริ่ม"
- },
- "StartScreen_Difficulty_Title_StartingResources": {
-  "en": "Resources:",
-  "th": "ทรัพยากร:"
- },
- "StartScreen_Difficulty_Title_Wildlife": {
-  "en": "Wildlife:",
-  "th": "สัตว์ป่า:"
- },
- "StartScreen_Difficulty_Tooltip_GuidedStart": {
-  "en": "Display step-by-step objectives to guide you through a successful early game.",
-  "th": "แสดงเป้าหมายทีละขั้นตอนเพื่อนำทางการเล่นช่วงเริ่มเกมให้ประสบความสำเร็จ"
- },
- "StartScreen_Difficulty_Tooltip_MapType": {
-  "en": "Change the type of terrain that the generated map will have.",
-  "th": "เปลี่ยนประเภทภูมิประเทศของแผนที่ที่จะสร้างขึ้น"
- },
- "StartScreen_Difficulty_Tooltip_PacifistMode": {
-  "en": "Pacifist disables raiding parties, invading armies, and aggressive animals like wolves and bears.",
-  "th": "โหมดสันติภาพจะปิดกลุ่มโจร กองทัพรุกราน และสัตว์ดุร้ายอย่างหมาป่าและหมี"
- },
- "StartScreen_Difficulty_Tooltip_PacifistModePetDLC": {
-  "en": "Toggle on to disable foxes and groundhogs from spawning in the Cats and Dogs DLC, for a more relaxed experience.",
-  "th": "เลือกเพื่อปิดการเกิดของสุนัขจิ้งจอกและมาร์มอตใน DLC Cats and Dogs เพื่อประสบการณ์ที่ผ่อนคลายยิ่งขึ้น"
- },
- "StartScreen_Difficulty_Tooltip_RandomName": {
-  "en": "Choose Random Settlement Name",
-  "th": "สุ่มชื่อถิ่นฐาน"
- },
- "StartScreen_Difficulty_Tooltip_RandomSeed": {
-  "en": "Choose Random Map Seed",
-  "th": "สุ่มซีดแผนที่"
- },
- "StartScreen_Difficulty_TutorialsEnabled": {
-  "en": "Tutorials Enabled",
-  "th": "เปิดใช้บทแนะนำ"
- },
- "StartScreen_Error_EnterName": {
-  "en": "Enter A Settlement Name",
-  "th": "กรอกชื่อถิ่นฐาน"
- },
- "StartScreen_ExtraStartResources": {
-  "en": "Extra start resources",
-  "th": "ทรัพยากรเริ่มต้นเพิ่มเติม"
- },
- "StartScreen_FreeBuildings": {
-  "en": "Free buildings",
-  "th": "สิ่งก่อสร้างฟรี"
- },
- "StartScreen_LoadSavedGame": {
-  "en": "Load saved game",
-  "th": "โหลดเกมที่บันทึกไว้"
- },
- "StartScreen_MapSize_Large": {
-  "en": "Large",
-  "th": "ใหญ่"
- },
- "StartScreen_MapSize_Medium": {
-  "en": "Medium",
-  "th": "กลาง"
- },
- "StartScreen_MapSize_Small": {
-  "en": "Small",
-  "th": "เล็ก"
- },
- "StartScreen_MapSize_Title": {
-  "en": "Map Size",
-  "th": "ขนาดแผนที่"
- },
- "StartScreen_MapTheme_Tooltip_Alpine": {
-  "en": "Northern mountain valleys, thick with conifer forests and interspersed with lakes and occasional meadows.\n\nThe terrain tends to be hilly and challenging to build on. All resources may not be available, but the earth is fertile and ready for planting crops.",
-  "th": "หุบเขาบนภูเขาทางตอนเหนือ ปกคลุมด้วยป่าไม้สนหนาแน่น สลับกับทะเลสาบและทุ่งหญ้าที่ปรากฏเป็นครั้งคราว\n\nภูมิประเทศมักเป็นเนินเขาและท้าทายต่อการก่อสร้าง ทรัพยากรอาจมีไม่ครบทุกชนิด แต่ผืนดินอุดมสมบูรณ์พร้อมสำหรับปลูกพืชผล"
- },
- "StartScreen_MapTheme_Tooltip_Arid": {
-  "en": "Dry, desolate highlands with infertile soil, sparse pine barrens and wasteland but rich in mineral deposits.\n\nSome resources are scarce while others are abundant, the earth struggles to grow crops and fertile land may be limited. This is a challenging environment.",
-  "th": "ที่ราบสูงแห้งแล้งและรกร้าง ดินไม่อุดมสมบูรณ์ มีป่าสนโปร่งและที่ดินรกร้าง แต่มีแหล่งแร่อุดมสมบูรณ์\n\nทรัพยากรบางชนิดหายาก ขณะที่บางชนิดมีมากมาย ผืนดินปลูกพืชผลได้ยากและที่ดินอุดมสมบูรณ์อาจมีจำกัด นี่คือสภาพแวดล้อมที่ท้าทาย"
- },
- "StartScreen_MapTheme_Tooltip_Idyllic": {
-  "en": "A lush and fertile valley abundant in resources and wildlife. The perfect place to build a town that's ideal for pioneers just starting out.",
-  "th": "หุบเขาอุดมสมบูรณ์เขียวขจี มีทรัพยากรและสัตว์ป่ามากมาย เป็นสถานที่ที่สมบูรณ์แบบสำหรับสร้างเมืองที่เหมาะกับผู้บุกเบิกที่เพิ่งเริ่มต้น"
- },
- "StartScreen_MapTheme_Tooltip_Lowlands": {
-  "en": "An ideal setting of dense forests, lush meadows and lakes teeming with fish.\n\nMost, if not all, resources are available, and the earth is fertile and ready for planting crops.",
-  "th": "สภาพแวดล้อมในอุดมคติของป่าทึบ ทุ่งหญ้าเขียวขจี และทะเลสาบที่เต็มไปด้วยปลา\n\nทรัพยากรส่วนใหญ่หากไม่ใช่ทั้งหมดมีให้ใช้ และผืนดินอุดมสมบูรณ์พร้อมสำหรับปลูกพืชผล"
- },
- "StartScreen_MapTheme_Tooltip_Plains": {
-  "en": "Expansive plainland with fertile meadows, dry grassland and brush but few forests and lower mineral resources.\n\nAll resources may not be available, but the earth is fertile and ready for planting crops.",
-  "th": "ที่ราบกว้างใหญ่กับทุ่งหญ้าอุดมสมบูรณ์ ทุ่งหญ้าแห้งและพุ่มไม้ แต่มีป่าน้อยและทรัพยากรแร่ต่ำ\n\nทรัพยากรอาจมีไม่ครบทุกชนิด แต่ผืนดินอุดมสมบูรณ์พร้อมสำหรับปลูกพืชผล"
- },
- "StartScreen_MapTheme_Tooltip_Random": {
-  "en": "Generates a random map that can vary significantly between mountains and flat land, lakes or dry land, and various mixes of biomes.\n\nAll resources may not be available, and fertile ground may be limited. The challenge is variable.",
-  "th": "สร้างแผนที่แบบสุ่มซึ่งอาจแตกต่างกันอย่างมาก ตั้งแต่ภูเขาจนถึงที่ราบ ทะเลสาบหรือผืนดินแห้ง และการผสมผสานของไบโอมแบบต่างๆ\n\nทรัพยากรอาจมีไม่ครบทุกชนิด และพื้นที่อุดมสมบูรณ์อาจมีจำกัด ความท้าทายจึงแปรผัน"
- },
- "StartScreen_MapType": {
-  "en": "Map type:",
-  "th": "ชนิดแผนที่:"
- },
- "StartScreen_MapType_Advanced": {
-  "en": "Advanced",
-  "th": "ขั้นสูง"
- },
- "StartScreen_MapType_AlpineValleys": {
-  "en": "Alpine Valleys",
-  "th": "หุบเขาอัลไพน์"
- },
- "StartScreen_MapType_AridHighlands": {
-  "en": "Arid Highlands",
-  "th": "ที่ราบสูงแห้งแล้ง"
- },
- "StartScreen_MapType_Custom": {
-  "en": "Custom",
-  "th": "กำหนดเอง"
- },
- "StartScreen_MapType_IdyllicValley": {
-  "en": "Idyllic Valley",
-  "th": "หุบเขางดงาม"
- },
- "StartScreen_MapType_LowlandLakes": {
-  "en": "Lowland Lakes",
-  "th": "ทะเลสาบที่ลุ่ม"
- },
- "StartScreen_MapType_Plains": {
-  "en": "Plains",
-  "th": "ที่ราบ"
- },
- "StartScreen_MapType_Random": {
-  "en": "Random",
-  "th": "สุ่ม"
- },
- "StartScreen_ModsUpdatedMessage": {
-  "en": "Warning: the status of your mods has changed (added/deleted/updated). The game needs to be restarted for the changes to take effect.",
-  "th": "คำเตือน: สถานะของม็อดเปลี่ยนไป (เพิ่ม/ลบ/อัปเดต) จำเป็นต้องรีสตาร์ทเกมเพื่อให้การเปลี่ยนแปลงมีผล"
- },
- "StartScreen_NoSaves": {
-  "en": "No Saves Found",
-  "th": "ไม่พบไฟล์บันทึก"
- },
- "StartScreen_Settings_AAQuality_Tooltip": {
-  "en": "Anti-aliasing attempts to reduce the pixelated look of object edges by blurring them with neighboring pixels.",
-  "th": "การลดรอยหยักช่วยลดการแตกเป็นพิกเซลของขอบวัตถุด้วยการเบลอเข้ากับพิกเซลข้างเคียง"
- },
- "StartScreen_Settings_AmbientOcclusion_Tooltip": {
-  "en": "Enables a ambient occlusion effect",
-  "th": "เปิดใช้เอฟเฟกต์การบดบังแสงแวดล้อม"
- },
- "StartScreen_Settings_AutoSave_Tooltip": {
-  "en": "Set the amount of time to wait before the game will automatically save.",
-  "th": "กำหนดระยะเวลารอก่อนที่เกมจะบันทึกอัตโนมัติ"
- },
- "StartScreen_Settings_BGRefreshRate_Tooltip": {
-  "en": "Set the maximum refresh rate the game will run at when it is not the focused window.",
-  "th": "กำหนดอัตรารีเฟรชสูงสุดที่เกมจะทำงานเมื่อหน้าต่างไม่ได้ถูกโฟกัส"
- },
- "StartScreen_Settings_Brightness_Tooltip": {
-  "en": "Monitor brightness setting.",
-  "th": "ตั้งค่าความสว่างของจอภาพ"
- },
- "StartScreen_Settings_CameraSensitivity_Drag_Tooltip": {
-  "en": "Raise or lower the speed of the camera when moving around with the mouse.",
-  "th": "เพิ่มหรือลดความเร็วของกล้องเมื่อเคลื่อนที่ด้วยเมาส์"
- },
- "StartScreen_Settings_CameraSensitivity_Pan_Tooltip": {
-  "en": "Raise or lower the speed of the camera when moving around with the keyboard, or when moving the mouse to the edge of the screen.",
-  "th": "เพิ่มหรือลดความเร็วของกล้องเมื่อเคลื่อนที่ด้วยคีย์บอร์ด หรือเมื่อเลื่อนเมาส์ไปยังขอบจอ"
- },
- "StartScreen_Settings_ColorBlindness_Tooltip": {
-  "en": "Choose a filter to help make graphics easier to see for those with color blindness.",
-  "th": "เลือกฟิลเตอร์ที่ช่วยให้ผู้มีภาวะตาบอดสีมองเห็นกราฟิกได้ง่ายขึ้น"
- },
- "StartScreen_Settings_DisableWeatherParticles_Tooltip": {
-  "en": "Disable weather system particle effects that may cause motion sickness for some players.",
-  "th": "ปิดเอฟเฟกต์อนุภาคของระบบสภาพอากาศที่อาจทำให้ผู้เล่นบางคนวิงเวียน"
- },
- "StartScreen_Settings_DoFIntensity_Tooltip": {
-  "en": "Adjust the amount of blur caused by the depth of field effect.",
-  "th": "ปรับระดับความเบลอที่เกิดจากเอฟเฟกต์ความชัดลึก"
- },
- "StartScreen_Settings_DoF_Tooltip": {
-  "en": "Enables a depth of field effect, which will blur objects that are outside of the focal point of the game's camera.",
-  "th": "เปิดใช้เอฟเฟกต์ความชัดลึก ซึ่งจะเบลอวัตถุที่อยู่นอกจุดโฟกัสของกล้องในเกม"
- },
- "StartScreen_Settings_EnableEdgeScroll_Tooltip": {
-  "en": "In fullscreen mode, scroll the map by moving the mouse pointer to the edges of the screen.",
-  "th": "ในโหมดเต็มจอ เลื่อนแผนที่ด้วยการขยับเมาส์ไปยังขอบจอ"
- },
- "StartScreen_Settings_Enable_Advance_Building_Widgets_Tooltip": {
-  "en": "Enable Detailed Widget Info for Buildings.\n\nNote: detailed widgets parse a significant amount of game data and can have a dramatic impact on your framerate and performance.",
-  "th": "เปิดใช้ข้อมูลวิดเจ็ตแบบละเอียดสำหรับสิ่งก่อสร้าง\n\nหมายเหตุ: วิดเจ็ตแบบละเอียดประมวลผลข้อมูลเกมจำนวนมาก และอาจส่งผลกระทบอย่างมากต่ออัตราเฟรมและประสิทธิภาพ"
- },
- "StartScreen_Settings_Enable_Advance_Unit_Widgets_Tooltip": {
-  "en": "Enable Detailed Widget Info for Units.\n\nNote: detailed widgets parse a significant amount of game data and can have a dramatic impact on your framerate and performance.",
-  "th": "เปิดใช้ข้อมูลวิดเจ็ตแบบละเอียดสำหรับหน่วย\n\nหมายเหตุ: วิดเจ็ตแบบละเอียดประมวลผลข้อมูลเกมจำนวนมาก และอาจส่งผลกระทบอย่างมากต่ออัตราเฟรมและประสิทธิภาพ"
- },
- "StartScreen_Settings_GameSpeed_Tooltip": {
-  "en": "Enable 5x game speed.\n\nNote: running the game at 5x speed can have a drastic impact on your framerate and performance.",
-  "th": "เปิดความเร็วเกม 5x\n\nหมายเหตุ: การเล่นเกมที่ความเร็ว 5x อาจส่งผลกระทบอย่างมากต่ออัตราเฟรมและประสิทธิภาพ"
- },
- "StartScreen_Settings_Notifications_Tooltip": {
-  "en": "Customize which notifications are displayed in the upper left during gameplay.",
-  "th": "ปรับแต่งการแจ้งเตือนที่จะแสดงที่มุมซ้ายบนระหว่างเล่นเกม"
- },
- "StartScreen_Settings_OptimizeWidgets_Tooltip": {
-  "en": "Optimizes some UI elements by baking them into static objects. Enabling this can improve performance.",
-  "th": "เพิ่มประสิทธิภาพองค์ประกอบ UI บางส่วนด้วยการฝังรวมเป็นออบเจ็กต์คงที่ การเปิดตัวเลือกนี้อาจช่วยเพิ่มประสิทธิภาพ"
- },
- "StartScreen_Settings_PopCap_Tooltip": {
-  "en": "Cap the number of villagers due to immigration and births.",
-  "th": "จำกัดจำนวนชาวบ้านจากการอพยพเข้าเมืองและการเกิด"
- },
- "StartScreen_Settings_RefreshRate_Tooltip": {
-  "en": "Set the maximum refresh rate the game will run at.",
-  "th": "กำหนดอัตรารีเฟรชสูงสุดที่เกมจะทำงาน"
- },
- "StartScreen_Settings_RenderDetailMeshes_Tooltip": {
-  "en": "Enables rendering of foliage to populate the ground.",
-  "th": "เปิดการเรนเดอร์พืชพรรณเพื่อปกคลุมพื้นดิน"
- },
- "StartScreen_Settings_RenderQuality_Tooltip": {
-  "en": "Set the resolution the game is rendered at internally.\n\nSetting this value lower than window resolution can improve performance while maintaining UI size and sharpness.\n\nSetting this value higher than window resolution will reduce aliasing, but may significantly impact performance.",
-  "th": "กำหนดความละเอียดที่เกมเรนเดอร์ภายใน\n\nการตั้งค่าต่ำกว่าความละเอียดหน้าต่างสามารถเพิ่มประสิทธิภาพได้ โดยยังคงขนาดและความคมชัดของ UI\n\nการตั้งค่าสูงกว่าความละเอียดหน้าต่างจะลดรอยหยัก แต่อาจส่งผลต่อประสิทธิภาพอย่างมีนัยสำคัญ"
- },
- "StartScreen_Settings_Resolution_Tooltip": {
-  "en": "Set the resolution of the game window. Does not apply if using borderless fullscreen (non-exclusive fullscreen).",
-  "th": "กำหนดความละเอียดของหน้าต่างเกม ไม่มีผลหากใช้โหมดเต็มจอไร้ขอบ (เต็มจอแบบไม่เอกสิทธิ์)"
- },
- "StartScreen_Settings_RunInBackground_Tooltip": {
-  "en": "Set whether or not the game will continue running when it is not the currently focused window.",
-  "th": "กำหนดว่าเกมจะทำงานต่อหรือไม่เมื่อไม่ได้เป็นหน้าต่างที่โฟกัสอยู่"
- },
- "StartScreen_Settings_ShadowQuality_Tooltip": {
-  "en": "Adjusts the resolution of the shadows in the game world, or disable them completely.\n\nLowering this value may improve performance, at the cost of quality.",
-  "th": "ปรับความละเอียดของเงาในโลกเกม หรือปิดเงาทั้งหมด\n\nการลดค่านี้อาจเพิ่มประสิทธิภาพ แต่แลกมาด้วยคุณภาพ"
- },
- "StartScreen_Settings_ShowControls_Tooltip": {
-  "en": "Display a dynamic list of current keybinds in the upper right corner of the screen.",
-  "th": "แสดงรายการปุ่มลัดปัจจุบันแบบไดนามิกที่มุมขวาบนของจอ"
- },
- "StartScreen_Settings_ShowCriticalControls_Tooltip": {
-  "en": "Display a dynamic list of building placement keybinds in the bottom middle of the screen.",
-  "th": "แสดงรายการปุ่มลัดสำหรับวางสิ่งก่อสร้างแบบไดนามิกที่กลางด้านล่างของจอ"
- },
- "StartScreen_Settings_ShowRaiderArrowIndicators_Label": {
-  "en": "Show Raider Attack Indicators",
-  "th": "แสดงตัวบ่งชี้การโจมตีของโจร"
- },
- "StartScreen_Settings_ShowRaiderArrowIndicators_Tooltip": {
-  "en": "Display arrow indicators on the edge of the screen that signify the direction that raiders are approaching your settlement from (requires Spotters Tech).",
-  "th": "แสดงตัวบ่งชี้ลูกศรที่ขอบจอเพื่อระบุทิศทางที่โจรกำลังเข้าใกล้ถิ่นฐาน (ต้องมีเทคโนโลยีพลสังเกตการณ์)"
- },
- "StartScreen_Settings_SoftParticles_Tooltip": {
-  "en": "Soft particles will fade out as they get near objects, rather than appearing to clip through them.",
-  "th": "อนุภาคแบบซอฟต์จะจางหายเมื่อเข้าใกล้วัตถุ แทนที่จะดูเหมือนทะลุผ่านวัตถุ"
- },
- "StartScreen_Settings_SoftShadows_Tooltip": {
-  "en": "Blurs the edges of shadows, rather than rendering them as a hard line.",
-  "th": "เบลอขอบของเงา แทนที่จะเรนเดอร์เป็นเส้นคมชัด"
- },
- "StartScreen_Settings_StartupMonitor_Tooltip": {
-  "en": "Select the monitor to use by default.",
-  "th": "เลือกจอภาพที่จะใช้เป็นค่าเริ่มต้น"
- },
- "StartScreen_Settings_Tutorials_Tooltip": {
-  "en": "Enable extra UI elements meant to help introduce new players to the controls and features of the game.",
-  "th": "เปิดองค์ประกอบ UI เพิ่มเติมเพื่อช่วยแนะนำผู้เล่นใหม่ให้รู้จักการควบคุมและคุณสมบัติของเกม"
- },
- "StartScreen_Settings_UIScale_Tooltip": {
-  "en": "Adjust the scale of all UI elements.",
-  "th": "ปรับขนาดขององค์ประกอบ UI ทั้งหมด"
- },
- "StartScreen_Settings_UnitOcclusion_Tooltip": {
-  "en": "Highlight villagers that are obscured behind objects.",
-  "th": "ไฮไลต์ชาวบ้านที่ถูกวัตถุบังอยู่"
- },
- "StartScreen_Settings_Volume_Ambient_Tooltip": {
-  "en": "Sets the volume of ambient sounds like wind and birds.",
-  "th": "กำหนดระดับเสียงของเสียงแวดล้อม เช่น ลมและนก"
- },
- "StartScreen_Settings_Volume_Effects_Tooltip": {
-  "en": "Sets the volume of effects such as combat sounds, work sounds, etc...",
-  "th": "กำหนดระดับเสียงเอฟเฟกต์ เช่น เสียงต่อสู้ เสียงการทำงาน ฯลฯ"
- },
- "StartScreen_Settings_Volume_Master_Tooltip": {
-  "en": "Adjust the volume of all sounds at once, while maintaining relative volume.",
-  "th": "ปรับระดับเสียงทั้งหมดพร้อมกัน โดยคงสัดส่วนเสียงสัมพัทธ์ไว้"
- },
- "StartScreen_Settings_Volume_Music_Tooltip": {
-  "en": "Sets the volume of the game's music tracks.",
-  "th": "กำหนดระดับเสียงเพลงประกอบของเกม"
- },
- "StartScreen_Settings_Volume_UI_Tooltip": {
-  "en": "Sets the volume of UI sounds that trigger on click, hover, or drag.",
-  "th": "กำหนดระดับเสียง UI ที่เกิดเมื่อคลิก วางเมาส์ หรือลาก"
- },
- "StartScreen_Settings_Volume_VoiceOver_Tooltip": {
-  "en": "Sets the volume of voice over sounds such as when you click on a villager or command a villager",
-  "th": "กำหนดระดับเสียงพากย์ เช่น เมื่อคลิกที่ชาวบ้านหรือออกคำสั่งกับชาวบ้าน"
- },
- "StartScreen_Splash_Text": {
-  "en": "Farthest Frontier\n©{0} Crate Entertainment, LLC\n\nPlease visit us at www.farthestfrontier.com to participate\nin the ongoing development of Farthest Frontier!",
-  "th": "Farthest Frontier\n©{0} Crate Entertainment, LLC\n\nโปรดเยี่ยมชม www.farthestfrontier.com เพื่อมีส่วนร่วม\nในการพัฒนาอย่างต่อเนื่องของ Farthest Frontier!"
- },
- "StartScreen_Version": {
-  "en": "Version: {0}",
-  "th": "เวอร์ชัน: {0}"
- }
+  "StartScreen_Confirmation_Cancel": {
+    "en": "Cancel",
+    "th": "ยกเลิก"
+  },
+  "StartScreen_Confirmation_Confirm": {
+    "en": "Confirm",
+    "th": "ยืนยัน"
+  },
+  "StartScreen_Confirmation_DeleteGame": {
+    "en": "Are you sure you want to <b><color=#FF1C00>delete</color></b> this settlement?",
+    "th": "แน่ใจหรือไม่ว่าต้องการ <b><color=#FF1C00>ลบ</color></b> ถิ่นฐานนี้?"
+  },
+  "StartScreen_Confirmation_Exit": {
+    "en": "Quit to desktop?",
+    "th": "ออกจากเกมไปเดสก์ท็อปหรือไม่?"
+  },
+  "StartScreen_Confirmation_LoadGame": {
+    "en": "Are you sure you want to load this settlement?",
+    "th": "แน่ใจหรือไม่ว่าต้องการโหลดถิ่นฐานนี้?"
+  },
+  "StartScreen_Confirmation_OverwriteExistingSave": {
+    "en": "A save file with that name already exists. Would you like to overwrite it?",
+    "th": "มีไฟล์บันทึกชื่อนี้อยู่แล้ว ต้องการเขียนทับหรือไม่?"
+  },
+  "StartScreen_Confirmation_RestartGame": {
+    "en": "Are you sure you want to <color=#FFC83D>restart</color> this settlement?",
+    "th": "แน่ใจหรือไม่ว่าต้องการ <color=#FFC83D>เริ่มถิ่นฐานนี้ใหม่</color>?"
+  },
+  "StartScreen_Custom_Boar_Multiplier": {
+    "en": "Boar Multiplier",
+    "th": "ตัวคูณหมูป่า"
+  },
+  "StartScreen_Custom_Boar_Multiplier_TT": {
+    "en": "Modify the frequency of Boar spawns on the map, multiplicative with the map's settings.",
+    "th": "ปรับความถี่การเกิดของหมูป่าบนแผนที่ โดยคูณร่วมกับการตั้งค่าของแผนที่"
+  },
+  "StartScreen_Custom_Clay_Deposit_Multiplier": {
+    "en": "Clay Multiplier",
+    "th": "ตัวคูณดินเหนียว"
+  },
+  "StartScreen_Custom_Clay_Deposit_Multiplier_TT": {
+    "en": "Modify the frequency of Clay Deposits on the map, multiplicative with the map's settings.",
+    "th": "ปรับความถี่ของแหล่งดินเหนียวบนแผนที่ โดยคูณร่วมกับการตั้งค่าของแผนที่"
+  },
+  "StartScreen_Custom_Coal_Deposit_Multiplier": {
+    "en": "Coal Multiplier",
+    "th": "ตัวคูณถ่านหิน"
+  },
+  "StartScreen_Custom_Coal_Deposit_Multiplier_TT": {
+    "en": "Modify the frequency of Coal Deposits on the map, multiplicative with the map's settings.",
+    "th": "ปรับความถี่ของแหล่งถ่านหินบนแผนที่ โดยคูณร่วมกับการตั้งค่าของแผนที่"
+  },
+  "StartScreen_Custom_Deer_Multiplier": {
+    "en": "Deer Multiplier",
+    "th": "ตัวคูณกวาง"
+  },
+  "StartScreen_Custom_Deer_Multiplier_TT": {
+    "en": "Modify the frequency of Deer Spawns on the map, multiplicative with the map's settings.",
+    "th": "ปรับความถี่การเกิดของกวางบนแผนที่ โดยคูณร่วมกับการตั้งค่าของแผนที่"
+  },
+  "StartScreen_Custom_Disable_Animal_Attacks": {
+    "en": "Disable Animal Attacks",
+    "th": "ปิดการโจมตีของสัตว์"
+  },
+  "StartScreen_Custom_Disable_Animal_Attacks_TT": {
+    "en": "Toggle to disable hostile animal spawns on the map. This overrides the Boar and Wolf Multiplier custom settings.",
+    "th": "เลือกเพื่อปิดการเกิดสัตว์ศัตรูบนแผนที่ การตั้งค่านี้จะแทนที่ตัวคูณหมูป่าและหมาป่าในการตั้งค่ากำหนดเอง"
+  },
+  "StartScreen_Custom_Disable_Crop_Diseases": {
+    "en": "Disable Crop Diseases",
+    "th": "ปิดโรคพืช"
+  },
+  "StartScreen_Custom_Disable_Crop_Diseases_TT": {
+    "en": "Toggle to disable crop diseases, which can reduce the yield of Crop Fields.",
+    "th": "เลือกเพื่อปิดโรคพืช ซึ่งสามารถลดผลผลิตของแปลงเพาะปลูก"
+  },
+  "StartScreen_Custom_Disable_Desirability": {
+    "en": "Disable Desirabilty",
+    "th": "ปิดความน่าอยู่"
+  },
+  "StartScreen_Custom_Disable_Desirability_TT": {
+    "en": "Toggle to disable the Desirability mechanic, making villagers 100% satisfied with the settlement's desirability.\n\nDesirability upgrade requirements are automatically fulfilled.",
+    "th": "เลือกเพื่อปิดกลไกความน่าอยู่ ทำให้ชาวบ้านพึงพอใจกับความน่าอยู่ของถิ่นฐาน 100%\n\nข้อกำหนดการอัปเกรดด้านความน่าอยู่จะผ่านโดยอัตโนมัติ"
+  },
+  "StartScreen_Custom_Disable_Diseases": {
+    "en": "Disable Villager Diseases",
+    "th": "ปิดโรคของชาวบ้าน"
+  },
+  "StartScreen_Custom_Disable_Diseases_TT": {
+    "en": "Toggle to disable villager diseases, which can be fatal to villagers.",
+    "th": "เลือกเพื่อปิดโรคของชาวบ้าน ซึ่งอาจถึงแก่ชีวิตได้"
+  },
+  "StartScreen_Custom_Disable_Hunger": {
+    "en": "Disable Hunger",
+    "th": "ปิดความหิว"
+  },
+  "StartScreen_Custom_Disable_Hunger_TT": {
+    "en": "Toggle to disable the hunger mechanic, making villagers 100% satisfied with the settlement's food supply and allowing villagers to survive without food.",
+    "th": "เลือกเพื่อปิดกลไกความหิว ทำให้ชาวบ้านพึงพอใจกับปริมาณอาหารของถิ่นฐาน 100% และสามารถอยู่รอดได้โดยไม่มีอาหาร"
+  },
+  "StartScreen_Custom_Disable_Raider_Attacks": {
+    "en": "Disable Raider Attacks",
+    "th": "ปิดการโจมตีของโจร"
+  },
+  "StartScreen_Custom_Disable_Raider_Attacks_TT": {
+    "en": "Toggle to disable Invading Armies and Raiders from assaulting your settlement. Raider Camps will not appear on the map.\n\nUse this setting instead of the Pacifist game option if you wish to disable raiders but still play with aggressive animals.",
+    "th": "เลือกเพื่อปิดการโจมตีถิ่นฐานจากกองทัพรุกรานและโจร ค่ายโจรจะไม่ปรากฏบนแผนที่\n\nใช้การตั้งค่านี้แทนตัวเลือกเกมสันติภาพ หากต้องการปิดโจรแต่ยังเล่นกับสัตว์ดุร้าย"
+  },
+  "StartScreen_Custom_Disable_Spirituality": {
+    "en": "Disable Spirituality",
+    "th": "ปิดจิตวิญญาณ"
+  },
+  "StartScreen_Custom_Disable_Spirituality_TT": {
+    "en": "Toggle to disable the Spirituality mechanic, making villagers 100% satisfied with the settlement's spirituality.\n\nRelics will no longer be sold by merchants or drop from raiders. Excavation Sites will not appear on the map.",
+    "th": "เลือกเพื่อปิดกลไกจิตวิญญาณ ทำให้ชาวบ้านพึงพอใจกับจิตวิญญาณของถิ่นฐาน 100%\n\nพ่อค้าจะไม่ขายและโจรจะไม่ทิ้งวัตถุโบราณอีกต่อไป แหล่งขุดค้นจะไม่ปรากฏบนแผนที่"
+  },
+  "StartScreen_Custom_Enable_Free_Buildings": {
+    "en": "Enable Free Buildings",
+    "th": "เปิดใช้สิ่งก่อสร้างฟรี"
+  },
+  "StartScreen_Custom_Enable_Free_Buildings_TT": {
+    "en": "Toggle to enable free build mode, which removes all costs from placing buildings.\n\nAll buildings are immediately unlocked and upgrade requirements are automatically fulfilled.",
+    "th": "เปิดเพื่อใช้โหมดสร้างฟรี ซึ่งยกเลิกค่าใช้จ่ายทั้งหมดในการวางสิ่งก่อสร้าง\n\nสิ่งก่อสร้างทั้งหมดจะถูกปลดล็อกทันที และข้อกำหนดการอัปเกรดจะผ่านโดยอัตโนมัติ"
+  },
+  "StartScreen_Custom_Fish_Multiplier": {
+    "en": "Fish Multiplier",
+    "th": "ตัวคูณปลา"
+  },
+  "StartScreen_Custom_Fish_Multiplier_TT": {
+    "en": "Modify the density of Fish on the map, multiplicative with the map's settings.",
+    "th": "ปรับความหนาแน่นของปลาบนแผนที่ โดยคูณร่วมกับการตั้งค่าของแผนที่"
+  },
+  "StartScreen_Custom_Forageables_Multiplier": {
+    "en": "Forageables Multiplier",
+    "th": "ตัวคูณทรัพยากรของป่า"
+  },
+  "StartScreen_Custom_Forageables_Multiplier_TT": {
+    "en": "Modify the frequency of Forageable Resources on the map, multiplicative with the map's settings.",
+    "th": "ปรับความถี่ของทรัพยากรของป่าบนแผนที่ โดยคูณร่วมกับการตั้งค่าของแผนที่"
+  },
+  "StartScreen_Custom_Gold_Deposit_Multiplier": {
+    "en": "Gold Multiplier",
+    "th": "ตัวคูณทอง"
+  },
+  "StartScreen_Custom_Gold_Deposit_Multiplier_TT": {
+    "en": "Modify the frequency of Gold Deposits on the map, multiplicative with the map's settings.",
+    "th": "ปรับความถี่ของแหล่งแร่ทองบนแผนที่ โดยคูณร่วมกับการตั้งค่าของแผนที่"
+  },
+  "StartScreen_Custom_Iron_Deposit_Multiplier": {
+    "en": "Iron Multiplier",
+    "th": "ตัวคูณแร่เหล็ก"
+  },
+  "StartScreen_Custom_Iron_Deposit_Multiplier_TT": {
+    "en": "Modify the frequency of Iron Deposits on the map, multiplicative with the map's settings.",
+    "th": "ปรับความถี่ของแหล่งแร่เหล็กบนแผนที่ โดยคูณร่วมกับการตั้งค่าของแผนที่"
+  },
+  "StartScreen_Custom_KPU_Multiplier": {
+    "en": "Knowledge Multiplier",
+    "th": "ตัวคูณแต้มความรู้"
+  },
+  "StartScreen_Custom_Option_Level_Fast": {
+    "en": "Fast",
+    "th": "เร็ว"
+  },
+  "StartScreen_Custom_Option_Level_High": {
+    "en": "High",
+    "th": "สูง"
+  },
+  "StartScreen_Custom_Option_Level_Low": {
+    "en": "Low",
+    "th": "ต่ำ"
+  },
+  "StartScreen_Custom_Option_Level_None": {
+    "en": "None",
+    "th": "ไม่มี"
+  },
+  "StartScreen_Custom_Option_Level_Normal": {
+    "en": "Normal",
+    "th": "ปกติ"
+  },
+  "StartScreen_Custom_Option_Level_Slow": {
+    "en": "Slow",
+    "th": "ช้า"
+  },
+  "StartScreen_Custom_Sand_Deposit_Multiplier": {
+    "en": "Sand Multiplier",
+    "th": "ตัวคูณทราย"
+  },
+  "StartScreen_Custom_Sand_Deposit_Multiplier_TT": {
+    "en": "Modify the frequency of Sand Deposits on the map, multiplicative with the map's settings.",
+    "th": "ปรับความถี่ของแหล่งทรายบนแผนที่ โดยคูณร่วมกับการตั้งค่าของแผนที่"
+  },
+  "StartScreen_Custom_Toggle": {
+    "en": "Enable Custom Settings",
+    "th": "เปิดใช้การตั้งค่ากำหนดเอง"
+  },
+  "StartScreen_Custom_Warning": {
+    "en": "<size=30>Warning:</size>\n\nEnabling custom game options can adversely affect gameplay/performance.\nAchievement progress will be disabled in games that use custom settings.",
+    "th": "<size=30>คำเตือน:</size>\n\nการเปิดตัวเลือกเกมกำหนดเองอาจส่งผลเสียต่อการเล่นเกม/ประสิทธิภาพ\nความคืบหน้าของความสำเร็จจะถูกปิดในเกมที่ใช้การตั้งค่ากำหนดเอง"
+  },
+  "StartScreen_Custom_WarningTooltip": {
+    "en": "Warning:\n\nEnabling custom game options can adversely affect gameplay/performance.\nAchievement progress will be disabled in games that use custom settings.",
+    "th": "คำเตือน:\n\nการเปิดตัวเลือกเกมกำหนดเองอาจส่งผลเสียต่อการเล่นเกม/ประสิทธิภาพ\nความคืบหน้าของความสำเร็จจะถูกปิดในเกมที่ใช้การตั้งค่ากำหนดเอง"
+  },
+  "StartScreen_Custom_Wolf_Multiplier": {
+    "en": "Wolf Multiplier",
+    "th": "ตัวคูณหมาป่า"
+  },
+  "StartScreen_Custom_Wolf_Multiplier_TT": {
+    "en": "Modify the frequency of Wolf Spawns on the map, multiplicative with the map's settings.",
+    "th": "ปรับความถี่การเกิดของหมาป่าบนแผนที่ โดยคูณร่วมกับการตั้งค่าของแผนที่"
+  },
+  "StartScreen_Difficulty_Detail_Combat": {
+    "en": "Hostile Forces",
+    "th": "กองกำลังศัตรู"
+  },
+  "StartScreen_Difficulty_Detail_Combat_Tooltip": {
+    "en": "Higher combat challenge results in larger, more frequent raids, with tougher attacker types. In late-stage towns, on difficulties above Pioneer, invading armies can appear demanding tribute.",
+    "th": "ความท้าทายด้านการต่อสู้ที่สูงขึ้นส่งผลให้การปล้นมีขนาดใหญ่ขึ้นและบ่อยขึ้น พร้อมด้วยศัตรูประเภทที่แข็งแกร่งกว่า ในช่วงท้ายของเมือง ในระดับความยากที่สูงกว่าผู้บุกเบิก กองทัพรุกรานอาจปรากฏตัวเพื่อเรียกส่วย"
+  },
+  "StartScreen_Difficulty_Detail_Disease": {
+    "en": "Healthcare Adversity",
+    "th": "อุปสรรคด้านสุขภาพ"
+  },
+  "StartScreen_Difficulty_Detail_Disease_Easy_Tooltip": {
+    "en": "Rates of disease and injury scale up from a reduced level to become more frequent. With proper hygiene and healthcare management, most diseases can be avoided or significantly mitigated.\n\n<color=\"#66FF66\">-Lowers the chance for diseases to spread to other villagers by {0:N0}%</color>",
+    "th": "อัตราการเกิดโรคและการบาดเจ็บจะเริ่มจากอัตราที่ลดลงแล้วค่อยๆ บ่อยขึ้น หากดูแลสุขอนามัยและการรักษาพยาบาลอย่างเหมาะสม โรคส่วนใหญ่สามารถหลีกเลี่ยงหรือบรรเทาได้อย่างมาก\n\n<color=\"#66FF66\">-ลดโอกาสที่โรคจะแพร่ไปยังชาวบ้านคนอื่นลง {0:N0}%</color>"
+  },
+  "StartScreen_Difficulty_Detail_Disease_Hard_Tooltip": {
+    "en": "Rates of disease and injury scale up from a reduced level to become more frequent. With proper hygiene and healthcare management, most diseases can be avoided or significantly mitigated.\n\n<color=\"#FF6666\">-The chance for diseases to spread to other villagers is NOT lowered.</color>",
+    "th": "อัตราการเกิดโรคและการบาดเจ็บจะเริ่มจากอัตราที่ลดลงแล้วค่อยๆ บ่อยขึ้น หากดูแลสุขอนามัยและการรักษาพยาบาลอย่างเหมาะสม โรคส่วนใหญ่สามารถหลีกเลี่ยงหรือบรรเทาได้อย่างมาก\n\n<color=\"#FF6666\">-โอกาสที่โรคจะแพร่ไปยังชาวบ้านคนอื่นจะไม่ถูกลดลง</color>"
+  },
+  "StartScreen_Difficulty_Detail_Disease_Normal_Tooltip": {
+    "en": "Rates of disease and injury scale up from a reduced level to become more frequent. With proper hygiene and healthcare management, most diseases can be avoided or significantly mitigated.\n\n<color=\"#66FF66\">-Lowers the chance for diseases to spread to other villagers by {0:N0}%</color>",
+    "th": "อัตราการเกิดโรคและการบาดเจ็บจะเริ่มจากอัตราที่ลดลงแล้วค่อยๆ บ่อยขึ้น หากดูแลสุขอนามัยและการรักษาพยาบาลอย่างเหมาะสม โรคส่วนใหญ่สามารถหลีกเลี่ยงหรือบรรเทาได้อย่างมาก\n\n<color=\"#66FF66\">-ลดโอกาสที่โรคจะแพร่ไปยังชาวบ้านคนอื่นลง {0:N0}%</color>"
+  },
+  "StartScreen_Difficulty_Detail_Disease_Tooltip": {
+    "en": "Rates of disease and injury scale up from a reduced level to become more frequent. With proper hygiene and healthcare management though, most diseases can be avoided or significantly mitigated even on Vanquisher difficulty.",
+    "th": "อัตราการเกิดโรคและการบาดเจ็บจะเริ่มจากอัตราที่ลดลงแล้วค่อยๆ บ่อยขึ้น อย่างไรก็ตาม ด้วยการดูแลสุขอนามัยและการรักษาพยาบาลที่เหมาะสม โรคส่วนใหญ่สามารถหลีกเลี่ยงหรือบรรเทาได้อย่างมากแม้ในระดับความยากผู้พิชิต"
+  },
+  "StartScreen_Difficulty_Detail_Raiders_Easy_Tooltip": {
+    "en": "Higher combat challenge results in larger, more frequent raids, with tougher attacker types.\n\n<color=\"#FF6666\">-Raiders will occasionally invade your settlement, wreak havoc, and steal goods.</color>",
+    "th": "ความท้าทายด้านการต่อสู้ที่สูงขึ้นส่งผลให้การปล้นมีขนาดใหญ่ขึ้นและบ่อยขึ้น พร้อมด้วยศัตรูประเภทที่แข็งแกร่งกว่า\n\n<color=\"#FF6666\">-โจรจะบุกถิ่นฐานเป็นครั้งคราว ก่อความเสียหาย และขโมยสินค้า</color>"
+  },
+  "StartScreen_Difficulty_Detail_Raiders_Hard_Tooltip": {
+    "en": "Higher combat challenge results in larger, more frequent battles, with tougher attacker types.\n\n<color=\"#FF6666\">-Organized groups of elite raiders have been seen in the area, and have been known to attack with reckless abandon, seeking glory on the battlefield.\n-The local Lords in the area are particularly brutal, and do not take kindly to those that would squat on their lands. Do not expect your presence to go unnoticed.</color>",
+    "th": "ความท้าทายด้านการต่อสู้ที่สูงขึ้นส่งผลให้การต่อสู้มีขนาดใหญ่ขึ้นและบ่อยขึ้น พร้อมด้วยศัตรูประเภทที่แข็งแกร่งกว่า\n\n<color=\"#FF6666\">-กลุ่มโจรชั้นยอดที่มีการจัดตั้งถูกพบเห็นในพื้นที่ และขึ้นชื่อว่าโจมตีอย่างไม่เกรงกลัวเพื่อแสวงหาเกียรติในสนามรบ\n-ขุนนางท้องถิ่นในพื้นที่โหดร้ายเป็นพิเศษ และไม่พอใจผู้ที่เข้ามาบุกรุกที่ดินของตน อย่าคาดหวังว่าการเข้ามาตั้งถิ่นฐานจะไม่มีใครสังเกตเห็น</color>"
+  },
+  "StartScreen_Difficulty_Detail_Raiders_Normal_Tooltip": {
+    "en": "Higher combat challenge results in larger, more frequent raids, with tougher attacker types.\n\n<color=\"#FF6666\">-Raiders will occasionally invade your settlement, wreak havoc, and steal goods.\n-The Invading Armies of local Lords may demand a payment for settling on their lands, lest your settlement be razed.</color>",
+    "th": "ความท้าทายด้านการต่อสู้ที่สูงขึ้นส่งผลให้การปล้นมีขนาดใหญ่ขึ้นและบ่อยขึ้น พร้อมด้วยศัตรูประเภทที่แข็งแกร่งกว่า\n\n<color=\"#FF6666\">-โจรจะบุกถิ่นฐานเป็นครั้งคราว ก่อความเสียหาย และขโมยสินค้า\n-กองทัพรุกรานของขุนนางท้องถิ่นอาจเรียกเงินบรรณาการจากการที่ถิ่นฐานตั้งอยู่ในดินแดนของพวกเขา มิฉะนั้นถิ่นฐานอาจถูกเผาทำลาย</color>"
+  },
+  "StartScreen_Difficulty_Detail_StartingResources": {
+    "en": "Starting Resources",
+    "th": "ทรัพยากรเริ่มต้น"
+  },
+  "StartScreen_Difficulty_Detail_StartingResources_Easy_Tooltip": {
+    "en": "Scales the number of villagers, months of food and initial stocks of other essential items you begin with.\n<color=\"#66FF66\">\nInitial Villager Count: {0:N0}\nMonths of Food: {1:N0}\n\nItems In Stock:\n{2}\n</color>",
+    "th": "ปรับจำนวนชาวบ้าน จำนวนเดือนของอาหาร และสต็อกเริ่มต้นของไอเทมจำเป็นอื่นๆ ที่มีเมื่อเริ่มเกม\n<color=\"#66FF66\">\nจำนวนชาวบ้านเริ่มต้น: {0:N0}\nจำนวนเดือนของอาหาร: {1:N0}\n\nไอเทมในสต็อก:\n{2}\n</color>"
+  },
+  "StartScreen_Difficulty_Detail_StartingResources_Hard_Tooltip": {
+    "en": "Scales the number of villagers, months of food and initial stocks of other essential items you begin with.\n<color=\"#66FF66\">\nInitial Villager Count: {0:N0}\nMonths of Food: {1:N0}\n\nItems In Stock:\n{2}\n</color>",
+    "th": "ปรับจำนวนชาวบ้าน จำนวนเดือนของอาหาร และสต็อกเริ่มต้นของไอเทมจำเป็นอื่นๆ ที่มีเมื่อเริ่มเกม\n<color=\"#66FF66\">\nจำนวนชาวบ้านเริ่มต้น: {0:N0}\nจำนวนเดือนของอาหาร: {1:N0}\n\nไอเทมในสต็อก:\n{2}\n</color>"
+  },
+  "StartScreen_Difficulty_Detail_StartingResources_Normal_Tooltip": {
+    "en": "Scales the number of villagers, months of food and initial stocks of other essential items you begin with.\n<color=\"#66FF66\">\nInitial Villager Count: {0:N0}\nMonths of Food: {1:N0}\n\nItems In Stock:\n{2}\n</color>",
+    "th": "ปรับจำนวนชาวบ้าน จำนวนเดือนของอาหาร และสต็อกเริ่มต้นของไอเทมจำเป็นอื่นๆ ที่มีเมื่อเริ่มเกม\n<color=\"#66FF66\">\nจำนวนชาวบ้านเริ่มต้น: {0:N0}\nจำนวนเดือนของอาหาร: {1:N0}\n\nไอเทมในสต็อก:\n{2}\n</color>"
+  },
+  "StartScreen_Difficulty_Detail_StartingResources_Tooltip": {
+    "en": "Scales the number of villagers, months of food and initial stocks of other essential items you begin with.",
+    "th": "ปรับจำนวนชาวบ้าน จำนวนเดือนของอาหาร และสต็อกเริ่มต้นของไอเทมจำเป็นอื่นๆ ที่มีเมื่อเริ่มเกม"
+  },
+  "StartScreen_Difficulty_Detail_Wildlife": {
+    "en": "Hunting and Wildlife",
+    "th": "การล่าสัตว์และสัตว์ป่า"
+  },
+  "StartScreen_Difficulty_Detail_Wildlife_Hard_Tooltip": {
+    "en": "As challenge level increases, more aggressive animals will spawn more often, while deer populations decline slightly.\n<color=\"#66FF66\">\nDeer: Average\nBoar: Average\nWolves: Average\nBears: Rare\n</color>",
+    "th": "เมื่อระดับความท้าทายสูงขึ้น สัตว์ดุร้ายจะปรากฏตัวบ่อยขึ้น ขณะที่จำนวนกวางลดลงเล็กน้อย\n<color=\"#66FF66\">\nกวาง: ปานกลาง\nหมูป่า: ปานกลาง\nหมาป่า: ปานกลาง\nหมี: หายาก\n</color>"
+  },
+  "StartScreen_Difficulty_Detail_Wildlife_Normal_Tooltip": {
+    "en": "As challenge level increases, more aggressive animals will spawn more often, while deer populations decline slightly.\n<color=\"#66FF66\">\nDeer: Plentiful\nBoar: Rare\nWolves: Rare\nBears: Extremely Rare\n</color>",
+    "th": "เมื่อระดับความท้าทายสูงขึ้น สัตว์ดุร้ายจะปรากฏตัวบ่อยขึ้น ขณะที่จำนวนกวางลดลงเล็กน้อย\n<color=\"#66FF66\">\nกวาง: อุดมสมบูรณ์\nหมูป่า: หายาก\nหมาป่า: หายาก\nหมี: หายากมาก\n</color>"
+  },
+  "StartScreen_Difficulty_Detail_Wildlife_Tooltip": {
+    "en": "As challenge level increases, more aggressive animals such as boars, wolves and bears spawn, while deer populations decline slightly.",
+    "th": "เมื่อระดับความท้าทายสูงขึ้น สัตว์ดุร้าย เช่น หมูป่า หมาป่า และหมี จะเกิดมากขึ้น ขณะที่จำนวนกวางลดลงเล็กน้อย"
+  },
+  "StartScreen_Difficulty_Detail_Wildlife_VeryHard_Tooltip": {
+    "en": "As challenge level increases, more aggressive animals will spawn more often, while deer populations decline slightly.\n<color=\"#66FF66\">\nDeer: Rare\nBoar: Plentiful\nWolves: Plentiful\nBears: Average\n</color>",
+    "th": "เมื่อระดับความท้าทายสูงขึ้น สัตว์ดุร้ายจะปรากฏตัวบ่อยขึ้น ขณะที่จำนวนกวางลดลงเล็กน้อย\n<color=\"#66FF66\">\nกวาง: หายาก\nหมูป่า: อุดมสมบูรณ์\nหมาป่า: อุดมสมบูรณ์\nหมี: ปานกลาง\n</color>"
+  },
+  "StartScreen_Difficulty_Easy": {
+    "en": "Pioneer",
+    "th": "ผู้บุกเบิก"
+  },
+  "StartScreen_Difficulty_GuidedStartEnabled": {
+    "en": "Guided Journey",
+    "th": "การเดินทางแนะนำ"
+  },
+  "StartScreen_Difficulty_Hard": {
+    "en": "Vanquisher",
+    "th": "ผู้พิชิต"
+  },
+  "StartScreen_Difficulty_Normal": {
+    "en": "Trailblazer",
+    "th": "ผู้เบิกทาง"
+  },
+  "StartScreen_Difficulty_PacifistMode": {
+    "en": "Pacifist Mode?",
+    "th": "โหมดสันติภาพ?"
+  },
+  "StartScreen_Difficulty_PacifistModePetDLC": {
+    "en": "Disable Pests?",
+    "th": "ปิดสัตว์รบกวน?"
+  },
+  "StartScreen_Difficulty_PacifistMode_InGame": {
+    "en": "Pacifist Mode",
+    "th": "โหมดสันติภาพ"
+  },
+  "StartScreen_Difficulty_Title_BasicSettings": {
+    "en": "Basic Settings",
+    "th": "การตั้งค่าพื้นฐาน"
+  },
+  "StartScreen_Difficulty_Title_CustomSettings": {
+    "en": "Custom Settings",
+    "th": "การตั้งค่ากำหนดเอง"
+  },
+  "StartScreen_Difficulty_Title_Diseases": {
+    "en": "Maladies:",
+    "th": "โรคภัย:"
+  },
+  "StartScreen_Difficulty_Title_EnterSeed": {
+    "en": "Enter seed...",
+    "th": "ป้อนซีด..."
+  },
+  "StartScreen_Difficulty_Title_MainWindow": {
+    "en": "Start New Game",
+    "th": "เริ่มเกมใหม่"
+  },
+  "StartScreen_Difficulty_Title_MapSeed": {
+    "en": "Map Seed:",
+    "th": "ซีดแผนที่:"
+  },
+  "StartScreen_Difficulty_Title_MapSize": {
+    "en": "Map Size:",
+    "th": "ขนาดแผนที่:"
+  },
+  "StartScreen_Difficulty_Title_MapType": {
+    "en": "Terrain:",
+    "th": "ภูมิประเทศ:"
+  },
+  "StartScreen_Difficulty_Title_Raiders": {
+    "en": "Raiders:",
+    "th": "โจร:"
+  },
+  "StartScreen_Difficulty_Title_StartGame": {
+    "en": "Start",
+    "th": "เริ่ม"
+  },
+  "StartScreen_Difficulty_Title_StartingResources": {
+    "en": "Resources:",
+    "th": "ทรัพยากร:"
+  },
+  "StartScreen_Difficulty_Title_Wildlife": {
+    "en": "Wildlife:",
+    "th": "สัตว์ป่า:"
+  },
+  "StartScreen_Difficulty_Tooltip_GuidedStart": {
+    "en": "Display step-by-step objectives to guide you through a successful early game.",
+    "th": "แสดงเป้าหมายทีละขั้นตอนเพื่อนำทางการเล่นช่วงเริ่มเกมให้ประสบความสำเร็จ"
+  },
+  "StartScreen_Difficulty_Tooltip_MapType": {
+    "en": "Change the type of terrain that the generated map will have.",
+    "th": "เปลี่ยนประเภทภูมิประเทศของแผนที่ที่จะสร้างขึ้น"
+  },
+  "StartScreen_Difficulty_Tooltip_PacifistMode": {
+    "en": "Pacifist disables raiding parties, invading armies, and aggressive animals like wolves and bears.",
+    "th": "โหมดสันติภาพจะปิดกลุ่มโจร กองทัพรุกราน และสัตว์ดุร้ายอย่างหมาป่าและหมี"
+  },
+  "StartScreen_Difficulty_Tooltip_PacifistModePetDLC": {
+    "en": "Toggle on to disable foxes and groundhogs from spawning in the Cats and Dogs DLC, for a more relaxed experience.",
+    "th": "เลือกเพื่อปิดการเกิดของสุนัขจิ้งจอกและมาร์มอตใน DLC Cats and Dogs เพื่อประสบการณ์ที่ผ่อนคลายยิ่งขึ้น"
+  },
+  "StartScreen_Difficulty_Tooltip_RandomName": {
+    "en": "Choose Random Settlement Name",
+    "th": "สุ่มชื่อถิ่นฐาน"
+  },
+  "StartScreen_Difficulty_Tooltip_RandomSeed": {
+    "en": "Choose Random Map Seed",
+    "th": "สุ่มซีดแผนที่"
+  },
+  "StartScreen_Difficulty_TutorialsEnabled": {
+    "en": "Tutorials Enabled",
+    "th": "เปิดใช้บทแนะนำ"
+  },
+  "StartScreen_Error_EnterName": {
+    "en": "Enter A Settlement Name",
+    "th": "กรอกชื่อถิ่นฐาน"
+  },
+  "StartScreen_ExtraStartResources": {
+    "en": "Extra start resources",
+    "th": "ทรัพยากรเริ่มต้นเพิ่มเติม"
+  },
+  "StartScreen_FreeBuildings": {
+    "en": "Free buildings",
+    "th": "สิ่งก่อสร้างฟรี"
+  },
+  "StartScreen_LoadSavedGame": {
+    "en": "Load saved game",
+    "th": "โหลดเกมที่บันทึกไว้"
+  },
+  "StartScreen_MapSize_Large": {
+    "en": "Large",
+    "th": "ใหญ่"
+  },
+  "StartScreen_MapSize_Medium": {
+    "en": "Medium",
+    "th": "กลาง"
+  },
+  "StartScreen_MapSize_Small": {
+    "en": "Small",
+    "th": "เล็ก"
+  },
+  "StartScreen_MapSize_Title": {
+    "en": "Map Size",
+    "th": "ขนาดแผนที่"
+  },
+  "StartScreen_MapTheme_Tooltip_Alpine": {
+    "en": "Northern mountain valleys, thick with conifer forests and interspersed with lakes and occasional meadows.\n\nThe terrain tends to be hilly and challenging to build on. All resources may not be available, but the earth is fertile and ready for planting crops.",
+    "th": "หุบเขาบนภูเขาทางตอนเหนือ ปกคลุมด้วยป่าไม้สนหนาแน่น สลับกับทะเลสาบและทุ่งหญ้าที่ปรากฏเป็นครั้งคราว\n\nภูมิประเทศมักเป็นเนินเขาและท้าทายต่อการก่อสร้าง ทรัพยากรอาจมีไม่ครบทุกชนิด แต่ผืนดินอุดมสมบูรณ์พร้อมสำหรับปลูกพืชผล"
+  },
+  "StartScreen_MapTheme_Tooltip_Arid": {
+    "en": "Dry, desolate highlands with infertile soil, sparse pine barrens and wasteland but rich in mineral deposits.\n\nSome resources are scarce while others are abundant, the earth struggles to grow crops and fertile land may be limited. This is a challenging environment.",
+    "th": "ที่ราบสูงแห้งแล้งและรกร้าง ดินไม่อุดมสมบูรณ์ มีป่าสนโปร่งและที่ดินรกร้าง แต่มีแหล่งแร่อุดมสมบูรณ์\n\nทรัพยากรบางชนิดหายาก ขณะที่บางชนิดมีมากมาย ผืนดินปลูกพืชผลได้ยากและที่ดินอุดมสมบูรณ์อาจมีจำกัด นี่คือสภาพแวดล้อมที่ท้าทาย"
+  },
+  "StartScreen_MapTheme_Tooltip_Idyllic": {
+    "en": "A lush and fertile valley abundant in resources and wildlife. The perfect place to build a town that's ideal for pioneers just starting out.",
+    "th": "หุบเขาอุดมสมบูรณ์เขียวขจี มีทรัพยากรและสัตว์ป่ามากมาย เป็นสถานที่ที่สมบูรณ์แบบสำหรับสร้างเมืองที่เหมาะกับผู้บุกเบิกที่เพิ่งเริ่มต้น"
+  },
+  "StartScreen_MapTheme_Tooltip_Lowlands": {
+    "en": "An ideal setting of dense forests, lush meadows and lakes teeming with fish.\n\nMost, if not all, resources are available, and the earth is fertile and ready for planting crops.",
+    "th": "สภาพแวดล้อมในอุดมคติของป่าทึบ ทุ่งหญ้าเขียวขจี และทะเลสาบที่เต็มไปด้วยปลา\n\nทรัพยากรส่วนใหญ่หากไม่ใช่ทั้งหมดมีให้ใช้ และผืนดินอุดมสมบูรณ์พร้อมสำหรับปลูกพืชผล"
+  },
+  "StartScreen_MapTheme_Tooltip_Plains": {
+    "en": "Expansive plainland with fertile meadows, dry grassland and brush but few forests and lower mineral resources.\n\nAll resources may not be available, but the earth is fertile and ready for planting crops.",
+    "th": "ที่ราบกว้างใหญ่กับทุ่งหญ้าอุดมสมบูรณ์ ทุ่งหญ้าแห้งและพุ่มไม้ แต่มีป่าน้อยและทรัพยากรแร่ต่ำ\n\nทรัพยากรอาจมีไม่ครบทุกชนิด แต่ผืนดินอุดมสมบูรณ์พร้อมสำหรับปลูกพืชผล"
+  },
+  "StartScreen_MapTheme_Tooltip_Random": {
+    "en": "Generates a random map that can vary significantly between mountains and flat land, lakes or dry land, and various mixes of biomes.\n\nAll resources may not be available, and fertile ground may be limited. The challenge is variable.",
+    "th": "สร้างแผนที่แบบสุ่มซึ่งอาจแตกต่างกันอย่างมาก ตั้งแต่ภูเขาจนถึงที่ราบ ทะเลสาบหรือผืนดินแห้ง และการผสมผสานของไบโอมแบบต่างๆ\n\nทรัพยากรอาจมีไม่ครบทุกชนิด และพื้นที่อุดมสมบูรณ์อาจมีจำกัด ความท้าทายจึงแปรผัน"
+  },
+  "StartScreen_MapType": {
+    "en": "Map type:",
+    "th": "ชนิดแผนที่:"
+  },
+  "StartScreen_MapType_Advanced": {
+    "en": "Advanced",
+    "th": "ขั้นสูง"
+  },
+  "StartScreen_MapType_AlpineValleys": {
+    "en": "Alpine Valleys",
+    "th": "หุบเขาอัลไพน์"
+  },
+  "StartScreen_MapType_AridHighlands": {
+    "en": "Arid Highlands",
+    "th": "ที่ราบสูงแห้งแล้ง"
+  },
+  "StartScreen_MapType_Custom": {
+    "en": "Custom",
+    "th": "กำหนดเอง"
+  },
+  "StartScreen_MapType_IdyllicValley": {
+    "en": "Idyllic Valley",
+    "th": "หุบเขางดงาม"
+  },
+  "StartScreen_MapType_LowlandLakes": {
+    "en": "Lowland Lakes",
+    "th": "ทะเลสาบที่ลุ่ม"
+  },
+  "StartScreen_MapType_Plains": {
+    "en": "Plains",
+    "th": "ที่ราบ"
+  },
+  "StartScreen_MapType_Random": {
+    "en": "Random",
+    "th": "สุ่ม"
+  },
+  "StartScreen_ModsUpdatedMessage": {
+    "en": "Warning: the status of your mods has changed (added/deleted/updated). The game needs to be restarted for the changes to take effect.",
+    "th": "คำเตือน: สถานะของม็อดเปลี่ยนไป (เพิ่ม/ลบ/อัปเดต) จำเป็นต้องรีสตาร์ทเกมเพื่อให้การเปลี่ยนแปลงมีผล"
+  },
+  "StartScreen_NoSaves": {
+    "en": "No Saves Found",
+    "th": "ไม่พบไฟล์บันทึก"
+  },
+  "StartScreen_Settings_AAQuality_Tooltip": {
+    "en": "Anti-aliasing attempts to reduce the pixelated look of object edges by blurring them with neighboring pixels.",
+    "th": "การลดรอยหยักช่วยลดการแตกเป็นพิกเซลของขอบวัตถุด้วยการเบลอเข้ากับพิกเซลข้างเคียง"
+  },
+  "StartScreen_Settings_AmbientOcclusion_Tooltip": {
+    "en": "Enables a ambient occlusion effect",
+    "th": "เปิดใช้เอฟเฟกต์การบดบังแสงแวดล้อม"
+  },
+  "StartScreen_Settings_AutoSave_Tooltip": {
+    "en": "Set the amount of time to wait before the game will automatically save.",
+    "th": "กำหนดระยะเวลารอก่อนที่เกมจะบันทึกอัตโนมัติ"
+  },
+  "StartScreen_Settings_BGRefreshRate_Tooltip": {
+    "en": "Set the maximum refresh rate the game will run at when it is not the focused window.",
+    "th": "กำหนดอัตรารีเฟรชสูงสุดที่เกมจะทำงานเมื่อหน้าต่างไม่ได้ถูกโฟกัส"
+  },
+  "StartScreen_Settings_Brightness_Tooltip": {
+    "en": "Monitor brightness setting.",
+    "th": "ตั้งค่าความสว่างของจอภาพ"
+  },
+  "StartScreen_Settings_CameraSensitivity_Drag_Tooltip": {
+    "en": "Raise or lower the speed of the camera when moving around with the mouse.",
+    "th": "เพิ่มหรือลดความเร็วของกล้องเมื่อเคลื่อนที่ด้วยเมาส์"
+  },
+  "StartScreen_Settings_CameraSensitivity_Pan_Tooltip": {
+    "en": "Raise or lower the speed of the camera when moving around with the keyboard, or when moving the mouse to the edge of the screen.",
+    "th": "เพิ่มหรือลดความเร็วของกล้องเมื่อเคลื่อนที่ด้วยคีย์บอร์ด หรือเมื่อเลื่อนเมาส์ไปยังขอบจอ"
+  },
+  "StartScreen_Settings_ColorBlindness_Tooltip": {
+    "en": "Choose a filter to help make graphics easier to see for those with color blindness.",
+    "th": "เลือกฟิลเตอร์ที่ช่วยให้ผู้มีภาวะตาบอดสีมองเห็นกราฟิกได้ง่ายขึ้น"
+  },
+  "StartScreen_Settings_DisableWeatherParticles_Tooltip": {
+    "en": "Disable weather system particle effects that may cause motion sickness for some players.",
+    "th": "ปิดเอฟเฟกต์อนุภาคของระบบสภาพอากาศที่อาจทำให้ผู้เล่นบางคนวิงเวียน"
+  },
+  "StartScreen_Settings_DoFIntensity_Tooltip": {
+    "en": "Adjust the amount of blur caused by the depth of field effect.",
+    "th": "ปรับระดับความเบลอที่เกิดจากเอฟเฟกต์ความชัดลึก"
+  },
+  "StartScreen_Settings_DoF_Tooltip": {
+    "en": "Enables a depth of field effect, which will blur objects that are outside of the focal point of the game's camera.",
+    "th": "เปิดใช้เอฟเฟกต์ความชัดลึก ซึ่งจะเบลอวัตถุที่อยู่นอกจุดโฟกัสของกล้องในเกม"
+  },
+  "StartScreen_Settings_EnableEdgeScroll_Tooltip": {
+    "en": "In fullscreen mode, scroll the map by moving the mouse pointer to the edges of the screen.",
+    "th": "ในโหมดเต็มจอ เลื่อนแผนที่ด้วยการขยับเมาส์ไปยังขอบจอ"
+  },
+  "StartScreen_Settings_Enable_Advance_Building_Widgets_Tooltip": {
+    "en": "Enable Detailed Widget Info for Buildings.\n\nNote: detailed widgets parse a significant amount of game data and can have a dramatic impact on your framerate and performance.",
+    "th": "เปิดใช้ข้อมูลวิดเจ็ตแบบละเอียดสำหรับสิ่งก่อสร้าง\n\nหมายเหตุ: วิดเจ็ตแบบละเอียดประมวลผลข้อมูลเกมจำนวนมาก และอาจส่งผลกระทบอย่างมากต่ออัตราเฟรมและประสิทธิภาพ"
+  },
+  "StartScreen_Settings_Enable_Advance_Unit_Widgets_Tooltip": {
+    "en": "Enable Detailed Widget Info for Units.\n\nNote: detailed widgets parse a significant amount of game data and can have a dramatic impact on your framerate and performance.",
+    "th": "เปิดใช้ข้อมูลวิดเจ็ตแบบละเอียดสำหรับหน่วย\n\nหมายเหตุ: วิดเจ็ตแบบละเอียดประมวลผลข้อมูลเกมจำนวนมาก และอาจส่งผลกระทบอย่างมากต่ออัตราเฟรมและประสิทธิภาพ"
+  },
+  "StartScreen_Settings_GameSpeed_Tooltip": {
+    "en": "Enable 5x game speed.\n\nNote: running the game at 5x speed can have a drastic impact on your framerate and performance.",
+    "th": "เปิดความเร็วเกม 5x\n\nหมายเหตุ: การเล่นเกมที่ความเร็ว 5x อาจส่งผลกระทบอย่างมากต่ออัตราเฟรมและประสิทธิภาพ"
+  },
+  "StartScreen_Settings_Notifications_Tooltip": {
+    "en": "Customize which notifications are displayed in the upper left during gameplay.",
+    "th": "ปรับแต่งการแจ้งเตือนที่จะแสดงที่มุมซ้ายบนระหว่างเล่นเกม"
+  },
+  "StartScreen_Settings_OptimizeWidgets_Tooltip": {
+    "en": "Optimizes some UI elements by baking them into static objects. Enabling this can improve performance.",
+    "th": "เพิ่มประสิทธิภาพองค์ประกอบ UI บางส่วนด้วยการฝังรวมเป็นออบเจ็กต์คงที่ การเปิดตัวเลือกนี้อาจช่วยเพิ่มประสิทธิภาพ"
+  },
+  "StartScreen_Settings_PopCap_Tooltip": {
+    "en": "Cap the number of villagers due to immigration and births.",
+    "th": "จำกัดจำนวนชาวบ้านจากการอพยพเข้าเมืองและการเกิด"
+  },
+  "StartScreen_Settings_RefreshRate_Tooltip": {
+    "en": "Set the maximum refresh rate the game will run at.",
+    "th": "กำหนดอัตรารีเฟรชสูงสุดที่เกมจะทำงาน"
+  },
+  "StartScreen_Settings_RenderDetailMeshes_Tooltip": {
+    "en": "Enables rendering of foliage to populate the ground.",
+    "th": "เปิดการเรนเดอร์พืชพรรณเพื่อปกคลุมพื้นดิน"
+  },
+  "StartScreen_Settings_RenderQuality_Tooltip": {
+    "en": "Set the resolution the game is rendered at internally.\n\nSetting this value lower than window resolution can improve performance while maintaining UI size and sharpness.\n\nSetting this value higher than window resolution will reduce aliasing, but may significantly impact performance.",
+    "th": "กำหนดความละเอียดที่เกมเรนเดอร์ภายใน\n\nการตั้งค่าต่ำกว่าความละเอียดหน้าต่างสามารถเพิ่มประสิทธิภาพได้ โดยยังคงขนาดและความคมชัดของ UI\n\nการตั้งค่าสูงกว่าความละเอียดหน้าต่างจะลดรอยหยัก แต่อาจส่งผลต่อประสิทธิภาพอย่างมีนัยสำคัญ"
+  },
+  "StartScreen_Settings_Resolution_Tooltip": {
+    "en": "Set the resolution of the game window. Does not apply if using borderless fullscreen (non-exclusive fullscreen).",
+    "th": "กำหนดความละเอียดของหน้าต่างเกม ไม่มีผลหากใช้โหมดเต็มจอไร้ขอบ (เต็มจอแบบไม่เอกสิทธิ์)"
+  },
+  "StartScreen_Settings_RunInBackground_Tooltip": {
+    "en": "Set whether or not the game will continue running when it is not the currently focused window.",
+    "th": "กำหนดว่าเกมจะทำงานต่อหรือไม่เมื่อไม่ได้เป็นหน้าต่างที่โฟกัสอยู่"
+  },
+  "StartScreen_Settings_ShadowQuality_Tooltip": {
+    "en": "Adjusts the resolution of the shadows in the game world, or disable them completely.\n\nLowering this value may improve performance, at the cost of quality.",
+    "th": "ปรับความละเอียดของเงาในโลกเกม หรือปิดเงาทั้งหมด\n\nการลดค่านี้อาจเพิ่มประสิทธิภาพ แต่แลกมาด้วยคุณภาพ"
+  },
+  "StartScreen_Settings_ShowControls_Tooltip": {
+    "en": "Display a dynamic list of current keybinds in the upper right corner of the screen.",
+    "th": "แสดงรายการปุ่มลัดปัจจุบันแบบไดนามิกที่มุมขวาบนของจอ"
+  },
+  "StartScreen_Settings_ShowCriticalControls_Tooltip": {
+    "en": "Display a dynamic list of building placement keybinds in the bottom middle of the screen.",
+    "th": "แสดงรายการปุ่มลัดสำหรับวางสิ่งก่อสร้างแบบไดนามิกที่กลางด้านล่างของจอ"
+  },
+  "StartScreen_Settings_ShowRaiderArrowIndicators_Label": {
+    "en": "Show Raider Attack Indicators",
+    "th": "แสดงตัวบ่งชี้การโจมตีของโจร"
+  },
+  "StartScreen_Settings_ShowRaiderArrowIndicators_Tooltip": {
+    "en": "Display arrow indicators on the edge of the screen that signify the direction that raiders are approaching your settlement from (requires Spotters Tech).",
+    "th": "แสดงตัวบ่งชี้ลูกศรที่ขอบจอเพื่อระบุทิศทางที่โจรกำลังเข้าใกล้ถิ่นฐาน (ต้องมีเทคโนโลยีพลสังเกตการณ์)"
+  },
+  "StartScreen_Settings_SoftParticles_Tooltip": {
+    "en": "Soft particles will fade out as they get near objects, rather than appearing to clip through them.",
+    "th": "อนุภาคแบบซอฟต์จะจางหายเมื่อเข้าใกล้วัตถุ แทนที่จะดูเหมือนทะลุผ่านวัตถุ"
+  },
+  "StartScreen_Settings_SoftShadows_Tooltip": {
+    "en": "Blurs the edges of shadows, rather than rendering them as a hard line.",
+    "th": "เบลอขอบของเงา แทนที่จะเรนเดอร์เป็นเส้นคมชัด"
+  },
+  "StartScreen_Settings_StartupMonitor_Tooltip": {
+    "en": "Select the monitor to use by default.",
+    "th": "เลือกจอภาพที่จะใช้เป็นค่าเริ่มต้น"
+  },
+  "StartScreen_Settings_Tutorials_Tooltip": {
+    "en": "Enable extra UI elements meant to help introduce new players to the controls and features of the game.",
+    "th": "เปิดองค์ประกอบ UI เพิ่มเติมเพื่อช่วยแนะนำผู้เล่นใหม่ให้รู้จักการควบคุมและคุณสมบัติของเกม"
+  },
+  "StartScreen_Settings_UIScale_Tooltip": {
+    "en": "Adjust the scale of all UI elements.",
+    "th": "ปรับขนาดขององค์ประกอบ UI ทั้งหมด"
+  },
+  "StartScreen_Settings_UnitOcclusion_Tooltip": {
+    "en": "Highlight villagers that are obscured behind objects.",
+    "th": "ไฮไลต์ชาวบ้านที่ถูกวัตถุบังอยู่"
+  },
+  "StartScreen_Settings_Volume_Ambient_Tooltip": {
+    "en": "Sets the volume of ambient sounds like wind and birds.",
+    "th": "กำหนดระดับเสียงของเสียงแวดล้อม เช่น ลมและนก"
+  },
+  "StartScreen_Settings_Volume_Effects_Tooltip": {
+    "en": "Sets the volume of effects such as combat sounds, work sounds, etc...",
+    "th": "กำหนดระดับเสียงเอฟเฟกต์ เช่น เสียงต่อสู้ เสียงการทำงาน ฯลฯ"
+  },
+  "StartScreen_Settings_Volume_Master_Tooltip": {
+    "en": "Adjust the volume of all sounds at once, while maintaining relative volume.",
+    "th": "ปรับระดับเสียงทั้งหมดพร้อมกัน โดยคงสัดส่วนเสียงสัมพัทธ์ไว้"
+  },
+  "StartScreen_Settings_Volume_Music_Tooltip": {
+    "en": "Sets the volume of the game's music tracks.",
+    "th": "กำหนดระดับเสียงเพลงประกอบของเกม"
+  },
+  "StartScreen_Settings_Volume_UI_Tooltip": {
+    "en": "Sets the volume of UI sounds that trigger on click, hover, or drag.",
+    "th": "กำหนดระดับเสียง UI ที่เกิดเมื่อคลิก วางเมาส์ หรือลาก"
+  },
+  "StartScreen_Settings_Volume_VoiceOver_Tooltip": {
+    "en": "Sets the volume of voice over sounds such as when you click on a villager or command a villager",
+    "th": "กำหนดระดับเสียงพากย์ เช่น เมื่อคลิกที่ชาวบ้านหรือออกคำสั่งกับชาวบ้าน"
+  },
+  "StartScreen_Splash_Text": {
+    "en": "Farthest Frontier\n©{0} Crate Entertainment, LLC\n\nPlease visit us at www.farthestfrontier.com to participate\nin the ongoing development of Farthest Frontier!",
+    "th": "Farthest Frontier\n©{0} Crate Entertainment, LLC\n\nโปรดเยี่ยมชม www.farthestfrontier.com เพื่อมีส่วนร่วม\nในการพัฒนาอย่างต่อเนื่องของ Farthest Frontier!"
+  },
+  "StartScreen_Version": {
+    "en": "Version: {0}",
+    "th": "เวอร์ชัน: {0}"
+  }
 }
