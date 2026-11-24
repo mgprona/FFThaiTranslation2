@@ -80,11 +80,13 @@ def build_corpus(entries, max_len):
     words = list(EDGE_CASES)
     if TRANSLATIONS.exists():
         for path in sorted(TRANSLATIONS.glob("*.json")):
-            data = load_json(path)
             if path.name.startswith("_"):
-                words += [v for v in data.values() if isinstance(v, str)]
-            else:
-                words += [e.get("th", "") for e in data.values() if isinstance(e, dict)]
+                if path.name == "_non_i2.json":
+                    data = load_json(path)
+                    words += [v for v in data.values() if isinstance(v, str)]
+                continue
+            data = load_json(path)
+            words += [e.get("th", "") for e in data.values() if isinstance(e, dict)]
 
     for text in words:
         for segment in text.split():  # whitespace breaks layout contact
@@ -264,6 +266,9 @@ def check_weight(weight, max_report):
             print(f"[FAIL] font not found: {path.relative_to(ROOT).as_posix()}")
             return 2
 
+    if not CLUSTER_SHAPES.exists():
+        print("[FAIL] tools/font/cluster_shapes.json not found — run: python -X utf8 tools/font/shape_clusters.py --all")
+        return 2
     entries = load_json(CLUSTER_MAP)["entries"]
     max_len = load_json(CLUSTER_MAP)["max_len"]
     clusters = load_json(INVENTORY)["clusters"]
@@ -461,9 +466,11 @@ def main():
         return 2
     rc = 0
     for weight in weights:
-        rc |= check_weight(weight, args.max_report)
-        if rc == 2:
+        wrc = check_weight(weight, args.max_report)
+        if wrc == 2:
             return 2
+        if wrc != 0:
+            rc = 1
     return rc
 
 

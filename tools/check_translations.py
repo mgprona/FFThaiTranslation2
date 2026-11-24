@@ -35,6 +35,8 @@ def main() -> int:
         with open(path, encoding="utf-8") as f:
             data = json.load(f)
         for key, entry in data.items():
+            if not isinstance(entry, dict):
+                continue
             en = entry.get("en", "")
             th = entry.get("th", "")
             total += 1
@@ -43,11 +45,18 @@ def main() -> int:
                 blockers.append(f"{path.name}:{key}: empty th")
                 continue
 
+            if any(0xE000 <= ord(c) <= 0xF8FF for c in th):
+                blockers.append(f"{path.name}:{key}: PUA in th (S-05)")
+
             en_ph = set(PLACEHOLDER.findall(en))
             th_ph = set(PLACEHOLDER.findall(th))
             if not th_ph <= en_ph and key not in EXEMPT_PLACEHOLDER_KEYS:
                 blockers.append(
                     f"{path.name}:{key}: placeholder mismatch {sorted(th_ph)} not in {sorted(en_ph)}"
+                )
+            elif th_ph < en_ph and key not in EXEMPT_PLACEHOLDER_KEYS:
+                infos.append(
+                    f"{path.name}:{key}: dropped placeholder {sorted(en_ph - th_ph)}"
                 )
 
             if _tag_balance(en) != _tag_balance(th):

@@ -145,7 +145,7 @@ def evaluate(lines, by_key_expected, non_i2_expected, fonts_expected):
             reasons.append(f"forbidden: {token}")
 
     for line in session:
-        if MOD_TAG in line and MOD_EXCEPTION_RE.search(line):
+        if (MOD_TAG in line and MOD_EXCEPTION_RE.search(line)) or "at FFThaiTranslation2." in line:
             reasons.append(f"forbidden in mod line: {line.strip()[:160]}")
             break
 
@@ -226,7 +226,15 @@ def run_self_test():
     )
     if ok or not all(checks.values()):
         return False
-    return True
+
+    bare_trace = list(good) + ["  at FFThaiTranslation2.Patches.TmpTextPatch.Postfix()"]
+    ok_trace, reasons_trace = evaluate(bare_trace, by_key, non_i2, fonts)
+    trace_caught = (not ok_trace) and any("forbidden in mod line" in r for r in reasons_trace)
+    print(
+        "[G5-selftest] fixture D (bare mod stack trace):",
+        "PASS" if trace_caught else f"FAIL {reasons_trace}",
+    )
+    return trace_caught
 
 
 def main():

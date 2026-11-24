@@ -360,9 +360,11 @@ def main():
 
     rc = 0
     for weight in weights:
-        rc |= check_weight(weight)
-        if rc == 2:
+        wrc = check_weight(weight)
+        if wrc == 2:
             return 2
+        if wrc != 0:
+            rc = 1
     return rc
 
 

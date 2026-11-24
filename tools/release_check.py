@@ -196,6 +196,7 @@ def run_self_test() -> bool:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--mods-dir", type=Path, default=DEFAULT_MODS_DIR)
+    ap.add_argument("--deployed-name", default="FFThaiTranslation2.dll")
     ap.add_argument("--build-output", type=Path, default=None)
     ap.add_argument("--skip-assets", action="store_true")
     ap.add_argument("--self-test", action="store_true")
@@ -203,10 +204,6 @@ def main():
 
     if args.self_test:
         sys.exit(0 if run_self_test() else 1)
-
-    if not DLL.exists():
-        print(f"[G6] DLL not found: {DLL} (รัน dotnet build -c Release ก่อน)")
-        sys.exit(2)
 
     results = []
 
@@ -221,14 +218,20 @@ def main():
     resources = expected_resource_count(csproj_text)
 
     if args.build_output:
+        if not args.build_output.exists():
+            print(f"[G6] build log not found: {args.build_output}")
+            sys.exit(2)
         build_out = read_build_log(args.build_output)
+        build_rc_ok = True
         record("G1 build-output (given)", True, str(args.build_output))
     else:
         proc = run(["dotnet", "build", "-c", "Release"])
         build_out = proc.stdout + proc.stderr
+        build_rc_ok = proc.returncode == 0
     record(
         "G1 build succeeded / 0 warnings / G-03",
-        "Build succeeded" in build_out
+        build_rc_ok
+        and "Build succeeded" in build_out
         and "0 Warning(s)" in build_out
         and resources is not None
         and f"[G-03] build completeness OK ({resources} resource(s))" in build_out,
@@ -236,6 +239,10 @@ def main():
         if resources
         else "resource list not found",
     )
+
+    if not DLL.exists():
+        print(f"[G6] DLL not found after build: {DLL}")
+        sys.exit(2)
 
     for step, cmd in (
         (
@@ -255,6 +262,10 @@ def main():
             [sys.executable, "-X", "utf8", "tools/glossary_check.py"],
         ),
         (
+            "G3 ingest_non_i2",
+            [sys.executable, "-X", "utf8", "tools/ingest_non_i2.py", "--check"],
+        ),
+        (
             "G4' font collisions",
             [
                 sys.executable,
@@ -270,7 +281,7 @@ def main():
         out = (proc.stdout + proc.stderr).strip().splitlines()
         record(step, proc.returncode == 0, out[-1] if out else "")
 
-    deployed = args.mods_dir / "FFThaiTranslation2.dll"
+    deployed = args.mods_dir / args.deployed_name
     record(
         "deploy hash matches bin/Release",
         hashes_equal(DLL, deployed),

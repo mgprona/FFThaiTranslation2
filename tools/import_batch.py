@@ -102,7 +102,7 @@ def main() -> int:
             errors.append(
                 f"{key}: tag balance (S-04) en={tag_balance(en)} th={tag_balance(th)}"
             )
-        if any(0xF700 <= ord(c) <= 0xF71A for c in th):
+        if any(0xE000 <= ord(c) <= 0xF8FF for c in th):
             errors.append(f"{key}: PUA in th (S-05)")
 
     if errors:

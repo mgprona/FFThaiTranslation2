@@ -101,11 +101,13 @@ def encode_text(text, entries, max_len):
 def load_words():
     words = []
     for path in sorted((ROOT / "translations").glob("*.json")):
-        data = json.loads(path.read_text(encoding="utf-8"))
         if path.name.startswith("_"):
-            words += [v for v in data.values() if isinstance(v, str)]
-        else:
-            words += [e.get("th", "") for e in data.values() if isinstance(e, dict)]
+            if path.name == "_non_i2.json":
+                data = json.loads(path.read_text(encoding="utf-8"))
+                words += [v for v in data.values() if isinstance(v, str)]
+            continue
+        data = json.loads(path.read_text(encoding="utf-8"))
+        words += [e.get("th", "") for e in data.values() if isinstance(e, dict)]
     words = [
         cleaned
         for cleaned in (" ".join(w.split()) for w in words)

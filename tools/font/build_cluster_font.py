@@ -91,6 +91,10 @@ def add_composite(glyf, hmtx, name, shaped):
 
 
 def build(style, out_path=None, verbose=True):
+    if not CLUSTER_SHAPES.exists():
+        raise SystemExit(
+            "[FAIL] tools/font/cluster_shapes.json not found — run: python -X utf8 tools/font/shape_clusters.py --all"
+        )
     entries = load_json(CLUSTER_MAP)["entries"]
     clusters = load_json(INVENTORY)["clusters"]
     shapes = load_json(CLUSTER_SHAPES)[style]
@@ -199,6 +203,10 @@ def self_test(style):
 
 
 def build_all():
+    if not CLUSTER_SHAPES.exists():
+        raise SystemExit(
+            "[FAIL] tools/font/cluster_shapes.json not found — run: python -X utf8 tools/font/shape_clusters.py --all"
+        )
     shapes = load_json(CLUSTER_SHAPES)
     missing = [w for w in WEIGHTS if w not in shapes]
     if missing:

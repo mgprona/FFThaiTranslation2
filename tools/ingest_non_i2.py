@@ -275,7 +275,7 @@ def entry_errors(en, th):
     errors = []
     if not th.strip():
         errors.append("empty")
-    if any(0xF700 <= ord(c) <= 0xF71A for c in th):
+    if any(0xE000 <= ord(c) <= 0xF8FF for c in th):
         errors.append("PUA")
     if unicodedata.normalize("NFC", th) != th or "\u0e4d\u0e32" in th:
         errors.append("not NFC")
