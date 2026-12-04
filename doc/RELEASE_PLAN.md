@@ -1,7 +1,7 @@
 # RELEASE_PLAN — FFThaiTranslation2
 
-**สถานะ:** UPDATED (2026-09-26) — เปลี่ยนจาก "สร้าง Workshop item ใหม่" เป็น **อัปทับ item เดิม `3721110458`** (v4.0.1)
-**ขอบเขต:** การปล่อย v4.0.1 แบบ in-place replacement, การดูแลหลังปล่อย, และ rollback
+**สถานะ:** UPDATED (2026-12-04) — เปลี่ยนจาก "สร้าง Workshop item ใหม่" เป็น **อัปทับ item เดิม `3721110458`**; เวอร์ชันปัจจุบัน 4.0.2 (tag ล่าสุดคือ v4.0.1, ยังไม่มี tag v4.0.2)
+**ขอบเขต:** การปล่อยสาย 4.x แบบ in-place replacement, การดูแลหลังปล่อย, และ rollback
 
 ---
 
@@ -28,6 +28,7 @@
 - **v0.x** = ภายใน (Phase 1–6) — ไม่เผยแพร่
 - **v1.0.0 / v1.0.1 / v1.0.2** = internal pre-public (tag เก็บเป็นประวัติ; ไม่เคยขึ้น Workshop)
 - **v4.0.0** = public release แรก (tag + GitHub release) — pre-fix; **v4.0.1** = patch ที่ใช้อัป Workshop จริง (TMP weight-table off-by-one: Bold ถูกต้อง)
+- **v4.0.2** = patch ถัดมา (conflict guard กับ mod #1, toggle ภาษาแบบไดนามิก, ปรับ SDF ฟอนต์, แก้คำแปลตาม MQM) — build พร้อมแต่**ยังไม่มี tag/ยังไม่ปล่อย** (ดู `releases/v4.0.2.md`)
 - **กฎ tag:** tag ที่ push แล้วห้ามขยับ/ลบ — ถ้ามี src change หลัง tag ต้อง bump patch ใหม่เสมอ
 - หลังจากนี้ SemVer บนสาย 4.x (feat = minor, fix = patch)
 - Version string 3 จุด (csproj / MelonInfo / log) ต้องตรงกัน — G6 ตรวจ
@@ -41,14 +42,14 @@
 4. Rollback พร้อม: DLL mod #1 v3.7.1 — `FFThaiTranslation\bin\Release\FFThaiTranslation.dll` (780,288 B, sha256 `62A5CDE68FB4445F7931090C568FD8992FD06AAA396397A9A3FCDCEA6E107D1B`); ห้ามลบ repo mod #1
 5. อัปโหลด manual: Mod Uploader → select `Thai Translation / แปลไทย` (`3721110458`) → modFile = upload artifact → คง metadata เดิม → upload
 6. ตรวจหลังอัป: subscribe เครื่องตัวเอง (ลบ sideload ออกจาก `Mods\` ก่อน — กันโหลดซ้ำ) → launch ผ่าน Steam Play → log ต้องเป็น version ใหม่ + G5 PASS
-7. เฝ้า comments 48 ชม.; พบ DLL เก่าค้าง/ชน → patch `4.0.2` เพิ่ม conflict guard; ถ้าวิกฤต → rollback (ข้อ 4)
+7. เฝ้า comments 48 ชม.; พบ DLL เก่าค้าง/ชน → conflict guard (ทำแล้วใน 4.0.2 แต่ต้อง release ถึงจะถึงผู้ใช้); ถ้าวิกฤต → rollback (ข้อ 4)
 
 ## 4. แผนแทนที่ mod #1 (in-place) + Rollback
 
 | ระยะ | การกระทำ |
 |---|---|
 | R0 (done) | mod #1 = archived/reference เท่านั้น; maintenance ทั้งหมดที่ v2 |
-| แทนที่ | อัป v4.0.1 ทับ item `3721110458` → ผู้ใช้เดิม (~725 subs) ได้อัตโนมัติ — ไม่มีช่วง Friends บน item จริง; gates + rollback ต้องพร้อมก่อนอัป |
+| แทนที่ | อัปทับ item `3721110458` → ผู้ใช้เดิมได้อัตโนมัติ (จำนวนผู้ติดตามดูหน้า Workshop) — ไม่มีช่วง Friends บน item จริง; gates + rollback ต้องพร้อมก่อนอัป |
 | เฝ้า | 48 ชม.แรก; ปัญหาไฟล์เก่าค้าง/โหลดซ้ำ → conflict guard ใน 4.0.2 |
 | Rollback | อัป DLL mod #1 v3.7.1 กลับเข้า item เดิมได้ทันที (ข้อ 3.4) |
 

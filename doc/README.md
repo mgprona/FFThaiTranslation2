@@ -15,9 +15,21 @@
 | [RELEASE_PLAN.md](RELEASE_PLAN.md) | ขั้นตอน release และนโยบาย Workshop item |
 | [RESEARCH_NOTES.md](RESEARCH_NOTES.md) | บันทึกการค้นคว้าเอกสารภายนอก (Phase 0) |
 
+## ที่อยู่ของ fact (แต่ละอย่างมีบ้านเดียว ที่อื่นลิงก์ ไม่คัดลอกตัวเลข)
+
+| Fact | บ้านเดียว | หมายเหตุ |
+|---|---|---|
+| จำนวน by-key / non-I2 / glossary version | [`README.md`](../README.md) (บรรทัด Status) | ตัวเลขจริงมาจาก artifact (`translations_by_key.json`, `translations/_non_i2.json`, `translations/_glossary.json`); สำเนาสาธารณะใน `workshop/DESCRIPTION_*.md` ต้องตรงกัน |
+| เลขเวอร์ชัน | `FFThaiTranslation2.csproj` | ต้องตรงกับ MelonInfo และ log (ตรวจโดย G6) |
+| นิยาม gate G1-G6 | [QA_GATES.md](QA_GATES.md) | |
+| Workshop item / ขั้นตอน release | [RELEASE_PLAN.md](RELEASE_PLAN.md) §1, §3 | |
+| คำศัพท์โดเมน | [`GLOSSARY.md`](../GLOSSARY.md) | |
+
+ตัวเลข ณ เวลาหนึ่งในบันทึก release (`releases/`) และ `history/` เป็นหลักฐานของเวลานั้น ไม่ต้องแก้ตามค่าปัจจุบัน (เช่น non-I2 704 ในบันทึกเก่า)
+
 ## Release notes
 
-[`releases/`](releases/) บันทึกต่อเวอร์ชัน (v1.0.x เป็นเลขของสายเริ่มต้น ส่วนเลข public ปัจจุบันคือสาย 4.x)
+[`releases/`](releases/) บันทึกต่อเวอร์ชัน (v1.0.x เป็นเลขของสายเริ่มต้น ส่วนเลข public ปัจจุบันคือสาย 4.x) `v4.0.2.md` เป็น draft เพราะยังไม่ได้ปล่อย
 
 ## History (อ่านเพื่อดูที่มา ไม่ใช่เพื่อทำตาม)
 

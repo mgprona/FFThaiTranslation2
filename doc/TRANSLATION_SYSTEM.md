@@ -97,7 +97,7 @@ translations/
 2. **T-M2 Batch pilot** (เสร็จแล้ว)
 3. **T-M3 Coverage 25% → 50% → 75%** (เสร็จแล้ว)
 4. **T-M4 Coverage 100%** + diff-vs-mod1 รอบแรก → triage (เสร็จแล้ว)
-5. **T-M5 Final QA** (gates ทั้งหมด + non-I2 dict) → freeze คำแปล (5,345 by-key + 704 non-I2)
+5. **T-M5 Final QA** (gates ทั้งหมด + non-I2 dict) → freeze คำแปล (จำนวนปัจจุบัน: ดู `README.md`)
 
 ## 8. Decisions (ล็อกแล้ว 2026-09-19)
 

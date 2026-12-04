@@ -1,6 +1,6 @@
 # ARCHITECTURE — FFThaiTranslation2
 
-**สถานะ:** UPDATED (2026-09-23) — Typography เปลี่ยนเป็น cluster pipeline
+**สถานะ:** UPDATED (2026-12-04) — Typography เป็น cluster pipeline (2026-09-23); ซิงก์กับโค้ด v4.0.2 + PerfProbe
 (ดีไซน์: `doc/history/2026-09-21-font-cluster-overhaul-design.md`; pipeline: `FONT_PIPELINE.md`)
 **อ้างอิง:** `BEHAVIOR_SPEC.md` (B-01..B-104, G-01..G-06) — B-59..B-70 (PUA-27 rule engine) ถูกแทนด้วย cluster encoder
 **หลักการ:** modules ชัดเจน + เจ้าของ state คนเดียว + reflection จำกัดจุด + QA รวมในโครงสร้าง — **ไม่มี DI container / interface เพื่อความสวย** (interface ใช้เฉพาะรอยต่อที่พิสูจน์ได้ว่าจำเป็น)
@@ -26,9 +26,10 @@
 
 ```text
 src/
-├── Plugin.cs                     [Entry] MelonMod lifecycle + composition root (ไม่มี business logic)
+├── Plugin.cs                     [Entry] MelonMod lifecycle + composition root + conflict guard กับ mod #1 (`HasConflictingMod1` → log `[CONFLICT]` แล้ว bail)
 ├── Core/
 │   ├── ModLog.cs                 จุดเดียวที่ถือ MelonLogger.Instance + prefix helpers
+│   ├── PerfProbe.cs              วัดเวลา tick/hook — คอมไพล์เฉพาะ `-p:PerfProbe=true` (release ไม่มี; ดู AGENTS.md)
 │   ├── GameBridge.cs             reflection ทั้งหมด (I2 + เกม) — API null-safe
 │   ├── PreferencesStore.cs       MelonPreferences + sync SettingsManager (ห้าม throw, B-32)
 │   ├── TranslationStore.cs       โหลด/ถือข้อมูล 2 ชั้น + lookup (B-02, B-22, B-78)
@@ -89,19 +90,21 @@ Core/GameBridge ──> (ไม่มี dependency ในโปรเจกต�
 - `GameBridge` เปิด API แบบเจตนา (semantic) เช่น `IsI2Ready()`, `GetSources()`, `TotalTerms()`, `EnsureThaiLanguage(source)`, `CurrentLanguage { get; set; }`, `GetSettingsManagerLanguageProperty()`, `GetPanelToggleFields()` — ไม่ปล่อย FieldInfo ดิบออกไปนอก module (ต่างจากร่างเดิมที่เปิด public FieldInfo)
 - จุดที่ต้อง FieldInfo ดิบ (injection per-term) ให้ `GameBridge` เปิด method ที่ทำงานให้เสร็จ (`ApplyTermTranslation(...)`) หรือ value-object ขนาดเล็ก — ตัดสินใจตอน implement โดยยึดกฎ: reflection ไม่ออกนอก Core
 - ทุก API ต้องไม่ throw: คืน null/false + log ผ่าน `ModLog`
+- **ข้อยกเว้นที่ยังไม่ตรงนโยบาย (ติดตามใน #11):** `LanguageState.Prop` ยังคืน `PropertyInfo` ดิบ และ `FontService` reflect `m_FontWeightTable` เอง; `GameBridge.DestroyI2Localize` ยังไม่มี guard
 
 ## 6. Harmony patch policy
 
 - **Manual registration เท่านั้น** (ไม่มี `[HarmonyPatch]` attribute, ไม่เรียก `PatchAll`) — เพราะ MelonLoader 0.7.0 auto-patch ทุก attribute ใน assembly; การติดตั้งแบบ manual ทำให้ resolve target ทีละตัวและข้ามตัวที่หาไม่เจอได้ (degrade ไม่ crash) — **assembly ต้องมี `[HarmonyPatch]` 0 ตัว** เพื่อให้ auto-PatchAll เป็น no-op
 - `PatchRegistrar.ApplyAll()` เรียกจาก `Plugin.OnInitializeMelon` หลัง resources/prefs โหลดสำเร็จ (ยกเว้น preference setup ที่ต้อง try/catch เสมอ)
 - patch method ทุกตัวต้อง wrap `try/catch` และ log ครั้งเดียวต่อชนิด error (กัน log flood จาก hot path)
+  - **ยังไม่ตรง:** `TmpTextPatch.Postfix` จับ exception เงียบ ๆ (ไม่ log) เพื่อไม่ให้ UI พัง
 - Harmony ID: `com.mennz.ffthai2`
 
 ## 7. Data flow (runtime)
 
 ```text
 OnInitializeMelon:
-  ModLog.Init → log version (G5′ session marker) → FontService.ExtractBundledFonts (10 ไฟล์) → ClusterMap.Load
+  ModLog.Init → log version (G5′ session marker) → HasConflictingMod1 (พบ = [CONFLICT] แล้ว bail) → FontService.ExtractBundledFonts (10 ไฟล์) → ClusterMap.Load
   → TranslationStore.Load (ว่าง → bail ก่อน prefs/patches — B-01/B-84/B-103)
   → PreferencesStore.Init (try/catch) → PatchRegistrar.ApplyAll
 

@@ -141,7 +141,7 @@
 
 ## Acceptance criteria (parity กับ mod #1)
 
-1. **Coverage:** 100% ของ keys ทั้งหมดที่ runtime เห็น (baseline ≈ 5,345 keys + runtime-only keys) — นับจาก progress tool ของ v2 เท่านั้น
+1. **Coverage:** 100% ของ keys ทั้งหมดที่ runtime เห็น (baseline = จำนวน by-key ใน `README.md` + runtime-only keys) — นับจาก progress tool ของ v2 เท่านั้น
 2. **Typography:** shaper ผ่าน parity test C#↔Python บน corpus 100% และฟอนต์ผ่าน collision test ครบทุกเคสที่กำหนด
 3. **UI:** toggle "ไทย" ปรากฏ/ติ๊กถูก/สลับได้ทั้งจาก Settings และ start screen; ค่าคงอยู่หลัง restart; สลับกลับอังกฤษได้ (บั๊ก v3.5.0/3.5.1 ห้ามกลับมา)
 4. **Logs:** ต้องเห็น `[I2] TOTAL by-key` ตามจำนวนจริง, `[LANG]`, `[FONT]` ครบ; ไม่มี "LOCALIZATION TAG NOT FOUND"
