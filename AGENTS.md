@@ -27,6 +27,7 @@ Greenfield rewrite (mod #2) of the Thai translation mod for Farthest Frontier. *
 - Toolchain: git 2.56+, Python 3.13 (`pip install -r tools/requirements.txt`), .NET SDK 10/11.
 - **PowerShell console mangles Thai/UTF-8:** always run Python as `python -X utf8 ...`; never inline Thai text in `python -c`/`\x`/`\u` escapes — write a temp script file instead.
 - Build (mod): `dotnet build -c Release` — the only build flow. Deploy = copy DLL to game `Mods\`; verify deployed hash matches `bin\Release`.
+- **Perf probe (เฉพาะวัด):** `dotnet build -c Release -p:PerfProbe=true` → `bin\PerfProbe\FFThaiTranslation2.dll` (log `[PERF] <ชื่อ> <ms> ms @ t=<s>` เมื่อ tick/Postfix เกิน 8 ms); release ปกติไม่มีโค้ดวัด ห้าม deploy/อัป Workshop ด้วย build นี้
 - **ทดสอบในเกม (subscriber-realistic):** deploy build เป็น `Mods\FFThaiTranslation.dll` ได้ (mod #1 พัก `Mods_disabled\`) — G6 (`release_check.py`) รองรับ `--deployed-name FFThaiTranslation.dll` หรือ `--mods-dir` ชี้ staging dir
 
 ## Repo layout
@@ -43,3 +44,18 @@ workshop\       Steam Workshop description sources, preview, and screenshots
 ## Reference material (read-only)
 
 Mod #1 repo: `C:\Users\MennzKTR\repo\FFThaiTranslation` — `doc/KNOWLEDGE.md` (game internals), `doc/THAI_MOD_PLAYBOOK.md` (modding playbook), `doc/AUDIT_2026-08-29.md` (translation audit method), `doc/PROJECT_COMPARISON.md` (vs the FFT prototype), `AGENTS.md` (hard-won runtime contracts), git history (bug fixes = requirements). Treat all of it as *requirements archaeology*, not code to copy.
+
+
+## Agent skills
+
+### Issue tracker
+
+Issues live in GitHub Issues (`mgprona/FFThaiTranslation2`, via `gh`). See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Default five-label vocabulary (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`). See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: `GLOSSARY.md` + `docs/adr/` at the repo root (created lazily). See `docs/agents/domain.md`.

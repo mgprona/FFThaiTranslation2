@@ -45,8 +45,12 @@ namespace FFThaiTranslation2
         public override void OnUpdate()
         {
             if (TranslationStore.ByKeyCount == 0) return;
+            long t0 = PerfProbe.Now;
             I2Injector.Tick(); // B-11
+            PerfProbe.Record("I2Injector.Tick", t0);
+            t0 = PerfProbe.Now;
             FontService.Tick(); // G-02
+            PerfProbe.Record("FontService.Tick", t0);
             if (Time.unscaledTime >= _nextCmpSummary) // G5': สรุปครั้งเดียวหลัง 30s
             {
                 _nextCmpSummary = float.MaxValue;

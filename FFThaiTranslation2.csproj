@@ -16,6 +16,13 @@
     <ManagedDir>$(GameDir)\Farthest Frontier_Data\Managed</ManagedDir>
   </PropertyGroup>
 
+  <!-- build ทดสอบวัดเวลา tick (issue #1): แยก obj/bin กันไม่ให้ทับ release -->
+  <PropertyGroup Condition="'$(PerfProbe)'=='true'">
+    <DefineConstants>$(DefineConstants);PERF_PROBE</DefineConstants>
+    <OutputPath>bin\PerfProbe\</OutputPath>
+    <IntermediateOutputPath>obj\PerfProbe\</IntermediateOutputPath>
+  </PropertyGroup>
+
   <!-- ADR-5: net472 + ML net35 refs (ตาม mod #1 ที่รันจริง); Private=false กัน DLL ของ loader ลง Mods\ -->
   <ItemGroup>
     <Reference Include="0Harmony">

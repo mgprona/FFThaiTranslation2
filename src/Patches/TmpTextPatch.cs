@@ -19,6 +19,7 @@ namespace FFThaiTranslation2.Patches
 
         public static void Postfix(TMP_Text __instance)
         {
+            long t0 = PerfProbe.Now;
             try
             {
                 string text = __instance.text;
@@ -49,6 +50,10 @@ namespace FFThaiTranslation2.Patches
             catch
             {
                 // hot path: ห้ามให้ patch นี้ทำให้ UI พัง — ปล่อยข้อความเดิม
+            }
+            finally
+            {
+                PerfProbe.Record("TmpTextPatch.Postfix", t0);
             }
         }
 

@@ -15,6 +15,7 @@ namespace FFThaiTranslation2.Core
         public static void Lang(string message) => _log?.Msg("[LANG] " + message);
         public static void Font(string message) => _log?.Msg("[FONT] " + message);
         public static void Cmp(string message) => _log?.Msg("[CMP] " + message);
+        public static void Perf(string message) => _log?.Msg("[PERF] " + message);
         public static void Dump(string message) => _log?.Msg("[DUMP] " + message);
         public static void EnQuestion(string message) => _log?.Msg("[EN?] " + message);
         public static void Warning(string message) => _log?.Warning(message);
