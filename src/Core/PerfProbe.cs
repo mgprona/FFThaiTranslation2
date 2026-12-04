@@ -7,6 +7,7 @@ namespace FFThaiTranslation2.Core
     {
 #if PERF_PROBE
         private const double ThresholdMs = 8.0;
+        private static readonly long Start = Stopwatch.GetTimestamp();
 
         public static long Now => Stopwatch.GetTimestamp();
 
@@ -14,7 +15,9 @@ namespace FFThaiTranslation2.Core
         {
             double ms = (Stopwatch.GetTimestamp() - startTicks) * 1000.0 / Stopwatch.Frequency;
             if (ms < ThresholdMs) return;
-            ModLog.Perf($"{name} {ms:F1} ms @ t={UnityEngine.Time.unscaledTime:F1}s");
+            // Stopwatch แทน Time.unscaledTime: Postfix อาจถูกเรียกนอก main thread ซึ่ง Unity API โยน exception
+            double t = (Stopwatch.GetTimestamp() - Start) / (double)Stopwatch.Frequency;
+            ModLog.Perf($"{name} {ms:F1} ms @ t={t:F1}s");
         }
 #else
         public static long Now => 0;

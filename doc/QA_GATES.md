@@ -46,7 +46,7 @@
 - `[OK] {N} by-key + {M} non-I2 translations` — เทียบ artifact จริง
 
 **ต้องไม่มี (forbidden):**
-- `Exception`/`[ERROR]`/stack trace — **นับเฉพาะบรรทัดของม็อด** (prefix `[I2] [PREF] [LANG] [FONT] [CMP] [DUMP] [EN?]` และ stack trace ที่ระบุ `FFThaiTranslation2`); log ของเกม/MelonLoader ไม่นับ
+- `Exception`/`[ERROR]`/stack trace — **นับเฉพาะบรรทัดของม็อด** (prefix `[I2] [PREF] [LANG] [FONT] [CMP] [DUMP] [EN?]` และ stack trace ที่ระบุ `FFThaiTranslation2`); log ของเกม/MelonLoader ไม่นับ; `[PERF]` มาจาก PerfProbe build เท่านั้น (`-p:PerfProbe=true`) — ห้ามใช้ build นั้นกับ G5′/release
 - `LOCALIZATION TAG NOT FOUND`
 - `not ready after 30s`
 - `[I2] Required types not found`, `[I2] No source available`
