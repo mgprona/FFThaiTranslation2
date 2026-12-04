@@ -8,7 +8,7 @@
 
 **Tech Stack:** Python 3.14 (`fontTools` 4.63, `uharfbuzz` 0.56.1, PIL), .NET SDK 10 (net472 mod + net10 parity harness), TMP 2022.3 (Mono), MelonLoader 0.7.0
 
-**Spec:** `doc/2026-09-21-font-cluster-overhaul-design.md`
+**Spec:** `doc/history/2026-09-21-font-cluster-overhaul-design.md`
 
 ## Global Constraints
 
@@ -30,7 +30,7 @@
 - Create: `assets/sarabun/*.ttf` (10 ไฟล์, gitignored)
 - Modify: `src/Typography/FontService.cs`
 - Modify: `.gitignore`
-- Create: `doc/2026-09-21-spike-s1-bold.md` (หลักฐาน)
+- Create: `doc/history/2026-09-21-spike-s1-bold.md` (หลักฐาน)
 
 **Interfaces:**
 - Produces: `assets/sarabun/Sarabun-{Thin,ExtraLight,Light,Regular,Medium,SemiBold,Bold,ExtraBold,Italic,BoldItalic}.ttf` + sha256 ใน `sarabun.lock.json`
@@ -141,12 +141,12 @@ Expected log: `[FONT] weight-table spike: Bold slot on {n>0} TMP fonts` แล�
 
 - [ ] **Step 6: บันทึกผล S1**
 
-สร้าง `doc/2026-09-21-spike-s1-bold.md` บันทึก: log excerpt, ภาพ, ข้อสรุปว่าน้ำหนักที่จะใช้ในช่อง 700 ควรเป็น Bold หรือ SemiBold (ถ้าตัวหนาจำลองทับแล้วหนาเกิน) และ Latin bold เปลี่ยนหรือไม่
+สร้าง `doc/history/2026-09-21-spike-s1-bold.md` บันทึก: log excerpt, ภาพ, ข้อสรุปว่าน้ำหนักที่จะใช้ในช่อง 700 ควรเป็น Bold หรือ SemiBold (ถ้าตัวหนาจำลองทับแล้วหนาเกิน) และ Latin bold เปลี่ยนหรือไม่
 
 - [ ] **Step 7: revert spike code (label throwaway) + commit ของที่เก็บ**
 
 ```powershell
-git add tools/font/fetch_sarabun.py tools/font/sarabun.lock.json .gitignore doc/2026-09-21-spike-s1-bold.md
+git add tools/font/fetch_sarabun.py tools/font/sarabun.lock.json .gitignore doc/history/2026-09-21-spike-s1-bold.md
 git commit -m "feat(tools): fetch Sarabun 10 styles + S1 weight-table spike evidence"
 ```
 คง `EnsureWeightTables` ไว้ (Task 8 ใช้จริง) แต่ลบ 3 บรรทัด SPIKE ที่เรียกด้วย boldPath ออก
@@ -356,7 +356,7 @@ git commit -m "feat(font): cluster font builder (Regular) + geometric parity gat
 
 **Files:**
 - Modify: `src/Typography/FontService.cs` (ชั่วคราว)
-- Create: `doc/2026-09-21-spike-s2-composite.md`
+- Create: `doc/history/2026-09-21-spike-s2-composite.md`
 
 **Interfaces:**
 - Consumes: `assets/fonts/Sarabun-Regular-thai.ttf` + `cluster_map.json` (Task 3/4)
@@ -373,12 +373,12 @@ Expected: ไม่มี tofu, ไม่มี clipping ของ mark, glyph c
 
 - [ ] **Step 3: บันทึกผล S2**
 
-`doc/2026-09-21-spike-s2-composite.md`: log, ภาพ, ข้อสรุป atlas (1024² พอหรือต้อง 2048²), ข้อสังเกต clipping ขอบ glyph
+`doc/history/2026-09-21-spike-s2-composite.md`: log, ภาพ, ข้อสรุป atlas (1024² พอหรือต้อง 2048²), ข้อสังเกต clipping ขอบ glyph
 
 - [ ] **Step 4: revert + commit**
 
 ```powershell
-git add doc/2026-09-21-spike-s2-composite.md
+git add doc/history/2026-09-21-spike-s2-composite.md
 git commit -m "docs(font): S2 composite-on-TMP spike evidence"
 ```
 
@@ -625,7 +625,7 @@ git commit -m "docs(font): pipeline/gates/architecture + reusable TMP Thai guide
 ### Task 10: Full gates + merge + ปรับ phase6 plan
 
 **Files:**
-- Modify: `doc/2026-09-21-phase6-release-plan.md` (M4 เพิ่ม bold/weight smoke + แก้จำนวน asset)
+- Modify: `doc/history/2026-09-21-phase6-release-plan.md` (M4 เพิ่ม bold/weight smoke + แก้จำนวน asset)
 - Modify: `doc/releases/v1.0.0.md` (ถ้ามีแล้ว)
 
 - [ ] **Step 1: รันชุด gate เต็ม (font)**
@@ -653,10 +653,10 @@ git merge --no-ff feat/font-cluster-overhaul -m "feat(font): HB-exact cluster ov
 - [ ] **Step 4: commit + รายงานสถานะ**
 
 ```powershell
-git add doc/2026-09-21-phase6-release-plan.md
+git add doc/history/2026-09-21-phase6-release-plan.md
 git commit -m "docs(phase6): M4 font checks for cluster overhaul"
 ```
-จากนั้นรัน M4 (smoke) → M5 (G6 + tag) ตาม `doc/2026-09-21-phase6-release-plan.md` — **ไม่ใช่ส่วนของแผนนี้** แต่เป็น acceptance ปลายทาง
+จากนั้นรัน M4 (smoke) → M5 (G6 + tag) ตาม `doc/history/2026-09-21-phase6-release-plan.md` — **ไม่ใช่ส่วนของแผนนี้** แต่เป็น acceptance ปลายทาง
 
 ---
 

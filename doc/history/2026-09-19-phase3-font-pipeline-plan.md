@@ -104,7 +104,7 @@
 - [ ] Deploy: copy `bin\Release\FFThaiTranslation2.dll` → `Mods\`; `Get-FileHash` ตรงกัน
 - [ ] เปิดเกม Mono build ผ่าน Steam UI; ไปหน้า Settings → Language; screenshot ไทย (จาก fixture) — ไม่ tofu/ไม่ลอย/ไม่ทับ
 - [ ] ตรวจ log: ต้องมี `[FONT] Extracted embedded Thai font to ...`, `[FONT] Thai fallback added to N TMP fonts` (N>0), `[I2] TOTAL by-key 9`; ต้องไม่มี forbidden ตาม QA_GATES §3
-- [ ] เก็บหลักฐาน `dump/gates/<ts>/` (gitignored) + เขียน `doc/2026-09-19-phase3-font-pipeline.md` (ผล, hashes, log excerpt, screenshot refs)
+- [ ] เก็บหลักฐาน `dump/gates/<ts>/` (gitignored) + เขียน `doc/history/2026-09-19-phase3-font-pipeline.md` (ผล, hashes, log excerpt, screenshot refs)
 - [ ] Commit: `docs: phase-3 font pipeline verified in game (G4 0 collisions, G1/G2 green)`
 
 ## Acceptance (จบ Phase 3)

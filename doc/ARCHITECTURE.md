@@ -1,7 +1,7 @@
 # ARCHITECTURE — FFThaiTranslation2
 
 **สถานะ:** UPDATED (2026-09-23) — Typography เปลี่ยนเป็น cluster pipeline
-(ดีไซน์: `doc/2026-09-21-font-cluster-overhaul-design.md`; pipeline: `FONT_PIPELINE.md`)
+(ดีไซน์: `doc/history/2026-09-21-font-cluster-overhaul-design.md`; pipeline: `FONT_PIPELINE.md`)
 **อ้างอิง:** `BEHAVIOR_SPEC.md` (B-01..B-104, G-01..G-06) — B-59..B-70 (PUA-27 rule engine) ถูกแทนด้วย cluster encoder
 **หลักการ:** modules ชัดเจน + เจ้าของ state คนเดียว + reflection จำกัดจุด + QA รวมในโครงสร้าง — **ไม่มี DI container / interface เพื่อความสวย** (interface ใช้เฉพาะรอยต่อที่พิสูจน์ได้ว่าจำเป็น)
 
@@ -156,7 +156,7 @@ TMP text set (patch postfix):
 | B-01..B-30 | I2Injector, GameBridge, TranslationStore, LanguageState |
 | B-31..B-50 | PreferencesStore, LanguageToggle, SettingsPanelPatch, LanguageDropdownPatch, GameBridge |
 | B-51..B-58 | FontService |
-| B-59..B-70 | **แทนที่**ด้วย cluster pipeline: ThaiClusterEncoder + ClusterMap (B-59/B-60 semantics = `HasThai`/`IsEncoded`/`Encode`; B-62..B-70 rule engine ลบทั้งชุด — ดีไซน์ `2026-09-21-font-cluster-overhaul-design.md`) |
+| B-59..B-70 | **แทนที่**ด้วย cluster pipeline: ThaiClusterEncoder + ClusterMap (B-59/B-60 semantics = `HasThai`/`IsEncoded`/`Encode`; B-62..B-70 rule engine ลบทั้งชุด — ดีไซน์ `history/2026-09-21-font-cluster-overhaul-design.md`) |
 | B-71..B-78 | TmpTextPatch, TranslationStore, LanguageState |
 | B-79..B-82 | MissingTermDumper |
 | B-83..B-92 | csproj + RELEASE_PLAN + QA_GATES |

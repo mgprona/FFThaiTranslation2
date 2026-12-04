@@ -1,7 +1,7 @@
 # QA_GATES — FFThaiTranslation2
 
 **สถานะ:** UPDATED (2026-09-23) — นิยาม G2′/G4′/G5′ ตาม cluster overhaul
-(ดีไซน์: `doc/2026-09-21-font-cluster-overhaul-design.md` §6, pipeline: `FONT_PIPELINE.md`)
+(ดีไซน์: `doc/history/2026-09-21-font-cluster-overhaul-design.md` §6, pipeline: `FONT_PIPELINE.md`)
 **หลักการ:** gate ต้องรันด้วยคำสั่งเดียวและตัดสินแบบ deterministic; คนตรวจเฉพาะ visual (ระบุชัด); **gate แดง = หยุด** — ห้าม commit/release จนกว่าจะเขียว; หลักฐานทุกครั้งถูกเก็บ
 
 ---

@@ -1,7 +1,7 @@
 # FONT_PIPELINE — FFThaiTranslation2
 
 **สถานะ:** REWRITTEN (2026-09-23) — ใช้ cluster pipeline แทน PUA-27 + rule engine
-(ดีไซน์: `doc/2026-09-21-font-cluster-overhaul-design.md`, แผน: `doc/2026-09-21-font-cluster-overhaul-plan.md`)
+(ดีไซน์: `doc/history/2026-09-21-font-cluster-overhaul-design.md`, แผน: `doc/history/2026-09-21-font-cluster-overhaul-plan.md`)
 **หลักการ:** ตำแหน่ง mark ทุกจุดมาจาก HarfBuzz (GPOS/GSUB ของฟอนต์เอง) — ไม่มีค่าจูนด้วยตา ไม่มี rule engine ใน runtime; ทุก artifact พิสูจน์ได้ด้วย gate พิกัดและพิกเซล
 
 ---

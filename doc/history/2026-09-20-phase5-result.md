@@ -1,6 +1,6 @@
 # Phase 5 — QA Automation + Guards — Result (2026-09-20)
 
-**Branch:** `feat/phase5-qa-automation` · **แผน:** `doc/2026-09-20-phase5-qa-automation-plan.md`
+**Branch:** `feat/phase5-qa-automation` · **แผน:** `doc/history/2026-09-20-phase5-qa-automation-plan.md`
 
 ## สรุป milestone
 

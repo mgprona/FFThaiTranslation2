@@ -143,11 +143,11 @@
 **Files:**
 - Modify: `doc/QA_GATES.md` (§1: เติมคำสั่งจริงของ G5/G6 ให้ตรง tool; §5: evidence)
 - Modify: `doc/RELEASE_PLAN.md` (§3 checklist: ระบุคำสั่ง exact)
-- Create: `doc/2026-09-20-phase5-result.md` (ผลรันทุก tool + evidence + commit hashes)
+- Create: `doc/history/2026-09-20-phase5-result.md` (ผลรันทุก tool + evidence + commit hashes)
 
 - [ ] **Step 1: อัปเดต QA_GATES/RELEASE_PLAN** ให้คำสั่งตรงกับ tool จริง (รวม `--skip-assets` semantics)
 - [ ] **Step 2: รันชุดปิด Phase:** G1 (build) + G2 + G3 + G4 + G5 (tool กับ Latest.log) → บันทึก evidence `dump/gates/<ts>/`
-- [ ] **Step 3: เขียน `doc/2026-09-20-phase5-result.md`** + commit `docs(phase5): QA automation complete + results`
+- [ ] **Step 3: เขียน `doc/history/2026-09-20-phase5-result.md`** + commit `docs(phase5): QA automation complete + results`
 
 ## Acceptance (จบ Phase 5)
 

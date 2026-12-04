@@ -11,7 +11,7 @@
 | ขั้นตอน (TEP) | สถานะ | หลักฐาน / กลไกในโปรเจค |
 |---|---|---|
 | **T — Translation** | ผ่าน 100% | แปลใหม่แบบ blind จาก EN ต้นฉบับ ครบ `5,345` + `707` รายการ (`0` ช่องว่าง) |
-| **E — Editing (Bilingual Review)** | ผ่าน | ตรวจซ้ำด้วย AI reviewer + เทียบ 15 ภาษาทางการ (`doc/2026-09-26-translation-quality-audit.md`) + ล็อก `_glossary.json` v10 (349 คำ + 11 ชื่อเฉพาะ) |
+| **E — Editing (Bilingual Review)** | ผ่าน | ตรวจซ้ำด้วย AI reviewer + เทียบ 15 ภาษาทางการ (`doc/history/2026-09-26-translation-quality-audit.md`) + ล็อก `_glossary.json` v10 (349 คำ + 11 ชื่อเฉพาะ) |
 | **P — Proofreading & LQA** | ผ่านอัตโนมัติ + พร้อม In-Context LQA | ผ่าน G3 (`check_translations`, `glossary_check`, `ingest_non_i2`) และเพิ่ม `tools/ffmcp/tools/lqa_runner.py` สำหรับตรวจ `TMP_Text.isTextTruncated` และสกรีนช็อตจริงในเกม |
 
 ---

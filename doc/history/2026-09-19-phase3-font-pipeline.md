@@ -1,7 +1,7 @@
 # Phase 3 — Font Pipeline — Result
 
 **สถานะ:** COMPLETE (2026-09-19)
-**แผนอ้างอิง:** `doc/2026-09-19-phase3-font-pipeline-plan.md`, `doc/FONT_PIPELINE.md` (APPROVED)
+**แผนอ้างอิง:** `doc/history/2026-09-19-phase3-font-pipeline-plan.md`, `doc/FONT_PIPELINE.md` (APPROVED)
 
 ## สิ่งที่ส่งมอบ
 

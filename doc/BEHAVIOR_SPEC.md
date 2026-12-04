@@ -76,7 +76,7 @@
 - **B-57** ตั้งชื่อ `FFThai-{Style}` + `DontDestroyOnLoad`
 - **B-58** ลงทะเบียน fallback กับ `Resources.FindObjectsOfTypeAll<TMP_FontAsset>()` ทุกตัว (ไม่ใช่ `TMP_Settings.fallbackFontAssets`) + log จำนวน
 
-## 4. PUA Shaper *(SUPERSEDED — ถูกแทนด้วย HarfBuzz cluster pipeline ใน `doc/2026-09-21-font-cluster-overhaul-design.md` และ `doc/FONT_PIPELINE.md`; คงข้อด้านล่างไว้เป็นประวัติอ้างอิงเทียบ mod #1)*
+## 4. PUA Shaper *(SUPERSEDED — ถูกแทนด้วย HarfBuzz cluster pipeline ใน `doc/history/2026-09-21-font-cluster-overhaul-design.md` และ `doc/FONT_PIPELINE.md`; คงข้อด้านล่างไว้เป็นประวัติอ้างอิงเทียบ mod #1)*
 
 - **B-59** `ContainsThai` = U+0E00–0E7F; `AlreadyAdjusted` = U+F700–F71A
 - **B-60** ไม่มีไทย = คืนเดิม; ไม่งั้น single-pass StringBuilder

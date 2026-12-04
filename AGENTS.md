@@ -37,7 +37,7 @@ src\            C# runtime (laid out per doc/ARCHITECTURE.md)
 tools\          Python toolchain: translation pipeline, font pipeline, QA gates, release
 translations\   Source of truth per-category translation files + _glossary.json
 assets\         Fonts and other embedded resources
-doc\            Specs, release evidence, and knowledge notes (release checklist in doc/RELEASE_PLAN.md)
+doc\            Specs + release notes (index: doc/README.md; dated plans/audits live in doc/history/; release checklist in doc/RELEASE_PLAN.md)
 workshop\       Steam Workshop description sources, preview, and screenshots
 ```
 

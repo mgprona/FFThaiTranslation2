@@ -270,7 +270,7 @@ print(p, img.size)
 - [x] **Step 6: ตรวจภาพด้วยตา** — Thai ครบทุกฉาก, ไม่มี tofu/กล่อง, ไม่มีอังกฤษหลุดในจุดที่แปลแล้ว (ใช้ screen-reader ถ้าดูภาพเองไม่ได้); ตรวจคำเสี่ยงตาม QA_GATES §4 ข้อ 4 ที่ปรากฏในฉาก (`น้ำ`/`ป้ำ`/`ญุ`/`ฐุ` — คลัสเตอร์เหล่านี้ถูกคุมด้วย G2/G4 แล้ว)
   - weight ปกติ: ข้อความ Regular ต้องหน้าตาเหมือนก่อน overhaul (ไม่ถูกเปลี่ยนเป็น Bold)
   - weight หนา: ข้อความ `<b>` ต้องหนาแบบ glyph จริง (Sarabun Bold) ไม่ใช่ faux bold
-  - บันทึกคำตอบ slot 700 = Bold หรือ SemiBold (เทียบภาพ) ลง `doc/2026-09-21-spike-s1-bold.md` ภาคผนวก; ถ้าเลือก SemiBold ให้แก้ weight table แล้วรัน gate ใหม่
+  - บันทึกคำตอบ slot 700 = Bold หรือ SemiBold (เทียบภาพ) ลง `doc/history/2026-09-21-spike-s1-bold.md` ภาคผนวก; ถ้าเลือก SemiBold ให้แก้ weight table แล้วรัน gate ใหม่
 - [x] **Step 7: ทดสอบสลับภาษา + persistence** — สลับเป็น English → ยืนยัน UI อังกฤษ → สลับกลับ ไทย → ปิดเกม → เปิดใหม่ → ยืนยันภาษาไทย persist (RELEASE_PLAN §3.4)
 - [x] **Step 8: ปิดเกม → G5**
 
