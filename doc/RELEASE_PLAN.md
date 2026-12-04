@@ -28,7 +28,7 @@
 - **v0.x** = ภายใน (Phase 1–6) — ไม่เผยแพร่
 - **v1.0.0 / v1.0.1 / v1.0.2** = internal pre-public (tag เก็บเป็นประวัติ; ไม่เคยขึ้น Workshop)
 - **v4.0.0** = public release แรก (tag + GitHub release) — pre-fix; **v4.0.1** = patch ที่ใช้อัป Workshop จริง (TMP weight-table off-by-one: Bold ถูกต้อง)
-- **v4.0.2** = patch ถัดมา (conflict guard กับ mod #1, toggle ภาษาแบบไดนามิก, ปรับ SDF ฟอนต์, แก้คำแปลตาม MQM) — build พร้อมแต่**ยังไม่มี tag/ยังไม่ปล่อย** (ดู `releases/v4.0.2.md`)
+- **v4.0.2** = patch ถัดมา (conflict guard กับ mod #1, toggle ภาษาแบบไดนามิก, ปรับ SDF ฟอนต์, แก้คำแปลตาม MQM) — **ข้าม ไม่ปล่อยแยก** (ไม่มี tag) — รวมเข้า v4.0.3 (ดู `releases/v4.0.2.md`)
 - **กฎ tag:** tag ที่ push แล้วห้ามขยับ/ลบ — ถ้ามี src change หลัง tag ต้อง bump patch ใหม่เสมอ
 - หลังจากนี้ SemVer บนสาย 4.x (feat = minor, fix = patch)
 - Version string 3 จุด (csproj / MelonInfo / log) ต้องตรงกัน — G6 ตรวจ
