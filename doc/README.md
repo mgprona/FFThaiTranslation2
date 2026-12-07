@@ -23,7 +23,6 @@
 | เลขเวอร์ชัน | `FFThaiTranslation2.csproj` | ต้องตรงกับ MelonInfo และ log (ตรวจโดย G6) |
 | นิยาม gate G1-G6 | [QA_GATES.md](QA_GATES.md) | |
 | Workshop item / ขั้นตอน release | [RELEASE_PLAN.md](RELEASE_PLAN.md) §1, §3 | |
-| คำศัพท์โดเมน | [`GLOSSARY.md`](../GLOSSARY.md) | |
 
 ตัวเลข ณ เวลาหนึ่งในบันทึก release (`releases/`) และ `history/` เป็นหลักฐานของเวลานั้น ไม่ต้องแก้ตามค่าปัจจุบัน (เช่น non-I2 704 ในบันทึกเก่า)
 

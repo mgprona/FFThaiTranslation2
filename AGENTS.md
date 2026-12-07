@@ -44,18 +44,3 @@ workshop\       Steam Workshop description sources, preview, and screenshots
 ## Reference material (read-only)
 
 Mod #1 repo: `C:\Users\MennzKTR\repo\FFThaiTranslation` — `doc/KNOWLEDGE.md` (game internals), `doc/THAI_MOD_PLAYBOOK.md` (modding playbook), `doc/AUDIT_2026-08-29.md` (translation audit method), `doc/PROJECT_COMPARISON.md` (vs the FFT prototype), `AGENTS.md` (hard-won runtime contracts), git history (bug fixes = requirements). Treat all of it as *requirements archaeology*, not code to copy.
-
-
-## Agent skills
-
-### Issue tracker
-
-Issues live in GitHub Issues (`mgprona/FFThaiTranslation2`, via `gh`). See `docs/agents/issue-tracker.md`.
-
-### Triage labels
-
-Default five-label vocabulary (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`). See `docs/agents/triage-labels.md`.
-
-### Domain docs
-
-Single-context: `GLOSSARY.md` + `docs/adr/` at the repo root (created lazily). See `docs/agents/domain.md`.
