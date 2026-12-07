@@ -58,6 +58,16 @@ public class Program
             ("TableIndex(700) == 7", TmpFontWeights.TableIndex(700) == 7),
             ("TableIndex(800) == 8", TmpFontWeights.TableIndex(800) == 8),
             ("TableIndex(900) == 9", TmpFontWeights.TableIndex(900) == 9),
+            ("FallbackStyleFor(NotoSerif-Regular SDF, Regular)", TmpFontWeights.FallbackStyleFor("NotoSerif-Regular SDF", "Regular") == "Regular"),
+            ("FallbackStyleFor(NotoSerif-Bold SDF, Bold)", TmpFontWeights.FallbackStyleFor("NotoSerif-Bold SDF", "Bold") == "SemiBold"),
+            ("FallbackStyleFor(Roboto-Bold SDF, Regular)", TmpFontWeights.FallbackStyleFor("Roboto-Bold SDF", "Regular") == "SemiBold"),
+            ("FallbackStyleFor(Oswald Bold SDF, empty)", TmpFontWeights.FallbackStyleFor("Oswald Bold SDF", "") == "SemiBold"),
+            ("FallbackStyleFor(LiberationSans SDF, Regular)", TmpFontWeights.FallbackStyleFor("LiberationSans SDF", "Regular") == "Regular"),
+            ("FallbackStyleFor(Custom-ExtraBold, empty)", TmpFontWeights.FallbackStyleFor("Custom-ExtraBold", "") == "Bold"),
+            ("FallbackStyleFor(Custom-Medium, empty)", TmpFontWeights.FallbackStyleFor("Custom-Medium", "") == "Medium"),
+            ("FallbackStyleFor(Custom-Italic, empty)", TmpFontWeights.FallbackStyleFor("Custom-Italic", "") == "Italic"),
+            ("FallbackStyleFor(Custom-BoldItalic, empty)", TmpFontWeights.FallbackStyleFor("Custom-BoldItalic", "") == "BoldItalic"),
+            ("FallbackStyleFor(null, null)", TmpFontWeights.FallbackStyleFor(null!, null!) == "Regular"),
         };
         int failures = 0;
         foreach (var (label, ok) in cases)

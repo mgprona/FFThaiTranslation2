@@ -118,7 +118,12 @@ namespace FFThaiTranslation2.Typography
             {
                 if (f == null || IsThaiAsset(f)) continue;
                 if (f.fallbackFontAssetTable == null) f.fallbackFontAssetTable = new List<TMP_FontAsset>();
-                if (!f.fallbackFontAssetTable.Contains(_regular)) { f.fallbackFontAssetTable.Add(_regular); fallbackAdded++; } // B-58
+                var fallback = FallbackFor(f);
+                if (fallback != null && !HasThaiFallback(f.fallbackFontAssetTable))
+                {
+                    f.fallbackFontAssetTable.Add(fallback);
+                    fallbackAdded++;
+                } // B-58
                 if (EnsureWeightTables(f)) weightsUpdated++;
             }
             if (fallbackAdded > 0) ModLog.Font($"Thai fallback added to {fallbackAdded} TMP fonts");
@@ -135,6 +140,7 @@ namespace FFThaiTranslation2.Typography
                 var asset = TMP_FontAsset.CreateFontAsset(f, 90, 9,
                     UnityEngine.TextCore.LowLevel.GlyphRenderMode.SDFAA, 1024, 1024, AtlasPopulationMode.Dynamic);
                 if (asset == null) return null;
+                asset.isMultiAtlasTexturesEnabled = true;
 
                 if (asset.material != null)
                 {
@@ -201,6 +207,19 @@ namespace FFThaiTranslation2.Typography
         {
             if (style != null && _assets.TryGetValue(style, out var asset)) return asset;
             return null;
+        }
+
+        private static TMP_FontAsset FallbackFor(TMP_FontAsset f)
+        {
+            string style = TmpFontWeights.FallbackStyleFor(f.name, f.faceInfo.styleName);
+            return AssetFor(style) ?? _regular;
+        }
+
+        private static bool HasThaiFallback(List<TMP_FontAsset> list)
+        {
+            for (int i = 0; i < list.Count; i++)
+                if (list[i] != null && IsThaiAsset(list[i])) return true;
+            return false;
         }
 
         private static bool IsThaiAsset(TMP_FontAsset f) =>

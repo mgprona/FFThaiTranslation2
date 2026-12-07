@@ -1,3 +1,5 @@
+using System;
+
 namespace FFThaiTranslation2.Typography
 {
     // TMP (Unity.TextMeshPro 3.0.6, TMP_FontAssetUtilities.GetCharacterFromFontAsset_Internal)
@@ -11,5 +13,26 @@ namespace FFThaiTranslation2.Typography
     public static class TmpFontWeights
     {
         public static int TableIndex(int cssWeight) => cssWeight / 100;
+
+        // แมปชื่อ/สไตล์ของ TMP_FontAsset เกม → สไตล์ Sarabun fallback ที่สมดุลกับฟอนต์ต้นฉบับ
+        // (ฟอนต์เกมที่ชื่อ Bold เช่น NotoSerif-Bold SDF ใช้ SemiBold เพื่อให้สอดคล้องความหนาฟอนต์ serif
+        //  และยังเปิดช่วงให้แท็ก <b> ขึ้นไปเป็น Bold 700 ได้ชัดเจน)
+        public static string FallbackStyleFor(string fontName, string styleName)
+        {
+            string hint = (fontName ?? string.Empty) + " " + (styleName ?? string.Empty);
+            bool italic = ContainsCI(hint, "Italic") || ContainsCI(hint, "Oblique");
+            bool extraHeavy = ContainsCI(hint, "ExtraBold") || ContainsCI(hint, "Black") || ContainsCI(hint, "Heavy");
+            bool semiBold = ContainsCI(hint, "SemiBold") || ContainsCI(hint, "DemiBold");
+            bool bold = ContainsCI(hint, "Bold");
+
+            if (italic) return (extraHeavy || semiBold || bold) ? "BoldItalic" : "Italic";
+            if (extraHeavy) return "Bold";
+            if (semiBold || bold) return "SemiBold";
+            if (ContainsCI(hint, "Medium")) return "Medium";
+            return "Regular";
+        }
+
+        private static bool ContainsCI(string haystack, string needle) =>
+            haystack.IndexOf(needle, StringComparison.OrdinalIgnoreCase) >= 0;
     }
 }
