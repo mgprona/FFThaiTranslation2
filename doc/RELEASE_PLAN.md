@@ -56,7 +56,7 @@
 ## 5. การดูแลหลังปล่อย (game patch)
 
 ```text
-เกมแพตช์ → extract_terms.py → plan_batches.py --delta → แปล/รีวิว batch ใหม่ (protocol เดิม)
+เกมแพตช์ → extract_terms.py → diff_game_terms.py → plan_batches.py --delta → แปล/รีวิว batch ใหม่ (protocol เดิม)
 → G1–G4′ → smoke → bump version (patch/minor) → tags + อัปทับ item 3721110458
 ```
 

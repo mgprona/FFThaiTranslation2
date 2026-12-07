@@ -13,7 +13,8 @@ pyvenv.cfg
 share/
 
 # Dumps & experiments
-dump/
+dump/*
+!dump/baseline/
 release_pkg/
 *.zip
 
