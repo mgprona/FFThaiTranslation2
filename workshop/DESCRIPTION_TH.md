@@ -1,5 +1,12 @@
 แปลไทย Farthest Frontier — FF Thai Translation 2 (v4.0.2)
 
+**สำคัญมาก — ต้องเปิดเกมแบบ Mono build เท่านั้น (ไม่งั้นจะไม่เห็นภาษาไทย)**
+ม็อด MelonLoader ทำงานเฉพาะบน **Farthest Frontier (Mono)** เท่านั้น (ตัวเกมค่าเริ่มต้นของ Steam เป็นแบบ IL2CPP ซึ่งจะไม่โหลดม็อด)
+1. ติดตั้ง MelonLoader 0.7.0 ลงบนโฟลเดอร์ **Mono build** (`...\Farthest Frontier (Mono)\`)
+2. ในคลัง Steam: คลิกขวาที่ **Farthest Frontier** → **คุณสมบัติ (Properties)** → **ทั่วไป (General)** → **ตัวเลือกการเริ่ม (Launch Options)** → เลือก **"Play Farthest Frontier (Mono)"** (หรือเลือก **"Farthest Frontier (Mono)"** ทุกครั้งที่กด Play) — **ต้องเปิดเกมผ่านปุ่ม Play ใน Steam เท่านั้น** (ห้ามกดรันไฟล์ `.exe` โดยตรง)
+3. สมัครรับม็อดผ่าน Steam Workshop แล้วเปิดเกม → `Settings → Language → ไทย` (หากอัปเดตจากเวอร์ชันเก่าแล้วภาษารีเซ็ต ให้เลือกใหม่อีกครั้ง)
+- **วิธีสำรอง (กรณีโหลดผ่าน Workshop แล้วม็อดไม่ทำงาน):** คัดลอกไฟล์ `FFThaiTranslation.dll` ไปวางเองที่ `...\Steam\steamapps\common\Farthest Frontier\Farthest Frontier (Mono)\Mods\` (และหากมีไฟล์ม็อดแปลไทยเวอร์ชันเก่าซ้ำในโฟลเดอร์ `Mods\` ให้ลบออกเหลือไฟล์เดียว)
+
 ม็อดแปลภาษาไทยสำหรับ Farthest Frontier ฉบับสร้างใหม่ทั้งชุด ครอบคลุมข้อความในเกมทั้งหมด พร้อมฟอนต์ไทยและระบบจัดวางสระ/วรรณยุกต์ที่ออกแบบสำหรับเกมโดยเฉพาะ
 
 ความครอบคลุม
@@ -13,11 +20,6 @@
 - ฟอนต์ Sarabun (SIL OFL 1.1) 10 น้ำหนัก ดัดแปลงเป็น PUA cluster ด้วย HarfBuzz สำหรับจัดวางสระ/วรรณยุกต์ไทย — น้ำ ป้ำ ญุ ฐุ แสดงถูกต้อง (รองรับตัวหนาแท้)
 - สลับภาษาไทย/อังกฤษได้ใน Settings → Language และจำค่าข้ามการเปิดเกม
 - ครอบคลุมข้อความที่ระบบ I2 ไม่แตะด้วย (ไอเทม อาชีพ ชื่อเฉพาะ) ผ่านระบบ fallback
-
-วิธีติดตั้ง
-1. ติดตั้ง MelonLoader 0.7.0 (Mono build)
-2. สมัครรับม็อดผ่าน Steam Workshop (หรือวาง `FFThaiTranslation.dll` ไว้ใน `...\Farthest Frontier (Mono)\Mods\`)
-3. เข้าเกม → Settings → Language → เลือก ไทย (หากอัปเดตจากเวอร์ชันเก่าแล้วภาษารีเซ็ต ให้เลือกใหม่อีกครั้ง)
 
 เครดิต/สัญญาอนุญาต
 - ฟอนต์ Sarabun — SIL Open Font License 1.1 (ไฟล์สัญญาอนุญาต: assets/Sarabun-OFL.txt)
