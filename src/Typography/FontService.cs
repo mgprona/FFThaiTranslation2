@@ -39,6 +39,7 @@ namespace FFThaiTranslation2.Typography
         private static bool _coroutineStarted;
         private static bool _weightFailureLogged;
         private static float _nextLateScan;
+        private const float FallbackScanInterval = 30f;
 
         public static void ExtractBundledFonts() // B-51, C7: อิง Assembly.Location
         {
@@ -77,7 +78,7 @@ namespace FFThaiTranslation2.Typography
             yield return new WaitForSeconds(2f);
             CreateThaiAssets();
             if (_regular == null) { ModLog.Font("No Thai font available"); yield break; }
-            ApplyToAllFonts();
+            ScanNow();
         }
 
         private static void CreateThaiAssets()
@@ -94,13 +95,18 @@ namespace FFThaiTranslation2.Typography
             _assets.TryGetValue("Regular", out _regular);
         }
 
-        // G-02 (audit §5.1): ฟอนต์ที่ถูกสร้างหลังรอบแรกต้องได้ fallback + weight table ด้วย — เรียกจาก OnUpdate
-        public static void Tick()
+        // G-02 (audit §5.1): สแกนฟอนต์ทันทีเมื่อโหลด scene / เปิด Settings และ fallback ทุก 30s ใน OnUpdate
+        public static void ScanNow()
         {
             if (_regular == null) return;
-            if (Time.unscaledTime < _nextLateScan) return;
-            _nextLateScan = Time.unscaledTime + 5f;
+            _nextLateScan = Time.unscaledTime + FallbackScanInterval;
             ApplyToAllFonts();
+        }
+
+        public static void Tick()
+        {
+            if (_regular == null || Time.unscaledTime < _nextLateScan) return;
+            ScanNow();
         }
 
         public static void ApplyToAllFonts()
@@ -176,9 +182,14 @@ namespace FFThaiTranslation2.Typography
                     var pair = (TMP_FontWeightPair)table.GetValue(idx);
                     var regular = AssetFor(SlotStyles[i]);
                     var italic = AssetFor(SlotItalicStyles[i]);
-                    if (regular != null && pair.regularTypeface != regular) { pair.regularTypeface = regular; changed = true; }
-                    if (italic != null && pair.italicTypeface != italic) { pair.italicTypeface = italic; changed = true; }
-                    table.SetValue(pair, idx);
+                    bool slotChanged = false;
+                    if (regular != null && pair.regularTypeface != regular) { pair.regularTypeface = regular; slotChanged = true; }
+                    if (italic != null && pair.italicTypeface != italic) { pair.italicTypeface = italic; slotChanged = true; }
+                    if (slotChanged)
+                    {
+                        table.SetValue(pair, idx);
+                        changed = true;
+                    }
                 }
                 return changed;
             }

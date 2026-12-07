@@ -109,7 +109,7 @@ OnInitializeMelon:
   → PreferencesStore.Init (try/catch) → PatchRegistrar.ApplyAll
 
 OnSceneWasLoaded:
-  I2Injector.Start()  +  FontService.EnsureFallback (guard ภายใน)
+  I2Injector.Start()  +  FontService.EnsureFallbackOnce (guard ภายใน)  +  FontService.ScanNow()
 
 I2Injector coroutine:
   poll ready → wait stable(4×0.5s) → ensure "Thai" in every source
@@ -119,7 +119,7 @@ I2Injector coroutine:
 
 OnUpdate:
   I2Injector.Tick (5s): term growth → re-inject
-  FontService.Tick: ลงทะเบียน fallback + weight table ให้ฟอนต์ที่เกิดใหม่หลังรอบแรก (G-02)
+  FontService.Tick (fallback 30s; สแกนหลักเมื่อโหลด scene / เปิด Settings): ลงทะเบียน fallback + weight table ให้ฟอนต์ที่เกิดใหม่หลังรอบแรก (G-02)
   หลัง 30s ครั้งเดียว: [CMP] encoded groups | unmapped (G5′)
 
 TMP text set (patch postfix):

@@ -40,6 +40,7 @@ namespace FFThaiTranslation2
             if (TranslationStore.ByKeyCount == 0) return; // G-01
             I2Injector.Start();
             FontService.EnsureFallbackOnce(); // B-54
+            FontService.ScanNow();
         }
 
         public override void OnUpdate()

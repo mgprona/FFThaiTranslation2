@@ -70,7 +70,7 @@
 - **B-51** แตกฟอนต์ embedded 10 น้ำหนัก (`Sarabun-{Style}-thai.ttf`) ทุก launch ไปที่ `Mods/_FFThai2Cache/` (อิง `Assembly.Location`) — เขียนทับเสมอ; *(mod #1 ใช้ `_FFThaiCache` — v2 ต้องแยกเพื่อ coexistence)*
 - **B-52** resource หาย/แตกพลาด = log + ไม่ fatal
 - **B-53** cache อยู่กับ DLL (ไม่ใช่ UserData) เพื่อกันผู้ใช้แก้และให้ Workshop update มีผลทันที
-- **B-54** coroutine ฟอนต์เริ่มครั้งเดียวต่อ session (guard ก่อน spawn) รอ 2s แล้วสแกน + late-font scan ใน `OnUpdate` (`FontService.Tick`) เพื่อจับฟอนต์ที่สร้างภายหลัง
+- **B-54** coroutine ฟอนต์เริ่มครั้งเดียวต่อ session (guard ก่อน spawn) รอ 2s แล้วสแกน + สแกนซ้ำเมื่อโหลด scene (`OnSceneWasLoaded`) / เปิดหน้า Settings (`SetInitialState`) พร้อม fallback ทุก 30s ใน `OnUpdate` (`FontService.Tick`) เพื่อจับฟอนต์ที่สร้างภายหลัง
 - **B-55** ไม่มี system font fallback (ใช้ 10 น้ำหนักที่ฝังใน DLL เท่านั้น); ถ้าไม่มี Regular → `[FONT] No Thai font available`
 - **B-56** สร้าง asset: `new Font(path)` → `TMP_FontAsset.CreateFontAsset(f, 90, 9, SDFAA, 1024, 1024, Dynamic)`; sampling 90 เป็นค่าวิกฤต (สูงกว่า = เบลอ)
 - **B-57** ตั้งชื่อ `FFThai-{Style}` + `DontDestroyOnLoad`

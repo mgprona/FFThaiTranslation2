@@ -1,5 +1,6 @@
 using System;
 using FFThaiTranslation2.Core;
+using FFThaiTranslation2.Typography;
 using FFThaiTranslation2.Ui;
 
 namespace FFThaiTranslation2.Patches
@@ -9,7 +10,11 @@ namespace FFThaiTranslation2.Patches
     {
         public static void OnSetInitialState(object __instance)
         {
-            try { LanguageToggle.CreateOrSync(__instance); }
+            try
+            {
+                LanguageToggle.CreateOrSync(__instance);
+                FontService.ScanNow();
+            }
             catch (Exception e) { ModLog.Error("[LANG] " + e); }
         }
 
