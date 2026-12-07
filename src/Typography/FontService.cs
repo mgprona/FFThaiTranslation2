@@ -27,11 +27,13 @@ namespace FFThaiTranslation2.Typography
             TMPro.FontWeight.Bold, TMPro.FontWeight.Heavy, TMPro.FontWeight.Black,
         };
         private static readonly string[] SlotStyles =
-            { "Light", "Light", "Regular", "Regular", "Medium", "SemiBold", "Bold", "ExtraBold", "ExtraBold" };
+            { "Regular", "Regular", "Regular", "Regular", "Medium", "SemiBold", "Bold", "ExtraBold", "ExtraBold" };
         private static readonly string[] SlotItalicStyles =
             { null, null, null, "Italic", null, null, "BoldItalic", null, null };
 
         private static readonly Dictionary<string, TMP_FontAsset> _assets = new Dictionary<string, TMP_FontAsset>();
+        private static readonly Dictionary<int, bool> _thaiMaterialIsHeavy = new Dictionary<int, bool>();
+        private static readonly HashSet<int> _tunedFallbackIds = new HashSet<int>();
         private static readonly FieldInfo WeightTableField = typeof(TMP_FontAsset).GetField(
             "m_FontWeightTable", BindingFlags.NonPublic | BindingFlags.Instance);
         private static TMP_FontAsset _regular;
@@ -136,14 +138,13 @@ namespace FFThaiTranslation2.Typography
 
                 if (asset.material != null)
                 {
-                    if (asset.material.HasProperty("_Sharpness"))
-                        asset.material.SetFloat("_Sharpness", 0.35f);
-                    if (asset.material.HasProperty("_FaceDilate"))
-                    {
-                        bool isLight = style == "Thin" || style == "ExtraLight" || style == "Light" ||
-                                       style == "Regular" || style == "Italic";
-                        asset.material.SetFloat("_FaceDilate", isLight ? 0.06f : 0.03f);
-                    }
+                    bool isHeavy = IsHeavyStyle(style);
+                    asset.material.name = "FFThai-" + style;
+                    if (asset.material.HasProperty(ShaderUtilities.ID_Sharpness))
+                        asset.material.SetFloat(ShaderUtilities.ID_Sharpness, 0.35f);
+                    if (asset.material.HasProperty(ShaderUtilities.ID_FaceDilate))
+                        asset.material.SetFloat(ShaderUtilities.ID_FaceDilate, isHeavy ? 0.03f : 0.08f);
+                    _thaiMaterialIsHeavy[asset.material.GetInstanceID()] = isHeavy;
                 }
                 if (asset.atlasTexture != null)
                 {
@@ -204,6 +205,73 @@ namespace FFThaiTranslation2.Typography
 
         private static bool IsThaiAsset(TMP_FontAsset f) =>
             f.name != null && f.name.StartsWith("FFThai-", StringComparison.Ordinal);
+
+        private static bool IsHeavyStyle(string style) =>
+            style == "SemiBold" || style == "Bold" || style == "ExtraBold" || style == "BoldItalic";
+
+        private static bool IsHeavyName(string name) =>
+            name != null && (name.EndsWith("-SemiBold", StringComparison.Ordinal)
+                || name.EndsWith("-Bold", StringComparison.Ordinal)
+                || name.EndsWith("-ExtraBold", StringComparison.Ordinal)
+                || name.EndsWith("-BoldItalic", StringComparison.Ordinal));
+
+        public static bool TryGetThaiHeavy(TMP_FontAsset f, out bool isHeavy)
+        {
+            if (f != null && IsThaiAsset(f))
+            {
+                isHeavy = IsHeavyName(f.name);
+                return true;
+            }
+            isHeavy = false;
+            return false;
+        }
+
+        public static bool TryGetThaiHeavy(Material targetMat, out bool isHeavy)
+        {
+            if (targetMat == null) { isHeavy = false; return false; }
+            if (_thaiMaterialIsHeavy.TryGetValue(targetMat.GetInstanceID(), out isHeavy)) return true;
+            if (targetMat.name != null && targetMat.name.StartsWith("FFThai-", StringComparison.Ordinal))
+            {
+                isHeavy = IsHeavyName(targetMat.name);
+                return true;
+            }
+            isHeavy = false;
+            return false;
+        }
+
+        // TMP_MaterialManager.CopyMaterialPresetProperties จะทับค่า material ไทยด้วย preset ของฟอนต์อังกฤษ
+        // → คืน _Sharpness / _FaceDilate และลด _OutlineWidth ของฟอนต์อังกฤษไม่ให้ขอบดำกินเส้นสระไทย
+        public static void TuneFallbackMaterial(Material mat, bool isHeavy)
+        {
+            if (mat == null || !_tunedFallbackIds.Add(mat.GetInstanceID())) return;
+
+            if (mat.HasProperty(ShaderUtilities.ID_Sharpness))
+                mat.SetFloat(ShaderUtilities.ID_Sharpness, 0.35f);
+
+            float minDilate = isHeavy ? 0.03f : 0.08f;
+            bool hasDilate = mat.HasProperty(ShaderUtilities.ID_FaceDilate);
+            float curDilate = hasDilate ? mat.GetFloat(ShaderUtilities.ID_FaceDilate) : 0f;
+
+            bool hasOutline = mat.IsKeywordEnabled(ShaderUtilities.Keyword_Outline)
+                && mat.HasProperty(ShaderUtilities.ID_OutlineWidth);
+            float outline = hasOutline ? mat.GetFloat(ShaderUtilities.ID_OutlineWidth) : 0f;
+
+            if (outline > 0.001f)
+            {
+                // ขอบดำของฟอนต์อังกฤษหนาเกินสำหรับสโตรกไทย → ลดขอบและดัน _FaceDilate ออกด้านนอกไม่ให้ขอบกินตัวอักษร
+                float cappedOutline = Mathf.Min(outline * 0.6f, 0.14f);
+                mat.SetFloat(ShaderUtilities.ID_OutlineWidth, cappedOutline);
+                if (hasDilate)
+                {
+                    float compensated = Mathf.Clamp(Mathf.Max(curDilate, minDilate) + cappedOutline * 0.5f, minDilate, 0.22f);
+                    mat.SetFloat(ShaderUtilities.ID_FaceDilate, compensated);
+                }
+            }
+            else if (hasDilate && curDilate < minDilate)
+            {
+                mat.SetFloat(ShaderUtilities.ID_FaceDilate, minDilate);
+            }
+        }
 
         private static void LogWeightFailure(string message)
         {

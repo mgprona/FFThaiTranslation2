@@ -3,6 +3,7 @@ using System.Reflection;
 using FFThaiTranslation2.Core;
 using HarmonyLib;
 using TMPro;
+using UnityEngine;
 
 namespace FFThaiTranslation2.Patches
 {
@@ -22,6 +23,13 @@ namespace FFThaiTranslation2.Patches
                     ModLog.Warning("[PATCH] TMP_Text.text setter not found — adjuster disabled");
             }
             catch (Exception e) { ModLog.Warning("[PATCH] TMP text patch failed: " + e.Message); }
+
+            TryPatch(harmony,
+                AccessTools.Method(typeof(TMP_MaterialManager), "GetFallbackMaterial", new[] { typeof(TMP_FontAsset), typeof(Material), typeof(int) }),
+                typeof(TmpMaterialPatch), nameof(TmpMaterialPatch.PostfixByFontAsset), "TMP_MaterialManager.GetFallbackMaterial(fontAsset)");
+            TryPatch(harmony,
+                AccessTools.Method(typeof(TMP_MaterialManager), "GetFallbackMaterial", new[] { typeof(Material), typeof(Material) }),
+                typeof(TmpMaterialPatch), nameof(TmpMaterialPatch.PostfixByMaterial), "TMP_MaterialManager.GetFallbackMaterial(material)");
 
             TryPatch(harmony, GameBridge.GetPanelSetInitialStateMethod(), typeof(SettingsPanelPatch), nameof(SettingsPanelPatch.OnSetInitialState), "UISettingsPanel.SetInitialState");
             TryPatch(harmony, GameBridge.GetPanelSetLanguageTogglesMethod(), typeof(SettingsPanelPatch), nameof(SettingsPanelPatch.OnSetLanguageToggles), "UISettingsPanel.SetLanguageToggles");

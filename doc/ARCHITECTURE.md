@@ -47,6 +47,7 @@ src/
 └── Patches/
     ├── PatchRegistrar.cs         resolve target ผ่าน GameBridge + ติดตั้งแบบ guard (B-38)
     ├── TmpTextPatch.cs           postfix: non-I2 + [EN?] + cluster encoder (B-71..B-77)
+    ├── TmpMaterialPatch.cs       postfix: GetFallbackMaterial — คง SDF sharpness/dilate + ชดเชย outline ไทย
     ├── SettingsPanelPatch.cs     postfix: SetInitialState / SetLanguageToggles (B-40..B-43, B-49)
     └── LanguageDropdownPatch.cs  postfix: SetLanguageDropdown.OnValueChanged (B-39)
 ```
