@@ -1,4 +1,4 @@
-Thai Translation for Farthest Frontier — FF Thai Translation 2 (v4.0.2)
+Thai Translation for Farthest Frontier — FF Thai Translation 2 (v4.0.3)
 
 **IMPORTANT — Mono build required (otherwise Thai will not appear)**
 MelonLoader mods only run on **Farthest Frontier (Mono)** (Steam's default launch option is the IL2CPP build, which does not load mods).

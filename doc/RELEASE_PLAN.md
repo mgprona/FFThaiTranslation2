@@ -1,6 +1,6 @@
 # RELEASE_PLAN — FFThaiTranslation2
 
-**สถานะ:** UPDATED (2026-12-04) — เปลี่ยนจาก "สร้าง Workshop item ใหม่" เป็น **อัปทับ item เดิม `3721110458`**; เวอร์ชันปัจจุบัน 4.0.2 (tag ล่าสุดคือ v4.0.1, ยังไม่มี tag v4.0.2)
+**สถานะ:** UPDATED (2026-12-04) — เปลี่ยนจาก "สร้าง Workshop item ใหม่" เป็น **อัปทับ item เดิม `3721110458`**; เวอร์ชันปัจจุบัน 4.0.3 (กำลังเตรียม release; tag ล่าสุดคือ v4.0.1)
 **ขอบเขต:** การปล่อยสาย 4.x แบบ in-place replacement, การดูแลหลังปล่อย, และ rollback
 
 ---
@@ -21,7 +21,7 @@
 - `preview.png` 512×512 = **หน้าปกเดิมของ mod #1** (ก๊อปจาก `FFThaiTranslation\workshop\preview.png`; generator เดิมถูกลบแล้ว)
 - `screenshots/` — คงของเดิมบน Workshop (ไม่อัปใหม่)
 - metadata หน้า Workshop (ชื่อ/description/preview/screenshots) **คงเดิมทั้งหมด** — user จัดการเอง; ไม่มีขั้นตอน "ถอน mod #1" ใน description อีก
-- change note ตอนอัป (ถ้าใส่): ระบุ v4.0.1 — แก้ความหนาฟอนต์ตัวหนา (Bold) ให้ถูกต้อง + rewrite ใหม่ทั้งหมด; ถ้าภาษาไทยรีเซ็ตให้เลือกใหม่ 1 ครั้ง
+- change note ตอนอัป (ถ้าใส่): ใช้ข้อความใน `releases/vX.Y.Z.md` ของเวอร์ชันที่อัป
 
 ## 2. Versioning
 
@@ -29,6 +29,7 @@
 - **v1.0.0 / v1.0.1 / v1.0.2** = internal pre-public (tag เก็บเป็นประวัติ; ไม่เคยขึ้น Workshop)
 - **v4.0.0** = public release แรก (tag + GitHub release) — pre-fix; **v4.0.1** = patch ที่ใช้อัป Workshop จริง (TMP weight-table off-by-one: Bold ถูกต้อง)
 - **v4.0.2** = patch ถัดมา (conflict guard กับ mod #1, toggle ภาษาแบบไดนามิก, ปรับ SDF ฟอนต์, แก้คำแปลตาม MQM) — **ข้าม ไม่ปล่อยแยก** (ไม่มี tag) — รวมเข้า v4.0.3 (ดู `releases/v4.0.2.md`)
+- **v4.0.3** = release ถัดจาก v4.0.1 ที่จะอัปทับ Workshop — รวม 4.0.2 + perf scan ฟอนต์, แก้ fallback weight/outline/multi-atlas (ดู `releases/v4.0.3.md`)
 - **กฎ tag:** tag ที่ push แล้วห้ามขยับ/ลบ — ถ้ามี src change หลัง tag ต้อง bump patch ใหม่เสมอ
 - หลังจากนี้ SemVer บนสาย 4.x (feat = minor, fix = patch)
 - Version string 3 จุด (csproj / MelonInfo / log) ต้องตรงกัน — G6 ตรวจ

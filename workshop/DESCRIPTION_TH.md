@@ -1,4 +1,4 @@
-แปลไทย Farthest Frontier — FF Thai Translation 2 (v4.0.2)
+แปลไทย Farthest Frontier — FF Thai Translation 2 (v4.0.3)
 
 **สำคัญมาก — ต้องเปิดเกมแบบ Mono build เท่านั้น (ไม่งั้นจะไม่เห็นภาษาไทย)**
 ม็อด MelonLoader ทำงานเฉพาะบน **Farthest Frontier (Mono)** เท่านั้น (ตัวเกมค่าเริ่มต้นของ Steam เป็นแบบ IL2CPP ซึ่งจะไม่โหลดม็อด)
