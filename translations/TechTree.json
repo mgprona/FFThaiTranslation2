@@ -183,6 +183,10 @@
   "en": "Additional Knowledge is required to research this technology",
   "th": "ต้องใช้แต้มความรู้เพิ่มเติมเพื่อวิจัยเทคโนโลยีนี้"
  },
+ "TechTree_KnowledgePointCost": {
+  "en": "Knowledge Cost: {0}",
+  "th": "ค่าแต้มความรู้: {0}"
+ },
  "TechTree_KnowledgePoints": {
   "en": "Knowledge",
   "th": "แต้มความรู้"

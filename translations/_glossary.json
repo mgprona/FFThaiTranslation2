@@ -1,7 +1,7 @@
 {
-  "version": 10,
+  "version": 11,
   "status": "locked",
-  "comment": "v10 2026-09-26: audit v1.0.2 — Armory=โรงทำชุดเกราะ/Arsenal=โรงงานชุดเกราะ, Canning=การถนอมอาหาร, Pub=ร้านเหล้า, Horseman=ทหารม้า, Carcass=ซากสัตว์สมบูรณ์/ไม่สมบูรณ์, Simple/Crude Weapon=อาวุธพื้นฐาน, Glass Recycling/Beacon of Culture + ชื่อ achievements — v9 2026-09-26: เพิ่ม Fishing Shack=กระท่อมประมง, Frontier=ชายแดน (1.0.1 drift cleanup) — v8 2026-09-19: canonicalize Waste/Poop=ของเสีย vs Manure=มูลสัตว์ + คำ Villagers — v7 เกษตร/สมาคม; v6 ทหาร/UI; v5 items; v1 corpus",
+  "comment": "v11 2026-12-20: 1.2 beta warm-up batch (122 keys) - Schematic(s)/Scribe, Production Quota (rename from Limit), Auto Trade, Crop Rotation Almanac/Template, Construction & Labor Office + Crew occupations, Dangerous Area Banner, Battle Spoils, Pest Carcass, Tome of Knowledge, Riverlands - v10 2026-09-26: audit v1.0.2 — Armory=โรงทำชุดเกราะ/Arsenal=โรงงานชุดเกราะ, Canning=การถนอมอาหาร, Pub=ร้านเหล้า, Horseman=ทหารม้า, Carcass=ซากสัตว์สมบูรณ์/ไม่สมบูรณ์, Simple/Crude Weapon=อาวุธพื้นฐาน, Glass Recycling/Beacon of Culture + ชื่อ achievements — v9 2026-09-26: เพิ่ม Fishing Shack=กระท่อมประมง, Frontier=ชายแดน (1.0.1 drift cleanup) — v8 2026-09-19: canonicalize Waste/Poop=ของเสีย vs Manure=มูลสัตว์ + คำ Villagers — v7 เกษตร/สมาคม; v6 ทหาร/UI; v5 items; v1 corpus",
   "vocabulary": [
     {
       "en": "Town Center",
@@ -1480,6 +1480,86 @@
       "en": "Pyrrhic Victory",
       "th": "ชัยชนะที่แลกด้วยความสูญเสียใหญ่หลวง",
       "note": "แบนเนอร์จบการบุก — เลี่ยงทับศัพท์ 'ไพร์ริก'"
+    },
+    {
+      "en": "Schematic",
+      "th": "แบบแปลนผัง",
+      "note": "1.2 beta: ไอเทม/ทรัพยากรที่ Academy ผลิต ช่วยเพิ่มความเร็วการผลิต"
+    },
+    {
+      "en": "Schematics",
+      "th": "แบบแปลนผัง",
+      "note": "พหูพจน์ของ Schematic ใช้รูปเดียวกันในไทย"
+    },
+    {
+      "en": "Scribe",
+      "th": "อาลักษณ์",
+      "note": "1.2 beta: เจ้าหน้าที่ Academy ที่ผลิต Schematics แทนการวิจัย"
+    },
+    {
+      "en": "Production Quota",
+      "th": "โควตาการผลิต",
+      "note": "1.2 beta: เปลี่ยนชื่อจาก Production Limit (ชื่อไทยเดิม ขีดจำกัดการผลิต ยังใช้กับ key เดิมจนกว่าจะ switch ตอน 1.2 ตัวจริง)"
+    },
+    {
+      "en": "Auto Trade",
+      "th": "การค้าอัตโนมัติ",
+      "note": "1.2 beta: ระบบซื้อขายอัตโนมัติของ Trading Post"
+    },
+    {
+      "en": "Crop Rotation Almanac",
+      "th": "บันทึกการหมุนเวียนพืชผล",
+      "note": "1.2 beta: ระบบบันทึก/ใช้เทมเพลตการหมุนเวียนพืชผล"
+    },
+    {
+      "en": "Template",
+      "th": "เทมเพลต",
+      "note": "ทับศัพท์ ใช้ใน Crop Rotation Almanac"
+    },
+    {
+      "en": "Construction Office",
+      "th": "สำนักงานก่อสร้าง",
+      "note": "1.2 beta: อาคารทีมช่างก่อสร้างประจำ"
+    },
+    {
+      "en": "Labor Office",
+      "th": "สำนักงานแรงงาน",
+      "note": "1.2 beta: อาคารทีมกรรมกรประจำ"
+    },
+    {
+      "en": "Dangerous Area Banner",
+      "th": "ธงพื้นที่อันตราย",
+      "note": "1.2 beta: ปักกำหนดพื้นที่ห้ามชาวบ้านเข้า"
+    },
+    {
+      "en": "Battle Spoils",
+      "th": "ของจากการรบ",
+      "note": "1.2 beta: LootPile หลังการต่อสู้ (ชื่อสั้นกันล้นเมนูสร้าง; คำอธิบายอาคารใช้ ของที่เก็บได้จากการรบ)"
+    },
+    {
+      "en": "Pest Carcass",
+      "th": "ซากศัตรูพืช",
+      "note": "1.2 beta: ซากสัตว์ศัตรูพืช (Cats and Dogs DLC)"
+    },
+    {
+      "en": "Tome of Knowledge",
+      "th": "ตำราความรู้",
+      "note": "ป้าย UI/ทรัพยากร; รูป ItemDescription ใช้ คัมภีร์แห่งความรู้ อยู่เดิมตามบริบท"
+    },
+    {
+      "en": "Crew Builder",
+      "th": "ช่างก่อสร้างประจำทีม",
+      "note": "1.2 beta: อาชีพใน Construction Office"
+    },
+    {
+      "en": "Crew Laborer",
+      "th": "กรรมกรประจำทีม",
+      "note": "1.2 beta: อาชีพใน Labor Office"
+    },
+    {
+      "en": "Inventory",
+      "th": "คลังไอเทม",
+      "note": "แท็บจัดการสินค้าของ Trading Post; ห้ามใช้ คลังสินค้า เพราะชนกับ Warehouse ที่ล็อกไว้"
     }
   ],
   "proper_nouns": [
@@ -1536,6 +1616,11 @@
       "en": "Scorv",
       "th": "สกอร์ฟ",
       "note": "ชื่อ NPC"
+    },
+    {
+      "en": "Riverlands",
+      "th": "ดินแดนแม่น้ำ",
+      "note": "1.2 beta: ชื่อประเภทแผนที่ใหม่"
     }
   ],
   "style": [

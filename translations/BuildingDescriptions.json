@@ -139,6 +139,10 @@
   "en": "At the compost yard, nightsoilmen collect human and animal waste which is converted into usable compost. Compost can be added to crop fields to increase fertility.",
   "th": "ที่ลานปุ๋ยหมัก คนเก็บของเสียจะรวบรวมของเสียจากคนและสัตว์ไปแปรเป็นปุ๋ยหมักที่ใช้งานได้ ปุ๋ยหมักสามารถใส่ในแปลงเพาะปลูกเพื่อเพิ่มความอุดมสมบูรณ์ได้"
  },
+ "BuildersData_Description_ConstructionOffice": {
+  "en": "The construction office employs builder crews, which work alongside the standard builder pool to perform construction and maintenance. When builder crews are out of regular tasks, they will perform additional maintenance to bring buildings beyond their normal Structural Integrity limits.",
+  "th": "สำนักงานก่อสร้างจ้างทีมช่างก่อสร้าง ซึ่งทำงานควบคู่กับกลุ่มช่างก่อสร้างทั่วไป เพื่อทำการก่อสร้างและซ่อมบำรุง เมื่อทีมช่างก่อสร้างไม่มีงานประจำ พวกเขาจะช่วยบำรุงรักษาเพิ่มเติม เพื่อเสริมความสมบูรณ์ของโครงสร้างให้อาคารเกินขีดจำกัดปกติ"
+ },
  "BuildersData_Description_CooperBuilding": {
   "en": "Coopers use iron and wood planks to make barrels, which increase the longevity of stored food items.",
   "th": "ช่างทำถังใช้เหล็กและแผ่นไม้ทำถังไม้ ซึ่งช่วยยืดอายุการเก็บรักษาอาหารที่จัดเก็บไว้"
@@ -291,6 +295,10 @@
   "en": "Dirt roads allow your villagers to travel faster. Costs are per 100m of road length.",
   "th": "ถนนดินช่วยให้ชาวบ้านเดินทางได้เร็วขึ้น ค่าใช้จ่ายคิดตามความยาวถนนทุก 100m"
  },
+ "BuildersData_Description_DoNotEnterAreaBuilding": {
+  "en": "A small banner that enables flagging an area as dangerous, so that villagers avoid it when traveling around the map.",
+  "th": "ธงผืนเล็กที่ช่วยให้ปักธงกำหนดพื้นที่อันตราย เพื่อให้ชาวบ้านหลีกเลี่ยงพื้นที่ดังกล่าวขณะเดินทางไปรอบแผนที่"
+ },
  "BuildersData_Description_Dock": {
   "en": "Shoreline building that deploys boats.",
   "th": "สิ่งก่อสร้างริมฝั่งที่ปล่อยเรือลงน้ำ"
@@ -442,6 +450,10 @@
  "BuildersData_Description_LongGarden_Tier2": {
   "en": "A paved, long, and narrow garden plot that provides a desirability bonus to nearby residences.",
   "th": "แปลงสวนยาวและแคบแบบปูพื้นหินที่มอบโบนัสความน่าอยู่ให้ที่อยู่อาศัยใกล้เคียง"
+ },
+ "BuildersData_Description_LootPile": {
+  "en": "The spoils of battle. The resources must be transferred out before the elements claim them.",
+  "th": "ของที่เก็บได้จากการรบ ทรัพยากรเหล่านี้ต้องย้ายออกก่อนสภาพอากาศจะทำลายไป"
  },
  "BuildersData_Description_MapleTree": {
   "en": "Plant a maple tree.",
@@ -722,6 +734,10 @@
  "BuildersData_Description_Tannery": {
   "en": "Cures animal hides, acquired from hunting or slaughtering cattle, and turns them into coats that help villagers work outside and survive longer in cold weather. Coats also provide some level of protection from animal attacks.",
   "th": "โรงฟอกหนังถนอมหนังสัตว์ที่ได้จากการล่าสัตว์หรือการฆ่าวัว และแปรรูปเป็นเสื้อหนังสัตว์ที่ช่วยให้ชาวบ้านทำงานกลางแจ้งและอยู่รอดในอากาศหนาวได้นานขึ้น เสื้อหนังสัตว์ช่วยป้องกันการโจมตีจากสัตว์ได้ในระดับหนึ่งด้วย"
+ },
+ "BuildersData_Description_TeamstersBuilding": {
+  "en": "The labor office employs laborer crews, which work alongside the standard laborer pool to perform harvesting and resource delivery tasks. When laborer crews are out of regular tasks, they will transport resources between storages to meet storage quotas.",
+  "th": "สำนักงานแรงงานจ้างทีมกรรมกร ซึ่งทำงานควบคู่กับกลุ่มกรรมกรทั่วไป เพื่อเก็บเกี่ยวและขนส่งทรัพยากร เมื่อทีมกรรมกรไม่มีงานประจำ พวกเขาจะขนย้ายทรัพยากรระหว่างคลังเก็บของ เพื่อให้เป็นไปตามโควตาคลังเก็บของ"
  },
  "BuildersData_Description_Temple": {
   "en": "The central place of worship for the settlement that provides Spirituality for the villagers. Sacred relics are stored and maintained here.",

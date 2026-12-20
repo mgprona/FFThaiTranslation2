@@ -27,6 +27,10 @@
     "en": "Flag Combat Area",
     "th": "กำหนดพื้นที่การต่อสู้"
   },
+  "BuildingInfo_ButtonFlagDoNotEnterArea": {
+    "en": "Flag Dangerous Area",
+    "th": "ปักธงพื้นที่อันตราย"
+  },
   "BuildingInfo_ButtonGuildArmaments": {
     "en": "The Armaments Guild provides support for the production of armor, arrows, bows, crossbows, shields, and weapons for the settlement's troops.",
     "th": "สมาคมยุทโธปกรณ์สนับสนุนการผลิตเกราะ ลูกธนู ธนู หน้าไม้ โล่ และอาวุธสำหรับกองกำลังของถิ่นฐาน"
@@ -86,6 +90,78 @@
   "BuildingInfo_CopySettings": {
     "en": "Copy Building Settings",
     "th": "คัดลอกการตั้งค่าสิ่งก่อสร้าง"
+  },
+  "BuildingInfo_CropAlmanac_Apply": {
+    "en": "Apply Crop Rotation Template",
+    "th": "ใช้เทมเพลตการหมุนเวียนพืชผล"
+  },
+  "BuildingInfo_CropAlmanac_BalancedDiet": {
+    "en": "Balanced Diet",
+    "th": "อาหารสมดุล"
+  },
+  "BuildingInfo_CropAlmanac_CantDeletePreset": {
+    "en": "Presets can't be deleted.",
+    "th": "ลบเทมเพลตสำเร็จรูปไม่ได้"
+  },
+  "BuildingInfo_CropAlmanac_DefaultNamePrompt": {
+    "en": "New Crop Rotation Name",
+    "th": "ชื่อการหมุนเวียนพืชผลใหม่"
+  },
+  "BuildingInfo_CropAlmanac_Delete": {
+    "en": "Delete Template",
+    "th": "ลบเทมเพลต"
+  },
+  "BuildingInfo_CropAlmanac_DeleteConfirmText": {
+    "en": "Are you sure you want to delete {0}?",
+    "th": "ต้องการลบ {0} จริงหรือไม่?"
+  },
+  "BuildingInfo_CropAlmanac_DeleteConfirmTitle": {
+    "en": "Delete Template",
+    "th": "ลบเทมเพลต"
+  },
+  "BuildingInfo_CropAlmanac_Deleted": {
+    "en": "Deleted",
+    "th": "ลบแล้ว"
+  },
+  "BuildingInfo_CropAlmanac_Duplicate": {
+    "en": "Duplicate Template",
+    "th": "ทำสำเนาเทมเพลต"
+  },
+  "BuildingInfo_CropAlmanac_FiberAndFood": {
+    "en": "Fiber and Food",
+    "th": "เส้นใยและอาหาร"
+  },
+  "BuildingInfo_CropAlmanac_FieldRotation": {
+    "en": "Crop Rotation",
+    "th": "การหมุนเวียนพืชผล"
+  },
+  "BuildingInfo_CropAlmanac_GeneralPrompt": {
+    "en": "Select a Crop Rotation and 'Apply' it to the selected field. Alternatively, 'Save' current rotation to hard drive or 'Delete' a custom template.",
+    "th": "เลือกการหมุนเวียนพืชผลและกดใช้กับแปลงที่เลือก หรือกดบันทึกการหมุนเวียนปัจจุบันลงฮาร์ดดิสก์ หรือลบเทมเพลตที่กำหนดเอง"
+  },
+  "BuildingInfo_CropAlmanac_NothingToSave": {
+    "en": "Invalid Template",
+    "th": "เทมเพลตไม่ถูกต้อง"
+  },
+  "BuildingInfo_CropAlmanac_Save": {
+    "en": "Save as New Template",
+    "th": "บันทึกเป็นเทมเพลตใหม่"
+  },
+  "BuildingInfo_CropAlmanac_Saved": {
+    "en": "Saved",
+    "th": "บันทึกแล้ว"
+  },
+  "BuildingInfo_CropAlmanac_SoilRestoration": {
+    "en": "Soil Restoration",
+    "th": "ฟื้นฟูดิน"
+  },
+  "BuildingInfo_CropAlmanac_TemplateNotFound": {
+    "en": "Template not found.",
+    "th": "ไม่พบเทมเพลต"
+  },
+  "BuildingInfo_CropAlmanac_Title": {
+    "en": "Crop Rotation Almanac",
+    "th": "บันทึกการหมุนเวียนพืชผล"
   },
   "BuildingInfo_DesirabilityFactors": {
     "en": "Desirability Factors",
@@ -2583,6 +2659,14 @@
     "en": "The minimum quantity of the resource the settlement must maintain. By default, the minimum quota is automatically set to {0} of maximum.\n\nIf settlement storage has less than this quantity, then production resumes and available laborers are assigned to produce this resource.",
     "th": "ปริมาณต่ำสุดของทรัพยากรที่ถิ่นฐานต้องรักษาไว้ โดยค่าเริ่มต้น โควตาต่ำสุดจะถูกตั้งเป็น {0} ของค่าสูงสุดโดยอัตโนมัติ\n\nหากคลังเก็บของของถิ่นฐานมีน้อยกว่าปริมาณนี้ การผลิตจะกลับมาดำเนินต่อ และกรรมกรที่ว่างจะถูกมอบหมายให้ผลิตทรัพยากรนี้"
   },
+  "ResourcesWindow_ProductionDetails_Quota_ToggleActive_Desc": {
+    "en": "Production quota is Active for this resource.\n\nVillagers will halt/resume production depending on the minimum / maximum values set.",
+    "th": "โควตาการผลิตเปิดใช้งานสำหรับทรัพยากรนี้\n\nชาวบ้านจะหยุด/เริ่มการผลิตตามค่าต่ำสุด/สูงสุดที่ตั้งไว้"
+  },
+  "ResourcesWindow_ProductionDetails_Quota_ToggleDisabled_Desc": {
+    "en": "Production quota is Disabled for this resource.\n\nVillagers will produce this resource as long as required materials are available.",
+    "th": "โควตาการผลิตปิดใช้งานสำหรับทรัพยากรนี้\n\nชาวบ้านจะผลิตทรัพยากรนี้ต่อไปตราบเท่าที่ยังมีวัตถุดิบที่ต้องการ"
+  },
   "ResourcesWindow_ProductionDetails_Quota_Toggle_Desc": {
     "en": "Enable / disable production limits.\n\nIf production limits are disabled, villagers will produce this resource as long as required materials are available. If production limits are enabled, villagers will halt/resume production depending on the minimum / maximum values set.",
     "th": "เปิด/ปิดขีดจำกัดการผลิต\n\nหากปิดขีดจำกัดการผลิต ชาวบ้านจะผลิตทรัพยากรนี้ตราบเท่าที่มีวัสดุที่จำเป็น หากเปิดขีดจำกัดการผลิต ชาวบ้านจะหยุด/กลับมาผลิตตามค่าต่ำสุด/สูงสุดที่ตั้งไว้"
@@ -3427,6 +3511,26 @@
     "en": "Blacksmiths and Armories work {0}% faster",
     "th": "ช่างตีเหล็กและโรงตีอาวุธทำงานเร็วขึ้น {0}%"
   },
+  "UITradingPostWindow_AutoTradePrice": {
+    "en": "Auto Trade Price",
+    "th": "ราคาการค้าอัตโนมัติ"
+  },
+  "UITradingPostWindow_AutoTradeQuota": {
+    "en": "Auto Trade Quota",
+    "th": "โควตาการค้าอัตโนมัติ"
+  },
+  "UITradingPostWindow_AutoTrading": {
+    "en": "Auto-Trading",
+    "th": "การค้าอัตโนมัติ"
+  },
+  "UITradingPostWindow_AutomaticStocking": {
+    "en": "Automatic Stocking",
+    "th": "จัดเก็บอัตโนมัติ"
+  },
+  "UITradingPostWindow_AutomaticStocking_Warning": {
+    "en": "Warning: Automatic Stocking is Enabled",
+    "th": "คำเตือน: เปิดใช้งานการจัดเก็บอัตโนมัติอยู่"
+  },
   "UITradingPostWindow_BarnRequired": {
     "en": "A barn is required to trade livestock.",
     "th": "ต้องมีโรงวัวก่อนจึงจะซื้อขายปศุสัตว์ได้"
@@ -3446,6 +3550,10 @@
   "UITradingPostWindow_CancelTransfer": {
     "en": "Click to cancel active transfer",
     "th": "คลิกเพื่อยกเลิกการขนย้ายที่กำลังดำเนินอยู่"
+  },
+  "UITradingPostWindow_CapacityLabel": {
+    "en": "Storage Capacity:",
+    "th": "ความจุคลังเก็บของ:"
   },
   "UITradingPostWindow_ChickenCoopRequired": {
     "en": "A chicken coop is required to trade chickens.",
@@ -3490,6 +3598,18 @@
   "UITradingPostWindow_Destock_Enabled": {
     "en": "Item(s) will be moved to town storage.",
     "th": "ไอเทมจะถูกย้ายไปคลังเมือง"
+  },
+  "UITradingPostWindow_EnableAutoBuy": {
+    "en": "Enable Auto Buy",
+    "th": "เปิดซื้ออัตโนมัติ"
+  },
+  "UITradingPostWindow_EnableAutoSell": {
+    "en": "Enable Auto Sell",
+    "th": "เปิดขายอัตโนมัติ"
+  },
+  "UITradingPostWindow_EnableAutoTransfer": {
+    "en": "Enable Auto Transfer",
+    "th": "เปิดย้ายอัตโนมัติ"
   },
   "UITradingPostWindow_GlobalInventory": {
     "en": "Settlement Inventory: {0:N0} {1}",
@@ -3555,6 +3675,14 @@
     "en": "Use 'Transfer Items' to move items in or out of the Trading Post's storage",
     "th": "ใช้ 'ย้ายไอเทม' เพื่อย้ายไอเทมเข้าและออกจากคลังของสถานีการค้า"
   },
+  "UITradingPostWindow_HighestPriority": {
+    "en": "Highest Priority",
+    "th": "ลำดับความสำคัญสูงสุด"
+  },
+  "UITradingPostWindow_Inventory": {
+    "en": "Inventory",
+    "th": "คลังไอเทม"
+  },
   "UITradingPostWindow_ItemPrice_Above1": {
     "en": "<color=#BBDE4B>above average</color>",
     "th": "<color=#BBDE4B>สูงกว่าค่าเฉลี่ย</color>"
@@ -3598,6 +3726,10 @@
   "UITradingPostWindow_KeepInStock_True": {
     "en": "Keep In Stock: On",
     "th": "เก็บในสต็อก: เปิด"
+  },
+  "UITradingPostWindow_LowestPriority": {
+    "en": "Lowest Priority",
+    "th": "ลำดับความสำคัญต่ำสุด"
   },
   "UITradingPostWindow_MerchantBuying_False": {
     "en": "Merchant Is <color=#CF553A>Not Buying</color> This Item",
@@ -3650,6 +3782,14 @@
   "UITradingPostWindow_MerchantSelling_True": {
     "en": "Merchant Is <color=#BEFF43>Selling</color> This Item",
     "th": "พ่อค้า<color=#BEFF43>ขาย</color>ไอเทมนี้"
+  },
+  "UITradingPostWindow_MinQuotaForTownStorage": {
+    "en": "Min Quota - Town Storage",
+    "th": "โควตาขั้นต่ำ - คลังเมือง"
+  },
+  "UITradingPostWindow_MinQuotaForTradingPost": {
+    "en": "Min Quota - Trading Post",
+    "th": "โควตาขั้นต่ำ - สถานีการค้า"
   },
   "UITradingPostWindow_ModalRequest_Text": {
     "en": "Are you sure you wish to request this item? You will not be able to change or request a new item until after a merchant has arrived with this item.",
@@ -3762,6 +3902,58 @@
   "UITradingPostWindow_TempleRequired": {
     "en": "A temple is required to trade relics.",
     "th": "ต้องมีวิหารก่อนจึงจะซื้อขายวัตถุโบราณได้"
+  },
+  "UITradingPostWindow_TomeOfKnowledge": {
+    "en": "Tome of Knowledge - Unlocks:",
+    "th": "ตำราความรู้ - ปลดล็อก:"
+  },
+  "UITradingPostWindow_Tooltip_AutoTradePrice": {
+    "en": "Set the desired price traders will attempt to buy/sell this resource at when trading with visiting merchants.",
+    "th": "ตั้งราคาที่ต้องการให้พ่อค้าเร่พยายามซื้อ/ขายทรัพยากรนี้ เมื่อทำการค้ากับพ่อค้าเร่ที่มาเยือน"
+  },
+  "UITradingPostWindow_Tooltip_AutoTradePrice_NeverTrade": {
+    "en": "Visiting Merchants are not interested in trading this resource.",
+    "th": "พ่อค้าเร่ที่มาเยือนไม่สนใจทำการค้าทรัพยากรนี้"
+  },
+  "UITradingPostWindow_Tooltip_AutoTradePrice_RecommendedBuy": {
+    "en": "Recommended Buy Price: {0}",
+    "th": "ราคาซื้อแนะนำ: {0}"
+  },
+  "UITradingPostWindow_Tooltip_AutoTradePrice_RecommendedSell": {
+    "en": "Recommended Sell Price: {0}",
+    "th": "ราคาขายแนะนำ: {0}"
+  },
+  "UITradingPostWindow_Tooltip_AutoTradePriority": {
+    "en": "Set a priority when determing the order in which traders will attempt to complete auto trades. Resources with equal priority are executed from the top to bottom.",
+    "th": "ตั้งลำดับความสำคัญเพื่อกำหนดลำดับที่พ่อค้าเร่จะพยายามทำการค้าอัตโนมัติให้เสร็จ ทรัพยากรที่มีลำดับความสำคัญเท่ากันจะดำเนินการจากบนลงล่าง"
+  },
+  "UITradingPostWindow_Tooltip_AutoTradeQuota": {
+    "en": "Set to assign a maximum amount of resources to be traded before Auto Trading stops.",
+    "th": "ตั้งปริมาณทรัพยากรสูงสุดที่จะทำการค้า ก่อนที่การค้าอัตโนมัติจะหยุด"
+  },
+  "UITradingPostWindow_Tooltip_Autobuy": {
+    "en": "Toggle to have the Trading Post automatically buy this resource from visiting merchants if the price is at or below the Auto Trade Price (this value must be set for Auto Trading transactions to occur).\n\nTo purchase a limited amount, set an Auto Trade Quota. Each time a transaction occurs, the amount purchased is subtracted from the Auto Trade Quota until it reaches 0, at which point Auto Trading will stop.\n\nTo automatically transfer the purchased items to Town Storage, toggle Auto Transfer on. \n\nMutually exclusive with Auto Sell.",
+    "th": "เปิดให้สถานีการค้าซื้อทรัพยากรนี้จากพ่อค้าเร่ที่มาเยือนโดยอัตโนมัติ หากราคาเท่ากับหรือต่ำกว่าราคาการค้าอัตโนมัติ (ต้องตั้งค่านี้ก่อนการค้าอัตโนมัติจึงจะเกิดขึ้นได้)\n\nหากต้องการซื้อในปริมาณจำกัด ให้ตั้งโควตาการค้าอัตโนมัติ ทุกครั้งที่ทำข้อตกลง ปริมาณที่ซื้อจะถูกหักออกจากโควตาการค้าอัตโนมัติจนกว่าจะเหลือ 0 เมื่อถึงจุดนั้นการค้าอัตโนมัติจะหยุด\n\nหากต้องการย้ายไอเทมที่ซื้อไปยังคลังเมืองโดยอัตโนมัติ ให้เปิดย้ายอัตโนมัติ\n\nไม่สามารถใช้ร่วมกับขายอัตโนมัติได้"
+  },
+  "UITradingPostWindow_Tooltip_AutomaticStocking": {
+    "en": "Toggle to have the Trading Post automatically manage this resource's stockpile.\n\nSet the Min Quotas to control how much of the resource should be maintained within Town Storage versus the Trading Post.",
+    "th": "เปิดให้สถานีการค้าจัดการคลังสำรองของทรัพยากรนี้โดยอัตโนมัติ\n\nตั้งโควตาขั้นต่ำเพื่อควบคุมว่าควรคงทรัพยากรไว้ในคลังเมืองมากเพียงใด เทียบกับในสถานีการค้า"
+  },
+  "UITradingPostWindow_Tooltip_Autosell": {
+    "en": "Toggle to have the Trading Post automatically sell this resource to visiting merchants if the price is at or above the Auto Trade Price (this value must be set for Auto Trading transactions to occur).\n\nTo sell a limited amount, set an Auto Trade Quota. Each time a transaction occurs, the amount sold is subtracted from the Auto Trade Quota until it reaches 0, at which point Auto Trading will stop.\n\nMutually exclusive with Auto Buy.",
+    "th": "เปิดให้สถานีการค้าขายทรัพยากรนี้ให้พ่อค้าเร่ที่มาเยือนโดยอัตโนมัติ หากราคาเท่ากับหรือสูงกว่าราคาการค้าอัตโนมัติ (ต้องตั้งค่านี้ก่อนการค้าอัตโนมัติจึงจะเกิดขึ้นได้)\n\nหากต้องการขายในปริมาณจำกัด ให้ตั้งโควตาการค้าอัตโนมัติ ทุกครั้งที่ทำข้อตกลง ปริมาณที่ขายจะถูกหักออกจากโควตาการค้าอัตโนมัติจนกว่าจะเหลือ 0 เมื่อถึงจุดนั้นการค้าอัตโนมัติจะหยุด\n\nไม่สามารถใช้ร่วมกับซื้ออัตโนมัติได้"
+  },
+  "UITradingPostWindow_Tooltip_Autotransfer": {
+    "en": "Toggle to automatically transfer resources purchased with Auto Buy into town storage.",
+    "th": "เปิดให้ย้ายทรัพยากรที่ซื้อผ่านการซื้ออัตโนมัติไปยังคลังเมืองโดยอัตโนมัติ"
+  },
+  "UITradingPostWindow_Tooltip_TownStorageQuota": {
+    "en": "Set to maintain a minimum quantity of this resource within the Town Storage before transferring resources to the Trading Post.",
+    "th": "ตั้งเพื่อคงปริมาณขั้นต่ำของทรัพยากรนี้ไว้ในคลังเมือง ก่อนย้ายทรัพยากรไปยังสถานีการค้า"
+  },
+  "UITradingPostWindow_Tooltip_TradingPostQuota": {
+    "en": "Set to maintain a minimum quantity of this resource in the Trading Post, as long as the Minimum Quota for Town Storage is met.",
+    "th": "ตั้งเพื่อคงปริมาณขั้นต่ำของทรัพยากรนี้ไว้ในสถานีการค้า โดยต้องเป็นไปตามโควตาขั้นต่ำของคลังเมืองก่อน"
   },
   "UITradingPostWindow_TownStorage": {
     "en": "Items In Town Storage",
@@ -3935,6 +4127,18 @@
     "en": "This building has sick residents!",
     "th": "สิ่งก่อสร้างนี้มีผู้อาศัยที่ป่วย!"
   },
+  "UIWidget_Blueprints_Disabled": {
+    "en": "Schematics are disabled and will not be stocked.",
+    "th": "แบบแปลนผังปิดใช้งานอยู่และจะไม่ถูกเก็บไว้ในคลัง"
+  },
+  "UIWidget_Blueprints_InUse": {
+    "en": "Schematics are in use and increasing production speed.",
+    "th": "แบบแปลนผังกำลังถูกใช้งานและช่วยเพิ่มความเร็วการผลิต"
+  },
+  "UIWidget_Blueprints_NoBlueprints": {
+    "en": "No Schematics available.",
+    "th": "ไม่มีแบบแปลนผังพร้อมใช้"
+  },
   "UIWidget_BoarSpawn": {
     "en": "Boar Sighted!",
     "th": "พบหมูป่า!"
@@ -4090,6 +4294,18 @@
   "UIWidget_DisplayState_Simple": {
     "en": "Basic",
     "th": "พื้นฐาน"
+  },
+  "UIWidget_DoNotEnterAreaControls_ResizeAreaLarge_Desc": {
+    "en": "Set the size of the Dangerous Area to Small.",
+    "th": "กำหนดขนาดพื้นที่อันตรายเป็นเล็ก"
+  },
+  "UIWidget_DoNotEnterAreaControls_ResizeAreaMedium_Desc": {
+    "en": "Set the size of the Dangerous Area to Medium.",
+    "th": "กำหนดขนาดพื้นที่อันตรายเป็นกลาง"
+  },
+  "UIWidget_DoNotEnterAreaControls_ResizeAreaSmall_Desc": {
+    "en": "Set the size of the Dangerous Area to Large.",
+    "th": "กำหนดขนาดพื้นที่อันตรายเป็นใหญ่"
   },
   "UIWidget_DogStatus_Debuff_ColdWeather": {
     "en": "Cold weather is affecting your dogs. Status is reduced by {0:N0}%",
@@ -4630,6 +4846,10 @@
   "UIWidget_StorageFull": {
     "en": "This building's storage is full!",
     "th": "คลังเก็บของของสิ่งก่อสร้างนี้เต็ม!"
+  },
+  "UIWidget_TempShelterAtCapacity": {
+    "en": "Temporary Shelter at Max Capacity",
+    "th": "ที่พักชั่วคราวเต็มความจุ"
   },
   "UIWidget_TempShelterOccupied": {
     "en": "Temporarily Sheltering Occupants",

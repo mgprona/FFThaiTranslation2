@@ -1051,6 +1051,10 @@
   "en": "+{0}% Tree felling speed",
   "th": "+{0}% ความเร็วการตัดต้นไม้"
  },
+ "TTE_TreeWoodQtyModify": {
+  "en": "+{0} Log(s) per large tree (>= 3 logs)",
+  "th": "+{0} ท่อนไม้ต่อต้นไม้ใหญ่แต่ละต้น (>= 3 ท่อน)"
+ },
  "TTE_UnlockPolicy": {
   "en": "Unlock Policy: {0}",
   "th": "ปลดล็อกนโยบาย: {0}"

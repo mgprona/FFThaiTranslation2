@@ -1,4 +1,8 @@
 {
+ "ItemDescriptionDetailed_Blueprints": {
+  "en": "A schematic that boosts production speed at buildings that can use it. Consumed over time.",
+  "th": "แบบแปลนผังที่ช่วยเพิ่มความเร็วการผลิตให้อาคารที่ใช้ได้ จะค่อย ๆ ถูกใช้หมดไปตามเวลา"
+ },
  "ItemDescriptionSingular_AnimalTrap": {
   "en": "Animal Trap",
   "th": "กับดักสัตว์"
@@ -26,6 +30,10 @@
  "ItemDescriptionSingular_Berries": {
   "en": "Berry",
   "th": "เบอร์รี"
+ },
+ "ItemDescriptionSingular_Blueprints": {
+  "en": "Schematic",
+  "th": "แบบแปลนผัง"
  },
  "ItemDescriptionSingular_BoarCarcass": {
   "en": "Boar Carcass",
@@ -239,6 +247,10 @@
   "en": "Pastry",
   "th": "ขนมอบ"
  },
+ "ItemDescriptionSingular_PestCarcass": {
+  "en": "Pest Carcass",
+  "th": "ซากศัตรูพืช"
+ },
  "ItemDescriptionSingular_Planks": {
   "en": "Wood Plank",
   "th": "แผ่นไม้"
@@ -374,6 +386,10 @@
  "ItemDescription_Berries": {
   "en": "Berries",
   "th": "เบอร์รี"
+ },
+ "ItemDescription_Blueprints": {
+  "en": "Schematics",
+  "th": "แบบแปลนผัง"
  },
  "ItemDescription_BoarCarcass": {
   "en": "Boar Carcasses",
@@ -590,6 +606,10 @@
  "ItemDescription_Pastry": {
   "en": "Pastries",
   "th": "ขนมอบ"
+ },
+ "ItemDescription_PestCarcass": {
+  "en": "Pest Carcasses",
+  "th": "ซากศัตรูพืช"
  },
  "ItemDescription_Planks": {
   "en": "Wood Planks",

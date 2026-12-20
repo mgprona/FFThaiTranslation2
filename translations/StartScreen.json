@@ -403,6 +403,10 @@
     "en": "Extra start resources",
     "th": "ทรัพยากรเริ่มต้นเพิ่มเติม"
   },
+  "StartScreen_Forageables": {
+    "en": "Forageables",
+    "th": "ทรัพยากรของป่า"
+  },
   "StartScreen_FreeBuildings": {
     "en": "Free buildings",
     "th": "สิ่งก่อสร้างฟรี"
@@ -451,6 +455,10 @@
     "en": "Generates a random map that can vary significantly between mountains and flat land, lakes or dry land, and various mixes of biomes.\n\nAll resources may not be available, and fertile ground may be limited. The challenge is variable.",
     "th": "สร้างแผนที่แบบสุ่มซึ่งอาจแตกต่างกันอย่างมาก ตั้งแต่ภูเขาจนถึงที่ราบ ทะเลสาบหรือผืนดินแห้ง และการผสมผสานของไบโอมแบบต่างๆ\n\nทรัพยากรอาจมีไม่ครบทุกชนิด และพื้นที่อุดมสมบูรณ์อาจมีจำกัด ความท้าทายจึงแปรผัน"
   },
+  "StartScreen_MapTheme_Tooltip_Riverlands": {
+    "en": "A fertile land rich in resources divided by rivers.\n\nMost, if not all, resources are available, and the earth ready for planting crops.",
+    "th": "ดินแดนอันอุดมสมบูรณ์ที่แม่น้ำหลายสายไหลผ่าน\n\nทรัพยากรส่วนใหญ่หรือทั้งหมดมีให้ใช้ และดินพร้อมปลูกพืชผล"
+  },
   "StartScreen_MapType": {
     "en": "Map type:",
     "th": "ชนิดแผนที่:"
@@ -471,6 +479,10 @@
     "en": "Custom",
     "th": "กำหนดเอง"
   },
+  "StartScreen_MapType_Hover": {
+    "en": "(Hover for details)",
+    "th": "(วางเมาส์เพื่อดูรายละเอียด)"
+  },
   "StartScreen_MapType_IdyllicValley": {
     "en": "Idyllic Valley",
     "th": "หุบเขางดงาม"
@@ -486,6 +498,10 @@
   "StartScreen_MapType_Random": {
     "en": "Random",
     "th": "สุ่ม"
+  },
+  "StartScreen_MapType_Riverlands": {
+    "en": "Riverlands",
+    "th": "ดินแดนแม่น้ำ"
   },
   "StartScreen_ModsUpdatedMessage": {
     "en": "Warning: the status of your mods has changed (added/deleted/updated). The game needs to be restarted for the changes to take effect.",
@@ -658,6 +674,10 @@
   "StartScreen_Splash_Text": {
     "en": "Farthest Frontier\n©{0} Crate Entertainment, LLC\n\nPlease visit us at www.farthestfrontier.com to participate\nin the ongoing development of Farthest Frontier!",
     "th": "Farthest Frontier\n©{0} Crate Entertainment, LLC\n\nโปรดเยี่ยมชม www.farthestfrontier.com เพื่อมีส่วนร่วม\nในการพัฒนาอย่างต่อเนื่องของ Farthest Frontier!"
+  },
+  "StartScreen_TreeGrowth": {
+    "en": "Tree Growth",
+    "th": "การเติบโตของต้นไม้"
   },
   "StartScreen_Version": {
     "en": "Version: {0}",

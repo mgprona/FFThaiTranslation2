@@ -115,6 +115,10 @@
   "en": "Berries regrow seasonally, and can be harvested by laborers or foragers as food. It is often a good idea to relocate bushes near to a storage for ease of harvesting.",
   "th": "เบอร์รีงอกใหม่ตามฤดูกาล และกรรมกรหรือคนเก็บของป่าสามารถเก็บเกี่ยวได้เพื่อใช้เป็นอาหาร ควรย้ายพุ่มไม้ไปไว้ใกล้คลังเก็บของเพื่อให้เก็บเกี่ยวได้สะดวก"
  },
+ "ResourceInfo_Description_Blueprints": {
+  "en": "Schematics are produced at Academies and give a production speed bonus to buildings that benefit from them.",
+  "th": "แบบแปลนผังผลิตได้ที่สถาบัน และช่วยเพิ่มความเร็วการผลิตให้อาคารที่ใช้ประโยชน์ได้"
+ },
  "ResourceInfo_Description_Boar": {
   "en": "Boars are territorial animals that pose a danger to villagers that wander too close. Provides meat, hides, and tallow if butchered by a hunter.",
   "th": "หมูป่าเป็นสัตว์หวงถิ่นที่เป็นอันตรายต่อชาวบ้านที่เข้าใกล้เกินไป ให้เนื้อสัตว์ หนังสัตว์ และไขมันสัตว์เมื่อนายพรานชำแหละ"
@@ -471,6 +475,10 @@
   "en": "Herbs grow seasonally and can be harvested by forager for use in treating illness or as an ingredient for soap and medicine.",
   "th": "สมุนไพรเติบโตตามฤดูกาล และคนเก็บของป่าสามารถเก็บเกี่ยวได้ เพื่อใช้รักษาความเจ็บป่วยหรือเป็นส่วนผสมของสบู่และยา"
  },
+ "ResourceInfo_Description_PestCarcass": {
+  "en": "Carcass of a slain pest.",
+  "th": "ซากศัตรูพืชที่ถูกฆ่า"
+ },
  "ResourceInfo_Description_Planks": {
   "en": "A gathered supply of wood planks.",
   "th": "แผ่นไม้ที่เก็บรวบรวมไว้"
@@ -754,6 +762,10 @@
  "ResourceInfo_Title_BlueberryBush": {
   "en": "Blueberry Bush",
   "th": "พุ่มบลูเบอร์รี"
+ },
+ "ResourceInfo_Title_Blueprints": {
+  "en": "Schematics",
+  "th": "แบบแปลนผัง"
  },
  "ResourceInfo_Title_Boar": {
   "en": "Boar",
@@ -1110,6 +1122,10 @@
  "ResourceInfo_Title_PatchofHerbs": {
   "en": "Patch of Herbs",
   "th": "ดงสมุนไพร"
+ },
+ "ResourceInfo_Title_PestCarcass": {
+  "en": "Pest Carcass",
+  "th": "ซากศัตรูพืช"
  },
  "ResourceInfo_Title_Planks": {
   "en": "Wood Planks",

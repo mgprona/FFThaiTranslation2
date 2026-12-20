@@ -175,6 +175,14 @@
   "en": "Cooper",
   "th": "ช่างทำถังไม้"
  },
+ "VillagerOccupation_CrewBuilder": {
+  "en": "Crew Builder",
+  "th": "ช่างก่อสร้างประจำทีม"
+ },
+ "VillagerOccupation_CrewLaborer": {
+  "en": "Crew Laborer",
+  "th": "กรรมกรประจำทีม"
+ },
  "VillagerOccupation_Deserter": {
   "en": "Deserter",
   "th": "ทหารหนีทัพ"
@@ -598,6 +606,10 @@
  "VillagerState_GatheringBeans": {
   "en": "Gathering Beans",
   "th": "กำลังเก็บถั่ว"
+ },
+ "VillagerState_GatheringBlueprints": {
+  "en": "Gathering Schematics",
+  "th": "กำลังเก็บแบบแปลนผัง"
  },
  "VillagerState_GatheringBooks": {
   "en": "Gathering Books",
@@ -1455,6 +1467,10 @@
   "en": "Stockpiling Berries",
   "th": "กำลังกักตุนเบอร์รี"
  },
+ "VillagerState_StockpilingBlueprints": {
+  "en": "Stockpiling Schematics",
+  "th": "กำลังกักตุนแบบแปลนผัง"
+ },
  "VillagerState_StockpilingBooks": {
   "en": "Stockpiling Books",
   "th": "กำลังกักตุนหนังสือ"
@@ -1774,6 +1790,10 @@
  "VillagerState_Wounded": {
   "en": "Wounded",
   "th": "บาดเจ็บ"
+ },
+ "VillagerState_Writing": {
+  "en": "Writing Schematics",
+  "th": "กำลังเขียนแบบแปลนผัง"
  },
  "VillagerWindow_AgeLabel": {
   "en": "Age:",

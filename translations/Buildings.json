@@ -139,6 +139,10 @@
   "en": "Compost Yard",
   "th": "ลานปุ๋ยหมัก"
  },
+ "BuildersData_DisplayName_ConstructionOffice": {
+  "en": "Construction Office",
+  "th": "สำนักงานก่อสร้าง"
+ },
  "BuildersData_DisplayName_CooperBuilding": {
   "en": "Cooper",
   "th": "โรงทำถัง"
@@ -290,6 +294,10 @@
  "BuildersData_DisplayName_DirtSplineRoad": {
   "en": "Dirt Road",
   "th": "ถนนดิน"
+ },
+ "BuildersData_DisplayName_DoNotEnterAreaBuilding": {
+  "en": "Dangerous Area Banner",
+  "th": "ธงพื้นที่อันตราย"
  },
  "BuildersData_DisplayName_Dock": {
   "en": "Dock",
@@ -458,6 +466,10 @@
  "BuildersData_DisplayName_LongGarden_Tier2": {
   "en": "Garden Path",
   "th": "ทางเดินสวน"
+ },
+ "BuildersData_DisplayName_LootPile": {
+  "en": "Battle Spoils",
+  "th": "ของจากการรบ"
  },
  "BuildersData_DisplayName_MapleTree": {
   "en": "Maple Tree",
@@ -738,6 +750,10 @@
  "BuildersData_DisplayName_Tannery": {
   "en": "Tannery",
   "th": "โรงฟอกหนัง"
+ },
+ "BuildersData_DisplayName_TeamstersBuilding": {
+  "en": "Labor Office",
+  "th": "สำนักงานแรงงาน"
  },
  "BuildersData_DisplayName_Temple": {
   "en": "Temple",

@@ -11,6 +11,10 @@
   "en": "Arborist Needs Trees",
   "th": "ผู้ดูแลไม้ผลต้องการต้นไม้"
  },
+ "BlurbType_AutoTrade": {
+  "en": "Auto Trade Complete",
+  "th": "การค้าอัตโนมัติเสร็จสมบูรณ์"
+ },
  "BlurbType_Building_Abandoned": {
   "en": "Building Abandoned",
   "th": "สิ่งก่อสร้างถูกทิ้งร้าง"
@@ -298,6 +302,22 @@
  "Blurb_ArboristHasNoTrees_Title_C": {
   "en": "{0:N0} Arborists have no trees!",
   "th": "ผู้ดูแลไม้ผล {0:N0} คนไม่มีต้นไม้!"
+ },
+ "Blurb_AutoTrade_Desc01": {
+  "en": "The Trading Post has completed requested trades for the following item: {0}",
+  "th": "สถานีการค้าทำรายการค้าที่ขอสำหรับไอเทมต่อไปนี้เสร็จแล้ว: {0}"
+ },
+ "Blurb_AutoTrade_Desc01_C": {
+  "en": "The Trading Post has completed requested trades for the following items: {0}",
+  "th": "สถานีการค้าทำรายการค้าที่ขอสำหรับไอเทมต่อไปนี้เสร็จแล้ว: {0}"
+ },
+ "Blurb_AutoTrade_Title": {
+  "en": "Auto Trade Complete",
+  "th": "การค้าอัตโนมัติเสร็จสมบูรณ์"
+ },
+ "Blurb_AutoTrade_Title_C": {
+  "en": "Auto Trades Complete",
+  "th": "การค้าอัตโนมัติเสร็จสมบูรณ์"
  },
  "Blurb_Birth_Consolidated_Desc01": {
   "en": "Your villagers celebrate the birth of {0:N0} new children.",
@@ -1614,6 +1634,22 @@
  "Blurb_TraderArrived_Warning_Title_Request": {
   "en": "Trading Post has a visiting traveling merchant with requested goods.",
   "th": "สถานีการค้ามีพ่อค้าเร่มาเยือนพร้อมสินค้าตามคำขอ"
+ },
+ "Blurb_TraderLeaving_Desc01_Request": {
+  "en": "A traveling merchant has concluded their trades and is leaving the settlement.",
+  "th": "พ่อค้าเร่ทำการค้าเสร็จแล้วและกำลังออกจากถิ่นฐาน"
+ },
+ "Blurb_TraderLeaving_Desc01_Request_C": {
+  "en": "Traveling merchants have concluded their trades and are leaving the settlement.",
+  "th": "พ่อค้าเร่ทำการค้าเสร็จแล้วและกำลังออกจากถิ่นฐาน"
+ },
+ "Blurb_TraderLeaving_Title_Request": {
+  "en": "A traveling merchant is leaving town",
+  "th": "พ่อค้าเร่กำลังออกจากเมือง"
+ },
+ "Blurb_TraderLeaving_Title_Request_C": {
+  "en": "Traveling merchants are leaving town",
+  "th": "พ่อค้าเร่กำลังออกจากเมือง"
  },
  "Blurb_UnhealthyCatKennel_Desc01": {
   "en": "A cat kennel has become unhealthy! Improve status or risk illness!",

@@ -967,6 +967,22 @@
     "en": "Victory",
     "th": "ชัยชนะ"
   },
+  "EndOfRaidLoot_RecoveredLoot_Desc": {
+    "en": "Raiders fleeing with stolen goods had been stopped. The following items were recovered:",
+    "th": "โจรที่หนีไปพร้อมของที่ขโมยมาถูกหยุดไว้แล้ว และกู้คืนสิ่งของต่อไปนี้ได้:"
+  },
+  "EndOfRaidLoot_RecoveredLoot_Title": {
+    "en": "Recovered Goods!",
+    "th": "กู้คืนของได้!"
+  },
+  "EndOfRaidLoot_VictoryLoot_Desc": {
+    "en": "The villagers were able to recover the following valuables from fallen raiders:",
+    "th": "ชาวบ้านสามารถกู้คืนของมีค่าต่อไปนี้จากโจรที่ล้มตายได้:"
+  },
+  "EndOfRaidLoot_VictoryLoot_Title": {
+    "en": "Victory!",
+    "th": "ชนะแล้ว!"
+  },
   "FFMod_MissingModLoadText1": {
     "en": "This game was saved while subscribed to the following missing mod(s).",
     "th": "เซฟเกมนี้ถูกบันทึกขณะสมัครใช้งานม็อดต่อไปนี้ที่ขาดหายไป"
@@ -2007,6 +2023,10 @@
     "en": "Show/Hide Desirability Overlay",
     "th": "แสดง/ซ่อนโอเวอร์เลย์ความน่าอยู่"
   },
+  "Overlay_DoNotEnterArea": {
+    "en": "Show/Hide Do Not Enter Area Overlay",
+    "th": "แสดง/ซ่อนโอเวอร์เลย์พื้นที่ห้ามเข้า"
+  },
   "Overlay_FruitTree": {
     "en": "Show/Hide Fruit Tree Fertility Overlay",
     "th": "แสดง/ซ่อนโอเวอร์เลย์ความอุดมสมบูรณ์ของไม้ผล"
@@ -2955,6 +2975,34 @@
     "en": "villager(s) suffer from",
     "th": "ชาวบ้านป่วยเป็น"
   },
+  "TradingPostTop_Inventory_Food": {
+    "en": "Filter Food Items",
+    "th": "กรองอาหาร"
+  },
+  "TradingPostTop_Inventory_HideAll": {
+    "en": "Hide All",
+    "th": "ซ่อนทั้งหมด"
+  },
+  "TradingPostTop_Inventory_MilitaryItems": {
+    "en": "Filter Military Items",
+    "th": "กรองไอเทมทหาร"
+  },
+  "TradingPostTop_Inventory_ProducedMaterials": {
+    "en": "Filter Produced Materials",
+    "th": "กรองวัสดุแปรรูป"
+  },
+  "TradingPostTop_Inventory_RawMaterial": {
+    "en": "Filter Raw Materials",
+    "th": "กรองวัตถุดิบ"
+  },
+  "TradingPostTop_Inventory_ShowAll": {
+    "en": "Show All",
+    "th": "แสดงทั้งหมด"
+  },
+  "TradingPostTop_Inventory_VillageItems": {
+    "en": "Filter Village Items",
+    "th": "กรองของชาวบ้าน"
+  },
   "TransportWagon_AlreadyInRoute": {
     "en": "This {0} is on your route.",
     "th": "{0}นี้อยู่ในเส้นทางแล้ว"
@@ -3018,6 +3066,26 @@
   "UI Scale": {
     "en": "UI Scale",
     "th": "ขนาด UI"
+  },
+  "UIAcademy_DesiredKnowlegeResearchers": {
+    "en": "Min. Scribes\nProducing Schematics",
+    "th": "อาลักษณ์ขั้นต่ำ\nที่ผลิตแบบแปลนผัง"
+  },
+  "UIAcademy_DesiredResearchersTooltip": {
+    "en": "Scribes assigned to producing Schematics instead of performing research. Any additional scribes will generate Knowledge instead of Schematics.\n\nWhen the Technology Tree is complete, all Scribes are automatically assigned to producing Schematics.",
+    "th": "อาลักษณ์ที่ได้รับมอบหมายให้ผลิตแบบแปลนผังแทนการวิจัย อาลักษณ์ที่เกินจากจำนวนขั้นต่ำจะสร้างความรู้แทนการสร้างแบบแปลนผัง\n\nเมื่อวิจัยครบผังเทคโนโลยีแล้ว อาลักษณ์ทั้งหมดจะถูกกำหนดให้ผลิตแบบแปลนผังโดยอัตโนมัติ"
+  },
+  "UIAcademy_KPUAvailable": {
+    "en": "Knowledge Available",
+    "th": "แต้มความรู้ที่มี"
+  },
+  "UIAcademy_KPUPerMonth": {
+    "en": "Knowledge Per Month",
+    "th": "แต้มความรู้ต่อเดือน"
+  },
+  "UIAcademy_KPUUsed": {
+    "en": "Knowledge Used",
+    "th": "แต้มความรู้ที่ใช้ไป"
   },
   "UIAcademy_NextKnowledgePoint": {
     "en": "Next Discovery: {0}%",
@@ -3515,6 +3583,22 @@
     "en": "Trade For The Offered Price",
     "th": "ซื้อขายตามราคาที่เสนอ"
   },
+  "UITradingPost_FoodFilter": {
+    "en": "Filter by Food Items",
+    "th": "กรองตามอาหาร"
+  },
+  "UITradingPost_KnowledgeUnlocked_Text": {
+    "en": "The technology that this tome unlocks ({0}) has already been learned! Knowledge has increased in its stead.",
+    "th": "เทคโนโลยีที่ตำรานี้จะปลดล็อก ({0}) ได้รับการเรียนรู้ไปแล้ว จึงได้รับแต้มความรู้เพิ่มแทน"
+  },
+  "UITradingPost_KnowledgeUnlocked_Title": {
+    "en": "Knowledge Unlocked",
+    "th": "ปลดล็อกความรู้"
+  },
+  "UITradingPost_MilitaryItemsFilter": {
+    "en": "Filter by Military Items",
+    "th": "กรองตามไอเทมทหาร"
+  },
   "UITradingPost_NoBarn_Text": {
     "en": "You must build a barn before you can trade for cows.",
     "th": "ต้องสร้างโรงวัวก่อนจึงจะซื้อขายวัวได้"
@@ -3563,13 +3647,41 @@
     "en": "Required: Stable",
     "th": "ต้องมี: คอกม้า"
   },
+  "UITradingPost_ProducedMaterialsFilter": {
+    "en": "Filter by Produced Materials",
+    "th": "กรองตามวัสดุแปรรูป"
+  },
+  "UITradingPost_RawMaterialsFilter": {
+    "en": "Filter by Raw Materials",
+    "th": "กรองตามวัตถุดิบ"
+  },
   "UITradingPost_Requires": {
     "en": "Requires:",
     "th": "ต้องมี:"
   },
+  "UITradingPost_ShowHideAll": {
+    "en": "Show/Hide All Resources",
+    "th": "แสดง/ซ่อนทรัพยากรทั้งหมด"
+  },
   "UITradingPost_StockItemsTitle": {
     "en": "Transfer Items To and From Trading Post",
     "th": "ย้ายไอเทมเข้าและออกจากสถานีการค้า"
+  },
+  "UITradingPost_StockingQuota": {
+    "en": "Stocking Quota Settings",
+    "th": "ตั้งค่าโควตาการจัดเก็บ"
+  },
+  "UITradingPost_TechUnlocked_Text": {
+    "en": "A new technology ({0}) has been unlocked.",
+    "th": "เทคโนโลยีใหม่ ({0}) ถูกปลดล็อกแล้ว"
+  },
+  "UITradingPost_TechUnlocked_Title": {
+    "en": "Technology Unlocked",
+    "th": "ปลดล็อกเทคโนโลยี"
+  },
+  "UITradingPost_VillageItemsFilter": {
+    "en": "Filter by Villager Items",
+    "th": "กรองตามของชาวบ้าน"
   },
   "UIVictory_VictoryText_Civic": {
     "en": "You Have Attained A Civic Victory!",
