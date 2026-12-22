@@ -1,6 +1,6 @@
 # RELEASE_PLAN — FFThaiTranslation2
 
-**สถานะ:** UPDATED (2026-12-04) — เปลี่ยนจาก "สร้าง Workshop item ใหม่" เป็น **อัปทับ item เดิม `3721110458`**; เวอร์ชันปัจจุบัน 4.0.3 (กำลังเตรียม release; tag ล่าสุดคือ v4.0.1)
+**สถานะ:** UPDATED (2026-12-22) — เปลี่ยนจาก "สร้าง Workshop item ใหม่" เป็น **อัปทับ item เดิม `3721110458`**; เวอร์ชันปัจจุบัน 4.0.3 (tag `v4.0.3` แล้ว, gate evidence ใน `releases/v4.0.3.md`)
 **ขอบเขต:** การปล่อยสาย 4.x แบบ in-place replacement, การดูแลหลังปล่อย, และ rollback
 
 ---
@@ -29,7 +29,7 @@
 - **v1.0.0 / v1.0.1 / v1.0.2** = internal pre-public (tag เก็บเป็นประวัติ; ไม่เคยขึ้น Workshop)
 - **v4.0.0** = public release แรก (tag + GitHub release) — pre-fix; **v4.0.1** = patch ที่ใช้อัป Workshop จริง (TMP weight-table off-by-one: Bold ถูกต้อง)
 - **v4.0.2** = patch ถัดมา (conflict guard กับ mod #1, toggle ภาษาแบบไดนามิก, ปรับ SDF ฟอนต์, แก้คำแปลตาม MQM) — **ข้าม ไม่ปล่อยแยก** (ไม่มี tag) — รวมเข้า v4.0.3 (ดู `releases/v4.0.2.md`)
-- **v4.0.3** = release ถัดจาก v4.0.1 ที่จะอัปทับ Workshop — รวม 4.0.2 + perf scan ฟอนต์, แก้ fallback weight/outline/multi-atlas (ดู `releases/v4.0.3.md`)
+- **v4.0.3** = release ถัดจาก v4.0.1 ที่อัปทับ Workshop แล้ว — รวม 4.0.2 + perf scan ฟอนต์, แก้ fallback weight/outline/multi-atlas (ดู `releases/v4.0.3.md`)
 - **กฎ tag:** tag ที่ push แล้วห้ามขยับ/ลบ — ถ้ามี src change หลัง tag ต้อง bump patch ใหม่เสมอ
 - หลังจากนี้ SemVer บนสาย 4.x (feat = minor, fix = patch)
 - Version string 3 จุด (csproj / MelonInfo / log) ต้องตรงกัน — G6 ตรวจ

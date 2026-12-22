@@ -1,6 +1,6 @@
 # ARCHITECTURE — FFThaiTranslation2
 
-**สถานะ:** UPDATED (2026-12-04) — Typography เป็น cluster pipeline (2026-09-23); ซิงก์กับโค้ด v4.0.2 + PerfProbe
+**สถานะ:** UPDATED (2026-12-22) — Typography เป็น cluster pipeline (2026-09-23); ซิงก์กับโค้ด v4.0.3 + PerfProbe
 (ดีไซน์: `doc/history/2026-09-21-font-cluster-overhaul-design.md`; pipeline: `FONT_PIPELINE.md`)
 **อ้างอิง:** `BEHAVIOR_SPEC.md` (B-01..B-104, G-01..G-06) — B-59..B-70 (PUA-27 rule engine) ถูกแทนด้วย cluster encoder
 **หลักการ:** modules ชัดเจน + เจ้าของ state คนเดียว + reflection จำกัดจุด + QA รวมในโครงสร้าง — **ไม่มี DI container / interface เพื่อความสวย** (interface ใช้เฉพาะรอยต่อที่พิสูจน์ได้ว่าจำเป็น)
