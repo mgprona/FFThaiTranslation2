@@ -30,7 +30,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_MOD1 = Path(
     os.environ.get(
         "FFTHAI_MOD1_BY_KEY",
-        r"C:\Users\MennzKTR\repo\FFThaiTranslation\translations_by_key.json",
+        str(ROOT.parent / "FFThaiTranslation" / "translations_by_key.json"),
     )
 )
 MOD2_KEY_FILE = ROOT / "translations_by_key.json"

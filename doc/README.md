@@ -51,3 +51,4 @@
 | [2026-09-26-inplace-replacement-plan.md](history/2026-09-26-inplace-replacement-plan.md) | แผนอัปทับ Workshop item เดิม (v4.0.0) |
 | [2026-09-26-translation-quality-audit.md](history/2026-09-26-translation-quality-audit.md) | audit คุณภาพคำแปล |
 | [2026-11-24-mqm-lqa-audit.md](history/2026-11-24-mqm-lqa-audit.md) | audit MQM-LQA |
+| [2026-12-22-keepclarity-thai-upstream.md](history/2026-12-22-keepclarity-thai-upstream.md) | ส่งแพ็กไทยเข้า Keep Clarity อัปสตรีม (PR #1) |
