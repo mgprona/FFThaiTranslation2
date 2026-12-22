@@ -1,0 +1,1870 @@
+# Thai pack for the Keep Clarity mod fleet — community translation by the FFThaiTranslation2 team (drop-in override packs win).
+# Canonical source: FFThaiTranslation2 repo, translations/upstream/keepclarity/thai.txt (edit there; sync with tools/sync_upstream_thai.py).
+# NOTE: Thai glyphs render through the Farthest Frontier Thai Translation mod's font pipeline when the game language is Thai;
+# without it, pick Thai here via the Mod Panel Language override at your own risk (vanilla FF fonts may lack Thai glyphs).
+language: Thai
+
+# ── DivineHands ──
+DivineHands/meta/name=Divine Hands
+DivineHands/meta/desc=พลังพระเจ้าและเครื่องมือผู้สร้าง: ปั้นภูมิประเทศ ตัววางของที่เคอร์เซอร์ และเครื่องมือแผนที่ระดับพระเจ้าในแผงเกมเดียว (ปุ่มลัดเริ่มต้น Ctrl+G) พลังเปลี่ยนโลกปิดอยู่โดยค่าเริ่มต้น
+DivineHands/cat/General=ทั่วไป
+DivineHands/opt/MasterEnable/label=เปิดใช้งาน
+DivineHands/opt/MasterEnable/tip=สวิตช์หลักของ Divine Hands ปิดแล้วปุ่มลัดแผงจะไม่ทำงานและไม่มีพลังพระเจ้าใดทำงาน ค่าเริ่มต้น: เปิด
+DivineHands/opt/PanelHotkey/label=ปุ่มลัดแผง
+DivineHands/opt/PanelHotkey/tip=ปุ่มหรือชุดปุ่มที่สลับแผง Divine Hands ในเกม ใช้ชื่อ KeyCode ของ Unity หรือชุดปุ่มกับ Ctrl/Alt/Shift — เช่น Ctrl+G, F6, Alt+Shift+D ค่าเริ่มต้น: Ctrl+G
+DivineHands/opt/ShowPanelOnMap/label=เปิดแผงเมื่อโหลดแผนที่
+DivineHands/opt/ShowPanelOnMap/tip=เปิดแผงอัตโนมัติเมื่อแผนที่โหลด ค่าเริ่มต้น: ปิด
+DivineHands/opt/DebugLog/label=บันทึกวินิจฉัย
+DivineHands/opt/DebugLog/tip=ข้อความวินิจฉัยละเอียดลง MelonLoader.log ค่าเริ่มต้น: ปิด
+DivineHands/opt/DiagBuildingScare/label=บันทึก: ตารางไล่สัตว์
+DivineHands/opt/DiagBuildingScare/tip=เขียนตารางอ้างอิงลง MelonLoader.log แสดงว่าสิ่งก่อสร้างใดไล่สัตว์ป่าและชนิดใดไม่ไล่ เกมแบ่งแผนที่เป็นช่องเกิดขนาด 64 m มีสิ่งก่อสร้างไล่สัตว์ 3+ แห่งในช่องเดียวฝูงจะย้ายไปที่อื่น (แปลงเพาะปลูกขับออกเสมอ เป็นกฎแยก) อ่านอย่างเดียว — ไม่เปลี่ยนอะไรในเกม ทำงานครั้งเดียวตอนเปิด สลับปิดแล้วเปิดเพื่อรันอีกครั้ง ค่าเริ่มต้น: ปิด
+DivineHands/opt/ClassicPanel/label=แผงแบบคลาสสิก
+DivineHands/opt/ClassicPanel/tip=ใช้แผง IMGUI แบบเดิมน้ำหนักเบาแทนแบบสไตล์ FF เป็นทางสำรองหากแผงแบบมีสไตล์ทำงานผิดพลาด ค่าเริ่มต้น: ปิด
+DivineHands/cat/God Tools=เครื่องมือพระเจ้า
+DivineHands/opt/EnableRevealMap/label=เปิดแผนที่
+DivineHands/opt/EnableRevealMap/tip=ทำให้เปิดแผนที่ใช้งานได้ในแผง Divine Hands ในเกม — เปิดใช้งานที่นั่น ไม่ใช่ที่นี่ เปิดใช้แล้วล้างหมอกสงครามทั้งหมด ปิดจะคืนหมอกที่สำรวจไว้ดีที่สุดเท่าที่ทำได้ ข้อควรระวัง: เกมบันทึกสถานะสำรวจลงเซฟ — ถ้าบันทึกขณะเปิดแผนที่ แผนที่ทั้งใบจะยังสำรวจอยู่ ค่าเริ่มต้น: เปิด
+DivineHands/opt/EnableBuildAnywhere/label=สร้างทุกที่
+DivineHands/opt/EnableBuildAnywhere/tip=ทำให้สร้างทุกที่ใช้ได้ในแผงเกม — เปิดใช้งานที่นั่น ไม่ใช่ที่นี่ เปิดใช้แล้ววางสิ่งก่อสร้างปกติบนพื้นที่ที่เกมเดิมปฏิเสธได้ (ลาดชัน ไม่มีทางเข้าเมือง ทับน้ำ/ถนน) และยกเพดานความยาวถนน 150 m (ลากถนนยาวเท่าใดก็ได้ ค่ายังคิดตามความยาวจริง) สะพานไม่แตะต้อง ให้ยังขึ้นกับเกมเดิมและ Bridge Anywhere ของ Keep Clarity ค่าเริ่มต้น: เปิด
+DivineHands/opt/PreserveOverlapTrees/label=เก็บต้นไม้ที่ทับสิ่งก่อสร้างไว้
+DivineHands/opt/PreserveOverlapTrees/tip=เก็บต้นไม้ที่วางทับโครงสร้าง (เช่น ต้นไม้บนช่องลานผ่านสร้างทุกที่) ข้ามการบันทึก/โหลด เกมเดิมล้างต้นไม้จากพื้นที่สิ่งก่อสร้างทุกแห่งตอนโหลด — ซ้ำซ้อนสำหรับเซฟปกติ ข้ามจึงปลอดภัย การก่อสร้างสดยังล้างต้นไม้ตามปกติ ต้นไม้บนถนนยังหายตอนโหลด (กวาดถนนแยกต่างหาก) ค่าเริ่มต้น: เปิด
+DivineHands/opt/EnableGodView/label=มุมมองพระเจ้า
+DivineHands/opt/EnableGodView/tip=ทำให้มุมมองพระเจ้าใช้ได้ในแผงเกม — เปิดใช้งานที่นั่น ไม่ใช่ที่นี่ เปิดใช้แล้วผ่อนขีดจำกัดกล้อง RTS — ซูมออกไกล เอียงเป็นมุมราบ/เหนือศีรษะ สำรวจทั้งแผนที่ — คืนค่าเดิมเป๊ะเมื่อปิด ค่าเริ่มต้น: เปิด
+DivineHands/opt/ProportionalZoom/label=ซูมแบบไล่สเกล
+DivineHands/opt/ProportionalZoom/tip=ขณะที่มุมมองพระเจ้าทำงาน ขั้นซูมล้อใกล้ ๆ ละเอียดกว่า (ไม่กระโดดจากปกติเป็นใกล้เกิน) ซูมไกลคงเดิมของเกม ปิด = ขั้นแบบราบของเกม ค่าเริ่มต้น: เปิด
+DivineHands/opt/ZoomCellsPerNotch/label=ขั้นซูม (มุมมองพระเจ้า)
+DivineHands/opt/ZoomCellsPerNotch/tip=ช่องที่กล้องมุมมองพระเจ้าเคลื่อนต่อล้อหนึ่งขั้น (2–50; 1 ช่อง ≈ 5 m ดังนั้น 2 ≈ 10 m, 50 ≈ 250 m) สูง = กระโดดใหญ่ ต่ำ = ละเอียด ใกล้ ๆ ละเอียดลด ~2x ค่าเริ่มต้น: 10 (~50 m/ขั้น)
+DivineHands/opt/GodViewMaxZoom/label=ซูมออกสูงสุด (m)
+DivineHands/opt/GodViewMaxZoom/tip=ซูมออกไกลสุดของมุมมองพระเจ้า เมตร (200–900) คันโยกประสิทธิภาพหลัก — ที่ 900 กล้องเห็นเกือบทั้งแผนที่และกระตุก/ค้างได้ ค่าเริ่มต้น 450; Pangu จำกัดที่ 600 ลดลงหากมุมมองพระเจ้าหนัก เพิ่มหากต้องการสำรวจกว้างขึ้น
+DivineHands/opt/GodViewDisableFog/label=ปิดหมอกควัน (มุมมองพระเจ้า)
+DivineHands/opt/GodViewDisableFog/tip=ปิดหมอกควันระยะทางสิ่งแวดล้อมขณะมุมมองพระเจ้าทำงาน (ภาพคม แบบ Pangu) คืนค่าตอนออก แยกจากหมอกสงคราม/เปิดแผนที่ ค่าเริ่มต้น: เปิด (ภาพคม ไร้หมอกควัน)
+DivineHands/opt/GodViewMinZoom/label=ซูมเข้าสูงสุด (m)
+DivineHands/opt/GodViewMinZoom/tip=ซูมเข้าใกล้สุดของมุมมองพระเจ้า เมตร (1–6) เกมเดิมหยุดที่ ~6 ค่า 2 ใกล้หัวชาวบ้าน รวมกับมุมกล้องต่ำสุด 0 และปุ่มตามของเกมเพื่อเป็นกล้องตามไหล่ชาวบ้าน มีผลทันที — ปรับขณะติดตามได้ ค่าเริ่มต้น: 1
+DivineHands/opt/GodViewMinAngle/label=มุมกล้องต่ำสุด (°)
+DivineHands/opt/GodViewMinAngle/tip=มุมเงยกล้องราบสุดขณะมุมมองพระเจ้าเปิด (0–35) เกมเดิมหยุดที่ ~35 (มองลงเสมอ) ค่า 0 ระดับเส้นขอบฟ้า มีผลทันที — ปรับขณะติดตามได้ ค่าเริ่มต้น: 0
+DivineHands/opt/HideFowHaze/label=ซ่อนหมอกสงคราม (ภาพอย่างเดียว)
+DivineHands/opt/HideFowHaze/tip=ปิดเอฟเฟกต์หลังภาพหมอกสงคราม — หมอกควันเทาเหนือท้องฟ้าที่คลุมพื้นที่ยังสำรวจที่มุมต่ำ / กล้องอิสระ เป็นภาพล้วน: การสำรวจไม่แตะต้อง ไม่มีอะไรบันทึกลงเซฟ ปิดแล้วคืนทันที ค่าเริ่มต้น: ปิด
+DivineHands/opt/FreeCamClearsHaze/label=กล้องอิสระ: ฟ้าโปร่ง
+DivineHands/opt/FreeCamClearsHaze/tip=ซ่อนหมอกสงครามอัตโนมัติเฉพาะขณะที่กล้องอิสระทำงาน — เล่นปกติมีหมอกสงคราม บินแล้วฟ้าโปร่ง ออกแล้วหมอกกลับมาทันที เป็นภาพล้วน ค่าเริ่มต้น: ปิด
+DivineHands/opt/EnableFreeCam/label=กล้องอิสระ
+DivineHands/opt/EnableFreeCam/tip=ทำให้กล้องอิสระใช้ได้ในแผงเกม — เปิดใช้งานที่นั่น ไม่ใช่ที่นี่ กด Ctrl+F (ตั้งได้) เพื่อเข้า/ออก หรือใช้สวิตช์บนแผง WASD เคลื่อนที่ Space/Ctrl ขึ้น/ลง Shift เร็ว เมาส์มองรอบ ออกแล้วคืนกล้องปกติเป๊ะ ค่าเริ่มต้น: เปิด
+DivineHands/opt/FreeCamHotkey/label=ปุ่มลัดกล้องอิสระ
+DivineHands/opt/FreeCamHotkey/tip=ปุ่ม/ชุดปุ่มที่สลับกล้องอิสระเปิด/ปิดในเกม ใช้ชื่อ KeyCode ของ Unity หรือชุดปุ่มกับ Ctrl/Alt/Shift — เช่น Ctrl+F, F8, Alt+C ค่าเริ่มต้น: Ctrl+F
+DivineHands/opt/FreeCamMoveSpeed/label=ความเร็วเคลื่อนกล้องอิสระ
+DivineHands/opt/FreeCamMoveSpeed/tip=ความเร็วบินของกล้องอิสระ เมตรต่อวินาทีในโลก ค่าเริ่มต้น: 40
+DivineHands/opt/FreeCamFastMultiplier/label=ตัวคูณเร็วกล้องอิสระ
+DivineHands/opt/FreeCamFastMultiplier/tip=ตัวคูณความเร็วขณะกด Shift ในกล้องอิสระ ค่าเริ่มต้น: 3
+DivineHands/opt/FreeCamSensitivity/label=ความไวเมาส์กล้องอิสระ
+DivineHands/opt/FreeCamSensitivity/tip=ความไวการมองด้วยเมาส์ของกล้องอิสระ ค่าเริ่มต้น: 2
+DivineHands/opt/FreeCamGroundFloor/label=พื้นล่างกล้องอิสระ
+DivineHands/opt/FreeCamGroundFloor/tip=คงกล้องอิสระเหนือภูมิประเทศ ไม่ให้ทะลุโลกเข้าไปในช่องว่างด้านหลัง/ท้องฟ้า ปิดเพื่อถ่ายใต้แผนที่ ค่าเริ่มต้น: เปิด
+DivineHands/opt/FreeCamFloorClearance/label=ระยะเหนือพื้นกล้องอิสระ
+DivineHands/opt/FreeCamFloorClearance/tip=เมตรที่พื้นอยู่เหนือพื้นผิว ค่าน้อย = ภาพเฉียดพื้นดิน 0 = เกาะพื้นผิว (อาจทะลุระนาบใกล้) ค่าเริ่มต้น: 4.0 m
+DivineHands/opt/InstantBuildEnable/label=สร้างทันที
+DivineHands/opt/InstantBuildEnable/tip=ทำให้สร้างทันทีใช้ได้ในแผงเกม — เปิดใช้งานที่นั่น ไม่ใช่ที่นี่ ขณะทำงาน ทุกพื้นที่ก่อสร้าง (วางใหม่และรอดำเนินการอยู่) เสร็จในเฟรมถัดไปผ่านเส้นทางเสร็จสิ้นของเกมเอง รีเซ็ตปิดทุกครั้งที่โหลดแผนที่ ค่าเริ่มต้น: เปิด
+DivineHands/opt/InstantBuildUseMaterials/label=สร้างทันทีใช้วัสดุ
+DivineHands/opt/InstantBuildUseMaterials/tip=คิดวัสดุก่อสร้างที่ต้องใช้จากคลังเมืองล่วงหน้าเมื่อสร้างเสร็จทันที (แรงงานฟรีเสมอ) พื้นที่ที่เมืองจ่ายไม่ไหวจะก่อสร้างตามปกติ ปิด = สร้างระดับพระเจ้าไม่ใช้วัสดุ ค่าเริ่มต้น: ปิด
+DivineHands/opt/PersistRevealActive/label=เปิดแผนที่ (สถานะที่บันทึก)
+DivineHands/opt/PersistBuildAnywhereActive/label=สร้างทุกที่ (สถานะที่บันทึก)
+DivineHands/opt/PersistGodViewActive/label=มุมมองพระเจ้า (สถานะที่บันทึก)
+DivineHands/cat/Terrain Sculpting=ปั้นภูมิประเทศ
+DivineHands/opt/TerrainEnable/label=ปั้นภูมิประเทศ
+DivineHands/opt/TerrainEnable/tip=เปิดพลังพระเจ้าปรับความสูงภูมิประเทศ เปิดไว้แล้วเลือกภูมิประเทศในแผงและใช้แปรงบนโลกด้วยปุ่มใช้ ค่าเริ่มต้น: เปิด
+DivineHands/opt/TerrainMode/label=โหมดแปรง
+DivineHands/opt/TerrainMode/tip=0 = ยกสูง, 1 = ขุดต่ำ, 2 = ปรับเรียบ, 3 = ราบ, 4 = เฉลี่ย กด Shift ค้างเพื่อสลับยกสูง<->ขุดต่ำ เฉลี่ยค่อย ๆ ดึงทั้งแปรงไปหาระดับราบเดียว (แบบ TerrainHelper) ปรับเรียบลบปุ่มที่ยังเหลือและคงลาดไว้
+DivineHands/opt/TerrainStrength/label=ความแรงแปรง
+DivineHands/opt/TerrainStrength/tip=การเปลี่ยนความสูงยกสูง/ขุดต่ำ เมตรต่อครั้งที่ใช้ (เป็นขั้นของปรับเรียบและเฉลี่ยด้วย) ราบไม่ใช้ค่านี้ ค่าเริ่มต้น: 0.74
+DivineHands/opt/TerrainGridWidth/label=ความกว้างตารางแปรง
+DivineHands/opt/TerrainGridWidth/tip=ความกว้างพื้นที่ฐาน (X) เป็นช่องแผนที่ความสูง (1–20) มีผลทันที: ลูกศรซ้าย/ขวาขณะเตรียมใช้ แต่ละช่อง ≈ เมตรของความละเอียด (~5 m) ค่าเริ่มต้น: 5
+DivineHands/opt/TerrainGridHeight/label=ความลึกตารางแปรง
+DivineHands/opt/TerrainGridHeight/tip=ความลึกพื้นที่ฐาน (Z) เป็นช่องแผนที่ความสูง (1–20) มีผลทันที: ลูกศรขึ้น/ลงขณะเตรียมใช้ Tab สลับกว้าง/ลึก ใช้เช่น 1×20 เพื่อขุดทาง ค่าเริ่มต้น: 5
+DivineHands/opt/TerrainGridFineSnap/label=จัดตารางละเอียด
+DivineHands/opt/TerrainGridFineSnap/tip=สำหรับการวางแบบสร้างอิสระ (ฟีล TerrainHelper): ตารางก้าวบนแลททิซครึ่งช่องและนิ่งระหว่างขั้น ให้ภาพร่างสิ่งก่อสร้างแบบไม่ยึดตารางวางตรงไหนก็ได้ในหน้าต่างครึ่งช่องโดยตารางไม่เลื่อนใต้มัน เป็นไกด์วางตำแหน่ง — งานปั้นยังลงเอยที่ช่องเต็มเมื่อใช้ ปิดไว้สำหรับพื้นราบคม ๆ ค่าเริ่มต้น: เปิด
+DivineHands/opt/TerrainApplyKey/label=ปุ่มใช้แปรง
+DivineHands/opt/TerrainApplyKey/tip=ปุ่ม/ปุ่มกดที่ใช้แปรงที่เคอร์เซอร์ ใช้ชื่อ KeyCode ของ Unity หรือชุดปุ่ม ปุ่มเมาส์: Mouse0 = คลิกซ้าย, Mouse1 = คลิกขวา, Mouse2 = คลิกกลาง ค่าเริ่มต้น: Ctrl+Mouse0
+DivineHands/opt/TerrainUndoKey/label=ปุ่มย้อนเลิก
+DivineHands/opt/TerrainUndoKey/tip=ปุ่ม/ชุดปุ่มที่ยกเลิกการปั้นภูมิประเทศครั้งล่าสุด ค่าเริ่มต้น: Ctrl+Z
+DivineHands/opt/TerrainArmHotkey/label=ปุ่มเตรียมแปรงภูมิประเทศ
+DivineHands/opt/TerrainArmHotkey/tip=ปุ่ม/ชุดปุ่มแป้นพิมพ์ที่เตรียมแปรงภูมิประเทศ (กดซ้ำ = ยกเลิกเตรียม) โดยไม่ต้องคลิกแท็บ เปิดแผงเมื่อเตรียมใช้ ค่าเริ่มต้น: End (ธรรมเนียม TerrainHelper)
+DivineHands/cat/Cursor Spawners=ตัววางของที่เคอร์เซอร์
+DivineHands/opt/SpawnEnable/label=ตัววางของที่เคอร์เซอร์
+DivineHands/opt/SpawnEnable/tip=เปิดพลังพระเจ้าตัววางของที่เคอร์เซอร์ เลือกตระกูล เตรียมตัววางในแผง แล้วกดปุ่มใช้บนโลกเพื่อวางของที่เคอร์เซอร์ ค่าเริ่มต้น: เปิด
+DivineHands/opt/SpawnFamily/label=ตระกูลที่จะวาง
+DivineHands/opt/SpawnFamily/tip=0 = สัตว์, 1 = แร่, 2 = ชาวบ้าน, 3 = ทรัพยากร, 4 = โจร การวางโจรเป็นศัตรู: หน่วยโจมตีเมือง โครงสร้างค่ายเป็นของศัตรูถาวร
+DivineHands/opt/SpawnSubtype/label=ชนิดย่อยที่จะวาง
+DivineHands/opt/SpawnSubtype/tip=ดัชนีภายในตระกูล สัตว์: 0 กวาง/1 หมี/2 หมูป่า/3 หมาป่า/4 จิ้งจอก/5 มาร์มอต/6 สุนัข/7 แมว (4-7 ต้องมี DLC Cats & Dogs) แร่: 0 ทอง/1 เหล็ก/2 ถ่านหิน/3 หิน/4 ดินเหนียว/5 ทราย ทรัพยากร: 0 ทรัพยากรของป่า/1 ต้นไม้/2 หิน/3 ก้อนหินใหญ่ โจร: 0 โจร/1 เครื่องกระทุ้ง/2 ค่าย/3 ค่ายใหญ่/4 หอคอยเฝ้าระวัง/5 หอคอยเฝ้าระวังใหญ่ (เฉพาะโจรที่ใช้จำนวน) ชาวบ้านไม่ใช้ค่านี้
+DivineHands/opt/SpawnCount/label=จำนวนที่จะวาง
+DivineHands/opt/SpawnCount/tip=วางกี่ตัวต่อครั้งที่ใช้ (1–50) กระจายเป็นวงเล็ก ๆ รอบเคอร์เซอร์
+DivineHands/opt/SpawnIsDeep/label=แหล่งลึก
+DivineHands/opt/SpawnIsDeep/tip=เฉพาะแร่ เปิดแล้วแหล่งที่วาง (ทั้งหกชนิด) เป็นแบบลึก/ไม่จำกัด — ใช้ได้เฉพาะสิ่งก่อสร้างเหมืองลึก/หลุมลึก ปิดแล้วเป็นแหล่งผิวดินจำกัดสำหรับเหมือง/หลุมปกติ ค่าเริ่มต้น: เปิด
+DivineHands/opt/SpawnAnnounceVillagers/label=ประกาศชาวบ้านที่วาง
+DivineHands/opt/SpawnAnnounceVillagers/tip=ยิงการแจ้งเตือน 'มาถึงแล้ว' ของผู้อพยพเมื่อวางชาวบ้าน ค่าเริ่มต้น: ปิด
+DivineHands/opt/SpawnPersistent/label=ถาวร (โหนด/รัง)
+DivineHands/opt/SpawnPersistent/tip=เฉพาะสัตว์ เปิด (ค่าเริ่มต้น): กวางดรอปโหนดพื้นที่เกิดแบบเกิดใหม่เองที่เคอร์เซอร์ (เครื่องหมายวงกลม) หมาป่า/หมูป่าดรอปรัง ปิดแล้วพวกมันเกิดแบบลอย ๆ หมีเป็นแบบลอย ๆ เสมอ รังอยู่รอดข้ามบันทึก/โหลด โหนดกวางเกิดใหม่ในเซสชันนี้แต่ไม่ถูกบันทึกลงไฟล์ (วางใหม่หลังโหลด) ค่าเริ่มต้น: เปิด
+DivineHands/opt/SpawnWolfDenGuid/label=GUID รังหมาป่า
+DivineHands/opt/SpawnWolfDenGuid/tip=GUID พรีแฟบรังหมาป่าสำรอง ใช้เฉพาะเมื่อหาพรีแฟบรังถ่วงน้ำหนักของกลุ่มสัตว์ไม่ได้ ปล่อยค่าเริ่มต้นไว้เว้นแต่รังไม่เกิด
+DivineHands/opt/SpawnForageableGuids/label=GUID ทรัพยากรของป่า
+DivineHands/opt/SpawnForageableGuids/tip=GUID พรีแฟบคั่นด้วยจุลภาค/ช่องว่าง/บรรทัดใหม่ที่วางสำหรับชนิดทรัพยากรของป่า แต่ละครั้งใช้วนรายการ GUID ที่ไม่รู้จัก/DLC จะถูกข้ามอย่างปลอดภัย
+DivineHands/opt/SpawnTreeGuids/label=GUID ต้นไม้
+DivineHands/opt/SpawnTreeGuids/tip=GUID พรีแฟบคั่นสำหรับชนิดต้นไม้ (วางผ่านระบบปลูกต้นไม้ของภูมิประเทศ) ปล่อยว่าง (ค่าเริ่มต้น) เพื่อใช้พันธุ์ไม้ของแผนที่ปัจจุบันอัตโนมัติ (Terrain2 TreePrototypes) — ไม่ต้องตั้งอะไร กรอก GUID เฉพาะเมื่อต้องการแทนที่ชนิดต้นไม้ที่จะปลูก
+DivineHands/opt/SpawnRockGuids/label=GUID หิน
+DivineHands/opt/SpawnRockGuids/tip=GUID พรีแฟบคั่นสำหรับชนิดหิน แต่ละครั้งใช้วนรายการ
+DivineHands/opt/SpawnGiantRockGuids/label=GUID ก้อนหินใหญ่
+DivineHands/opt/SpawnGiantRockGuids/tip=GUID พรีแฟบคั่นสำหรับชนิดก้อนหินใหญ่
+DivineHands/opt/SpawnApplyKey/label=ปุ่มวางของ
+DivineHands/opt/SpawnApplyKey/tip=ปุ่ม/ปุ่มกดที่วางของที่เคอร์เซอร์ ใช้ชื่อ KeyCode ของ Unity หรือชุดปุ่ม ปุ่มเมาส์: Mouse0 = คลิกซ้าย, Mouse1 = คลิกขวา, Mouse2 = คลิกกลาง ค่าเริ่มต้น: Ctrl+Mouse0
+DivineHands/opt/SpawnerArmHotkey/label=ปุ่มเตรียมตัววางของ
+DivineHands/opt/SpawnerArmHotkey/tip=ปุ่ม/ชุดปุ่มแป้นพิมพ์ที่เตรียมตัววางของ (กดซ้ำ = ยกเลิกเตรียม) โดยไม่ต้องคลิกแท็บ เปิดแผงเมื่อเตรียมใช้ ค่าเริ่มต้น: Home
+DivineHands/cat/Lake Stamp=ปั๊มสร้างทะเลสาบ
+DivineHands/opt/LakeEnable/label=ปั๊มทะเลสาบ / บ่อน้ำ
+DivineHands/opt/LakeEnable/tip=เพิ่มแท็บทะเลสาบในแผงเกม ปั๊มทะเลสาบขุดลึกเติมน้ำที่เคอร์เซอร์ (เลียนแบบ Pangu) — อยู่ถาวรโดยธรรมชาติของเกม ค่าเริ่มต้น: เปิด
+DivineHands/opt/LakeShape/label=ทรง
+DivineHands/opt/LakeShape/tip=0 = สี่เหลี่ยม, 1 = วงกลม
+DivineHands/opt/LakeGridWidth/label=ความกว้าง (ช่อง)
+DivineHands/opt/LakeGridWidth/tip=ครึ่งความกว้างพื้นที่หลัก เป็นช่อง (1–10) ลูกศรปรับขนาดขณะเตรียมใช้
+DivineHands/opt/LakeGridHeight/label=ความลึก (ช่อง)
+DivineHands/opt/LakeGridHeight/tip=ครึ่งความลึกพื้นที่หลัก เป็นช่อง (1–10) ลูกศรปรับขนาดขณะเตรียมใช้
+DivineHands/opt/LakeCarveDepth/label=ความลึกขุด
+DivineHands/opt/LakeCarveDepth/tip=ความลึกก้นทะเลสาบใต้ระนาบน้ำ เมตร (0.45–12) ค่าเริ่มต้น: 4.0
+DivineHands/opt/LakeFillRatio/label=อัตราการเติมเต็ม
+DivineHands/opt/LakeFillRatio/tip=ขยายทะเลสาบ — คูณความกว้าง/ลึก (1.0–2.0) ค่าเริ่มต้น: 1.63
+DivineHands/opt/LakeShoreWidth/label=ผสมขอบฝั่ง
+DivineHands/opt/LakeShoreWidth/tip=ความกว้างวงฝั่งที่ลาดกลับขึ้นสู่ดิน (2–40) ค่าเริ่มต้น: 12
+DivineHands/opt/LakeNoGoWidth/label=ขนาดเพิ่ม
+DivineHands/opt/LakeNoGoWidth/tip=ช่องเพิ่มรอบพื้นที่ทะเลสาบทุกด้าน (0–24) ค่าเริ่มต้น: 7
+DivineHands/opt/LakeArmHotkey/label=ปุ่มเตรียมทะเลสาบ
+DivineHands/opt/LakeArmHotkey/tip=ปุ่ม/ชุดปุ่มที่เตรียมปั๊มทะเลสาบ ค่าเริ่มต้น: Insert
+DivineHands/opt/LakeApplyKey/label=ปุ่มปั๊มทะเลสาบ
+DivineHands/opt/LakeApplyKey/tip=ปุ่ม/ปุ่มกดที่ปั๊มทะเลสาบที่เคอร์เซอร์ ปุ่มเมาส์: Mouse0 = คลิกซ้าย, Mouse1 = คลิกขวา, Mouse2 = คลิกกลาง ค่าเริ่มต้น: Ctrl+Mouse0
+DivineHands/opt/LakeStockFish/label=ปล่อยปลา
+DivineHands/opt/LakeStockFish/tip=เติมปลา + ฝูงปลาที่มองเห็นลงทะเลสาบใหม่ (ขนาดตามทะเลสาบ) ให้ตกปลาได้ ค่าเริ่มต้น: เปิด
+DivineHands/opt/LakePersist/label=คงทะเลสาบถาวร
+DivineHands/opt/LakePersist/tip=ทำให้ทะเลสาบที่ปั๊มอยู่รอดข้ามบันทึก/โหลด เกมอบน้ำลงไฟล์แผนที่เฉพาะตอนสร้างแผนที่ เซฟปกติจึงเก็บแอ่งที่ขุดไว้แต่เสียน้ำ — ตัวเลือกนี้เขียนไฟล์ประกอบเล็ก ๆ ข้างเซฟและสร้างน้ำใหม่ตอนโหลด (ลบเมื่อลบเซฟ) ค่าเริ่มต้น: เปิด
+DivineHands/cat/Fertility Painter=พู่กันความอุดมสมบูรณ์
+DivineHands/opt/FertilityEnable/label=พู่กันความอุดมสมบูรณ์
+DivineHands/opt/FertilityEnable/tip=เพิ่มแท็บความอุดมสมบูรณ์ในแผงเกม ทาสีความอุดมสมบูรณ์ของดินบนพื้นที่ปรับได้ (อยู่รอดไปกับเซฟ) ค่าเริ่มต้น: เปิด
+DivineHands/opt/FertilityShape/label=ทรง
+DivineHands/opt/FertilityShape/tip=0 = สี่เหลี่ยม, 1 = วงกลม
+DivineHands/opt/FertilityGridWidth/label=ความกว้าง (ช่อง)
+DivineHands/opt/FertilityGridWidth/tip=ครึ่งความกว้างแปรง เป็นช่อง (1–10) ลูกศรปรับขนาดขณะเตรียมใช้
+DivineHands/opt/FertilityGridHeight/label=ความลึก (ช่อง)
+DivineHands/opt/FertilityGridHeight/tip=ครึ่งความลึกแปรง เป็นช่อง (1–10) ลูกศรปรับขนาดขณะเตรียมใช้
+DivineHands/opt/FertilityAmount/label=ความอุดมสมบูรณ์ %
+DivineHands/opt/FertilityAmount/tip=ความอุดมสมบูรณ์ของดินเป้าหมายที่แปรงทา (0–100%) ค่าเริ่มต้น: 100
+DivineHands/opt/FertilityMult/label=ประสิทธิภาพปุ๋ย %
+DivineHands/opt/FertilityMult/tip=ประสิทธิภาพปุ๋ย/ปุ๋ยหมักต่อช่องที่แปรงตั้ง (0–100%) ค่าเริ่มต้น: 100
+DivineHands/opt/FertilityConditionSoil/label=ปรับสภาพดินให้สวนไม้ผล
+DivineHands/opt/FertilityConditionSoil/tip=ตั้งเนื้อดิน (ทราย/ดินเหนียว) + น้ำให้ค่าที่เหมาะที่สุดสำหรับไม้ผลด้วย (อ่านจากเส้นโค้งบทลงโทษของเกมเอง) สวนไม้ผลจะไม่แย่เพราะดินยากจน ดีมากสำหรับไม้ผล อาจเหมาะน้อยลงสำหรับพืชผล ค่าเริ่มต้น: ปิด
+DivineHands/opt/FertilityArmHotkey/label=ปุ่มเตรียมพู่กันความอุดมสมบูรณ์
+DivineHands/opt/FertilityArmHotkey/tip=ปุ่ม/ชุดปุ่มเพื่อเตรียมพู่กันความอุดมสมบูรณ์ (กดซ้ำ = ยกเลิกเตรียม) — หรือใช้แท็บความอุดมสมบูรณ์ ค่าเริ่มต้น: Alt+Insert
+DivineHands/opt/FertilityApplyKey/label=ปุ่มทาสีความอุดมสมบูรณ์
+DivineHands/opt/FertilityApplyKey/tip=ปุ่ม/ปุ่มกดที่ทาสีความอุดมสมบูรณ์ที่เคอร์เซอร์ ปุ่มเมาส์: Mouse0 = คลิกซ้าย, Mouse1 = คลิกขวา, Mouse2 = คลิกกลาง ค่าเริ่มต้น: Ctrl+Mouse1
+DivineHands/cat/Forest Brush=แปรงป่า
+DivineHands/opt/ForestEnable/label=แปรงป่า
+DivineHands/opt/ForestEnable/tip=เพิ่มแท็บป่าในแผงเกม ปลูกต้นไม้ของแผนที่เองบนพื้นที่ปรับได้ที่ความหนาแน่นเป้าหมาย (ต้นไม้เดิมนับรวม ใช้ซ้ำ = เติมเต็ม) ตั้งความอุดมสมบูรณ์ของดินเพิ่มได้ ต้นไม้ + ความอุดมสมบูรณ์อยู่รอดไปกับเซฟ ค่าเริ่มต้น: เปิด
+DivineHands/opt/ForestShape/label=ทรง
+DivineHands/opt/ForestShape/tip=0 = สี่เหลี่ยม, 1 = วงกลม
+DivineHands/opt/ForestGridWidth/label=ความกว้าง (ช่อง)
+DivineHands/opt/ForestGridWidth/tip=ครึ่งความกว้างแปรง เป็นช่อง (1–10) ลูกศรปรับขนาดขณะเตรียมใช้
+DivineHands/opt/ForestGridHeight/label=ความลึก (ช่อง)
+DivineHands/opt/ForestGridHeight/tip=ครึ่งความลึกแปรง เป็นช่อง (1–10) ลูกศรปรับขนาดขณะเตรียมใช้
+DivineHands/opt/ForestCoverage/label=ความหนาแน่น %
+DivineHands/opt/ForestCoverage/tip=ความหนาแน่นต้นไม้เป้าหมายของพื้นที่ฐาน (0–100%) ต้นไม้เดิมนับรวมด้วย ค่าเริ่มต้น: 100
+DivineHands/opt/ForestVariance/label=การกระจายแบบสุ่ม
+DivineHands/opt/ForestVariance/tip=การสุ่มตำแหน่ง xz (เมตร) ต่อต้นไม้ที่ปลูก ไม่ให้เรียงเป็นตาราง ค่าเริ่มต้น: 1.1
+DivineHands/opt/ForestSetFertility/label=ตั้งความอุดมสมบูรณ์ด้วย
+DivineHands/opt/ForestSetFertility/tip=เขียนความอุดมสมบูรณ์พืชผล/ดินใต้แปรง (แบบ Pangu) ไม่เร่งต้นไม้ที่ปลูก (การเติบโตเป็นระบบชีวนิเวศ/เทคโนโลยี ไม่ใช่ดิน) — แค่ปรับสภาพพื้นให้พืชผล/สวนที่ทำภายหลัง ปิด = ปลูกต้นไม้อย่างเดียว ค่าเริ่มต้น: เปิด
+DivineHands/opt/ForestFertility/label=ความอุดมสมบูรณ์ %
+DivineHands/opt/ForestFertility/tip=ความอุดมสมบูรณ์ของดินที่ตั้งเมื่อ 'ตั้งความอุดมสมบูรณ์ด้วย' เปิดอยู่ (0–100%) ค่าเริ่มต้น: 100
+DivineHands/opt/ForestFertilityMult/label=ประสิทธิภาพปุ๋ย %
+DivineHands/opt/ForestFertilityMult/tip=ประสิทธิภาพปุ๋ยต่อช่องที่ตั้งพร้อมความอุดมสมบูรณ์ (0–100%) ค่าเริ่มต้น: 100
+DivineHands/opt/ForestArmHotkey/label=ปุ่มเตรียมแปรงป่า
+DivineHands/opt/ForestArmHotkey/tip=ปุ่ม/ชุดปุ่มเพื่อเตรียมแปรงป่า (กดซ้ำ = ยกเลิกเตรียม) — หรือใช้แท็บป่า ค่าเริ่มต้น: Shift+Insert
+DivineHands/opt/ForestApplyKey/label=ปุ่มปลูกป่า
+DivineHands/opt/ForestApplyKey/tip=ปุ่ม/ปุ่มกดที่ปลูกป่าที่เคอร์เซอร์ ปุ่มเมาส์: Mouse0 = คลิกซ้าย, Mouse1 = คลิกขวา, Mouse2 = คลิกกลาง ค่าเริ่มต้น: Ctrl+Mouse1
+DivineHands/cat/Mountain Brush=แปรงภูเขา
+DivineHands/opt/MountainEnable/label=แปรงภูเขา
+DivineHands/opt/MountainEnable/tip=เพิ่มแท็บภูเขาในแผงเกม ยกภูมิประเทศหิน (โดม + นอยส์หยักเขา) ทาสีพื้นเป็นหิน ตั้งชีวนิเวศภูเขา และ — เมื่อสไลเดอร์ปริมาณเกิน 0 — โปรยแหล่งหิน/แร่และสัตว์ป่าภูเขา การแก้ภูมิประเทศถาวร (เลิกทำไม่ได้) ค่าเริ่มต้น: เปิด
+DivineHands/opt/MountainShape/label=ทรง
+DivineHands/opt/MountainShape/tip=0 = สี่เหลี่ยม, 1 = วงกลม
+DivineHands/opt/MountainGridWidth/label=ความกว้าง (ช่อง)
+DivineHands/opt/MountainGridWidth/tip=ครึ่งความกว้างแปรง เป็นช่อง (1–10) ลูกศรปรับขนาดขณะเตรียมใช้
+DivineHands/opt/MountainGridHeight/label=ความลึก (ช่อง)
+DivineHands/opt/MountainGridHeight/tip=ครึ่งความลึกแปรง เป็นช่อง (1–10) ลูกศรปรับขนาดขณะเตรียมใช้
+DivineHands/opt/MountainHeight/label=ความสูง
+DivineHands/opt/MountainHeight/tip=เมตรที่ยกต่อช่วงแปรง 100 m ค่าเริ่มต้น: 20
+DivineHands/opt/MountainMaxHeight/label=ความสูงสูงสุด
+DivineHands/opt/MountainMaxHeight/tip=เพดานแข็งของการยกทั้งหมด เมตร ค่าเริ่มต้น: 60
+DivineHands/opt/MountainEdgeSoftness/label=ความนุ่มขอบ
+DivineHands/opt/MountainEdgeSoftness/tip=ภูเขาผสมเข้ากับดินรอบข้างลื่นแค่ไหน (0 = หน้าผา, 1 = กระโปรงกว้าง) ค่าเริ่มต้น: 0.72
+DivineHands/opt/MountainRuggedness/label=ความหยักขรุขระ
+DivineHands/opt/MountainRuggedness/tip=ความหยักของยอดเขา (0 = โดมเรียบ, 100 = ขรุขระแหลม) ค่าเริ่มต้น: 55
+DivineHands/opt/MountainTexture/label=เนื้อหิน %
+DivineHands/opt/MountainTexture/tip=พื้นถูกทาเป็นหินแรงแค่ไหน (0–100%) ค่าเริ่มต้น: 100
+DivineHands/opt/MountainRockOre/label=ปริมาณหิน/แร่ %
+DivineHands/opt/MountainRockOre/tip=ความหนาแน่นของแหล่งหิน + แร่ที่โปรย (0–100%) ค่าเริ่มต้น: 0
+DivineHands/opt/MountainWildlife/label=โอกาสสัตว์ป่า %
+DivineHands/opt/MountainWildlife/tip=โอกาสเกิดสัตว์ภูเขา (กวาง/หมูป่า/หมาป่า/หมี) (0–100%) ค่าเริ่มต้น: 0
+DivineHands/opt/MountainArmHotkey/label=ปุ่มเตรียมแปรงภูเขา
+DivineHands/opt/MountainArmHotkey/tip=ปุ่ม/ชุดปุ่มเพื่อเตรียมแปรงภูเขา (กดซ้ำ = ยกเลิกเตรียม) — หรือใช้แท็บภูเขา ค่าเริ่มต้น: Ctrl+Insert
+DivineHands/opt/MountainApplyKey/label=ปุ่มยกภูเขา
+DivineHands/opt/MountainApplyKey/tip=ปุ่ม/ปุ่มกดที่ยกภูเขาที่เคอร์เซอร์ ปุ่มเมาส์: Mouse0 = คลิกซ้าย, Mouse1 = คลิกขวา, Mouse2 = คลิกกลาง ค่าเริ่มต้น: Ctrl+Mouse1
+DivineHands/cat/Delete Selected=ลบสิ่งที่เลือก
+DivineHands/opt/DeleteEnable/label=ลบสิ่งที่เลือก
+DivineHands/opt/DeleteEnable/tip=เพิ่มส่วนลบสิ่งที่เลือกในแผงเกมและเปิดปุ่มลัดลบ เลือกเหมือง / เหมืองหิน / หลุมดินเหนียว-ทราย / เหมืองลึก / สิ่งก่อสร้างใด ๆ — หรือโหนดทรัพยากร (แร่ หลุมดินเหนียว/ทราย/หิน ต้นไม้ หิน ทรัพยากรของป่า) — แล้วลบได้ทันที อย่างอื่น (ชาวบ้าน สัตว์ แปลง) ไม่ทำงานอย่างปลอดภัย การลบโหนดแร่เป็นการแก้โลกถาวร ค่าเริ่มต้น: เปิด
+DivineHands/opt/DeleteHotkey/label=ปุ่มลบ
+DivineHands/opt/DeleteHotkey/tip=ปุ่ม/ชุดปุ่มที่ลบสิ่งที่เลือกปัจจุบัน ชุดปุ่มที่ตั้งใจปลอดภัยกว่าปุ่มเดี่ยว ค่าเริ่มต้น: Ctrl+Delete
+DivineHands/opt/DeleteRefund/label=คืนวัสดุเมื่อลบ
+DivineHands/opt/DeleteRefund/tip=คืนวัสดุก่อสร้างของสิ่งก่อสร้างเมื่อลบ (ดรอปไอเทมที่เก็บไว้บนพื้นด้วย) ปิด = ระเหยสะอาด ไม่มีกองคืน ค่าเริ่มต้น: เปิด
+DivineHands/cat/Kill Selected=ฆ่าสิ่งมีชีวิตที่เลือก
+DivineHands/opt/KillEnable/label=ฆ่าสิ่งมีชีวิตที่เลือก
+DivineHands/opt/KillEnable/tip=เพิ่มส่วนฆ่าสิ่งมีชีวิตที่เลือกในแผงเกมและเปิดปุ่มลัดฆ่า เลือกชาวบ้าน โจร หรือสัตว์ใด ๆ (ป่า/ปศุสัตว์/สัตว์เลี้ยง) — ตัวเดียวหรือกลุ่ม — แล้วฆ่าทันทีผ่านเส้นทางตายของเกมเอง (ลบถูกต้อง + เหตุการณ์ตาย) สิ่งก่อสร้าง/โหนดไม่แตะต้อง (ใช้ลบสิ่งที่เลือกแทน) ส่วนใหญ่เป็นเครื่องมือทดสอบ แต่เป็นม็อดพระเจ้า ค่าเริ่มต้น: เปิด
+DivineHands/opt/KillHotkey/label=ปุ่มฆ่า
+DivineHands/opt/KillHotkey/tip=ปุ่ม/ชุดปุ่มที่ฆ่าสิ่งมีชีวิตปัจจุบัน ชุดปุ่มที่ตั้งใจปลอดภัยกว่าปุ่มเดี่ยว ค่าเริ่มต้น: Ctrl+D
+DivineHands/cat/Selected Building=สิ่งก่อสร้างที่เลือก
+DivineHands/opt/InjectEnable/label=ฉีดไอเทม
+DivineHands/opt/InjectEnable/tip=เปิดการฉีดไอเทมใส่สิ่งก่อสร้างที่เลือก เลือกสิ่งก่อสร้างในเกม แล้วใช้ส่วนสิ่งก่อสร้างที่เลือกบนแผงเพื่อเพิ่มไอเทม เพิ่มปศุสัตว์ หรือสลับคลังไม่จำกัด คลังไม่จำกัดอยู่เฉพาะเซสชัน — ถูกถอดออกอัตโนมัติก่อนทุกการบันทึก (เอง อัตโนมัติ และออกเกม) จึงไม่มีวันบันทึกลงไฟล์ .sav ของคุณ ค่าเริ่มต้น: เปิด
+DivineHands/opt/InjectItemIndex/label=ไอเทมที่จะเพิ่ม
+DivineHands/opt/InjectItemIndex/tip=ไอเทมใดที่ปุ่มเพิ่มไอเทมจะฉีดเข้าคลังสิ่งก่อสร้างที่เลือก (ดัชนีในรายการไอเทมบนแผง) เลือกไอเทมบนแผง
+DivineHands/opt/InjectUnrestricted/label=ฉีดแบบไม่จำกัด
+DivineHands/opt/InjectUnrestricted/tip=ข้ามตัวกรองอัจฉริยะรายสิ่งก่อสร้าง — ทุกไอเทมฉีดเข้าสิ่งก่อสร้างที่เลือกที่มีคลังได้ ปิด = ตัวกรองเริ่มต้น: คลังรับตามรายการอนุญาต ผู้ผลิตรับวัตถุดิบสูตร คนเก็บของป่ารับของค้าขาย ที่พักรับฟืน+อาหาร และทุกสิ่งก่อสร้างเติมของที่มีอยู่แล้ว ค่าเริ่มต้น: เปิด
+DivineHands/opt/InjectItemCount/label=จำนวนไอเทม
+DivineHands/opt/InjectItemCount/tip=เพิ่มไอเทมที่เลือกกี่ชิ้นต่อคลิก (1–9999) ค่าเริ่มต้น: 100
+DivineHands/opt/InjectLivestockKind/label=ปศุสัตว์ที่จะเพิ่ม
+DivineHands/opt/InjectLivestockKind/tip=0 = วัว (โรงวัว), 1 = ไก่ (คอกไก่), 2 = แพะ (โรงแพะ), 3 = ม้า (คอกม้า) สิ่งก่อสร้างที่เลือกต้องตรงกับสัตว์ ค่าเริ่มต้น: วัว
+DivineHands/opt/LivestockGuidCow/label=GUID พรีแฟบวัว
+DivineHands/opt/LivestockGuidCow/tip=GUID พรีแฟบที่สร้างเมื่อเพิ่มวัวเข้าโรงวัว แก้ได้หาก DLC หรืออัปเดตเกมเปลี่ยนมัน GUID ที่ไม่รู้จักจะถูกข้ามอย่างปลอดภัย
+DivineHands/opt/LivestockGuidChicken/label=GUID พรีแฟบไก่
+DivineHands/opt/LivestockGuidChicken/tip=GUID พรีแฟบที่สร้างเมื่อเพิ่มไก่เข้าคอกไก่
+DivineHands/opt/LivestockGuidGoat/label=GUID พรีแฟบแพะ
+DivineHands/opt/LivestockGuidGoat/tip=GUID พรีแฟบที่สร้างเมื่อเพิ่มแพะเข้าโรงแพะ
+DivineHands/opt/LivestockGuidHorse/label=GUID พรีแฟบม้า
+DivineHands/opt/LivestockGuidHorse/tip=GUID พรีแฟบที่สร้างเมื่อเพิ่มม้าเข้าคอกม้า
+DivineHands/cat/Other settings=การตั้งค่าอื่น ๆ
+DivineHands/opt/PersistOwnerFolder/label=PersistOwnerFolder
+DivineHands/opt/PanelScale/label=ขนาด UI แผง
+DivineHands/opt/PanelScale/tip=ขนาดแผง Divine Hands 0.75 (เล็กกว่า) ถึง 2.0 (สองเท่า) ขยายข้อความ ปุ่มควบคุม และระยะห่างพร้อมกัน ไม่ให้อะไรล้น และอัปเดตขณะลาก ใช้ค่านี้หากแผงอ่านยากบนจอความละเอียดสูง มีสไลเดอร์ตรงคู่กันที่ล่างแผง ค่าเริ่มต้น: 1.2
+DivineHands/opt/EnableProgression/label=เครื่องมือเลื่อนขั้น
+DivineHands/opt/EnableProgression/tip=แสดงเครื่องมือความก้าวหน้าในส่วนเครื่องมือพระเจ้าของแผง: สิ่งก่อสร้างทั้งหมด แจกแต้มเทคโนโลยี และปลดล็อกเทคโนโลยีทั้งหมด แสดงเฉย ๆ ไม่เปลี่ยนอะไรจนกว่าจะใช้ ค่าเริ่มต้น: เปิด
+DivineHands/opt/UnlockAllBuildings/label=สิ่งก่อสร้างทั้งหมด
+DivineHands/opt/UnlockAllBuildings/tip=ขณะที่เปิด ทุกสิ่งก่อสร้างสร้างได้: เงื่อนไขเทคโนโลยี ระดับ และสิ่งก่อสร้างอื่นนับว่าผ่านทั้งหมด ไม่เขียนอะไรลงเซฟ ปิดแล้วสิ่งก่อสร้างจะถูกล็อกใหม่ครั้งถัดไปที่โหลด สิ่งก่อสร้างที่วางไว้แล้วคงอยู่ ค่าเริ่มต้น: ปิด
+DivineHands/opt/TechPointGrant/label=แต้มเทคโนโลยีต่อครั้งที่แจก
+DivineHands/opt/TechPointGrant/tip=ปุ่มแจกบนแผงเพิ่มแต้มเทคโนโลีกี่แต้มต่อคลิก เกมจะไม่แจกเกินที่ผังเทคโนโลยีเหลือให้ซื้อ ค่าเริ่มต้น: 5
+DivineHands/opt/DefaultsVersion/label=เวอร์ชันค่าเริ่มต้น (ภายใน)
+DivineHands/opt/SpawnRaiderUnit/label=ชนิดโจรที่จะวาง
+DivineHands/opt/SpawnRaiderUnit/tip=ชนิดโจรที่ตระกูลโจรจะวาง 0 = สุ่มแบบเกม (ผสมถ่วงน้ำหนักของเกมเอง) 1 ขึ้นไปเลือกหน่วยเฉพาะจากตารางโจมตีของแผนที่นี้และวางเฉพาะชนิดนั้น รายการที่ใช้ได้ขึ้นกับระดับความยากโจร เปิดบันทึกวินิจฉัยเพื่อดูชื่อใน MelonLoader.log ค่าเริ่มต้น: 0 (สุ่ม)
+
+# ── EssentialProvisions ──
+EssentialProvisions/meta/name=Essential Provisions
+EssentialProvisions/meta/desc=ชุด QoL แบบเลือกเปิดใช้: โอเวอร์เลย์ข้อมูล การแจ้งเตือน ตัวช่วยจังหวะเกม ทุกฟีเจอร์ปิดอยู่โดยค่าเริ่มต้น รวมจากม็อดชุมชนต้นฉบับโดยให้เครดิต — ดูตารางที่มาฉบับเต็มใน README
+EssentialProvisions/cat/Misc=เบ็ดเตล็ด
+EssentialProvisions/opt/EnableFastForward/label=เร่งเวลา
+EssentialProvisions/opt/EnableFastForward/tip=ปลดล็อกความเร็วเกมเกินเพดาน 3x ของเกมเดิม ใช้ได้ถึง 50x เกิน 20x AI นายพรานและการต่อสู้อาจเพี้ยน — จะมีคำเตือนในบันทึก สวิตช์มีผลทันที
+EssentialProvisions/opt/EnableServiceBounds/label=ขอบเขตการให้บริการ
+EssentialProvisions/opt/EnableServiceBounds/tip=คลิกสิ่งก่อสร้างที่วางไว้เพื่อดูรัศมีผลของมัน — น้ำ ความน่าอยู่ การเข้าถึงตลาด ระยะโรงเรียน พื้นที่ทำงาน วงกลมเดียวกับที่เกมโชว์ตอนวาง
+EssentialProvisions/opt/EnableClearcutting/label=เก็บเกี่ยวหมดพื้นที่
+EssentialProvisions/opt/EnableClearcutting/tip=ทำเครื่องหมายทรัพยากรที่เก็บได้อัตโนมัติในรัศมีรอบที่ทำการเมือง ข้ามโซนอันตรายรอบโจร หมาป่า และหมี
+EssentialProvisions/opt/ClearcuttingTrees/label=ต้นไม้
+EssentialProvisions/opt/ClearcuttingTrees/tip=รวมต้นไม้ในการทำเครื่องหมายอัตโนมัติ
+EssentialProvisions/opt/ClearcuttingStones/label=หิน
+EssentialProvisions/opt/ClearcuttingStones/tip=รวมหินในการทำเครื่องหมายอัตโนมัติ
+EssentialProvisions/opt/ClearcuttingForageables/label=ทรัพยากรของป่า
+EssentialProvisions/opt/ClearcuttingForageables/tip=รวมทรัพยากรของป่า (พุ่มเบอร์รี สมุนไพร เห็ด) ในการทำเครื่องหมายอัตโนมัติ
+EssentialProvisions/opt/ClearcuttingRadius/label=รัศมีเก็บเกี่ยวหมดพื้นที่
+EssentialProvisions/opt/ClearcuttingRadius/tip=ระยะจากที่ทำการเมืองที่จะทำเครื่องหมายอัตโนมัติภายใน
+EssentialProvisions/opt/ClearcuttingRescan/label=สแกนใหม่เดี๋ยวนี้
+EssentialProvisions/opt/ClearcuttingRescan/tip=สั่งสแกนใหม่ทันที รีเซ็ตกลับเป็นปิดหลังทำงาน
+EssentialProvisions/cat/Villager Improvements=ปรับปรุงชาวบ้าน
+EssentialProvisions/opt/EnableShortWalks/label=บ้านใกล้ที่ทำงาน
+EssentialProvisions/opt/EnableShortWalks/tip=เดือนละครั้ง จัดบ้านให้ชาวบ้านใหม่อย่างเหมาะสม ให้อยู่ใกล้ที่ทำงานมากขึ้น ข้ามทหาร ทหารยาม และอาชีพที่พักที่ทำงาน
+EssentialProvisions/opt/EnableLongTravels/label=เดินทางไกลเกินไป
+EssentialProvisions/opt/EnableLongTravels/tip=ทำเครื่องหมายสิ่งก่อสร้างผลิตที่คนงานใช้เวลาเดินทางมากเกินไปแทนการผลิต
+EssentialProvisions/opt/LongTravelsThreshold/label=เกณฑ์เดินทางไกล (%)
+EssentialProvisions/opt/LongTravelsThreshold/tip=แจ้งเตือนเมื่อเวลาเดินทางเกินสัดส่วนนี้ของเวลาทำงานทั้งหมด
+EssentialProvisions/opt/EnableSelfPreservation/label=เอาตัวรอด
+EssentialProvisions/opt/EnableSelfPreservation/tip=ชาวบ้านหนีโจรใกล้เคียงโดยไม่รอการต่อสู้เริ่ม นายพรานคงพฤติกรรมระยะสั้นแบบเดิม โจรที่เฝ้าค่ายจะถูกมองข้าม
+EssentialProvisions/opt/SelfPreservationRadius/label=รัศมีตรวจจับ
+EssentialProvisions/opt/SelfPreservationRadius/tip=จำนวนช่องที่โจรดุร้ายจะกระตุ้นให้ถอยหนี
+EssentialProvisions/opt/EnableLaborShortage/label=ขาดแคลนแรงงาน
+EssentialProvisions/opt/EnableLaborShortage/tip=แสดงตราแจ้งเตือนบนแถบด้านบนเมื่อกรรมกรและช่างก่อสร้างต่ำกว่าจำนวนแนะนำ
+EssentialProvisions/opt/EnableEfficientLabor/label=ใช้แรงงานคุ้มค่า
+EssentialProvisions/opt/EnableEfficientLabor/tip=ชาวบ้านว่างงานสายช่างและงานกลางแจ้งจะช่วยงานกรรมกรตราบเท่างานของตัวเองไม่มีอะไรทำ งานประจำยังสำคัญที่สุด — กลับไปทันทีเมื่องานจริงโผล่
+EssentialProvisions/opt/EfficientLaborPollDays/label=สแกนทุก N วัน
+EssentialProvisions/opt/EfficientLaborPollDays/tip=ถี่แค่ไหน (วันในเกม) ในการสแกนหาชาวบ้านว่างงานเพื่อยืมตัว และคืนผู้ที่ได้งานแล้ว สถานะว่างงานเปลี่ยนน้อยมากในแต่ละวัน ค่า 5 จึงพอแล้ว ต่ำลง = ตอบสนองไวขึ้น สูงขึ้น = เบาขึ้นบนแผนที่ใหญ่
+EssentialProvisions/opt/EnablePennyPincher/label=ประหยัดค่าแรง
+EssentialProvisions/opt/EnablePennyPincher/tip=พักงานคนดักหนูอัตโนมัติเมื่อไม่มีการระบาด และหอคอยเฝ้าระวังเมื่อไม่มีการปล้น เปิดคืนอัตโนมัติเมื่อภัยโผล่ ไม่แตะสิ่งก่อสร้างที่คุณเลือกอยู่
+EssentialProvisions/opt/PennyPincherGuardTowers/label=พักงานหอคอยเฝ้าระวัง
+EssentialProvisions/opt/PennyPincherGuardTowers/tip=พักงานหอคอยเฝ้าระวังยามสงบด้วย (กลับมาประจำเมื่อการปล้นใกล้เข้ามา) ปิดตัวเลือกนี้เพื่อคุมหอคอยเองเต็มที่พร้อมจัดการคนดักหนูอัตโนมัติ — ปิดแล้วหอคอยที่พักไปจะกลับมาประจำทันที อยากยกเว้นหอคอยรายตัว ให้เลือกหอคอยแล้วกด Ctrl+P (สลับสถานะ จำต่อเซฟ)
+EssentialProvisions/opt/EnableIdleHands/label=มือว่างงาน
+EssentialProvisions/opt/EnableIdleHands/tip=ทำเครื่องหมายสิ่งก่อสร้างผลิตที่คนงานใช้เวลาว่างงานมากเกินไป
+EssentialProvisions/opt/IdleHandsThreshold/label=เกณฑ์มือว่างงาน (%)
+EssentialProvisions/opt/IdleHandsThreshold/tip=แจ้งเตือนเมื่อเวลาว่างงานเกินสัดส่วนนี้ของเวลาทำงานทั้งหมด
+EssentialProvisions/opt/EnableLearnedHands/label=มือผู้มีการศึกษา
+EssentialProvisions/opt/EnableLearnedHands/tip=ชาวบ้านมีการศึกษาทำงานเร็วขึ้น — เก็บของป่า งานแปลง และงานช่าง +10% ต่อระดับการศึกษา ปิดช่องว่างที่คู่มือทางการพูดถึงแต่เกมไม่เคยทำจริง ซ้อนกับความชำนาญในสถานที่ทำงาน เปิด/ปิดเท่านั้น ไม่มีสไลเดอร์
+EssentialProvisions/opt/EnableWorkplaceMastery/label=ความชำนาญในสถานที่ทำงาน
+EssentialProvisions/opt/EnableWorkplaceMastery/tip=ทุกอาชีพเก่งขึ้นตามอายุงาน สูงสุดที่ 25 ปี งานช่าง เก็บของป่า งานแปลง ก่อสร้าง เหมือง และประมง: เร็วขึ้นสูงสุด 25% หมอ ครู นักปราชญ์ นักบวช เจ้าของร้านเหล้า บรรณารักษ์ พ่อค้าของชำ หัวหน้าสมาคม คนดักหนู และคนดูแลสัตว์: เก่งขึ้นสูงสุด 10% พ่อค้าเร่: ราคาดีขึ้นสูงสุด 5% หยุดขณะ Merchant's Gambit เปิดอยู่ ซ้อนกับมือผู้มีการศึกษา อายุงานนับแยกตามอาชีพและบันทึกตามเมือง ชาวบ้านเดิมเริ่มนับใหม่ เปิด/ปิดเท่านั้น ไม่มีสไลเดอร์
+EssentialProvisions/opt/EnableRabiesTreatable/label=พิษสุนัขบ้า: รักษาได้ (โอกาสน้อย)
+EssentialProvisions/opt/EnableRabiesTreatable/tip=เปลี่ยนพิษสุนัขบ้าที่ตายแน่นอนของเกมเดิมให้เป็นโอกาสรอดที่พึ่งหมอ ผู้ติดเชื้อจะล้มป่วยติดเตียงและรักษาในเตียงผู้ป่วย — ~9% ในบ้านหมอ ถึง ~18% ในโรงพยาบาลที่มียาครบ ข้อแลกเปลี่ยน: หยุดทำงานและครองเตียงผู้ป่วยขณะป่วย และตายที่บ้านหากไม่มีเตียงหมอให้ การปรับสมดุลโดยตั้งใจ ปิดอยู่โดยค่าเริ่มต้น
+EssentialProvisions/cat/Inventory Management=จัดการคลังสินค้า
+EssentialProvisions/opt/EnableBroadShelves/label=ชั้นกว้างรับเพิ่ม
+EssentialProvisions/opt/EnableBroadShelves/tip=ลานเก็บของรับเหล็กได้ ยุ้งฉางรับหญ้าแห้งและแฟลกซ์ได้ ยุ้งฉางเปลี่ยนชื่อเป็น 'ไซโล' ใน UI ทั้งหมด ต้องโหลดเซฟใหม่เพื่อให้มีผลกับสิ่งก่อสร้างคลังเดิม
+EssentialProvisions/opt/EnableSurplusSelling/label=ขายของส่วนเกิน
+EssentialProvisions/opt/EnableSurplusSelling/tip=ส่งของส่วนเกินไปที่สถานีการค้าอัตโนมัติตามอัตราการบริโภครายวัน × จำนวนเดือนที่สังเกต ค่าเริ่มต้นเฉพาะของไม่ใช่อาหาร — อาหารมีสวิตช์ย่อยแยกพร้อมตัวป้องกันความหลากหลายทางอาหาร ต้องเปิด Consumable Control ด้วย: มันรวบรวมข้อมูลอัตรารายวันที่ Surplus Selling ใช้กำหนดขนาดการส่ง
+EssentialProvisions/opt/SurplusSellingMonths/label=เดือนที่เก็บในเมือง (ไม่ใช่อาหาร)
+EssentialProvisions/opt/SurplusSellingMonths/tip=จำนวนเดือนของสต็อกที่เก็บในเมืองสำหรับไอเทมไม่ใช่อาหารแต่ละชนิด ส่วนเกินไหลไปสถานีการค้า
+EssentialProvisions/opt/EnableSurplusSellingFood/label=รวมอาหาร
+EssentialProvisions/opt/EnableSurplusSellingFood/tip=ส่งอาหารส่วนเกินอัตโนมัติด้วย ตัวป้องกัน: อาหารรวมต้องเกินเกณฑ์รวมทั้งหมด และอาหารแต่ละชนิดต้องคงเหลือ ≥ 1 เดือนของการบริโภคตัวเอง
+EssentialProvisions/opt/SurplusSellingFoodMonths/label=เดือนที่เก็บในเมือง (อาหาร)
+EssentialProvisions/opt/SurplusSellingFoodMonths/tip=จำนวนเดือนของสต็อกอาหารที่เก็บในเมือง ค่าเริ่มต้น 10 ตรงเกณฑ์ผู้อพยพของเกม
+EssentialProvisions/opt/SurplusSellingPollDays/label=คำนวณใหม่ทุก N วัน
+EssentialProvisions/opt/SurplusSellingPollDays/tip=ถี่แค่ไหน (วันในเกม) ในการคำนวณเป้าสต็อกสถานีการค้าใหม่ ค่าเฉลี่ยเคลื่อนที่ 30 วันแทบไม่ขยับในแต่ละวัน รายวันจึงเปลือง ค่า 5 ตอบสนองพอแล้ว ต่ำลง = ไวขึ้น สูงขึ้น = เบาขึ้นบนแผนที่ใหญ่
+EssentialProvisions/opt/EnableConsumableControl/label=คุมของใช้สิ้นเปลือง
+EssentialProvisions/opt/EnableConsumableControl/tip=ตั้งค่าสต็อกขั้นต่ำที่สถานีการค้าอัตโนมัติตามอัตราการบริโภครายวัน × จำนวนเดือน คนงานสถานีจะไม่ดึงไอเทมจากคลังมาเติมสถานี เว้นแต่สต็อกในเมืองจะเกินสำรอง (ไอเทมที่อยู่ในสถานีการค้าแล้วชาวบ้านใช้ไม่ได้อยู่ดี) ปรับตามประชากรอัตโนมัติ
+EssentialProvisions/opt/ConsumableReserveMonths/label=เดือนสำรอง
+EssentialProvisions/opt/ConsumableReserveMonths/tip=จำนวนเดือนของเสบียงที่ต้องอยู่ในคลังเมืองก่อนคนงานจะดึงไอเทมไปเติมสถานีการค้า
+EssentialProvisions/opt/ConsumableHeadroomPercent/label=เผื่อการเติบโต (%)
+EssentialProvisions/opt/ConsumableHeadroomPercent/tip=ส่วนเผื่อที่บวกให้เป้าตามอัตราเพื่อเผื่อประชากรที่เพิ่มขึ้น (การเกิด ผู้อพยพ) ใช้ร่วมกันระหว่าง Consumable Control และ Surplus Selling
+EssentialProvisions/opt/EnableProjectPrep/label=สำรองวัสดุก่อสร้าง
+EssentialProvisions/opt/EnableProjectPrep/tip=กันวัสดุก่อสร้างไม่ให้โรงผลิตดึงไปหมด สไลเดอร์ด้านล่างตั้งพื้นขั้นต่ำแยกตามวัสดุ การก่อสร้างยังเข้าถึงส่วนสำรองได้ การผลิตเข้าไม่ได้ 0 = ไม่สำรอง
+EssentialProvisions/opt/ProjectPrepLogs/label=สำรองท่อนไม้
+EssentialProvisions/opt/ProjectPrepLogs/tip=จำนวนท่อนไม้ขั้นต่ำที่เก็บไว้เพื่อการก่อสร้าง
+EssentialProvisions/opt/ProjectPrepPlanks/label=สำรองแผ่นไม้
+EssentialProvisions/opt/ProjectPrepPlanks/tip=จำนวนแผ่นไม้ขั้นต่ำที่เก็บไว้เพื่อการก่อสร้าง
+EssentialProvisions/opt/ProjectPrepStone/label=สำรองหิน
+EssentialProvisions/opt/ProjectPrepStone/tip=จำนวนหินขั้นต่ำที่เก็บไว้เพื่อการก่อสร้าง
+EssentialProvisions/opt/ProjectPrepClay/label=สำรองดินเหนียว
+EssentialProvisions/opt/ProjectPrepClay/tip=จำนวนดินเหนียวขั้นต่ำที่เก็บไว้เพื่อการก่อสร้าง
+EssentialProvisions/opt/ProjectPrepSand/label=สำรองทราย
+EssentialProvisions/opt/ProjectPrepSand/tip=จำนวนทรายขั้นต่ำที่เก็บไว้เพื่อการก่อสร้าง
+EssentialProvisions/opt/ProjectPrepIron/label=สำรองเหล็ก
+EssentialProvisions/opt/ProjectPrepIron/tip=จำนวนเหล็กขั้นต่ำที่เก็บไว้เพื่อการก่อสร้าง
+EssentialProvisions/opt/ProjectPrepCoal/label=สำรองถ่านหิน
+EssentialProvisions/opt/ProjectPrepCoal/tip=จำนวนถ่านหินขั้นต่ำที่เก็บไว้เพื่อการก่อสร้าง
+EssentialProvisions/cat/Agriculture Alerts=แจ้งเตือนการเกษตร
+EssentialProvisions/opt/EnableSoilWisdom/label=รู้เรื่องดิน
+EssentialProvisions/opt/EnableSoilWisdom/tip=ไฮไลต์ลำดับพืชเสี่ยงในหน้าต่างข้อมูลพืช — โรคขัดกันและความเสี่ยงน้ำค้างแข็ง/ร้อนตามฤดู
+EssentialProvisions/opt/EnableBlightWatch/label=เฝ้าโรคพืช
+EssentialProvisions/opt/EnableBlightWatch/tip=ปักหมุดแปลงพืชติดโรคบนแผนที่จนกว่าโรคจะได้รับการจัดการ
+EssentialProvisions/opt/EnableHarvestWatch/label=เฝ้าการเก็บเกี่ยว
+EssentialProvisions/opt/EnableHarvestWatch/tip=รายงานปลายปีว่าไม้ผลในสวนแต่ละสวนไม่ได้เก็บและเน่าไปเท่าไร พร้อมแนวโน้มและจำนวนคนงานของสิ่งก่อสร้าง — สัญญาณให้เพิ่มคนงานหรือลดพื้นที่ทำงาน ป้อนจำนวนต้นไม้ผลที่ยังไม่ได้เก็บแบบสดให้แผงผู้ดูแลไม้ผลด้วย
+EssentialProvisions/opt/HarvestWatchMinFruit/label=ผลขั้นต่ำที่ต้องทำเครื่องหมาย
+EssentialProvisions/opt/HarvestWatchMinFruit/tip=ผลที่ยังไม่ได้เก็บขั้นต่ำบนต้นไม้ก่อนจะนับว่าถูกทอดทิ้ง (สรุปปลายปี + จำนวนสด)
+EssentialProvisions/cat/Planting Almanac=ปฏิทินการปลูกพืช
+EssentialProvisions/opt/EnablePlantingAlmanac/label=ปฏิทินการปลูกพืช
+EssentialProvisions/opt/EnablePlantingAlmanac/tip=เพิ่มพรีเซ็ตการหมุนเวียนพืชแบบคลิกเดียวในหน้าต่างแปลงเพาะปลูก มาพร้อมการหมุนเวียนปลอดภัยต่อโรคที่คัดมาแล้ว กดใช้แทนที่ตารางเวลาทั้งแปลงผ่านตัวจัดตารางของเกมเอง มีผลครั้งถัดไปที่เปิดหน้าต่างแปลงเพาะปลูก
+EssentialProvisions/cat/Other settings=การตั้งค่าอื่น ๆ
+EssentialProvisions/opt/PennyPincherExemptKey/label=ปุ่มยกเว้นหอคอย (Ctrl + ปุ่มนี้)
+EssentialProvisions/opt/PennyPincherExemptKey/tip=เลือกหอคอยเฝ้าระวังไว้ กด Ctrl ค้างแล้วกดปุ่มนี้เพื่อสลับการยกเว้นหอคอยนั้นจากประหยัดค่าแรง หอคอยที่ยกเว้นจะไม่ถูกพักงานหรือกลับมาประจำอัตโนมัติ — อยู่ใต้การควบคุมของคุณเต็มที่ การยกเว้นจำต่อเซฟ ใช้ชื่อ KeyCode ของ Unity ได้ทุกแบบ (เช่น P, F9, Slash) ค่าที่ผิดจะตกกลับเป็น P
+EssentialProvisions/opt/EfficientLaborOccupations/label=ใช้แรงงานคุ้มค่า: อาชีพที่อนุญาต
+EssentialProvisions/opt/EfficientLaborOccupations/tip=รายการชื่ออาชีพแบบ enum ของ FF คั่นด้วยจุลภาค ชาวบ้านในอาชีพเหล่านี้จะถูกย้ายไปทำงานกรรมกรเมื่อว่างงานจริง แก้ค่า cfg นี้โดยตรงเพื่อเพิ่ม/ลบอาชีพ — ไม่แสดงในแผง KC เพื่อไม่ให้รก ต้องรีสตาร์ทเกมเพื่อให้เปลี่ยนมีผล
+EssentialProvisions/opt/EfficientLaborVerbose/label=ใช้แรงงานคุ้มค่า: บันทึกแบบละเอียด
+EssentialProvisions/opt/EfficientLaborVerbose/tip=เมื่อเปิด จะบันทึกชาวบ้านแต่ละคน (อาชีพ) ตอนลงทะเบียนเข้า/ออกจากกลุ่มกรรมกร ค่าเริ่มต้นปิดจะบันทึกแค่บรรทัดสรุปวันละครั้ง และเฉพาะวันที่อะไรเปลี่ยน ตั้งผ่าน cfg เท่านั้น ไม่แสดงในแผง KC
+EssentialProvisions/opt/InventoryDiagnostics/label=ระบบคลัง: บันทึกวินิจฉัย
+EssentialProvisions/opt/InventoryDiagnostics/tip=เมื่อเปิด Consumable Control และ Surplus Selling จะบันทึกรายละเอียดรายไอเทมทุกวัน — อัตรารายวันที่สังเกต เป้าเก็บในเมือง/สำรองที่คำนวณ สต็อกปัจจุบันในเมือง (แยกคลังเทียบสถานีการค้า) และอะไรถูกเขียนไปที่ไหน ตั้งผ่าน cfg เท่านั้น ไม่แสดงในแผง KC ใช้ตรวจว่าฟีเจอร์ทำงานถูกต้อง แล้วปิดคืน
+EssentialProvisions/opt/LearnedHandsVerbose/label=มือผู้มีการศึกษา: บันทึกแบบละเอียด
+EssentialProvisions/opt/LearnedHandsVerbose/tip=เมื่อเปิด จะบันทึกหนึ่งบรรทัดต่อชาวบ้านหนึ่งคนครั้งแรกที่โบนัสถูกใช้ ตั้งผ่าน cfg เท่านั้น ไม่แสดงในแผง KC ค่าเริ่มต้นจะเป็นบรรทัด 'ใช้ครั้งแรก' ครั้งเดียวไม่ว่าจะเปิดหรือไม่ เพื่อยืนยันว่าแพตช์ทำงานโดยไม่สแปม
+EssentialProvisions/opt/DiseaseRosterDump/label=ทิ้งข้อมูลรายชื่อโรค (วินิจฉัย)
+EssentialProvisions/opt/DiseaseRosterDump/tip=เมื่อเปิด ในการโหลดแผนที่ครั้งแรก EP จะบันทึกการจำแนกการรักษา โอกาสหายดีที่สุด % และข้อมูลดิบของโรคทุกชนิด (cureFactors, finalCureChance, curve, effMin/Max) ลง Latest.log — ใช้ตรวจการอนุมานการรักษาของ DiseaseInfoApi เทียบรายชื่อโรค ตั้งผ่าน cfg เท่านั้น ไม่แสดงในแผง KC ปิดไว้ตอนเล่นปกติ
+EssentialProvisions/opt/ConsumableTrackedItems/label=คุมของใช้สิ้นเปลือง: ไอเทมที่ติดตาม
+EssentialProvisions/opt/ConsumableTrackedItems/tip=รายการชื่อ ItemID คั่นด้วยจุลภาคที่ Consumable Control จะจัดการ แก้ค่า cfg โดยตรงเพื่อเพิ่ม/ลบไอเทม — ไม่แสดงในแผง KC ต้องรีสตาร์ทเพื่อให้เปลี่ยนมีผล
+EssentialProvisions/opt/EnableBroadPlots/label=แปลงกว้างไร้ขีดจำกัด
+EssentialProvisions/opt/EnableBroadPlots/tip=ยกขีดจำกัดขนาดของสุสานและแปลงเพาะปลูก — ไม่มีเพดานสุสาน 10x10 ไม่มีเพดานแปลง 12x12 / 12x24 และไม่มีกฎความกว้างขั้นต่ำ แปลงยาวแคบแบบ 4x10 จึงทำได้
+EssentialProvisions/opt/BroadPlotsMaxFieldCells/label=ช่องแปลงเพาะปลูกสูงสุด
+EssentialProvisions/opt/BroadPlotsMaxFieldCells/tip=จำนวนช่องรวมที่แปลงเพาะปลูกหนึ่งแปลงครอบได้ทุกการขยาย เดิมของเกมคือ 288 แปลงใหญ่ขึ้นแปลว่างานต่อเกษตรกรมากขึ้น
+EssentialProvisions/opt/EnableRoamingHives/label=รังผึ้งวางที่ไหนก็ได้
+EssentialProvisions/opt/EnableRoamingHives/tip=ปลดรังผึ้งจากคอก ไม่ต้องมีแปลงเพาะปลูกเพื่อปลดล็อกในเมนูสร้าง (เงื่อนไขอื่นยังต้องผ่าน) และวางรังที่ไหนก็ได้ รวมถึงบนต้นไม้ผลเลย น้ำผึ้งที่ได้เท่าเดิม: การผลิตยังตามเปอร์เซ็นต์น้ำผึ้ง ณ จุดวาง รังบนดินว่างเปล่าสร้างได้แต่ผลิตอะไรไม่ได้
+EssentialProvisions/opt/WorkplaceMasteryCombat/label=ความชำนาญในการต่อสู้
+EssentialProvisions/opt/WorkplaceMasteryCombat/tip=ทหาร ทหารยาม และนายพรานตีแรงขึ้นสูงสุด 10% ตามอายุงาน และทหารกับทหารยามรับบาดเจ็บน้อยลงสูงสุด 10% หอคอยเฝ้าระวังตีแรงขึ้นเมื่อมีทหารยามประสบการณ์อยู่ข้างใน ปิดไว้เพื่อคงสภาพต่อสู้เดิมของเกม งานอื่นคงผลไว้เหมือนเดิม
+
+# ── ManifestDelivery ──
+ManifestDelivery/meta/name=Manifest Delivery
+ManifestDelivery/meta/desc=ยกเครื่องโรงทำเกวียน: โหมดค่าย/ศูนย์กลาง AI รับงานขากลับ บัฟรถเข็นเก็บของ
+ManifestDelivery/cat/Master=หลัก
+ManifestDelivery/opt/ModEnabled/label=เปิดใช้งานม็อด
+ManifestDelivery/opt/ModEnabled/tip=ปิดเพื่อกลับไปใช้โรงทำเกวียนแบบเดิมของเกม
+ManifestDelivery/cat/Wagon Caps=เพดานเกวียน
+ManifestDelivery/opt/MaxWagonsStandard/label=เกวียนสูงสุด — มาตรฐาน
+ManifestDelivery/opt/MaxWagonsStandard/tip=จำนวนเกวียนสูงสุดที่โรงทำเกวียนแบบมาตรฐานผลิตได้ (1–4)
+ManifestDelivery/opt/MaxWagonsCamp/label=เกวียนสูงสุด — ค่าย
+ManifestDelivery/opt/MaxWagonsCamp/tip=แนะนำ 2 คัน: คันหนึ่งขนผลผลิต อีกคันกลับไปเอาของ
+ManifestDelivery/opt/MaxWagonsHub/label=เกวียนสูงสุด — ศูนย์กลาง
+ManifestDelivery/opt/MaxWagonsHub/tip=โรงทำเกวียนแบบศูนย์กลางรับใช้ทั้งถิ่นฐาน
+ManifestDelivery/cat/Backhaul AI=AI รับงานขากลับ
+ManifestDelivery/opt/ReturnTripEnabled/label=รับงานระหว่างขากลับ
+ManifestDelivery/opt/ReturnTripEnabled/tip=เกวียนค้นหาคำขอโลจิสติกส์ใกล้ ๆ ตอนส่งของก่อนกลับตัวเปล่า
+ManifestDelivery/opt/ReturnTripRadiusStandard/label=รัศมีค้นหางานขากลับ
+ManifestDelivery/opt/ReturnTripRadiusStandard/tip=รัศมีค้นหา (หน่วยโลก) สำหรับร้านแบบมาตรฐาน
+ManifestDelivery/opt/PreferWorkshopInput/label=เน้นโรงผลิตตอนรับงานขากลับ
+ManifestDelivery/opt/PreferWorkshopInput/tip=เน้นป้อนสิ่งก่อสร้างผลิต (โรงอบขนมปัง โรงตีเหล็ก โรงฟอกหนัง ฯลฯ) มากกว่าสลับของเข้าคลัง
+ManifestDelivery/cat/Camp & Hub=ค่ายและศูนย์กลาง
+ManifestDelivery/opt/CampHaulEnabled/label=ค่ายขนของเชิงรุก
+ManifestDelivery/opt/CampHaulEnabled/tip=เกวียนค่ายขนของจากแหล่งผลิตใกล้เคียงไปยังคลังศูนย์กลางเชิงรุก
+ManifestDelivery/opt/HubHaulEnabled/label=ศูนย์กลางแจกจ่ายเชิงรุก
+ManifestDelivery/opt/HubHaulEnabled/tip=เกวียนศูนย์กลางรับทุกคำขอในรัศมีเชิงรุก (ตลาด ที่อยู่อาศัย ผู้ผลิต คลังเก็บของ)
+ManifestDelivery/opt/HubMultiSourcePickup/label=ศูนย์กลางรับของหลายแหล่ง (ทดลอง)
+ManifestDelivery/opt/HubMultiSourcePickup/tip=เกวียนศูนย์กลางจองเฉพาะคำขอส่ง/เติมของ (คำขอเจาะจง ไม่ใช่ทั้งสิ่งก่อสร้าง) ทำให้เกวียนหนึ่งคันแวะรับจากคลังหลายแหล่งจนเต็มความจุ แทนรับจากแหล่งเดียวแทบว่าง โหมดศูนย์กลางเท่านั้น ปิดอยู่โดยค่าเริ่มต้น — ทดลอง
+ManifestDelivery/opt/CampWorkRadius/label=รัศมีทำงานของค่าย
+ManifestDelivery/opt/CampWorkRadius/tip=ค่าเริ่มต้น 120u ครอบคลุมค่ายห่างไกลทั่วไป
+ManifestDelivery/opt/HubWorkRadius/label=รัศมีทำงานของศูนย์กลาง
+ManifestDelivery/opt/HubWorkRadius/tip=ค่าเริ่มต้น 200u ครอบคลุมใจกลางเมืองทั้งเมือง
+ManifestDelivery/cat/Storage Cart=รถเข็นเก็บของ
+ManifestDelivery/opt/StorageCartCapacity/label=ความจุ
+ManifestDelivery/opt/StorageCartCapacity/tip=เดิมของเกม 750
+ManifestDelivery/opt/StorageCartSpeedMult/label=ตัวคูณความเร็วย้ายตำแหน่ง
+ManifestDelivery/opt/StorageCartSpeedMult/tip=รถเข็น 'ขับ' ตัวเองไปยังจุดรวมพลเร็วแค่ไหน
+ManifestDelivery/cat/Hotkeys=ปุ่มลัด
+ManifestDelivery/opt/ModeCycleKey/label=วนโหมดโรงทำเกวียน
+ManifestDelivery/opt/ModeCycleKey/tip=ชื่อ KeyCode ของ Unity ใส่ตัวปรับแต่งได้ (M, Shift+M, Ctrl+F8) วน มาตรฐาน / ค่าย / ศูนย์กลาง ขณะเลือกโรงทำเกวียนอยู่
+ManifestDelivery/cat/Diagnostics=การวินิจฉัย
+ManifestDelivery/opt/HaulDiagnostics/label=วินิจฉัยการขนส่ง
+ManifestDelivery/opt/HaulDiagnostics/tip=บันทึกรูปแบบเต็มของการขนแต่ละครั้งของเกวียน (จุดรับ/ส่ง ไอเทม พารามิเตอร์หน่วงคำขอ ความจุบรรทุก) ลงบันทึก MelonLoader เครื่องมือสืบสวนเพื่อจูนการรับหลายจุด ปิดอยู่โดยค่าเริ่มต้น
+ManifestDelivery/cat/Other settings=การตั้งค่าอื่น ๆ
+ManifestDelivery/opt/VerboseLogging/label=บันทึกแบบละเอียด
+ManifestDelivery/opt/VerboseLogging/tip=เมื่อเปิด จะบันทึกทุกเหตุการณ์ต่อการส่งและต่อการสแกน (บรรทัด DELIVER / ReturnTrip / CampHaul / HubHaul CLAIM + EMPTY) ลงบันทึก MelonLoader มีประโยชน์ตอนวินิจฉัยเส้นทางเกวียน แต่จะรกมากบนแผนที่คนเยอะ คำเตือนและข้อผิดพลาดบันทึกเสมอไม่ว่าจะเปิดหรือไม่ ค่าเริ่มต้นปิด
+ManifestDelivery/opt/StatsEnabled/label=สถิติการขนส่ง — เปิดใช้งาน
+ManifestDelivery/opt/StatsEnabled/tip=เมื่อเปิด ม็อดจะบันทึกการส่งทุกครั้งของเกวียนลงไฟล์สถิติแยกตามร้าน (ยอดรวมตลอดชีพ + ตั้งแต่ต้นปี แยกตามไอเทม แยกของดิบ/ของผลิต) กดปุ่มรายงาน (ค่าเริ่มต้น Ctrl+Shift+M) เพื่อทิ้งรายงานจัดรูปแบบลงบันทึก MelonLoader
+ManifestDelivery/opt/StatsReportKey/label=สถิติการขนส่ง — ปุ่มรายงาน
+ManifestDelivery/opt/StatsReportKey/tip=กด CTRL+SHIFT+<this key> เพื่อทิ้งรายงานการขนส่งแยกตามร้านลงบันทึก MelonLoader ใช้ชื่อ KeyCode ของ Unity (เช่น M, J, F8)
+ManifestDelivery/opt/HubStockTradingPost/label=ศูนย์กลางเติมของสถานีการค้า (ทดลอง)
+ManifestDelivery/opt/HubStockTradingPost/tip=เกวียนศูนย์กลางช่วยเติมสินค้าให้สถานีการค้าในรัศมี: นำของที่ตั้งเป้าสต็อกไว้จากคลังมา เหมือนพ่อค้าของสถานีทำ เฉพาะส่วนขาดที่ถึงเกณฑ์บรรทุกขั้นต่ำของเกวียน ส่วนเติมเล็กน้อยพ่อค้ายังจัดการให้ ปิดอยู่โดยค่าเริ่มต้น — ทดลอง
+ManifestDelivery/cat/Wagon Efficiency=ประสิทธิภาพเกวียน
+ManifestDelivery/opt/MinLoadPercent/label=บรรทุกขั้นต่ำของเกวียน (%)
+ManifestDelivery/opt/MinLoadPercent/tip=ม็อดส่งเกวียนทำงานก็ต่อเมื่องานนั้นเต็มอย่างน้อยสัดส่วนนี้ของเกวียน (วัดตามน้ำหนัก) งานเล็กกว่าจะทิ้งให้ชาวบ้านทำหรือรอให้งานใหญ่ขึ้น ของส่งค่ายให้บ้านค่ายยกเว้น 0 = ปิด ค่าเริ่มต้น 20
+ManifestDelivery/opt/CampMultiPickup/label=ค่ายรับหลายจุด (ทดลอง)
+ManifestDelivery/opt/CampMultiPickup/tip=เกวียนค่ายแวะแหล่งผลิตอื่นในค่ายที่ผลิตไอเทมเดียวกันระหว่างทาง แล้วขนกลับคลังครั้งเดียวด้วยของที่เต็มกว่า
+ManifestDelivery/opt/CampMultiPickupMaxStops/label=จุดแวะเพิ่มสูงสุด
+ManifestDelivery/opt/CampMultiPickupMaxStops/tip=จำนวนแหล่งผลิตเพิ่มที่เกวียนค่ายแวะได้ในเที่ยวเดียว ค่าเริ่มต้น 3
+ManifestDelivery/opt/CampMultiPickupDetour/label=อ้อมทางสูงสุด
+ManifestDelivery/opt/CampMultiPickupDetour/tip=จุดแวะเพิ่มต้องอยู่ในระยะหน่วยนี้จากจุดรับเดิม ค่าเริ่มต้น 80
+ManifestDelivery/cat/Storage Priorities=ลำดับความสำคัญคลังเก็บของ
+ManifestDelivery/opt/StoragePriorityEnabled/label=ลำดับความสำคัญคลังเก็บของ (ทดลอง)
+ManifestDelivery/opt/StoragePriorityEnabled/tip=เพิ่มลำดับความสำคัญการขนส่ง 1-9 ให้สิ่งก่อสร้างคลังเก็บของ (9 สูงสุด 5 = เดิมของเกม) ตั้งให้ทั้งคลังในหน้าต่างสิ่งก่อสร้าง หรือแยกตามไอเทมด้วยการคลิกไอคอนไอเทม คนขนจะส่งไปคลังสำคัญกว่าก่อน มันเลือกแค่ว่าของไปไหน ไม่ดึงกลับออกมา ของจึงสลับไปมาระหว่างคลังไม่ได้ ถ้าใช้ Storage Priorities by 3am ด้วย ตั้งลำดับในม็อดเดียวเท่านั้น: ทั้งสองม็อดทำงานและบวกกัน
+ManifestDelivery/opt/StoragePriorityStrength/label=ความแรงของลำดับความสำคัญ
+ManifestDelivery/opt/StoragePriorityStrength/tip=แต้มเส้นทางที่ลำดับ 9 บวกและลำดับ 1 ลบ แต่ละขั้นจาก 5 คือหนึ่งในสี่ของค่านี้ ประมาณ 1 แต้มต่อหน่วยระยะเดินทาง ค่าเริ่มต้น 300
+
+# ── RiversRestored ──
+RiversRestored/meta/name=Rivers Restored
+RiversRestored/meta/desc=คืนการสร้างแม่น้ำบนแผนที่ FF และเผยตัวปรับความหนาแน่น/รูปทรงแม่น้ำและการตกปลา
+RiversRestored/cat/Master=หลัก
+RiversRestored/opt/RiversEnabled/label=เปิดใช้แม่น้ำ
+RiversRestored/opt/RiversEnabled/tip=สวิตช์หลัก ปิด = แบบเดิมของเกม (ไม่มีแม่น้ำ)
+RiversRestored/opt/RiverPreset/label=พรีเซ็ตแม่น้ำ (ตรงชีวนิเวศแผนที่)
+RiversRestored/opt/RiverPreset/tip=ชุดตั้งค่าแม่น้ำที่จูนไว้ล่วงหน้าตรงชื่อชีวนิเวศของ FF ตั้งอะไรนอกจากกำหนดเอง ค่าของพรีเซ็ตจะทับสไลเดอร์ละเอียด เลือกตัวเลือกที่ตรงชีวนิเวศของแผนที่เพื่อค่าเริ่มต้นที่สมเหตุสมผล
+RiversRestored/opt/GranularSettings/label=แสดงตั้งค่าละเอียด (ขั้นสูง)
+RiversRestored/opt/GranularSettings/tip=เมื่อเปิด ตัวควบคุมรูปทรงแม่น้ำแยกตามสไลเดอร์จะแสดงด้านล่าง มีผลเฉพาะเมื่อพรีเซ็ตแม่น้ำตั้งเป็นกำหนดเอง
+RiversRestored/opt/EnableRibbonAnimation/label=อนิเมชันน้ำไหล
+RiversRestored/opt/EnableRibbonAnimation/tip=เปิด = ริบบอนน้ำไหลแบบเคลื่อนไหว ปิด = ผิวน้ำนิ่งเท่านั้น (แบบทะเลสาบ ประหยัดเวลาการ์ดจอดูบนแผนที่แม่น้ำเยอะ ไม่ใช่ CPU)
+RiversRestored/opt/RiverPreferLakeWaterType/label=เน้นน้ำทะเลสาบ (ฟ้า) สำหรับแม่น้ำ
+RiversRestored/opt/RiverPreferLakeWaterType/tip=เปิด (ค่าเริ่มต้น) = แม่น้ำใช้น้ำชนิดทะเลสาบ (ฟ้าใส) ปิด = แม่น้ำใช้น้ำชนิดแรกที่แผนที่กำหนด (มักเป็นบ่อ — เขียวขุ่น)
+RiversRestored/opt/PondUseLakeMaterial/label=บังคับน้ำบ่อให้แสดงเป็นทะเลสาบ (ฟ้า)
+RiversRestored/opt/PondUseLakeMaterial/tip=เปิด (ค่าเริ่มต้น) = ทุกบ่อทุกแผนที่แสดงด้วยวัสดุทะเลสาบฟ้าแทนบ่อเขียว การจำแนกบ่อไม่เปลี่ยน เปลี่ยนเฉพาะวัสดุ ยังแก้การมองเห็นน้ำตอนบันทึก/โหลด — ชนิดน้ำที่หลงเหลือจะตกกลับไปใช้วัสดุบ่อ (ตอนนี้เป็นฟ้า)
+RiversRestored/opt/EnableMapPreviewRender/label=[เบต้า] วาดตัวอย่างแผนที่ลง PNG
+RiversRestored/opt/EnableMapPreviewRender/tip=หลังสร้างแต่ละครั้ง RR เขียน PNG ตัวอย่างมุมบนลง UserData/RiversRestored/Previews/ ใช้ตรวจผลการสร้างของ RR โดยไม่ต้องเข้าเล่นถิ่นฐาน
+RiversRestored/opt/ShowPreviewOverlay/label=[เบต้า] แสดงตัวอย่างซ้อนในเกม
+RiversRestored/opt/ShowPreviewOverlay/tip=แสดงตัวอย่างที่วาดล่าสุดเป็นแผงด้านขวาของจอขณะเล่น กด F8 สลับการแสดงในเกม ต้องเปิดวาดตัวอย่างแผนที่เป็นเปิด
+RiversRestored/cat/Flow Direction=ทิศทางการไหล
+RiversRestored/opt/RiverFlowBias/label=อคติทิศไหลแม่น้ำ
+RiversRestored/opt/RiverFlowBias/tip=เอียงแผนที่ความสูงก่อนสร้างเส้นทางแม่น้ำ ให้แม่น้ำไหลจากมุม/ขอบสูงที่เลือกไปต่ำที่เลือกเชิงสถิติ ไม่มี = พึ่งซีดล้วน (พฤติกรรมเดิมของเกม)
+RiversRestored/opt/RiverFlowBiasStrength/label=ความแรงอคติไหล
+RiversRestored/opt/RiverFlowBiasStrength/tip=เอียงแผนที่ความสูงแรงแค่ไหน 0.3 = แผ่ว ๆ, 0.4 = สมดุลค่าเริ่มต้น, 0.5 = แรง, 0.7+ = เอียงเห็นชัด ไม่มีผลเมื่ออคติทิศเป็นไม่มี
+RiversRestored/cat/Density=ความหนาแน่น
+RiversRestored/opt/NumRivers/label=จำนวนแม่น้ำ
+RiversRestored/opt/NumRivers/tip=ตัวสร้างตั้งเป้าจำนวนนี้ จำนวนจริงขึ้นกับความเป็นไปได้ของซีด
+RiversRestored/opt/MinPoints/label=ความยาวแม่น้ำขั้นต่ำ
+RiversRestored/opt/MinPoints/tip=จุดควบคุมขั้นต่ำที่แม่น้ำต้องมีจึงจะถูกยอมรับ
+RiversRestored/cat/Shape — Width / Depth=รูปทรง — ความกว้าง / ลึก
+RiversRestored/opt/MinWidth/label=ความกว้างริบบอนต่ำสุด (ช่อง)
+RiversRestored/opt/MinWidth/tip=0 = คงเดิมของเกม
+RiversRestored/opt/MaxWidth/label=ความกว้างริบบอนสูงสุด (ช่อง)
+RiversRestored/opt/MaxWidth/tip=0 = คงเดิมของเกม
+RiversRestored/opt/MinDepth/label=ความลึกต่ำสุด (m)
+RiversRestored/opt/MinDepth/tip=-1 = คงเดิมของเกม
+RiversRestored/opt/MaxDepth/label=ความลึกสูงสุด (m)
+RiversRestored/opt/MaxDepth/tip=-1 = คงเดิมของเกม
+RiversRestored/cat/Carve Shape=รูปทรงการขุดร่อง
+RiversRestored/opt/RiverInnerRadius/label=รัศมีในร่อง (ช่อง)
+RiversRestored/opt/RiverInnerRadius/tip=ช่องภายในระยะนี้จากแนวกลางถูกขุดลงถึงความลึกร่อง
+RiversRestored/opt/RiverOuterRadius/label=รัศมีนอกฝั่ง (ช่อง)
+RiversRestored/opt/RiverOuterRadius/tip=จุดที่ฝั่งผสมกลับสู่ภูมิประเทศเดิม
+RiversRestored/opt/RiverTrenchDepth/label=ความลึกร่อง (m)
+RiversRestored/opt/RiverTrenchDepth/tip=ร่องลึกใต้ผิวน้ำแค่ไหน
+RiversRestored/opt/RiverSmoothPasses/label=รอบปรับฝั่งเรียบ
+RiversRestored/opt/RiverSmoothPasses/tip=0 = ขุดดิบ, 4 = ค่าเริ่มต้นดี, 8 = นุ่มมาก
+RiversRestored/opt/RiverJitterAmplitude/label=แอมพลิจูดคดเคี้ยว (m)
+RiversRestored/opt/RiverJitterAmplitude/tip=0 = ตรง ยิ่งใหญ่ยิ่งคดเคี้ยว
+RiversRestored/opt/RiverJitterFrequency/label=ความถี่คดเคี้ยว
+RiversRestored/opt/RiverJitterFrequency/tip=จำนวนคลื่นต่อส่วน Voronoi
+RiversRestored/cat/Water Plane / Fishing=ระนาบน้ำ / การประมง
+RiversRestored/opt/RiverRegisterAsWaterArea/label=ลงทะเบียนเป็นพื้นที่น้ำ
+RiversRestored/opt/RiverRegisterAsWaterArea/tip=นับแม่น้ำเป็นพื้นที่น้ำ (แบบทะเลสาบ) — เปิดการตกปลาและการอยู่รอดถาวรที่มั่นคง
+RiversRestored/opt/RiverBlobRadius/label=รัศมีปั๊มดิสก์ (ช่อง)
+RiversRestored/opt/RiverBlobRadius/tip=รัศมีปั๊มดิสก์สำหรับการรวมรูปหลายเหลี่ยมพื้นที่น้ำ
+RiversRestored/opt/RiverBlobStride/label=ขั้นปั๊มดิสก์ (ช่อง)
+RiversRestored/opt/RiverBlobStride/tip=ระยะห่างระหว่างปั๊มดิสก์ตามเส้นทาง
+RiversRestored/opt/RiverFishingAreaMultiplier/label=ตัวคูณพื้นที่ประมง
+RiversRestored/opt/RiverFishingAreaMultiplier/tip=1 = ความหนาแน่นเดิมของเกม (เบาบาง), 4 = ความหนาแน่นเล่นได้
+RiversRestored/cat/Generator Gating=ประตูเงื่อนไขตัวสร้าง
+RiversRestored/opt/MarkWaterTypesAsRiverEnd/label=ทำเครื่องหมายน้ำเป็นปลายแม่น้ำ
+RiversRestored/opt/MarkWaterTypesAsRiverEnd/tip=ประตูหลัก — ถ้าไม่มี แม่น้ำจะไม่ผ่านการตรวจใด ๆ ไม่ว่าจำนวนเท่าใด
+RiversRestored/opt/ForceCoastlineTerrain/label=บังคับภูมิประเทศชายฝั่ง
+RiversRestored/opt/ForceCoastlineTerrain/tip=วินิจฉัย: บังคับชีวนิเวศชายฝั่ง (ให้มหาสมุทรเป็นปลายแม่น้ำที่รับประกัน)
+RiversRestored/cat/Diagnostics=การวินิจฉัย
+RiversRestored/opt/VerboseDiagnostics/label=วินิจฉัยแบบละเอียด
+RiversRestored/opt/VerboseDiagnostics/tip=สถานะต่อ WaterArea ตอนบันทึก จำนวน waterAreas ต่อขั้นตอนระหว่างสร้าง รกในการเล่นปกติ
+RiversRestored/cat/Preset · IdyllicValley=พรีเซ็ต · IdyllicValley
+RiversRestored/opt/InnerRadius/label=ความกว้างช่องน้ำ (ลึกเต็มที่, ช่อง)
+RiversRestored/opt/InnerRadius/tip=ช่องภายในระยะนี้จากแนวกลางถูกขุดลงถึงความลึกร่อง
+RiversRestored/opt/OuterRadius/label=ความกว้างฝั่ง (ลาดสู่พื้น, ช่อง)
+RiversRestored/opt/OuterRadius/tip=จุดที่ฝั่งผสมกลับสู่ภูมิประเทศเดิม
+RiversRestored/opt/BlobRadius/label=ความกว้างน้ำที่เห็น (ช่อง)
+RiversRestored/opt/BlobRadius/tip=รัศมีปั๊มดิสก์สำหรับการรวมรูปหลายเหลี่ยมพื้นที่น้ำ
+RiversRestored/opt/BlobStride/label=ความหนาแน่นผิวน้ำ (ขั้นสูง)
+RiversRestored/opt/BlobStride/tip=ขั้นระหว่างปั๊มดิสก์ตามเส้นทาง; 3 = ค่าเริ่มต้น สูงขึ้น = สร้างเร็วขึ้น
+RiversRestored/opt/TrenchDepth/label=ความลึกแม่น้ำ (m ใต้น้ำ)
+RiversRestored/opt/TrenchDepth/tip=ร่องลึกใต้ผิวน้ำแค่ไหน
+RiversRestored/opt/SmoothPasses/label=ความเรียบฝั่ง
+RiversRestored/opt/SmoothPasses/tip=0 = ขุดดิบ, 4 = ค่าเริ่มต้นดี, 8 = นุ่มมาก
+RiversRestored/opt/JitterAmplitude/label=ความแรงคดเคี้ยวแม่น้ำ (m)
+RiversRestored/opt/JitterAmplitude/tip=0 = ตรง ยิ่งใหญ่ยิ่งคดเคี้ยว
+RiversRestored/opt/JitterFrequency/label=ความถี่คดเคี้ยวแม่น้ำ
+RiversRestored/opt/JitterFrequency/tip=จำนวนคลื่นต่อส่วน Voronoi
+RiversRestored/opt/WaterMultiplier/label=ตัวคูณปริมาณน้ำ
+RiversRestored/opt/WaterMultiplier/tip=ขยายค่าน้ำของซีด 1.0 = เดิมของเกม <1 = แห้งกว่า ทะเลสาบเล็กลง >1 = ชื้นกว่า มีผลกับตัวอย่างและเกมจริง ค่าเริ่มต้น: IdyllicValley 0.75, LowlandLakes 0.7, AlpineValleys 0.85, อื่น ๆ 1.0
+RiversRestored/opt/FishingAreaMultiplier/label=บูสต์ผลิตภาพประมงแม่น้ำ
+RiversRestored/opt/FishingAreaMultiplier/tip=1 = เดิมของเกม (เบาบาง), 4 = ความหนาแน่นเล่นได้, 8+ = อุดมสมบูรณ์
+RiversRestored/cat/Preset · LowlandLakes=พรีเซ็ต · LowlandLakes
+RiversRestored/cat/Preset · AridHighlands=พรีเซ็ต · AridHighlands
+RiversRestored/cat/Preset · Plains=พรีเซ็ต · Plains
+RiversRestored/cat/Preset · AlpineValleys=พรีเซ็ต · AlpineValleys
+RiversRestored/cat/Other settings=การตั้งค่าอื่น ๆ
+RiversRestored/opt/RiversDontBlockWildlife/label=แม่น้ำไม่ขวางการเกิดสัตว์ป่า
+RiversRestored/opt/RiversDontBlockWildlife/tip=เมื่อเปิด กวางและสัตว์ป่าอื่นเกิดอีกฝั่งแม่น้ำได้ แทนถูกขวางเพราะพื้นที่ไม่มีทางบกเข้าเมือง แก้ 'ไม่มีกวางข้ามแม่น้ำ' บนแผนที่ใหม่ บนเซฟเดิมยังเพาะภูมิภาคที่ถูกตัดขาดใหม่ตอนโหลดด้วย มีผลเฉพาะการเกิดสัตว์ป่า — การดักของนายพรานและการเดินของชาวบ้านไม่เปลี่ยน ปิด = พฤติกรรมเดิมของเกม (แม่น้ำขวางสัตว์ป่าข้ามฟาก)
+RiversRestored/opt/RiverFishPerCell/label=ปลาแม่น้ำต่อช่องน้ำ
+RiversRestored/opt/RiverFishPerCell/tip=กำหนดขนาดกลุ่มปลาพื้นฐานของแม่น้ำตามขนาดจริง (จำนวนช่องน้ำเต็ม) แทนเส้นโค้งพื้นที่ของ FF ที่ตัน — แม่น้ำใหญ่ข้ามแผนที่จึงถือปลาตามสัดส่วนมากกว่าโดยไม่ต้องจูนเอง 1.0 = ~10-14k ตัวสำหรับแม่น้ำใหญ่ตัดแผนที่ (แนะนำ) เพิ่ม = แม่น้ำอุดมขึ้น ลด = ผอมลง 0 = ปิด (ใช้เส้นโค้งเดิมของเกม) ตัวคูณบูสต์ผลิตภาพประมงแม่น้ำยังคูณทับฐานนี้
+RiversRestored/opt/ScaleLakeFish/label=ปรับขนาดปลาทะเลสาบ/บ่อตามพื้นที่ด้วย
+RiversRestored/opt/ScaleLakeFish/tip=ใช้การกำหนด 'ปลาต่อช่องน้ำ' แบบเดียวกัน (ด้านบน) กับทะเลสาบและบ่อ ไม่ใช่แค่แม่น้ำ — ทะเลสาบใหญ่ถือปลาตามสัดส่วนมากกว่าบ่อเล็ก แทนเส้นโค้งของ FF ที่ตันแหล่งน้ำใหญ่ บูสต์อย่างเดียว: แหล่งน้ำไม่เคยมีปลาน้อยกว่าเดิมของเกม (ตัวคูณผลิตภาพแม่น้ำไม่ใช้กับทะเลสาบ) เปิดโดยค่าเริ่มต้น ปิดเพื่อคงจำนวนปลาทะเลสาบ/บ่อแบบเดิมของเกม
+RiversRestored/cat/Coastal Maps=แผนที่ชายฝั่ง
+RiversRestored/opt/CoastalMapsEnabled/label=เปิดใช้แผนที่ชายฝั่ง
+RiversRestored/opt/CoastalMapsEnabled/tip=เมื่อเปิด (ค่าเริ่มต้น) ทุกแผนที่ใหม่มีขอบชายฝั่งหนึ่งด้าน: ภูเขาขอบด้านนั้นถูกถอดและภูมิประเทศตรงนั้นถูกลดต่ำกว่าระนาบน้ำ เกมจึงจำแนกเป็นมหาสมุทร พร้อมน้ำทะเลของเกมเอง ชายหาดทราย และเสียงแวดล้อมมหาสมุทร แผนที่ชายฝั่งคงชายฝั่งข้ามการโหลดผ่านไฟล์ .coast เล็ก ๆ ข้างเซฟ เซฟที่ทำโดยไม่มีชายฝั่งไม่เคยถูกเปลี่ยน ทำงานแม้ปิดแม่น้ำ ต้องรีสตาร์ทเพื่อเปลี่ยน
+RiversRestored/opt/CoastEdge/label=ขอบที่จะเป็นชายฝั่ง
+RiversRestored/opt/CoastEdge/tip=ขอบแผนที่ด้านใดเป็นชายฝั่ง สุ่ม - เลือกจากซีดแผนที่ (ซีดเดียวกัน ขอบเดียวกัน) ตะวันตก / ตะวันออก / ใต้ / เหนือ - บังคับขอบ ทิศตรงกับแผนที่ในเกม (เหนือขึ้น ตะวันออกขวา)
+RiversRestored/opt/CoastlineDistance/label=ระยะแนวชายฝั่ง (m)
+RiversRestored/opt/CoastlineDistance/tip=แนวชายฝั่งอยู่ในจากขอบแผนที่ความสูงแค่ไหน เป็นหน่วยโลก พื้นที่เล่นเริ่มที่ 150 จากขอบและกล้องหนีบที่ ~205 จากขอบ ค่าใกล้ 200 จึงคงทะเลไว้ที่ขอบแผนที่ที่เห็น ค่า 300 (ค่าเริ่มต้น) นำทะเลที่ใช้ประโยชน์ได้เข้ามาเล่น
+RiversRestored/opt/CoastBeachWidth/label=ความกว้างหาด (m)
+RiversRestored/opt/CoastBeachWidth/tip=ความกว้างทางลาดจากแนวชายฝั่งขึ้นสู่ภูมิประเทศธรรมชาติ เป็นหน่วยโลก กว้างขึ้น = หาดลาดชันน้อย แคบลง = ฝั่งชันขึ้น
+RiversRestored/opt/CoastShelfWidth/label=ความกว้างไหล่ทวีป (m)
+RiversRestored/opt/CoastShelfWidth/tip=ระยะจากแนวชายฝั่งออกไปถึงความลึกเต็ม เป็นหน่วยโลก พื้นทะเลลาดลงตามระยะนี้ แล้วราบต่อถึงขอบแผนที่
+RiversRestored/opt/CoastSeabedDepth/label=ตัวประกอบความลึกพื้นทะเล
+RiversRestored/opt/CoastSeabedDepth/tip=พื้นทะเลเปิดลึกใต้ระนาบน้ำแค่ไหน เป็นสัดส่วนของความสูงระนาบน้ำเหนือพื้นภูมิประเทศ 0.1 = พื้นตื้น 0.5 = ค่าเริ่มต้น 1.0 = ลึกสุดตามเส้นโค้งความลึกน้ำของเกม (เส้นโค้งปรับพื้นทะเลสุดท้ายที่ Stage 50)
+RiversRestored/opt/CoastJitterAmplitude/label=แอมพลิจูดแนวชายฝั่งสุ่ม (m)
+RiversRestored/opt/CoastJitterAmplitude/tip=แนวชายฝั่งคดเข้าคดออกตามแนวชายฝั่งแค่ไหน เป็นหน่วยโลก 0 = ชายฝั่งตรง; 90 (ค่าเริ่มต้น) ให้อ่าวและแหลมธรรมชาติ ซีดจากซีดแผนที่
+RiversRestored/opt/CoastJitterWavelength/label=ความยาวคลื่นแนวชายฝั่งสุ่ม (m)
+RiversRestored/opt/CoastJitterWavelength/tip=ระยะตามแนวชายฝั่งระหว่างอ่าวหลัก เป็นหน่วยโลก เล็กลง = ชายฝั่งวุ่นขึ้น ไม่มีผลเมื่อแอมพลิจูดเป็น 0
+RiversRestored/opt/CoastRiversToSea/label=แม่น้ำระบายสู่ทะเล
+RiversRestored/opt/CoastRiversToSea/tip=จำนวนแม่น้ำที่บังคับให้จบลงทะเลบนแผนที่ชายฝั่ง 0 = ปล่อยเป้าแม่น้ำเดิม แม่น้ำที่ถูกบังคับเริ่มที่ขอบบกเหมือนแม่น้ำทั่วไป มุ่งสู่ชายฝั่ง และหยุดที่ช่องทะเลช่องแรก เส้นทางเดินที่จะจบที่ทะเลสาบหรือบ่อจะถูกปฏิเสธและลองใหม่ หลัง 300 ครั้งที่เหลือวางแบบเดิมของเกม
+RiversRestored/opt/CoastOceanThresholdOverride/label=แทนที่เกณฑ์มหาสมุทร
+RiversRestored/opt/CoastOceanThresholdOverride/tip=เกมส่งน้ำชนิดมหาสมุทรมาด้วย shorelinePoints = 900000 ซึ่งเป็นสิ่งที่ขวางไม่ให้เกมเดิมจำแนกมหาสมุทรได้เลย เมื่อเปิด (ค่าเริ่มต้น) เกณฑ์มหาสมุทรทั้งสองจะลดเหลือครึ่งของความละเอียดแผนที่ความสูงตอนสร้าง ชายฝั่งเต็มขอบจึงผ่านเกณฑ์ ทะเลสาบไม่มีวันผ่านเกณฑ์เพราะไม่แตะช่องขอบแผนที่พอ ปิดเฉพาะเพื่อดูการจำแนกเดิมของเกม (ชายฝั่งจะกลายเป็นทะเลสาบ)
+RiversRestored/cat/Map Edge=ขอบแผนที่
+RiversRestored/opt/BorderRingScale/label=สเกลวงภูเขาขอบ
+RiversRestored/opt/BorderRingScale/tip=ขยายขนาดและความสูงของวงภูเขาที่เกมประทับรอบขอบแผนที่ 1 = วงเดิมของเกม, 0.5 (ค่าเริ่มต้น) = เนินขอบครึ่งขนาดครึ่งสูงที่ไม่ล้นเข้าพื้นที่สร้างได้, 0 = ไม่มีวงเลย (ภูมิประเทศจบที่แถบนอกขอบเขต) เฉพาะแผนที่ใหม่ แผนที่คงวงที่สร้างมาด้วย
+RiversRestored/opt/PlayableInset/label=ขอบในเล่นได้ (m)
+RiversRestored/opt/PlayableInset/tip=โลกที่สร้างและเดินได้เริ่มจากขอบภูมิประเทศกี่เมตร เดิมของเกมคือ 150 m ทุกขอบ ซึ่งกินราวหนึ่งในสี่ของแผนที่เล็ก ค่า 50 m (ค่าเริ่มต้น) คืนดินนั้นและให้กล้องเดินทางใกล้ขอบได้ บันทึกต่อเซฟ โหลดใหม่จึงสร้างตารางเดิม เฉพาะแผนที่ใหม่
+
+# ── SovereignBoons ──
+SovereignBoons/meta/name=Sovereign Boons
+SovereignBoons/meta/desc=ชุดพลังพิเศษ: ฟีเจอร์คัดสรรจากม็อดชุมชนมาทำให้ถิ่นฐานแข็งแกร่งขึ้น ทุกโบนัสปิดอยู่โดยค่าเริ่มต้น รวมโดยให้เครดิตผู้ทำม็อดชุมชนต้นฉบับ — ดูตารางที่มาใน README
+SovereignBoons/cat/Economy=เศรษฐกิจ
+SovereignBoons/opt/EnableCrownsBounty/label=โบนัสคลังหลวง
+SovereignBoons/opt/EnableCrownsBounty/tip=คูณทองจากเหตุการณ์เก็บภาษี ตามชื่อเลย — การขาย/คืนเงิน/รางวัลเหตุการณ์ไม่แตะต้อง ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/CrownsBountyTaxMultiplier/label=ตัวคูณภาษี
+SovereignBoons/opt/CrownsBountyTaxMultiplier/tip=ตัวคูณที่ใช้กับทองจากเหตุการณ์ภาษีแต่ละครั้ง เดิมของเกม = 1.0 ค่าเริ่มต้น: 2.0
+SovereignBoons/opt/EnableWealthyCaravans/label=คาราวานร่ำรวย
+SovereignBoons/opt/EnableWealthyCaravans/tip=พ่อค้าเร่รวยขึ้น + เพดานสต็อกสถานีการค้าสูงขึ้น ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/WealthyCaravansGoldMul/label=ตัวคูณทอง
+SovereignBoons/opt/WealthyCaravansGoldMul/tip=ตัวคูณกองทองของพ่อค้า เดิมของเกม = 1.0 ค่าเริ่มต้น: 2.0
+SovereignBoons/opt/WealthyCaravansGoodsMul/label=ตัวคูณของค้า
+SovereignBoons/opt/WealthyCaravansGoodsMul/tip=ตัวคูณจำนวนของของพ่อค้า เดิมของเกม = 1.0 ค่าเริ่มต้น: 2.0
+SovereignBoons/opt/WealthyCaravansBuyAnything/label=ซื้อทุกอย่าง
+SovereignBoons/opt/WealthyCaravansBuyAnything/tip=พ่อค้าซื้อไอเทมใดก็ได้ในรายการของ หรือที่มีในคลังอยู่แล้ว ค่าเริ่มต้น: เปิด
+SovereignBoons/opt/WealthyCaravansMaxStock/label=สต็อกสูงสุดสถานีการค้า
+SovereignBoons/opt/WealthyCaravansMaxStock/tip=แทนที่ TradeManager.maxTradingPostStockCount เดิมของเกม = 100 ค่าเริ่มต้น: 1000
+SovereignBoons/opt/EnableMerchantsGambit/label=กลยุทธ์พ่อค้า
+SovereignBoons/opt/EnableMerchantsGambit/tip=กดปุ่มลัดสแกนพ่อค้าที่มาเยือนหาการเก็งกำไรซื้อถูกขายแพง และรันบันไดทั้งหมดในครั้งเดียว เริ่มในโหมดทดลองรายงาน (Dry Run รายงานอย่างเดียว) ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/MerchantsGambitDryRun/label=ทดลองรายงาน (รายงานอย่างเดียว)
+SovereignBoons/opt/MerchantsGambitDryRun/tip=รายงานกำไรคาดการณ์ผ่านโทสต์ + บันทึก โดยไม่ย้ายของ/ทอง ตรวจตัวเลขแล้วปิดตัวเลือกนี้เพื่อเปิดใช้การทำรายการคลิกเดียว ค่าเริ่มต้น: เปิด
+SovereignBoons/opt/MerchantsGambitScanKey/label=ปุ่มลัด
+SovereignBoons/opt/MerchantsGambitScanKey/tip=KeyCode หรือชุดปุ่ม — Ctrl+B, F6, Alt+Shift+M (ตัวปรับแต่ง: Ctrl/Alt/Shift) ค่าเริ่มต้น: Ctrl+B
+SovereignBoons/opt/MerchantsGambitMinProfit/label=กำไรขั้นต่ำต่อหน่วย
+SovereignBoons/opt/MerchantsGambitMinProfit/tip=ข้ามการเก็งกำไรที่กำไรทองต่อหน่วยต่ำกว่านี้ ค่าเริ่มต้น: 1
+SovereignBoons/opt/MerchantsGambitMaxCycles/label=รอบสูงสุด
+SovereignBoons/opt/MerchantsGambitMaxCycles/tip=เพดานความปลอดภัยของขั้นซื้อ/ขายต่อครั้ง ค่าเริ่มต้น: 500
+SovereignBoons/cat/Workforce=แรงงาน
+SovereignBoons/opt/EnableSwiftFeet/label=เท้าว่องไว
+SovereignBoons/opt/EnableSwiftFeet/tip=ชาวบ้านเร็วขึ้น + เกวียนขนส่งแกร่งขึ้น ใช้กับตัวละคร/เกวียนที่เกิดหลังเปิดใช้ โหลดเซฟใหม่เพื่อรีเฟรชของเดิม ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/SwiftFeetShoeBonus/label=โบนัสรองเท้าชาวบ้าน
+SovereignBoons/opt/SwiftFeetShoeBonus/tip=แทนที่ Character._shoeBonusBase มีผลกับโจรด้วย เดิมของเกม = 0.15 ค่าเริ่มต้น: 0.30
+SovereignBoons/opt/SwiftFeetWagonSpeed/label=ความเร็วเคลื่อนเกวียน
+SovereignBoons/opt/SwiftFeetWagonSpeed/tip=แทนที่ TransportWagon._movementSpeed เดิมของเกม ≈ 4.5 ค่าเริ่มต้น: 8.0
+SovereignBoons/opt/SwiftFeetWagonCapacity/label=ความจุบรรทุกเกวียน
+SovereignBoons/opt/SwiftFeetWagonCapacity/tip=แทนที่ TransportWagon.carryCapacity เดิมของเกม = 150 ค่าเริ่มต้น: 300
+SovereignBoons/opt/EnableEagerHands/label=มือกระตือรือร้น
+SovereignBoons/opt/EnableEagerHands/tip=ลดเกณฑ์อายุสำหรับกลุ่มแรงงาน + ช่วงรับเข้าโรงเรียน ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/EagerHandsChildAge/label=อายุตัดเข้ากลุ่มเด็ก
+SovereignBoons/opt/EagerHandsChildAge/tip=อายุขั้นต่ำที่ชาวบ้านกลายเป็นกรรมกรเด็ก เดิมของเกม = 15 ค่าเริ่มต้น: 12
+SovereignBoons/opt/EagerHandsAdolescentAge/label=อายุตัดเข้ากลุ่มวัยรุ่น
+SovereignBoons/opt/EagerHandsAdolescentAge/tip=อายุที่ชาวบ้านเลื่อนเป็นแรงงานผู้ใหญ่ เดิมของเกม = 25 ค่าเริ่มต้น: 18
+SovereignBoons/opt/EagerHandsSchoolMinAge/label=อายุเข้าโรงเรียนต่ำสุด
+SovereignBoons/opt/EagerHandsSchoolMinAge/tip=เดิมของเกม = 5 ค่าเริ่มต้น: 5
+SovereignBoons/opt/EagerHandsSchoolMaxAge/label=อายุเข้าโรงเรียนสูงสุด
+SovereignBoons/opt/EagerHandsSchoolMaxAge/tip=ตั้งต่ำมากเพื่อปิดโรงเรียนโดยพฤตินัย เดิมของเกม = 10 ค่าเริ่มต้น: 10
+SovereignBoons/opt/EnableKingsHighway/label=ทางหลวงของพระราชา
+SovereignBoons/opt/EnableKingsHighway/tip=เดินทางบนถนนเร็วขึ้น + สัตว์ดุร้ายช้าลง โบนัสถนนคำนวณใหม่เมื่อถนนเปลี่ยน/โหลดใหม่ สัตว์ช้าลงมีผลทันที ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/KingsHighwayBoostRoadSpeed/label=ดันความเร็วถนน
+SovereignBoons/opt/KingsHighwayBoostRoadSpeed/tip=คูณโบนัสความเร็วบนถนน ค่าเริ่มต้น: เปิด (เมื่อโบนัสเปิดใช้)
+SovereignBoons/opt/KingsHighwayRoadSpeedMul/label=ตัวคูณความเร็วถนน
+SovereignBoons/opt/KingsHighwayRoadSpeedMul/tip=ตัวคูณ AIGridNode.nodeSpeedBonus เดิมของเกม = 1.0 ค่าเริ่มต้น: 1.5
+SovereignBoons/opt/KingsHighwaySlowAggressiveAnimals/label=ทำให้สัตว์ดุร้ายช้าลง
+SovereignBoons/opt/KingsHighwaySlowAggressiveAnimals/tip=หมาป่า/หมี ฯลฯ เคลื่อนช้าลง — หนีพ้นง่ายขึ้น ล่าง่ายขึ้น ค่าเริ่มต้น: เปิด
+SovereignBoons/opt/KingsHighwayAggressiveAnimalMul/label=ตัวคูณความเร็วสัตว์ดุร้าย
+SovereignBoons/opt/KingsHighwayAggressiveAnimalMul/tip=เดิมของเกม = 1.0 ต่ำลง = นักล่าช้าลง ค่าเริ่มต้น: 0.85
+SovereignBoons/cat/Buildings=สิ่งก่อสร้าง
+SovereignBoons/opt/EnableSpringsVigor/label=บ่อน้ำเติมเร็ว
+SovereignBoons/opt/EnableSpringsVigor/tip=บ่อน้ำเติมน้ำเร็วขึ้น + ความจุบ่อใหญ่ขึ้น ใช้กับบ่อที่วางหลังเปิดใช้ โหลดเซฟใหม่เพื่อรีเฟรชของเดิม ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/SpringsVigorRechargeMult/label=ตัวคูณการเติมน้ำ
+SovereignBoons/opt/SpringsVigorRechargeMult/tip=ตัวคูณ Well.waterGainPerSecond (เดิมของเกม = 0.01 ต่อวินาที) ค่าเริ่มต้น: 2.0 (×2 → 0.02 ต่อวินาที)
+SovereignBoons/opt/SpringsVigorCapacityMult/label=ตัวคูณความจุ
+SovereignBoons/opt/SpringsVigorCapacityMult/tip=ตัวคูณ Well.maxWater (เดิมของเกม = 50) ค่าเริ่มต้น: 2.0 (×2 → สูงสุด 100)
+SovereignBoons/cat/Combat=การต่อสู้
+SovereignBoons/opt/EnableLevysArms/label=กองทหารอาสาฉุกเฉิน
+SovereignBoons/opt/EnableLevysArms/tip=กองทหารอาสาขับเคลื่อนด้วยปุ่มลัด ติดอาวุธชาวบ้านที่มีสิทธิ์ทุกคนพร้อมตั้งค่าต่อสู้ + บัฟค่าสถานะ ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/LevysArmsArmKey/label=ปุ่มระดมพล
+SovereignBoons/opt/LevysArmsArmKey/tip=KeyCode หรือชุดปุ่ม — Ctrl+A, F4, Alt+Shift+M (ตัวปรับแต่ง: Ctrl/Alt/Shift) ค่าเริ่มต้น: Ctrl+A
+SovereignBoons/opt/LevysArmsUnarmKey/label=ปุ่มถอนพล
+SovereignBoons/opt/LevysArmsUnarmKey/tip=KeyCode หรือชุดปุ่ม (เช่น Alt+A; ตัวปรับแต่ง Ctrl/Alt/Shift) ค่าเริ่มต้น: Alt+A
+SovereignBoons/opt/LevysArmsStatMagnitude/label=ขนาดบัฟค่าสถานะ
+SovereignBoons/opt/LevysArmsStatMagnitude/tip=ใช้กับทุกฟิลด์ค่าสถานะ Perc (พลังชีวิตสูงสุด เกราะ ดาเมจประชิด/ระยะไกล ฯลฯ) เดิมของเกม = 0 พรีเซ็ต 'ทรงพลัง' ของม็อดต้นทาง = 1000 ค่าเริ่มต้น: 100
+SovereignBoons/cat/Misc=เบ็ดเตล็ด
+SovereignBoons/opt/EnableSteadfastResolve/label=ความสำเร็จแบบไม่สนเงื่อนไข
+SovereignBoons/opt/EnableSteadfastResolve/tip=ปลดล็อกความสำเร็จแม้ตั้งค่าไม่ตรงเริ่มต้นหรือมีม็อด ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/EnableLongReach/label=ขยายขอบเขต
+SovereignBoons/opt/EnableLongReach/tip=ตัวคูณรัศมีทำงานรายสิ่งก่อสร้าง ใช้กับสิ่งก่อสร้างที่วางหลังเปิดใช้ โหลดเซฟใหม่เพื่อรีเฟรชของเดิม ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/LongReachWorkCampMul/label=รัศมีค่ายงาน ×
+SovereignBoons/opt/LongReachWorkCampMul/tip=ตัวคูณรัศมีทำงาน WorkCamp (เดิมของเกม 60) 1.0 = ไม่เปลี่ยน, 1.5 = 1.5×, 2.0 = สองเท่า ค่าเริ่มต้น: 1.0
+SovereignBoons/opt/LongReachHunterMul/label=รัศมีนายพราน ×
+SovereignBoons/opt/LongReachHunterMul/tip=ตัวคูณรัศมี HunterBuilding (เดิมของเกม 60) 1.0 = ไม่เปลี่ยน ค่าเริ่มต้น: 1.0
+SovereignBoons/opt/LongReachFishingMul/label=รัศมีประมง ×
+SovereignBoons/opt/LongReachFishingMul/tip=ตัวคูณรัศมี FishingShack (เดิมของเกม 30) 1.0 = ไม่เปลี่ยน ค่าเริ่มต้น: 1.0
+SovereignBoons/opt/LongReachArboristMul/label=รัศมีผู้ดูแลไม้ผล ×
+SovereignBoons/opt/LongReachArboristMul/tip=ตัวคูณรัศมี ArboristBuilding (เดิมของเกม 100) 1.0 = ไม่เปลี่ยน ค่าเริ่มต้น: 1.0
+SovereignBoons/opt/LongReachMarketMul/label=รัศมีตลาด ×
+SovereignBoons/opt/LongReachMarketMul/tip=ตัวคูณรัศมีวางแผนเชิงกลยุทธ์ของ Market (เดิมของเกม 50) 1.0 = ไม่เปลี่ยน ค่าเริ่มต้น: 1.0
+SovereignBoons/opt/LongReachForagerMul/label=รัศมีกระท่อมเก็บของป่า ×
+SovereignBoons/opt/LongReachForagerMul/tip=ตัวคูณรัศมีเก็บของป่าของ ForagerShack (เดิมของเกม 60) 1.0 = ไม่เปลี่ยน ค่าเริ่มต้น: 1.0
+SovereignBoons/opt/LongReachRatCatcherMul/label=รัศมีคนดักหนู ×
+SovereignBoons/opt/LongReachRatCatcherMul/tip=ตัวคูณรัศมีทำงาน RatCatcherBuilding (เดิมของเกม 60) 1.0 = ไม่เปลี่ยน ค่าเริ่มต้น: 1.0
+SovereignBoons/opt/LongReachDoghouseMul/label=รัศมีกันเฝ้าคอกสุนัข ×
+SovereignBoons/opt/LongReachDoghouseMul/tip=ตัวคูณรัศมีกันเฝ้าของ Doghouse (เดิมของเกม 60) — พื้นที่ป้องกันของสุนัข 1.0 = ไม่เปลี่ยน ค่าเริ่มต้น: 1.0 [DLC สุนัข/แมว]
+SovereignBoons/opt/EnableCivicPride/label=ความภาคภูมิใจพลเมือง
+SovereignBoons/opt/EnableCivicPride/tip=คูณรัศมี/โบนัสความน่าอยู่ของ DecorativeBuilding ใช้กับของตกแต่งที่วางหลังเปิดใช้ โหลดเซฟใหม่เพื่อรีเฟรชของเดิม ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/CivicPrideRadiusMul/label=ตัวคูณรัศมี
+SovereignBoons/opt/CivicPrideRadiusMul/tip=ตัวคูณ Building._strategicPlanningRadius (เดิมของเกม = 50) ค่าเริ่มต้น: 1.5
+SovereignBoons/opt/CivicPrideBonusMul/label=ตัวคูณโบนัส
+SovereignBoons/opt/CivicPrideBonusMul/tip=ตัวคูณขนาด Building._strategicPlanningBonus เดิมของเกม = 1.0 ค่าเริ่มต้น: 1.5
+SovereignBoons/opt/EnableHallowedReliquary/label=หีบศักดิ์สิทธิ์
+SovereignBoons/opt/EnableHallowedReliquary/tip=ตัวคูณโบนัสจิตวิญญาณ + ปลดโบราณวัตถุจากจำนวนนักบวช ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/HallowedReliquaryBonusMul/label=ตัวคูณโบนัสจิตวิญญาณ
+SovereignBoons/opt/HallowedReliquaryBonusMul/tip=ตัวคูณ ReligionManager._spiritualityBonusPerRelic (เดิมของเกม = 50) ค่าเริ่มต้น: 1.5
+SovereignBoons/opt/HallowedReliquaryUnchainRelics/label=ปลดโบราณวัตถุจากจำนวนนักบวช
+SovereignBoons/opt/HallowedReliquaryUnchainRelics/tip=นักบวช 1 คนเปิดใช้โบราณวัตถุที่มอบหมายทั้งหมด ปิด = เดิมของเกม (จำนวนนักบวชคุมโบราณวัตถุที่ทำงาน) ค่าเริ่มต้น: เปิด
+SovereignBoons/opt/HallowedReliquaryUnlockAllRelics/label=ปลดล็อกโบราณวัตถุทั้งหมด
+SovereignBoons/opt/HallowedReliquaryUnlockAllRelics/tip=พลังพิเศษ: ปลดล็อกโบราณวัตถุทุกชิ้นในเกมตอนโหลดแผนที่ ได้มาแล้วอยู่ถาวรในเซฟ (ปิดทีหลังเพื่อหยุดกระตุ้นซ้ำ แต่ของที่ได้แล้วคงอยู่) ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/HallowedReliquaryBonusSlots/label=ช่องโบราณวัตถุโบนัส
+SovereignBoons/opt/HallowedReliquaryBonusSlots/tip=ช่องโบราณวัตถุเพิ่มให้ทุกวิหาร (เดิมของเกม = 2) 0..13 → รวม 2..15 (ตรง VC_ModifyTemple) วิดเจ็ตช่องถูกโคลนจากเทมเพลต UI เดิมและวางเป็นแถวสูงสุด 5 ช่อง ค่าเริ่มต้น: 4 (รวม 6) คลังโบราณวัตถุเดิมของเกมมี ~8 ชิ้น อะไรเกิน ~10 จึงเหลือช่องว่าง มีผลตอนโหลดเซฟครั้งถัดไป
+SovereignBoons/opt/EnableHoardedStores/label=คลังจุเยอะพิเศษ
+SovereignBoons/opt/EnableHoardedStores/tip=ตัวคูณความจุแยกตามชนิดคลัง ใช้กับสิ่งก่อสร้างคลังที่วางหลังเปิดใช้ โหลดเซฟใหม่เพื่อรีเฟรชของเดิม ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/HoardedStoresRootCellarEnable/label=ห้องเก็บของใต้ดิน — ใช้
+SovereignBoons/opt/HoardedStoresRootCellarEnable/tip=ใช้ตัวคูณความจุกับห้องเก็บของใต้ดิน ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/HoardedStoresRootCellarMul/label=ห้องเก็บของใต้ดิน — ตัวคูณ
+SovereignBoons/opt/HoardedStoresRootCellarMul/tip=ตัวคูณความจุสำหรับห้องเก็บของใต้ดิน ค่าเริ่มต้น: 2.0
+SovereignBoons/opt/HoardedStoresGranaryEnable/label=ยุ้งฉาง — ใช้
+SovereignBoons/opt/HoardedStoresGranaryEnable/tip=ใช้ตัวคูณความจุกับยุ้งฉาง ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/HoardedStoresGranaryMul/label=ยุ้งฉาง — ตัวคูณ
+SovereignBoons/opt/HoardedStoresGranaryMul/tip=ตัวคูณความจุสำหรับยุ้งฉาง ค่าเริ่มต้น: 2.0
+SovereignBoons/opt/HoardedStoresStorehouseEnable/label=โรงเก็บของ — ใช้
+SovereignBoons/opt/HoardedStoresStorehouseEnable/tip=ใช้ตัวคูณความจุกับโรงเก็บของ ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/HoardedStoresStorehouseMul/label=โรงเก็บของ — ตัวคูณ
+SovereignBoons/opt/HoardedStoresStorehouseMul/tip=ตัวคูณความจุสำหรับโรงเก็บของ ค่าเริ่มต้น: 2.0
+SovereignBoons/opt/HoardedStoresStorageDepotEnable/label=คลังเก็บของ — ใช้
+SovereignBoons/opt/HoardedStoresStorageDepotEnable/tip=ใช้ตัวคูณความจุกับคลังเก็บของ ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/HoardedStoresStorageDepotMul/label=คลังเก็บของ — ตัวคูณ
+SovereignBoons/opt/HoardedStoresStorageDepotMul/tip=ตัวคูณความจุสำหรับคลังเก็บของ ค่าเริ่มต้น: 2.0
+SovereignBoons/opt/HoardedStoresStockyardEnable/label=ลานเก็บของ — ใช้
+SovereignBoons/opt/HoardedStoresStockyardEnable/tip=ใช้ตัวคูณความจุกับลานเก็บของ ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/HoardedStoresStockyardMul/label=ลานเก็บของ — ตัวคูณ
+SovereignBoons/opt/HoardedStoresStockyardMul/tip=ตัวคูณความจุสำหรับลานเก็บของ ค่าเริ่มต้น: 2.0
+SovereignBoons/opt/HoardedStoresTreasuryEnable/label=ท้องพระคลัง — ใช้
+SovereignBoons/opt/HoardedStoresTreasuryEnable/tip=ใช้ตัวคูณความจุกับท้องพระคลัง ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/HoardedStoresTreasuryMul/label=ท้องพระคลัง — ตัวคูณ
+SovereignBoons/opt/HoardedStoresTreasuryMul/tip=ตัวคูณความจุสำหรับท้องพระคลัง ค่าเริ่มต้น: 2.0
+SovereignBoons/opt/HoardedStoresMarketEnable/label=ตลาด — ใช้
+SovereignBoons/opt/HoardedStoresMarketEnable/tip=ใช้ตัวคูณความจุกับตลาด ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/HoardedStoresMarketMul/label=ตลาด — ตัวคูณ
+SovereignBoons/opt/HoardedStoresMarketMul/tip=ตัวคูณความจุสำหรับตลาด ค่าเริ่มต้น: 2.0
+SovereignBoons/opt/EnableGreaterHalls/label=โถงใหญ่ขึ้น
+SovereignBoons/opt/EnableGreaterHalls/tip=เพิ่มคนงาน/ผู้พักอาศัยรายสิ่งก่อสร้างสำหรับชนิดสิ่งก่อสร้าง ~52 แบบ จัดกลุ่มตามปศุสัตว์ / การผลิต / แหล่งทรัพยากร / งานภาคสนาม / พลเรือน / ที่อยู่อาศัย ใช้กับสิ่งก่อสร้างที่วางหลังเปิดใช้ โหลดเซฟใหม่เพื่อรีเฟรชของเดิม ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/GreaterHalls_Barn_Addon/label=โรงวัว +คนงาน
+SovereignBoons/opt/GreaterHalls_Barn_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: ปศุสัตว์. ช่วง: 0..6. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_CatKennel_Addon/label=คอกแมว +คนงาน
+SovereignBoons/opt/GreaterHalls_CatKennel_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: ปศุสัตว์. ช่วง: 0..2. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_ChickenCoop_Addon/label=เล้าไก่ +คนงาน
+SovereignBoons/opt/GreaterHalls_ChickenCoop_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: ปศุสัตว์. ช่วง: 0..1. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_DogKennel_Addon/label=คอกสุนัข +คนงาน
+SovereignBoons/opt/GreaterHalls_DogKennel_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: ปศุสัตว์. ช่วง: 0..2. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_GoatBarn_Addon/label=โรงแพะ +คนงาน
+SovereignBoons/opt/GreaterHalls_GoatBarn_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: ปศุสัตว์. ช่วง: 0..4. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_Stable_Addon/label=คอกม้า +คนงาน
+SovereignBoons/opt/GreaterHalls_Stable_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: ปศุสัตว์. ช่วง: 0..3. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_ApothecaryShop_Addon/label=ร้านขายยา +คนงาน
+SovereignBoons/opt/GreaterHalls_ApothecaryShop_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: การผลิต. ช่วง: 0..2. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_Armory_Addon/label=โรงทำชุดเกราะ +คนงาน
+SovereignBoons/opt/GreaterHalls_Armory_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: การผลิต. ช่วง: 0..2. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_Bakery_Addon/label=โรงอบขนมปัง +คนงาน
+SovereignBoons/opt/GreaterHalls_Bakery_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: การผลิต. ช่วง: 0..2. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_BasketShop_Addon/label=ร้านจักสาน +คนงาน
+SovereignBoons/opt/GreaterHalls_BasketShop_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: การผลิต. ช่วง: 0..2. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_BlacksmithForge_Addon/label=โรงตีเหล็ก +คนงาน
+SovereignBoons/opt/GreaterHalls_BlacksmithForge_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: การผลิต. ช่วง: 0..2. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_BookBinder_Addon/label=โรงเย็บเล่มหนังสือ +คนงาน
+SovereignBoons/opt/GreaterHalls_BookBinder_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: การผลิต. ช่วง: 0..4. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_Brewery_Addon/label=โรงเบียร์ +คนงาน
+SovereignBoons/opt/GreaterHalls_Brewery_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: การผลิต. ช่วง: 0..4. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_Brickyard_Addon/label=โรงทำอิฐ +คนงาน
+SovereignBoons/opt/GreaterHalls_Brickyard_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: การผลิต. ช่วง: 0..3. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_CandleShop_Addon/label=ร้านเทียน +คนงาน
+SovereignBoons/opt/GreaterHalls_CandleShop_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: การผลิต. ช่วง: 0..3. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_CharcoalKiln_Addon/label=เตาเผาถ่าน +คนงาน
+SovereignBoons/opt/GreaterHalls_CharcoalKiln_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: การผลิต. ช่วง: 0..3. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_Cheesemaker_Addon/label=โรงทำชีส +คนงาน
+SovereignBoons/opt/GreaterHalls_Cheesemaker_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: การผลิต. ช่วง: 0..4. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_CobblerShop_Addon/label=ร้านช่างรองเท้า +คนงาน
+SovereignBoons/opt/GreaterHalls_CobblerShop_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: การผลิต. ช่วง: 0..2. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_CooperBuilding_Addon/label=โรงทำถัง +คนงาน
+SovereignBoons/opt/GreaterHalls_CooperBuilding_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: การผลิต. ช่วง: 0..2. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_FletcherBuilding_Addon/label=อาคารช่างทำธนู +คนงาน
+SovereignBoons/opt/GreaterHalls_FletcherBuilding_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: การผลิต. ช่วง: 0..2. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_Foundry_Addon/label=โรงหล่อ +คนงาน
+SovereignBoons/opt/GreaterHalls_Foundry_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: การผลิต. ช่วง: 0..3. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_FurnitureWorkshop_Addon/label=โรงทำเฟอร์นิเจอร์ +คนงาน
+SovereignBoons/opt/GreaterHalls_FurnitureWorkshop_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: การผลิต. ช่วง: 0..5. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_Glassmaker_Addon/label=โรงทำแก้ว +คนงาน
+SovereignBoons/opt/GreaterHalls_Glassmaker_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: การผลิต. ช่วง: 0..6. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_PaperMill_Addon/label=โรงทำกระดาษ +คนงาน
+SovereignBoons/opt/GreaterHalls_PaperMill_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: การผลิต. ช่วง: 0..5. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_PotterBuilding_Addon/label=อาคารช่างปั้นหม้อ +คนงาน
+SovereignBoons/opt/GreaterHalls_PotterBuilding_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: การผลิต. ช่วง: 0..4. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_PreservistBuilding_Addon/label=อาคารถนอมอาหาร +คนงาน
+SovereignBoons/opt/GreaterHalls_PreservistBuilding_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: การผลิต. ช่วง: 0..4. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_SmokeHouse_Addon/label=โรงรมควัน +คนงาน
+SovereignBoons/opt/GreaterHalls_SmokeHouse_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: การผลิต. ช่วง: 0..1. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_WeaverBuilding_Addon/label=อาคารช่างทอผ้า +คนงาน
+SovereignBoons/opt/GreaterHalls_WeaverBuilding_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: การผลิต. ช่วง: 0..4. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_Windmill_Addon/label=โรงโม่แป้ง +คนงาน
+SovereignBoons/opt/GreaterHalls_Windmill_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: การผลิต. ช่วง: 0..2. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_WoodCutterBuilding_Addon/label=โรงผ่าฟืน +คนงาน
+SovereignBoons/opt/GreaterHalls_WoodCutterBuilding_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: การผลิต. ช่วง: 0..3. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_ClayPitBuilding_Addon/label=บ่อดินเหนียว +คนงาน
+SovereignBoons/opt/GreaterHalls_ClayPitBuilding_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: แหล่งทรัพยากร. ช่วง: 0..4. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน). ครอบคลุมหลุมดินเหนียว — ทั้งแบบผิวดินและแบบลึก (ไม่จำกัด)
+SovereignBoons/opt/GreaterHalls_MineralSiteMine_Addon/label=เหมืองแร่ลึก +คนงาน
+SovereignBoons/opt/GreaterHalls_MineralSiteMine_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: แหล่งทรัพยากร. ช่วง: 0..4. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน). คลาสเดียวสำหรับเหมืองแหล่งลึกทั้งหมด: เหมืองเหล็ก ทอง และถ่านหินทุกแห่ง ทั้งผิวดินและลึก ชนิดแร่เป็นข้อมูล ไม่ใช่สิ่งก่อสร้างแยก จึงเล็งแร่ชนิดเดียวไม่ได้
+SovereignBoons/opt/GreaterHalls_SandPitBuilding_Addon/label=บ่อทราย +คนงาน
+SovereignBoons/opt/GreaterHalls_SandPitBuilding_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: แหล่งทรัพยากร. ช่วง: 0..4. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน). ครอบคลุมบ่อทราย — ทั้งแบบผิวดินและแบบลึก (ไม่จำกัด)
+SovereignBoons/opt/GreaterHalls_SawPitBuilding_Addon/label=โรงเลื่อยไม้ +คนงาน
+SovereignBoons/opt/GreaterHalls_SawPitBuilding_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: แหล่งทรัพยากร. ช่วง: 0..4. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_StonePitBuilding_Addon/label=เหมืองหิน +คนงาน
+SovereignBoons/opt/GreaterHalls_StonePitBuilding_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: แหล่งทรัพยากร. ช่วง: 0..8. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_WorkCamp_Addon/label=ค่ายงาน +คนงาน
+SovereignBoons/opt/GreaterHalls_WorkCamp_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: แหล่งทรัพยากร. ช่วง: 0..3. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_ArboristBuilding_Addon/label=อาคารผู้ดูแลไม้ผล +คนงาน
+SovereignBoons/opt/GreaterHalls_ArboristBuilding_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: งานภาคสนาม. ช่วง: 0..2. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_FishingShack_Addon/label=กระท่อมประมง +คนงาน
+SovereignBoons/opt/GreaterHalls_FishingShack_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: งานภาคสนาม. ช่วง: 0..1. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_ForagerShack_Addon/label=กระท่อมเก็บของป่า +คนงาน
+SovereignBoons/opt/GreaterHalls_ForagerShack_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: งานภาคสนาม. ช่วง: 0..1. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_HunterBuilding_Addon/label=กระท่อมนายพราน +คนงาน
+SovereignBoons/opt/GreaterHalls_HunterBuilding_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: งานภาคสนาม. ช่วง: 0..1. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_CompostYard_Addon/label=ลานปุ๋ยหมัก +คนงาน
+SovereignBoons/opt/GreaterHalls_CompostYard_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: พลเรือน. ช่วง: 0..2. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_GuardTower_Addon/label=หอคอยเฝ้าระวัง +คนงาน
+SovereignBoons/opt/GreaterHalls_GuardTower_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: พลเรือน. ช่วง: 0..2. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_GuildHall_Addon/label=หอสมาคม +คนงาน
+SovereignBoons/opt/GreaterHalls_GuildHall_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: พลเรือน. ช่วง: 0..4. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_HealersHouse_Addon/label=บ้านหมอ +คนงาน
+SovereignBoons/opt/GreaterHalls_HealersHouse_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: พลเรือน. ช่วง: 0..2. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_Library_Addon/label=ห้องสมุด +คนงาน
+SovereignBoons/opt/GreaterHalls_Library_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: พลเรือน. ช่วง: 0..1. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_MarketBuilding_Addon/label=ตลาด +คนงาน
+SovereignBoons/opt/GreaterHalls_MarketBuilding_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: พลเรือน. ช่วง: 0..2. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_Pub_Addon/label=ร้านเหล้า +คนงาน
+SovereignBoons/opt/GreaterHalls_Pub_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: พลเรือน. ช่วง: 0..2. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_School_Addon/label=โรงเรียน +คนงาน
+SovereignBoons/opt/GreaterHalls_School_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: พลเรือน. ช่วง: 0..2. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_Temple_Addon/label=วิหาร +คนงาน
+SovereignBoons/opt/GreaterHalls_Temple_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: พลเรือน. ช่วง: 0..3. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_WagonShop_Addon/label=โรงทำเกวียน +คนงาน
+SovereignBoons/opt/GreaterHalls_WagonShop_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: พลเรือน. ช่วง: 0..2. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_Shelter_Addon/label=ที่พัก +คนงาน
+SovereignBoons/opt/GreaterHalls_Shelter_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: ที่อยู่อาศัย. ช่วง: 0..4. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/GreaterHalls_TemporaryShelter_Addon/label=ที่พักชั่วคราว +คนงาน
+SovereignBoons/opt/GreaterHalls_TemporaryShelter_Addon/tip=ช่องคนงาน/ผู้พักอาศัยเพิ่มเหนือค่าสูงสุดเดิมของเกม หมวด: ที่อยู่อาศัย. ช่วง: 0..4. ค่าเริ่มต้น: 0 (ไม่เปลี่ยน)
+SovereignBoons/opt/EnableBountifulFields/label=แปลงอุดมสมบูรณ์
+SovereignBoons/opt/EnableBountifulFields/tip=จูนรายพืช + ตัวแปรการเกษตร ข้อมูลพืชถูกแก้ตอนโหลดแผนที่ — โหลดเซฟใหม่หลังเปลี่ยนค่าเพื่อให้มีผล
+SovereignBoons/opt/EnableBountifulCrops/label=พืชใหม่ 8 ชนิด
+SovereignBoons/opt/EnableBountifulCrops/tip=เพิ่มพริก (→เครื่องเทศ), ม็องก์คอมฟอร์ท (→รากสมุนไพร), กัญชง (→เส้นใย), ถั่วเหลือง (→ถั่วเปลือกแข็ง), ข้าวโพด (→ธัญพืช), วิลโลว์ม่วง (→วิลโลว์), เห็ดครีมิ (→เห็ด) และสวนสมุนไพร (→สมุนไพร คืนความอุดมสมบูรณ์) ลงตัวเลือกปลูก จูนรายพืชด้วยสไลเดอร์ด้านล่างเหมือนพืชเดิมของเกม ปลอดภัยต่อเซฟ: ปิดจะลบเฉพาะไอคอนตัวเลือก — พืชที่ปลูกในเซฟแล้วทำงานต่อ ค่าเริ่มต้น: false
+SovereignBoons/opt/BountifulFieldsLogVanilla/label=บันทึกค่าเดิมของเกม
+SovereignBoons/opt/BountifulFieldsLogVanilla/tip=ทิ้งค่า VegetableFieldsRecord เดิมของเกมของพืชทุกชนิดลง MelonLoader.log ตอนโหลดแผนที่ เปิดชั่วคราวเพื่อค้นค่าเริ่มต้นรายพืช ปิดเมื่อเสร็จ ค่าเริ่มต้น: false
+SovereignBoons/opt/BountifulFieldsLogDiseases/label=บันทึกโรคพืช
+SovereignBoons/opt/BountifulFieldsLogDiseases/tip=ทิ้งโรคพืชทุกชนิด (ชื่อ พืชเป้าหมาย การจูนติดเชื้อ/แพร่) ลง MelonLoader.log ตอนโหลดแผนที่ — ~80 บรรทัด วินิจฉัยอย่างเดียว เป็นทางเดียวที่เห็นรายการพืชเป้าหมายของโรค (อยู่ในบันเดิลทรัพยากร) ค่าเริ่มต้น: false
+SovereignBoons/opt/BountifulFieldsGridsPerFarmerMul/label=ตัวคูณกริดต่อเกษตรกร
+SovereignBoons/opt/BountifulFieldsGridsPerFarmerMul/tip=ตัวคูณ AgricultureManager._gridsPerFarmer ค่าเริ่มต้น: 1.0 (เดิมของเกม)
+SovereignBoons/opt/BountifulFieldsMaintenanceDays/label=ระยะบำรุงแปลง (วัน)
+SovereignBoons/opt/BountifulFieldsMaintenanceDays/tip=แทนที่ AgricultureManager._maintenanceLengthInDays ช่วง 45..90 จึงจะมีผล นอกช่วงถือว่าไม่เปลี่ยน ค่าเริ่มต้น: -1 (ไม่เปลี่ยน)
+SovereignBoons/opt/BountifulFields_Turnip_Apply/label=เทอร์นิป — ใช้ค่าที่ตั้ง
+SovereignBoons/opt/BountifulFields_Turnip_Apply/tip=สวิตช์หลักสำหรับการแทนที่ของ เทอร์นิป ปิด → ใช้ค่าเดิมของเกม (ปุ่มด้านล่างถูกมองข้าม) เปิด → ค่าด้านล่างถูกเขียนลงข้อมูลพืชตอนโหลดแผนที่ ค่าเริ่มต้น: false
+SovereignBoons/opt/BountifulFields_Turnip_Fertility/label=เทอร์นิป — สูญเสียความอุดมสมบูรณ์
+SovereignBoons/opt/BountifulFields_Turnip_Fertility/tip=ความอุดมสมบูรณ์ที่เสียต่อรอบปลูก ค่าติดลบ = คืนความอุดมสมบูรณ์ ช่วง: -10..10 ค่าเริ่มต้น (เดิมของเกม เทอร์นิป): 3
+SovereignBoons/opt/BountifulFields_Turnip_PlantingDays/label=เทอร์นิป — วันปลูก
+SovereignBoons/opt/BountifulFields_Turnip_PlantingDays/tip=จำนวนวันปลูกก่อนเริ่มเติบโต ต่ำลง = หมุนเวียนเร็วขึ้น ช่วง: 1..30 ค่าเริ่มต้น (เดิมของเกม เทอร์นิป): 10
+SovereignBoons/opt/BountifulFields_Turnip_MatureDays/label=เทอร์นิป — วันถึงเก็บเกี่ยว
+SovereignBoons/opt/BountifulFields_Turnip_MatureDays/tip=จำนวนวันจากปลูกถึงพร้อมเก็บเกี่ยว ต่ำลง = พืชโตเร็วขึ้น ช่วง: 10..300 ค่าเริ่มต้น (เดิมของเกม เทอร์นิป): 41
+SovereignBoons/opt/BountifulFields_Turnip_WeedLevel/label=เทอร์นิป — เพิ่มวัชพืช
+SovereignBoons/opt/BountifulFields_Turnip_WeedLevel/tip=เปอร์เซ็นต์ระดับวัชพืชที่เพิ่มแต่ละรอบปลูก/เก็บเกี่ยว (`weedLevel += value / 100`) ค่าติดลบ = พืชกำจัดวัชพืช (พืชเดิมส่วนใหญ่ทำ) ต่ำลง = วัชพืชน้อยลง ช่วง: -20..10 ค่าเริ่มต้น (เดิมของเกม เทอร์นิป): -5.0
+SovereignBoons/opt/BountifulFields_Turnip_FrostDiePct/label=เทอร์นิป — ตายเพราะน้ำค้างแข็ง %
+SovereignBoons/opt/BountifulFields_Turnip_FrostDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์น้ำค้างแข็ง 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม เทอร์นิป): 0
+SovereignBoons/opt/BountifulFields_Turnip_HeatDiePct/label=เทอร์นิป — ตายเพราะคลื่นร้อน %
+SovereignBoons/opt/BountifulFields_Turnip_HeatDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์คลื่นร้อน 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม เทอร์นิป): 35
+SovereignBoons/opt/BountifulFields_Carrot_Apply/label=แครอท — ใช้ค่าที่ตั้ง
+SovereignBoons/opt/BountifulFields_Carrot_Apply/tip=สวิตช์หลักสำหรับการแทนที่ของ แครอท ปิด → ใช้ค่าเดิมของเกม (ปุ่มด้านล่างถูกมองข้าม) เปิด → ค่าด้านล่างถูกเขียนลงข้อมูลพืชตอนโหลดแผนที่ ค่าเริ่มต้น: false
+SovereignBoons/opt/BountifulFields_Carrot_Fertility/label=แครอท — สูญเสียความอุดมสมบูรณ์
+SovereignBoons/opt/BountifulFields_Carrot_Fertility/tip=ความอุดมสมบูรณ์ที่เสียต่อรอบปลูก ค่าติดลบ = คืนความอุดมสมบูรณ์ ช่วง: -10..10 ค่าเริ่มต้น (เดิมของเกม แครอท): 3
+SovereignBoons/opt/BountifulFields_Carrot_PlantingDays/label=แครอท — วันปลูก
+SovereignBoons/opt/BountifulFields_Carrot_PlantingDays/tip=จำนวนวันปลูกก่อนเริ่มเติบโต ต่ำลง = หมุนเวียนเร็วขึ้น ช่วง: 1..30 ค่าเริ่มต้น (เดิมของเกม แครอท): 10
+SovereignBoons/opt/BountifulFields_Carrot_MatureDays/label=แครอท — วันถึงเก็บเกี่ยว
+SovereignBoons/opt/BountifulFields_Carrot_MatureDays/tip=จำนวนวันจากปลูกถึงพร้อมเก็บเกี่ยว ต่ำลง = พืชโตเร็วขึ้น ช่วง: 10..300 ค่าเริ่มต้น (เดิมของเกม แครอท): 58
+SovereignBoons/opt/BountifulFields_Carrot_WeedLevel/label=แครอท — เพิ่มวัชพืช
+SovereignBoons/opt/BountifulFields_Carrot_WeedLevel/tip=เปอร์เซ็นต์ระดับวัชพืชที่เพิ่มแต่ละรอบปลูก/เก็บเกี่ยว (`weedLevel += value / 100`) ค่าติดลบ = พืชกำจัดวัชพืช (พืชเดิมส่วนใหญ่ทำ) ต่ำลง = วัชพืชน้อยลง ช่วง: -20..10 ค่าเริ่มต้น (เดิมของเกม แครอท): 0.0
+SovereignBoons/opt/BountifulFields_Carrot_FrostDiePct/label=แครอท — ตายเพราะน้ำค้างแข็ง %
+SovereignBoons/opt/BountifulFields_Carrot_FrostDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์น้ำค้างแข็ง 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม แครอท): 0
+SovereignBoons/opt/BountifulFields_Carrot_HeatDiePct/label=แครอท — ตายเพราะคลื่นร้อน %
+SovereignBoons/opt/BountifulFields_Carrot_HeatDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์คลื่นร้อน 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม แครอท): 50
+SovereignBoons/opt/BountifulFields_Wheat_Apply/label=ข้าวสาลี — ใช้ค่าที่ตั้ง
+SovereignBoons/opt/BountifulFields_Wheat_Apply/tip=สวิตช์หลักสำหรับการแทนที่ของ ข้าวสาลี ปิด → ใช้ค่าเดิมของเกม (ปุ่มด้านล่างถูกมองข้าม) เปิด → ค่าด้านล่างถูกเขียนลงข้อมูลพืชตอนโหลดแผนที่ ค่าเริ่มต้น: false
+SovereignBoons/opt/BountifulFields_Wheat_Fertility/label=ข้าวสาลี — สูญเสียความอุดมสมบูรณ์
+SovereignBoons/opt/BountifulFields_Wheat_Fertility/tip=ความอุดมสมบูรณ์ที่เสียต่อรอบปลูก ค่าติดลบ = คืนความอุดมสมบูรณ์ ช่วง: -10..10 ค่าเริ่มต้น (เดิมของเกม ข้าวสาลี): 8
+SovereignBoons/opt/BountifulFields_Wheat_PlantingDays/label=ข้าวสาลี — วันปลูก
+SovereignBoons/opt/BountifulFields_Wheat_PlantingDays/tip=จำนวนวันปลูกก่อนเริ่มเติบโต ต่ำลง = หมุนเวียนเร็วขึ้น ช่วง: 1..30 ค่าเริ่มต้น (เดิมของเกม ข้าวสาลี): 10
+SovereignBoons/opt/BountifulFields_Wheat_MatureDays/label=ข้าวสาลี — วันถึงเก็บเกี่ยว
+SovereignBoons/opt/BountifulFields_Wheat_MatureDays/tip=จำนวนวันจากปลูกถึงพร้อมเก็บเกี่ยว ต่ำลง = พืชโตเร็วขึ้น ช่วง: 10..300 ค่าเริ่มต้น (เดิมของเกม ข้าวสาลี): 118
+SovereignBoons/opt/BountifulFields_Wheat_WeedLevel/label=ข้าวสาลี — เพิ่มวัชพืช
+SovereignBoons/opt/BountifulFields_Wheat_WeedLevel/tip=เปอร์เซ็นต์ระดับวัชพืชที่เพิ่มแต่ละรอบปลูก/เก็บเกี่ยว (`weedLevel += value / 100`) ค่าติดลบ = พืชกำจัดวัชพืช (พืชเดิมส่วนใหญ่ทำ) ต่ำลง = วัชพืชน้อยลง ช่วง: -20..10 ค่าเริ่มต้น (เดิมของเกม ข้าวสาลี): -4.0
+SovereignBoons/opt/BountifulFields_Wheat_FrostDiePct/label=ข้าวสาลี — ตายเพราะน้ำค้างแข็ง %
+SovereignBoons/opt/BountifulFields_Wheat_FrostDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์น้ำค้างแข็ง 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม ข้าวสาลี): 20
+SovereignBoons/opt/BountifulFields_Wheat_HeatDiePct/label=ข้าวสาลี — ตายเพราะคลื่นร้อน %
+SovereignBoons/opt/BountifulFields_Wheat_HeatDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์คลื่นร้อน 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม ข้าวสาลี): 0
+SovereignBoons/opt/BountifulFields_Buckwheat_Apply/label=บักวีต — ใช้ค่าที่ตั้ง
+SovereignBoons/opt/BountifulFields_Buckwheat_Apply/tip=สวิตช์หลักสำหรับการแทนที่ของ บักวีต ปิด → ใช้ค่าเดิมของเกม (ปุ่มด้านล่างถูกมองข้าม) เปิด → ค่าด้านล่างถูกเขียนลงข้อมูลพืชตอนโหลดแผนที่ ค่าเริ่มต้น: false
+SovereignBoons/opt/BountifulFields_Buckwheat_Fertility/label=บักวีต — สูญเสียความอุดมสมบูรณ์
+SovereignBoons/opt/BountifulFields_Buckwheat_Fertility/tip=ความอุดมสมบูรณ์ที่เสียต่อรอบปลูก ค่าติดลบ = คืนความอุดมสมบูรณ์ ช่วง: -10..10 ค่าเริ่มต้น (เดิมของเกม บักวีต): 1
+SovereignBoons/opt/BountifulFields_Buckwheat_PlantingDays/label=บักวีต — วันปลูก
+SovereignBoons/opt/BountifulFields_Buckwheat_PlantingDays/tip=จำนวนวันปลูกก่อนเริ่มเติบโต ต่ำลง = หมุนเวียนเร็วขึ้น ช่วง: 1..30 ค่าเริ่มต้น (เดิมของเกม บักวีต): 10
+SovereignBoons/opt/BountifulFields_Buckwheat_MatureDays/label=บักวีต — วันถึงเก็บเกี่ยว
+SovereignBoons/opt/BountifulFields_Buckwheat_MatureDays/tip=จำนวนวันจากปลูกถึงพร้อมเก็บเกี่ยว ต่ำลง = พืชโตเร็วขึ้น ช่วง: 10..300 ค่าเริ่มต้น (เดิมของเกม บักวีต): 60
+SovereignBoons/opt/BountifulFields_Buckwheat_WeedLevel/label=บักวีต — เพิ่มวัชพืช
+SovereignBoons/opt/BountifulFields_Buckwheat_WeedLevel/tip=เปอร์เซ็นต์ระดับวัชพืชที่เพิ่มแต่ละรอบปลูก/เก็บเกี่ยว (`weedLevel += value / 100`) ค่าติดลบ = พืชกำจัดวัชพืช (พืชเดิมส่วนใหญ่ทำ) ต่ำลง = วัชพืชน้อยลง ช่วง: -20..10 ค่าเริ่มต้น (เดิมของเกม บักวีต): -10.0
+SovereignBoons/opt/BountifulFields_Buckwheat_FrostDiePct/label=บักวีต — ตายเพราะน้ำค้างแข็ง %
+SovereignBoons/opt/BountifulFields_Buckwheat_FrostDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์น้ำค้างแข็ง 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม บักวีต): 80
+SovereignBoons/opt/BountifulFields_Buckwheat_HeatDiePct/label=บักวีต — ตายเพราะคลื่นร้อน %
+SovereignBoons/opt/BountifulFields_Buckwheat_HeatDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์คลื่นร้อน 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม บักวีต): 0
+SovereignBoons/opt/BountifulFields_Rye_Apply/label=ข้าวไรย์ — ใช้ค่าที่ตั้ง
+SovereignBoons/opt/BountifulFields_Rye_Apply/tip=สวิตช์หลักสำหรับการแทนที่ของ ข้าวไรย์ ปิด → ใช้ค่าเดิมของเกม (ปุ่มด้านล่างถูกมองข้าม) เปิด → ค่าด้านล่างถูกเขียนลงข้อมูลพืชตอนโหลดแผนที่ ค่าเริ่มต้น: false
+SovereignBoons/opt/BountifulFields_Rye_Fertility/label=ข้าวไรย์ — สูญเสียความอุดมสมบูรณ์
+SovereignBoons/opt/BountifulFields_Rye_Fertility/tip=ความอุดมสมบูรณ์ที่เสียต่อรอบปลูก ค่าติดลบ = คืนความอุดมสมบูรณ์ ช่วง: -10..10 ค่าเริ่มต้น (เดิมของเกม ข้าวไรย์): 6
+SovereignBoons/opt/BountifulFields_Rye_PlantingDays/label=ข้าวไรย์ — วันปลูก
+SovereignBoons/opt/BountifulFields_Rye_PlantingDays/tip=จำนวนวันปลูกก่อนเริ่มเติบโต ต่ำลง = หมุนเวียนเร็วขึ้น ช่วง: 1..30 ค่าเริ่มต้น (เดิมของเกม ข้าวไรย์): 10
+SovereignBoons/opt/BountifulFields_Rye_MatureDays/label=ข้าวไรย์ — วันถึงเก็บเกี่ยว
+SovereignBoons/opt/BountifulFields_Rye_MatureDays/tip=จำนวนวันจากปลูกถึงพร้อมเก็บเกี่ยว ต่ำลง = พืชโตเร็วขึ้น ช่วง: 10..300 ค่าเริ่มต้น (เดิมของเกม ข้าวไรย์): 118
+SovereignBoons/opt/BountifulFields_Rye_WeedLevel/label=ข้าวไรย์ — เพิ่มวัชพืช
+SovereignBoons/opt/BountifulFields_Rye_WeedLevel/tip=เปอร์เซ็นต์ระดับวัชพืชที่เพิ่มแต่ละรอบปลูก/เก็บเกี่ยว (`weedLevel += value / 100`) ค่าติดลบ = พืชกำจัดวัชพืช (พืชเดิมส่วนใหญ่ทำ) ต่ำลง = วัชพืชน้อยลง ช่วง: -20..10 ค่าเริ่มต้น (เดิมของเกม ข้าวไรย์): -6.0
+SovereignBoons/opt/BountifulFields_Rye_FrostDiePct/label=ข้าวไรย์ — ตายเพราะน้ำค้างแข็ง %
+SovereignBoons/opt/BountifulFields_Rye_FrostDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์น้ำค้างแข็ง 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม ข้าวไรย์): 0
+SovereignBoons/opt/BountifulFields_Rye_HeatDiePct/label=ข้าวไรย์ — ตายเพราะคลื่นร้อน %
+SovereignBoons/opt/BountifulFields_Rye_HeatDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์คลื่นร้อน 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม ข้าวไรย์): 0
+SovereignBoons/opt/BountifulFields_Bean_Apply/label=ถั่ว — ใช้ค่าที่ตั้ง
+SovereignBoons/opt/BountifulFields_Bean_Apply/tip=สวิตช์หลักสำหรับการแทนที่ของ ถั่ว ปิด → ใช้ค่าเดิมของเกม (ปุ่มด้านล่างถูกมองข้าม) เปิด → ค่าด้านล่างถูกเขียนลงข้อมูลพืชตอนโหลดแผนที่ ค่าเริ่มต้น: false
+SovereignBoons/opt/BountifulFields_Bean_Fertility/label=ถั่ว — สูญเสียความอุดมสมบูรณ์
+SovereignBoons/opt/BountifulFields_Bean_Fertility/tip=ความอุดมสมบูรณ์ที่เสียต่อรอบปลูก ค่าติดลบ = คืนความอุดมสมบูรณ์ ช่วง: -10..10 ค่าเริ่มต้น (เดิมของเกม ถั่ว): -1
+SovereignBoons/opt/BountifulFields_Bean_PlantingDays/label=ถั่ว — วันปลูก
+SovereignBoons/opt/BountifulFields_Bean_PlantingDays/tip=จำนวนวันปลูกก่อนเริ่มเติบโต ต่ำลง = หมุนเวียนเร็วขึ้น ช่วง: 1..30 ค่าเริ่มต้น (เดิมของเกม ถั่ว): 10
+SovereignBoons/opt/BountifulFields_Bean_MatureDays/label=ถั่ว — วันถึงเก็บเกี่ยว
+SovereignBoons/opt/BountifulFields_Bean_MatureDays/tip=จำนวนวันจากปลูกถึงพร้อมเก็บเกี่ยว ต่ำลง = พืชโตเร็วขึ้น ช่วง: 10..300 ค่าเริ่มต้น (เดิมของเกม ถั่ว): 85
+SovereignBoons/opt/BountifulFields_Bean_WeedLevel/label=ถั่ว — เพิ่มวัชพืช
+SovereignBoons/opt/BountifulFields_Bean_WeedLevel/tip=เปอร์เซ็นต์ระดับวัชพืชที่เพิ่มแต่ละรอบปลูก/เก็บเกี่ยว (`weedLevel += value / 100`) ค่าติดลบ = พืชกำจัดวัชพืช (พืชเดิมส่วนใหญ่ทำ) ต่ำลง = วัชพืชน้อยลง ช่วง: -20..10 ค่าเริ่มต้น (เดิมของเกม ถั่ว): -2.0
+SovereignBoons/opt/BountifulFields_Bean_FrostDiePct/label=ถั่ว — ตายเพราะน้ำค้างแข็ง %
+SovereignBoons/opt/BountifulFields_Bean_FrostDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์น้ำค้างแข็ง 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม ถั่ว): 80
+SovereignBoons/opt/BountifulFields_Bean_HeatDiePct/label=ถั่ว — ตายเพราะคลื่นร้อน %
+SovereignBoons/opt/BountifulFields_Bean_HeatDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์คลื่นร้อน 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม ถั่ว): 0
+SovereignBoons/opt/BountifulFields_Pea_Apply/label=ถั่วลันเตา — ใช้ค่าที่ตั้ง
+SovereignBoons/opt/BountifulFields_Pea_Apply/tip=สวิตช์หลักสำหรับการแทนที่ของ ถั่วลันเตา ปิด → ใช้ค่าเดิมของเกม (ปุ่มด้านล่างถูกมองข้าม) เปิด → ค่าด้านล่างถูกเขียนลงข้อมูลพืชตอนโหลดแผนที่ ค่าเริ่มต้น: false
+SovereignBoons/opt/BountifulFields_Pea_Fertility/label=ถั่วลันเตา — สูญเสียความอุดมสมบูรณ์
+SovereignBoons/opt/BountifulFields_Pea_Fertility/tip=ความอุดมสมบูรณ์ที่เสียต่อรอบปลูก ค่าติดลบ = คืนความอุดมสมบูรณ์ ช่วง: -10..10 ค่าเริ่มต้น (เดิมของเกม ถั่วลันเตา): -1
+SovereignBoons/opt/BountifulFields_Pea_PlantingDays/label=ถั่วลันเตา — วันปลูก
+SovereignBoons/opt/BountifulFields_Pea_PlantingDays/tip=จำนวนวันปลูกก่อนเริ่มเติบโต ต่ำลง = หมุนเวียนเร็วขึ้น ช่วง: 1..30 ค่าเริ่มต้น (เดิมของเกม ถั่วลันเตา): 10
+SovereignBoons/opt/BountifulFields_Pea_MatureDays/label=ถั่วลันเตา — วันถึงเก็บเกี่ยว
+SovereignBoons/opt/BountifulFields_Pea_MatureDays/tip=จำนวนวันจากปลูกถึงพร้อมเก็บเกี่ยว ต่ำลง = พืชโตเร็วขึ้น ช่วง: 10..300 ค่าเริ่มต้น (เดิมของเกม ถั่วลันเตา): 51
+SovereignBoons/opt/BountifulFields_Pea_WeedLevel/label=ถั่วลันเตา — เพิ่มวัชพืช
+SovereignBoons/opt/BountifulFields_Pea_WeedLevel/tip=เปอร์เซ็นต์ระดับวัชพืชที่เพิ่มแต่ละรอบปลูก/เก็บเกี่ยว (`weedLevel += value / 100`) ค่าติดลบ = พืชกำจัดวัชพืช (พืชเดิมส่วนใหญ่ทำ) ต่ำลง = วัชพืชน้อยลง ช่วง: -20..10 ค่าเริ่มต้น (เดิมของเกม ถั่วลันเตา): 0.0
+SovereignBoons/opt/BountifulFields_Pea_FrostDiePct/label=ถั่วลันเตา — ตายเพราะน้ำค้างแข็ง %
+SovereignBoons/opt/BountifulFields_Pea_FrostDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์น้ำค้างแข็ง 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม ถั่วลันเตา): 0
+SovereignBoons/opt/BountifulFields_Pea_HeatDiePct/label=ถั่วลันเตา — ตายเพราะคลื่นร้อน %
+SovereignBoons/opt/BountifulFields_Pea_HeatDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์คลื่นร้อน 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม ถั่วลันเตา): 75
+SovereignBoons/opt/BountifulFields_Cabbage_Apply/label=กะหล่ำปลี — ใช้ค่าที่ตั้ง
+SovereignBoons/opt/BountifulFields_Cabbage_Apply/tip=สวิตช์หลักสำหรับการแทนที่ของ กะหล่ำปลี ปิด → ใช้ค่าเดิมของเกม (ปุ่มด้านล่างถูกมองข้าม) เปิด → ค่าด้านล่างถูกเขียนลงข้อมูลพืชตอนโหลดแผนที่ ค่าเริ่มต้น: false
+SovereignBoons/opt/BountifulFields_Cabbage_Fertility/label=กะหล่ำปลี — สูญเสียความอุดมสมบูรณ์
+SovereignBoons/opt/BountifulFields_Cabbage_Fertility/tip=ความอุดมสมบูรณ์ที่เสียต่อรอบปลูก ค่าติดลบ = คืนความอุดมสมบูรณ์ ช่วง: -10..10 ค่าเริ่มต้น (เดิมของเกม กะหล่ำปลี): 4
+SovereignBoons/opt/BountifulFields_Cabbage_PlantingDays/label=กะหล่ำปลี — วันปลูก
+SovereignBoons/opt/BountifulFields_Cabbage_PlantingDays/tip=จำนวนวันปลูกก่อนเริ่มเติบโต ต่ำลง = หมุนเวียนเร็วขึ้น ช่วง: 1..30 ค่าเริ่มต้น (เดิมของเกม กะหล่ำปลี): 10
+SovereignBoons/opt/BountifulFields_Cabbage_MatureDays/label=กะหล่ำปลี — วันถึงเก็บเกี่ยว
+SovereignBoons/opt/BountifulFields_Cabbage_MatureDays/tip=จำนวนวันจากปลูกถึงพร้อมเก็บเกี่ยว ต่ำลง = พืชโตเร็วขึ้น ช่วง: 10..300 ค่าเริ่มต้น (เดิมของเกม กะหล่ำปลี): 85
+SovereignBoons/opt/BountifulFields_Cabbage_WeedLevel/label=กะหล่ำปลี — เพิ่มวัชพืช
+SovereignBoons/opt/BountifulFields_Cabbage_WeedLevel/tip=เปอร์เซ็นต์ระดับวัชพืชที่เพิ่มแต่ละรอบปลูก/เก็บเกี่ยว (`weedLevel += value / 100`) ค่าติดลบ = พืชกำจัดวัชพืช (พืชเดิมส่วนใหญ่ทำ) ต่ำลง = วัชพืชน้อยลง ช่วง: -20..10 ค่าเริ่มต้น (เดิมของเกม กะหล่ำปลี): -3.0
+SovereignBoons/opt/BountifulFields_Cabbage_FrostDiePct/label=กะหล่ำปลี — ตายเพราะน้ำค้างแข็ง %
+SovereignBoons/opt/BountifulFields_Cabbage_FrostDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์น้ำค้างแข็ง 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม กะหล่ำปลี): 0
+SovereignBoons/opt/BountifulFields_Cabbage_HeatDiePct/label=กะหล่ำปลี — ตายเพราะคลื่นร้อน %
+SovereignBoons/opt/BountifulFields_Cabbage_HeatDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์คลื่นร้อน 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม กะหล่ำปลี): 0
+SovereignBoons/opt/BountifulFields_Leek_Apply/label=กระเทียมต้น — ใช้ค่าที่ตั้ง
+SovereignBoons/opt/BountifulFields_Leek_Apply/tip=สวิตช์หลักสำหรับการแทนที่ของ กระเทียมต้น ปิด → ใช้ค่าเดิมของเกม (ปุ่มด้านล่างถูกมองข้าม) เปิด → ค่าด้านล่างถูกเขียนลงข้อมูลพืชตอนโหลดแผนที่ ค่าเริ่มต้น: false
+SovereignBoons/opt/BountifulFields_Leek_Fertility/label=กระเทียมต้น — สูญเสียความอุดมสมบูรณ์
+SovereignBoons/opt/BountifulFields_Leek_Fertility/tip=ความอุดมสมบูรณ์ที่เสียต่อรอบปลูก ค่าติดลบ = คืนความอุดมสมบูรณ์ ช่วง: -10..10 ค่าเริ่มต้น (เดิมของเกม กระเทียมต้น): 6
+SovereignBoons/opt/BountifulFields_Leek_PlantingDays/label=กระเทียมต้น — วันปลูก
+SovereignBoons/opt/BountifulFields_Leek_PlantingDays/tip=จำนวนวันปลูกก่อนเริ่มเติบโต ต่ำลง = หมุนเวียนเร็วขึ้น ช่วง: 1..30 ค่าเริ่มต้น (เดิมของเกม กระเทียมต้น): 10
+SovereignBoons/opt/BountifulFields_Leek_MatureDays/label=กระเทียมต้น — วันถึงเก็บเกี่ยว
+SovereignBoons/opt/BountifulFields_Leek_MatureDays/tip=จำนวนวันจากปลูกถึงพร้อมเก็บเกี่ยว ต่ำลง = พืชโตเร็วขึ้น ช่วง: 10..300 ค่าเริ่มต้น (เดิมของเกม กระเทียมต้น): 118
+SovereignBoons/opt/BountifulFields_Leek_WeedLevel/label=กระเทียมต้น — เพิ่มวัชพืช
+SovereignBoons/opt/BountifulFields_Leek_WeedLevel/tip=เปอร์เซ็นต์ระดับวัชพืชที่เพิ่มแต่ละรอบปลูก/เก็บเกี่ยว (`weedLevel += value / 100`) ค่าติดลบ = พืชกำจัดวัชพืช (พืชเดิมส่วนใหญ่ทำ) ต่ำลง = วัชพืชน้อยลง ช่วง: -20..10 ค่าเริ่มต้น (เดิมของเกม กระเทียมต้น): 0.0
+SovereignBoons/opt/BountifulFields_Leek_FrostDiePct/label=กระเทียมต้น — ตายเพราะน้ำค้างแข็ง %
+SovereignBoons/opt/BountifulFields_Leek_FrostDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์น้ำค้างแข็ง 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม กระเทียมต้น): 0
+SovereignBoons/opt/BountifulFields_Leek_HeatDiePct/label=กระเทียมต้น — ตายเพราะคลื่นร้อน %
+SovereignBoons/opt/BountifulFields_Leek_HeatDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์คลื่นร้อน 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม กระเทียมต้น): 0
+SovereignBoons/opt/BountifulFields_Flax_Apply/label=แฟลกซ์ — ใช้ค่าที่ตั้ง
+SovereignBoons/opt/BountifulFields_Flax_Apply/tip=สวิตช์หลักสำหรับการแทนที่ของ แฟลกซ์ ปิด → ใช้ค่าเดิมของเกม (ปุ่มด้านล่างถูกมองข้าม) เปิด → ค่าด้านล่างถูกเขียนลงข้อมูลพืชตอนโหลดแผนที่ ค่าเริ่มต้น: false
+SovereignBoons/opt/BountifulFields_Flax_Fertility/label=แฟลกซ์ — สูญเสียความอุดมสมบูรณ์
+SovereignBoons/opt/BountifulFields_Flax_Fertility/tip=ความอุดมสมบูรณ์ที่เสียต่อรอบปลูก ค่าติดลบ = คืนความอุดมสมบูรณ์ ช่วง: -10..10 ค่าเริ่มต้น (เดิมของเกม แฟลกซ์): 5
+SovereignBoons/opt/BountifulFields_Flax_PlantingDays/label=แฟลกซ์ — วันปลูก
+SovereignBoons/opt/BountifulFields_Flax_PlantingDays/tip=จำนวนวันปลูกก่อนเริ่มเติบโต ต่ำลง = หมุนเวียนเร็วขึ้น ช่วง: 1..30 ค่าเริ่มต้น (เดิมของเกม แฟลกซ์): 10
+SovereignBoons/opt/BountifulFields_Flax_MatureDays/label=แฟลกซ์ — วันถึงเก็บเกี่ยว
+SovereignBoons/opt/BountifulFields_Flax_MatureDays/tip=จำนวนวันจากปลูกถึงพร้อมเก็บเกี่ยว ต่ำลง = พืชโตเร็วขึ้น ช่วง: 10..300 ค่าเริ่มต้น (เดิมของเกม แฟลกซ์): 95
+SovereignBoons/opt/BountifulFields_Flax_WeedLevel/label=แฟลกซ์ — เพิ่มวัชพืช
+SovereignBoons/opt/BountifulFields_Flax_WeedLevel/tip=เปอร์เซ็นต์ระดับวัชพืชที่เพิ่มแต่ละรอบปลูก/เก็บเกี่ยว (`weedLevel += value / 100`) ค่าติดลบ = พืชกำจัดวัชพืช (พืชเดิมส่วนใหญ่ทำ) ต่ำลง = วัชพืชน้อยลง ช่วง: -20..10 ค่าเริ่มต้น (เดิมของเกม แฟลกซ์): 0.0
+SovereignBoons/opt/BountifulFields_Flax_FrostDiePct/label=แฟลกซ์ — ตายเพราะน้ำค้างแข็ง %
+SovereignBoons/opt/BountifulFields_Flax_FrostDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์น้ำค้างแข็ง 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม แฟลกซ์): 0
+SovereignBoons/opt/BountifulFields_Flax_HeatDiePct/label=แฟลกซ์ — ตายเพราะคลื่นร้อน %
+SovereignBoons/opt/BountifulFields_Flax_HeatDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์คลื่นร้อน 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม แฟลกซ์): 0
+SovereignBoons/opt/BountifulFields_Clover_Apply/label=โคลเวอร์ — ใช้ค่าที่ตั้ง
+SovereignBoons/opt/BountifulFields_Clover_Apply/tip=สวิตช์หลักสำหรับการแทนที่ของ โคลเวอร์ ปิด → ใช้ค่าเดิมของเกม (ปุ่มด้านล่างถูกมองข้าม) เปิด → ค่าด้านล่างถูกเขียนลงข้อมูลพืชตอนโหลดแผนที่ ค่าเริ่มต้น: false
+SovereignBoons/opt/BountifulFields_Clover_Fertility/label=โคลเวอร์ — สูญเสียความอุดมสมบูรณ์
+SovereignBoons/opt/BountifulFields_Clover_Fertility/tip=ความอุดมสมบูรณ์ที่เสียต่อรอบปลูก ค่าติดลบ = คืนความอุดมสมบูรณ์ ช่วง: -10..10 ค่าเริ่มต้น (เดิมของเกม โคลเวอร์): -3
+SovereignBoons/opt/BountifulFields_Clover_PlantingDays/label=โคลเวอร์ — วันปลูก
+SovereignBoons/opt/BountifulFields_Clover_PlantingDays/tip=จำนวนวันปลูกก่อนเริ่มเติบโต ต่ำลง = หมุนเวียนเร็วขึ้น ช่วง: 1..30 ค่าเริ่มต้น (เดิมของเกม โคลเวอร์): 10
+SovereignBoons/opt/BountifulFields_Clover_MatureDays/label=โคลเวอร์ — วันถึงเก็บเกี่ยว
+SovereignBoons/opt/BountifulFields_Clover_MatureDays/tip=จำนวนวันจากปลูกถึงพร้อมเก็บเกี่ยว ต่ำลง = พืชโตเร็วขึ้น ช่วง: 10..300 ค่าเริ่มต้น (เดิมของเกม โคลเวอร์): 64
+SovereignBoons/opt/BountifulFields_Clover_WeedLevel/label=โคลเวอร์ — เพิ่มวัชพืช
+SovereignBoons/opt/BountifulFields_Clover_WeedLevel/tip=เปอร์เซ็นต์ระดับวัชพืชที่เพิ่มแต่ละรอบปลูก/เก็บเกี่ยว (`weedLevel += value / 100`) ค่าติดลบ = พืชกำจัดวัชพืช (พืชเดิมส่วนใหญ่ทำ) ต่ำลง = วัชพืชน้อยลง ช่วง: -20..10 ค่าเริ่มต้น (เดิมของเกม โคลเวอร์): -8.0
+SovereignBoons/opt/BountifulFields_Clover_FrostDiePct/label=โคลเวอร์ — ตายเพราะน้ำค้างแข็ง %
+SovereignBoons/opt/BountifulFields_Clover_FrostDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์น้ำค้างแข็ง 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม โคลเวอร์): 0
+SovereignBoons/opt/BountifulFields_Clover_HeatDiePct/label=โคลเวอร์ — ตายเพราะคลื่นร้อน %
+SovereignBoons/opt/BountifulFields_Clover_HeatDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์คลื่นร้อน 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม โคลเวอร์): 0
+SovereignBoons/opt/BountifulFields_Hay_Apply/label=หญ้าแห้ง — ใช้ค่าที่ตั้ง
+SovereignBoons/opt/BountifulFields_Hay_Apply/tip=สวิตช์หลักสำหรับการแทนที่ของ หญ้าแห้ง ปิด → ใช้ค่าเดิมของเกม (ปุ่มด้านล่างถูกมองข้าม) เปิด → ค่าด้านล่างถูกเขียนลงข้อมูลพืชตอนโหลดแผนที่ ค่าเริ่มต้น: false
+SovereignBoons/opt/BountifulFields_Hay_Fertility/label=หญ้าแห้ง — สูญเสียความอุดมสมบูรณ์
+SovereignBoons/opt/BountifulFields_Hay_Fertility/tip=ความอุดมสมบูรณ์ที่เสียต่อรอบปลูก ค่าติดลบ = คืนความอุดมสมบูรณ์ ช่วง: -10..10 ค่าเริ่มต้น (เดิมของเกม หญ้าแห้ง): 1
+SovereignBoons/opt/BountifulFields_Hay_PlantingDays/label=หญ้าแห้ง — วันปลูก
+SovereignBoons/opt/BountifulFields_Hay_PlantingDays/tip=จำนวนวันปลูกก่อนเริ่มเติบโต ต่ำลง = หมุนเวียนเร็วขึ้น ช่วง: 1..30 ค่าเริ่มต้น (เดิมของเกม หญ้าแห้ง): 10
+SovereignBoons/opt/BountifulFields_Hay_MatureDays/label=หญ้าแห้ง — วันถึงเก็บเกี่ยว
+SovereignBoons/opt/BountifulFields_Hay_MatureDays/tip=จำนวนวันจากปลูกถึงพร้อมเก็บเกี่ยว ต่ำลง = พืชโตเร็วขึ้น ช่วง: 10..300 ค่าเริ่มต้น (เดิมของเกม หญ้าแห้ง): 128
+SovereignBoons/opt/BountifulFields_Hay_WeedLevel/label=หญ้าแห้ง — เพิ่มวัชพืช
+SovereignBoons/opt/BountifulFields_Hay_WeedLevel/tip=เปอร์เซ็นต์ระดับวัชพืชที่เพิ่มแต่ละรอบปลูก/เก็บเกี่ยว (`weedLevel += value / 100`) ค่าติดลบ = พืชกำจัดวัชพืช (พืชเดิมส่วนใหญ่ทำ) ต่ำลง = วัชพืชน้อยลง ช่วง: -20..10 ค่าเริ่มต้น (เดิมของเกม หญ้าแห้ง): -5.0
+SovereignBoons/opt/BountifulFields_Hay_FrostDiePct/label=หญ้าแห้ง — ตายเพราะน้ำค้างแข็ง %
+SovereignBoons/opt/BountifulFields_Hay_FrostDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์น้ำค้างแข็ง 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม หญ้าแห้ง): 0
+SovereignBoons/opt/BountifulFields_Hay_HeatDiePct/label=หญ้าแห้ง — ตายเพราะคลื่นร้อน %
+SovereignBoons/opt/BountifulFields_Hay_HeatDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์คลื่นร้อน 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม หญ้าแห้ง): 0
+SovereignBoons/opt/BountifulFields_Pepper_Apply/label=พริก — ใช้ค่าที่ตั้ง
+SovereignBoons/opt/BountifulFields_Pepper_Apply/tip=สวิตช์หลักสำหรับการแทนที่ของ พริก ปิด → ใช้ค่าเดิมของเกม (ปุ่มด้านล่างถูกมองข้าม) เปิด → ค่าด้านล่างถูกเขียนลงข้อมูลพืชตอนโหลดแผนที่ ค่าเริ่มต้น: false
+SovereignBoons/opt/BountifulFields_Pepper_Fertility/label=พริก — สูญเสียความอุดมสมบูรณ์
+SovereignBoons/opt/BountifulFields_Pepper_Fertility/tip=ความอุดมสมบูรณ์ที่เสียต่อรอบปลูก ค่าติดลบ = คืนความอุดมสมบูรณ์ ช่วง: -10..10 ค่าเริ่มต้น (เดิมของเกม พริก): 10
+SovereignBoons/opt/BountifulFields_Pepper_PlantingDays/label=พริก — วันปลูก
+SovereignBoons/opt/BountifulFields_Pepper_PlantingDays/tip=จำนวนวันปลูกก่อนเริ่มเติบโต ต่ำลง = หมุนเวียนเร็วขึ้น ช่วง: 1..30 ค่าเริ่มต้น (เดิมของเกม พริก): 10
+SovereignBoons/opt/BountifulFields_Pepper_MatureDays/label=พริก — วันถึงเก็บเกี่ยว
+SovereignBoons/opt/BountifulFields_Pepper_MatureDays/tip=จำนวนวันจากปลูกถึงพร้อมเก็บเกี่ยว ต่ำลง = พืชโตเร็วขึ้น ช่วง: 10..300 ค่าเริ่มต้น (เดิมของเกม พริก): 70
+SovereignBoons/opt/BountifulFields_Pepper_WeedLevel/label=พริก — เพิ่มวัชพืช
+SovereignBoons/opt/BountifulFields_Pepper_WeedLevel/tip=เปอร์เซ็นต์ระดับวัชพืชที่เพิ่มแต่ละรอบปลูก/เก็บเกี่ยว (`weedLevel += value / 100`) ค่าติดลบ = พืชกำจัดวัชพืช (พืชเดิมส่วนใหญ่ทำ) ต่ำลง = วัชพืชน้อยลง ช่วง: -20..10 ค่าเริ่มต้น (เดิมของเกม พริก): 1.0
+SovereignBoons/opt/BountifulFields_Pepper_FrostDiePct/label=พริก — ตายเพราะน้ำค้างแข็ง %
+SovereignBoons/opt/BountifulFields_Pepper_FrostDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์น้ำค้างแข็ง 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม พริก): 80
+SovereignBoons/opt/BountifulFields_Pepper_HeatDiePct/label=พริก — ตายเพราะคลื่นร้อน %
+SovereignBoons/opt/BountifulFields_Pepper_HeatDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์คลื่นร้อน 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม พริก): 5
+SovereignBoons/opt/BountifulFields_MonksComfort_Apply/label=ม็องก์คอมฟอร์ท — ใช้ค่าที่ตั้ง
+SovereignBoons/opt/BountifulFields_MonksComfort_Apply/tip=สวิตช์หลักสำหรับการแทนที่ของ ม็องก์คอมฟอร์ท ปิด → ใช้ค่าเดิมของเกม (ปุ่มด้านล่างถูกมองข้าม) เปิด → ค่าด้านล่างถูกเขียนลงข้อมูลพืชตอนโหลดแผนที่ ค่าเริ่มต้น: false
+SovereignBoons/opt/BountifulFields_MonksComfort_Fertility/label=ม็องก์คอมฟอร์ท — สูญเสียความอุดมสมบูรณ์
+SovereignBoons/opt/BountifulFields_MonksComfort_Fertility/tip=ความอุดมสมบูรณ์ที่เสียต่อรอบปลูก ค่าติดลบ = คืนความอุดมสมบูรณ์ ช่วง: -10..10 ค่าเริ่มต้น (เดิมของเกม ม็องก์คอมฟอร์ท): 8
+SovereignBoons/opt/BountifulFields_MonksComfort_PlantingDays/label=ม็องก์คอมฟอร์ท — วันปลูก
+SovereignBoons/opt/BountifulFields_MonksComfort_PlantingDays/tip=จำนวนวันปลูกก่อนเริ่มเติบโต ต่ำลง = หมุนเวียนเร็วขึ้น ช่วง: 1..30 ค่าเริ่มต้น (เดิมของเกม ม็องก์คอมฟอร์ท): 10
+SovereignBoons/opt/BountifulFields_MonksComfort_MatureDays/label=ม็องก์คอมฟอร์ท — วันถึงเก็บเกี่ยว
+SovereignBoons/opt/BountifulFields_MonksComfort_MatureDays/tip=จำนวนวันจากปลูกถึงพร้อมเก็บเกี่ยว ต่ำลง = พืชโตเร็วขึ้น ช่วง: 10..300 ค่าเริ่มต้น (เดิมของเกม ม็องก์คอมฟอร์ท): 65
+SovereignBoons/opt/BountifulFields_MonksComfort_WeedLevel/label=ม็องก์คอมฟอร์ท — เพิ่มวัชพืช
+SovereignBoons/opt/BountifulFields_MonksComfort_WeedLevel/tip=เปอร์เซ็นต์ระดับวัชพืชที่เพิ่มแต่ละรอบปลูก/เก็บเกี่ยว (`weedLevel += value / 100`) ค่าติดลบ = พืชกำจัดวัชพืช (พืชเดิมส่วนใหญ่ทำ) ต่ำลง = วัชพืชน้อยลง ช่วง: -20..10 ค่าเริ่มต้น (เดิมของเกม ม็องก์คอมฟอร์ท): 1.0
+SovereignBoons/opt/BountifulFields_MonksComfort_FrostDiePct/label=ม็องก์คอมฟอร์ท — ตายเพราะน้ำค้างแข็ง %
+SovereignBoons/opt/BountifulFields_MonksComfort_FrostDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์น้ำค้างแข็ง 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม ม็องก์คอมฟอร์ท): 30
+SovereignBoons/opt/BountifulFields_MonksComfort_HeatDiePct/label=ม็องก์คอมฟอร์ท — ตายเพราะคลื่นร้อน %
+SovereignBoons/opt/BountifulFields_MonksComfort_HeatDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์คลื่นร้อน 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม ม็องก์คอมฟอร์ท): 10
+SovereignBoons/opt/BountifulFields_Hemp_Apply/label=กัญชง — ใช้ค่าที่ตั้ง
+SovereignBoons/opt/BountifulFields_Hemp_Apply/tip=สวิตช์หลักสำหรับการแทนที่ของ กัญชง ปิด → ใช้ค่าเดิมของเกม (ปุ่มด้านล่างถูกมองข้าม) เปิด → ค่าด้านล่างถูกเขียนลงข้อมูลพืชตอนโหลดแผนที่ ค่าเริ่มต้น: false
+SovereignBoons/opt/BountifulFields_Hemp_Fertility/label=กัญชง — สูญเสียความอุดมสมบูรณ์
+SovereignBoons/opt/BountifulFields_Hemp_Fertility/tip=ความอุดมสมบูรณ์ที่เสียต่อรอบปลูก ค่าติดลบ = คืนความอุดมสมบูรณ์ ช่วง: -10..10 ค่าเริ่มต้น (เดิมของเกม กัญชง): 12
+SovereignBoons/opt/BountifulFields_Hemp_PlantingDays/label=กัญชง — วันปลูก
+SovereignBoons/opt/BountifulFields_Hemp_PlantingDays/tip=จำนวนวันปลูกก่อนเริ่มเติบโต ต่ำลง = หมุนเวียนเร็วขึ้น ช่วง: 1..30 ค่าเริ่มต้น (เดิมของเกม กัญชง): 10
+SovereignBoons/opt/BountifulFields_Hemp_MatureDays/label=กัญชง — วันถึงเก็บเกี่ยว
+SovereignBoons/opt/BountifulFields_Hemp_MatureDays/tip=จำนวนวันจากปลูกถึงพร้อมเก็บเกี่ยว ต่ำลง = พืชโตเร็วขึ้น ช่วง: 10..300 ค่าเริ่มต้น (เดิมของเกม กัญชง): 60
+SovereignBoons/opt/BountifulFields_Hemp_WeedLevel/label=กัญชง — เพิ่มวัชพืช
+SovereignBoons/opt/BountifulFields_Hemp_WeedLevel/tip=เปอร์เซ็นต์ระดับวัชพืชที่เพิ่มแต่ละรอบปลูก/เก็บเกี่ยว (`weedLevel += value / 100`) ค่าติดลบ = พืชกำจัดวัชพืช (พืชเดิมส่วนใหญ่ทำ) ต่ำลง = วัชพืชน้อยลง ช่วง: -20..10 ค่าเริ่มต้น (เดิมของเกม กัญชง): 1.0
+SovereignBoons/opt/BountifulFields_Hemp_FrostDiePct/label=กัญชง — ตายเพราะน้ำค้างแข็ง %
+SovereignBoons/opt/BountifulFields_Hemp_FrostDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์น้ำค้างแข็ง 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม กัญชง): 25
+SovereignBoons/opt/BountifulFields_Hemp_HeatDiePct/label=กัญชง — ตายเพราะคลื่นร้อน %
+SovereignBoons/opt/BountifulFields_Hemp_HeatDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์คลื่นร้อน 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม กัญชง): 10
+SovereignBoons/opt/BountifulFields_Soybean_Apply/label=ถั่วเหลือง — ใช้ค่าที่ตั้ง
+SovereignBoons/opt/BountifulFields_Soybean_Apply/tip=สวิตช์หลักสำหรับการแทนที่ของ ถั่วเหลือง ปิด → ใช้ค่าเดิมของเกม (ปุ่มด้านล่างถูกมองข้าม) เปิด → ค่าด้านล่างถูกเขียนลงข้อมูลพืชตอนโหลดแผนที่ ค่าเริ่มต้น: false
+SovereignBoons/opt/BountifulFields_Soybean_Fertility/label=ถั่วเหลือง — สูญเสียความอุดมสมบูรณ์
+SovereignBoons/opt/BountifulFields_Soybean_Fertility/tip=ความอุดมสมบูรณ์ที่เสียต่อรอบปลูก ค่าติดลบ = คืนความอุดมสมบูรณ์ ช่วง: -10..10 ค่าเริ่มต้น (เดิมของเกม ถั่วเหลือง): 5
+SovereignBoons/opt/BountifulFields_Soybean_PlantingDays/label=ถั่วเหลือง — วันปลูก
+SovereignBoons/opt/BountifulFields_Soybean_PlantingDays/tip=จำนวนวันปลูกก่อนเริ่มเติบโต ต่ำลง = หมุนเวียนเร็วขึ้น ช่วง: 1..30 ค่าเริ่มต้น (เดิมของเกม ถั่วเหลือง): 10
+SovereignBoons/opt/BountifulFields_Soybean_MatureDays/label=ถั่วเหลือง — วันถึงเก็บเกี่ยว
+SovereignBoons/opt/BountifulFields_Soybean_MatureDays/tip=จำนวนวันจากปลูกถึงพร้อมเก็บเกี่ยว ต่ำลง = พืชโตเร็วขึ้น ช่วง: 10..300 ค่าเริ่มต้น (เดิมของเกม ถั่วเหลือง): 70
+SovereignBoons/opt/BountifulFields_Soybean_WeedLevel/label=ถั่วเหลือง — เพิ่มวัชพืช
+SovereignBoons/opt/BountifulFields_Soybean_WeedLevel/tip=เปอร์เซ็นต์ระดับวัชพืชที่เพิ่มแต่ละรอบปลูก/เก็บเกี่ยว (`weedLevel += value / 100`) ค่าติดลบ = พืชกำจัดวัชพืช (พืชเดิมส่วนใหญ่ทำ) ต่ำลง = วัชพืชน้อยลง ช่วง: -20..10 ค่าเริ่มต้น (เดิมของเกม ถั่วเหลือง): 1.0
+SovereignBoons/opt/BountifulFields_Soybean_FrostDiePct/label=ถั่วเหลือง — ตายเพราะน้ำค้างแข็ง %
+SovereignBoons/opt/BountifulFields_Soybean_FrostDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์น้ำค้างแข็ง 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม ถั่วเหลือง): 45
+SovereignBoons/opt/BountifulFields_Soybean_HeatDiePct/label=ถั่วเหลือง — ตายเพราะคลื่นร้อน %
+SovereignBoons/opt/BountifulFields_Soybean_HeatDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์คลื่นร้อน 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม ถั่วเหลือง): 10
+SovereignBoons/opt/BountifulFields_Corn_Apply/label=ข้าวโพด — ใช้ค่าที่ตั้ง
+SovereignBoons/opt/BountifulFields_Corn_Apply/tip=สวิตช์หลักสำหรับการแทนที่ของ ข้าวโพด ปิด → ใช้ค่าเดิมของเกม (ปุ่มด้านล่างถูกมองข้าม) เปิด → ค่าด้านล่างถูกเขียนลงข้อมูลพืชตอนโหลดแผนที่ ค่าเริ่มต้น: false
+SovereignBoons/opt/BountifulFields_Corn_Fertility/label=ข้าวโพด — สูญเสียความอุดมสมบูรณ์
+SovereignBoons/opt/BountifulFields_Corn_Fertility/tip=ความอุดมสมบูรณ์ที่เสียต่อรอบปลูก ค่าติดลบ = คืนความอุดมสมบูรณ์ ช่วง: -10..10 ค่าเริ่มต้น (เดิมของเกม ข้าวโพด): 12
+SovereignBoons/opt/BountifulFields_Corn_PlantingDays/label=ข้าวโพด — วันปลูก
+SovereignBoons/opt/BountifulFields_Corn_PlantingDays/tip=จำนวนวันปลูกก่อนเริ่มเติบโต ต่ำลง = หมุนเวียนเร็วขึ้น ช่วง: 1..30 ค่าเริ่มต้น (เดิมของเกม ข้าวโพด): 10
+SovereignBoons/opt/BountifulFields_Corn_MatureDays/label=ข้าวโพด — วันถึงเก็บเกี่ยว
+SovereignBoons/opt/BountifulFields_Corn_MatureDays/tip=จำนวนวันจากปลูกถึงพร้อมเก็บเกี่ยว ต่ำลง = พืชโตเร็วขึ้น ช่วง: 10..300 ค่าเริ่มต้น (เดิมของเกม ข้าวโพด): 75
+SovereignBoons/opt/BountifulFields_Corn_WeedLevel/label=ข้าวโพด — เพิ่มวัชพืช
+SovereignBoons/opt/BountifulFields_Corn_WeedLevel/tip=เปอร์เซ็นต์ระดับวัชพืชที่เพิ่มแต่ละรอบปลูก/เก็บเกี่ยว (`weedLevel += value / 100`) ค่าติดลบ = พืชกำจัดวัชพืช (พืชเดิมส่วนใหญ่ทำ) ต่ำลง = วัชพืชน้อยลง ช่วง: -20..10 ค่าเริ่มต้น (เดิมของเกม ข้าวโพด): 1.0
+SovereignBoons/opt/BountifulFields_Corn_FrostDiePct/label=ข้าวโพด — ตายเพราะน้ำค้างแข็ง %
+SovereignBoons/opt/BountifulFields_Corn_FrostDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์น้ำค้างแข็ง 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม ข้าวโพด): 70
+SovereignBoons/opt/BountifulFields_Corn_HeatDiePct/label=ข้าวโพด — ตายเพราะคลื่นร้อน %
+SovereignBoons/opt/BountifulFields_Corn_HeatDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์คลื่นร้อน 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม ข้าวโพด): 5
+SovereignBoons/opt/BountifulFields_PurpleWillow_Apply/label=วิลโลว์ม่วง — ใช้ค่าที่ตั้ง
+SovereignBoons/opt/BountifulFields_PurpleWillow_Apply/tip=สวิตช์หลักสำหรับการแทนที่ของ วิลโลว์ม่วง ปิด → ใช้ค่าเดิมของเกม (ปุ่มด้านล่างถูกมองข้าม) เปิด → ค่าด้านล่างถูกเขียนลงข้อมูลพืชตอนโหลดแผนที่ ค่าเริ่มต้น: false
+SovereignBoons/opt/BountifulFields_PurpleWillow_Fertility/label=วิลโลว์ม่วง — สูญเสียความอุดมสมบูรณ์
+SovereignBoons/opt/BountifulFields_PurpleWillow_Fertility/tip=ความอุดมสมบูรณ์ที่เสียต่อรอบปลูก ค่าติดลบ = คืนความอุดมสมบูรณ์ ช่วง: -10..10 ค่าเริ่มต้น (เดิมของเกม วิลโลว์ม่วง): 4
+SovereignBoons/opt/BountifulFields_PurpleWillow_PlantingDays/label=วิลโลว์ม่วง — วันปลูก
+SovereignBoons/opt/BountifulFields_PurpleWillow_PlantingDays/tip=จำนวนวันปลูกก่อนเริ่มเติบโต ต่ำลง = หมุนเวียนเร็วขึ้น ช่วง: 1..30 ค่าเริ่มต้น (เดิมของเกม วิลโลว์ม่วง): 10
+SovereignBoons/opt/BountifulFields_PurpleWillow_MatureDays/label=วิลโลว์ม่วง — วันถึงเก็บเกี่ยว
+SovereignBoons/opt/BountifulFields_PurpleWillow_MatureDays/tip=จำนวนวันจากปลูกถึงพร้อมเก็บเกี่ยว ต่ำลง = พืชโตเร็วขึ้น ช่วง: 10..300 ค่าเริ่มต้น (เดิมของเกม วิลโลว์ม่วง): 80
+SovereignBoons/opt/BountifulFields_PurpleWillow_WeedLevel/label=วิลโลว์ม่วง — เพิ่มวัชพืช
+SovereignBoons/opt/BountifulFields_PurpleWillow_WeedLevel/tip=เปอร์เซ็นต์ระดับวัชพืชที่เพิ่มแต่ละรอบปลูก/เก็บเกี่ยว (`weedLevel += value / 100`) ค่าติดลบ = พืชกำจัดวัชพืช (พืชเดิมส่วนใหญ่ทำ) ต่ำลง = วัชพืชน้อยลง ช่วง: -20..10 ค่าเริ่มต้น (เดิมของเกม วิลโลว์ม่วง): 1.0
+SovereignBoons/opt/BountifulFields_PurpleWillow_FrostDiePct/label=วิลโลว์ม่วง — ตายเพราะน้ำค้างแข็ง %
+SovereignBoons/opt/BountifulFields_PurpleWillow_FrostDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์น้ำค้างแข็ง 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม วิลโลว์ม่วง): 10
+SovereignBoons/opt/BountifulFields_PurpleWillow_HeatDiePct/label=วิลโลว์ม่วง — ตายเพราะคลื่นร้อน %
+SovereignBoons/opt/BountifulFields_PurpleWillow_HeatDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์คลื่นร้อน 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม วิลโลว์ม่วง): 30
+SovereignBoons/opt/BountifulFields_Cremini_Apply/label=เห็ดครีมิ — ใช้ค่าที่ตั้ง
+SovereignBoons/opt/BountifulFields_Cremini_Apply/tip=สวิตช์หลักสำหรับการแทนที่ของ เห็ดครีมิ ปิด → ใช้ค่าเดิมของเกม (ปุ่มด้านล่างถูกมองข้าม) เปิด → ค่าด้านล่างถูกเขียนลงข้อมูลพืชตอนโหลดแผนที่ ค่าเริ่มต้น: false
+SovereignBoons/opt/BountifulFields_Cremini_Fertility/label=เห็ดครีมิ — สูญเสียความอุดมสมบูรณ์
+SovereignBoons/opt/BountifulFields_Cremini_Fertility/tip=ความอุดมสมบูรณ์ที่เสียต่อรอบปลูก ค่าติดลบ = คืนความอุดมสมบูรณ์ ช่วง: -10..10 ค่าเริ่มต้น (เดิมของเกม เห็ดครีมิ): 2
+SovereignBoons/opt/BountifulFields_Cremini_PlantingDays/label=เห็ดครีมิ — วันปลูก
+SovereignBoons/opt/BountifulFields_Cremini_PlantingDays/tip=จำนวนวันปลูกก่อนเริ่มเติบโต ต่ำลง = หมุนเวียนเร็วขึ้น ช่วง: 1..30 ค่าเริ่มต้น (เดิมของเกม เห็ดครีมิ): 10
+SovereignBoons/opt/BountifulFields_Cremini_MatureDays/label=เห็ดครีมิ — วันถึงเก็บเกี่ยว
+SovereignBoons/opt/BountifulFields_Cremini_MatureDays/tip=จำนวนวันจากปลูกถึงพร้อมเก็บเกี่ยว ต่ำลง = พืชโตเร็วขึ้น ช่วง: 10..300 ค่าเริ่มต้น (เดิมของเกม เห็ดครีมิ): 45
+SovereignBoons/opt/BountifulFields_Cremini_WeedLevel/label=เห็ดครีมิ — เพิ่มวัชพืช
+SovereignBoons/opt/BountifulFields_Cremini_WeedLevel/tip=เปอร์เซ็นต์ระดับวัชพืชที่เพิ่มแต่ละรอบปลูก/เก็บเกี่ยว (`weedLevel += value / 100`) ค่าติดลบ = พืชกำจัดวัชพืช (พืชเดิมส่วนใหญ่ทำ) ต่ำลง = วัชพืชน้อยลง ช่วง: -20..10 ค่าเริ่มต้น (เดิมของเกม เห็ดครีมิ): 1.0
+SovereignBoons/opt/BountifulFields_Cremini_FrostDiePct/label=เห็ดครีมิ — ตายเพราะน้ำค้างแข็ง %
+SovereignBoons/opt/BountifulFields_Cremini_FrostDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์น้ำค้างแข็ง 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม เห็ดครีมิ): 20
+SovereignBoons/opt/BountifulFields_Cremini_HeatDiePct/label=เห็ดครีมิ — ตายเพราะคลื่นร้อน %
+SovereignBoons/opt/BountifulFields_Cremini_HeatDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์คลื่นร้อน 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม เห็ดครีมิ): 40
+SovereignBoons/opt/BountifulFields_Herbs_Apply/label=สมุนไพร — ใช้ค่าที่ตั้ง
+SovereignBoons/opt/BountifulFields_Herbs_Apply/tip=สวิตช์หลักสำหรับการแทนที่ของ สมุนไพร ปิด → ใช้ค่าเดิมของเกม (ปุ่มด้านล่างถูกมองข้าม) เปิด → ค่าด้านล่างถูกเขียนลงข้อมูลพืชตอนโหลดแผนที่ ค่าเริ่มต้น: false
+SovereignBoons/opt/BountifulFields_Herbs_Fertility/label=สมุนไพร — สูญเสียความอุดมสมบูรณ์
+SovereignBoons/opt/BountifulFields_Herbs_Fertility/tip=ความอุดมสมบูรณ์ที่เสียต่อรอบปลูก ค่าติดลบ = คืนความอุดมสมบูรณ์ ช่วง: -10..10 ค่าเริ่มต้น (เดิมของเกม สมุนไพร): -3
+SovereignBoons/opt/BountifulFields_Herbs_PlantingDays/label=สมุนไพร — วันปลูก
+SovereignBoons/opt/BountifulFields_Herbs_PlantingDays/tip=จำนวนวันปลูกก่อนเริ่มเติบโต ต่ำลง = หมุนเวียนเร็วขึ้น ช่วง: 1..30 ค่าเริ่มต้น (เดิมของเกม สมุนไพร): 10
+SovereignBoons/opt/BountifulFields_Herbs_MatureDays/label=สมุนไพร — วันถึงเก็บเกี่ยว
+SovereignBoons/opt/BountifulFields_Herbs_MatureDays/tip=จำนวนวันจากปลูกถึงพร้อมเก็บเกี่ยว ต่ำลง = พืชโตเร็วขึ้น ช่วง: 10..300 ค่าเริ่มต้น (เดิมของเกม สมุนไพร): 60
+SovereignBoons/opt/BountifulFields_Herbs_WeedLevel/label=สมุนไพร — เพิ่มวัชพืช
+SovereignBoons/opt/BountifulFields_Herbs_WeedLevel/tip=เปอร์เซ็นต์ระดับวัชพืชที่เพิ่มแต่ละรอบปลูก/เก็บเกี่ยว (`weedLevel += value / 100`) ค่าติดลบ = พืชกำจัดวัชพืช (พืชเดิมส่วนใหญ่ทำ) ต่ำลง = วัชพืชน้อยลง ช่วง: -20..10 ค่าเริ่มต้น (เดิมของเกม สมุนไพร): -4.0
+SovereignBoons/opt/BountifulFields_Herbs_FrostDiePct/label=สมุนไพร — ตายเพราะน้ำค้างแข็ง %
+SovereignBoons/opt/BountifulFields_Herbs_FrostDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์น้ำค้างแข็ง 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม สมุนไพร): 15
+SovereignBoons/opt/BountifulFields_Herbs_HeatDiePct/label=สมุนไพร — ตายเพราะคลื่นร้อน %
+SovereignBoons/opt/BountifulFields_Herbs_HeatDiePct/tip=เปอร์เซ็นต์พืชที่ตายในเหตุการณ์คลื่นร้อน 0 = ภูมิคุ้มกัน ต่ำลง = พลังพิเศษ ช่วง: 0..100 ค่าเริ่มต้น (เดิมของเกม สมุนไพร): 15
+SovereignBoons/cat/Weather=สภาพอากาศ
+SovereignBoons/opt/EnableTemperateSkies/label=อากาศนุ่มนวล
+SovereignBoons/opt/EnableTemperateSkies/tip=ระงับเหตุการณ์อากาศสุดขั้ว การถอดพายุหิมะ/คลื่นร้อนมีผลตอนเริ่มอากาศ (โหลดใหม่) ภัยแล้ง/โอกาสสุดขั้วมีผลทันที ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/TemperateSkiesDisableBlizzard/label=ปิดพายุหิมะ
+SovereignBoons/opt/TemperateSkiesDisableBlizzard/tip=ถอดพายุหิมะออกจากรอบอากาศสุดขั้ว ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/TemperateSkiesDisableHeatwave/label=ปิดคลื่นร้อน
+SovereignBoons/opt/TemperateSkiesDisableHeatwave/tip=ถอดคลื่นร้อนออกจากรอบอากาศสุดขั้ว ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/TemperateSkiesDisableAllExtreme/label=ปิดสุดขั้วทั้งหมด
+SovereignBoons/opt/TemperateSkiesDisableAllExtreme/tip=บังคับ chanceOfExtremeWeather เป็น 0 ซ้อนกับสวิตช์รายเหตุการณ์ ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/TemperateSkiesDisableDrought/label=ปิดภัยแล้ง
+SovereignBoons/opt/TemperateSkiesDisableDrought/tip=แทนที่เส้นโค้ง WeatherProfile.chanceOfDrought เป็นศูนย์ตายตัว ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/EnableDroversMarket/label=ตลาดนัดปศุสัตว์
+SovereignBoons/opt/EnableDroversMarket/tip=ขายปศุสัตว์ของคุณ (วัว ม้า แพะ ไก่ สุนัข แมว) ให้พ่อค้าเร่ที่แวะมา หน้าต่างค้าขายนับสัตว์มีชีวิตของคุณ การขายลบพวกมันจากโรง/คอก (ฝูงเต็มสุดก่อน ไม่เอาสัตว์ที่เข้าคิวเชือด) ผ่านเส้นทางขายของเกมเอง ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/EnableRoyalCharter/label=กฎบัตรหลวง
+SovereignBoons/opt/EnableRoyalCharter/tip=ถอดขีดจำกัดการสร้างสิ่งก่อสร้างที่เกมเดิมจำกัดถิ่นฐานละหนึ่ง (หรือเพียงไม่กี่) แห่ง เช่น อนุสาวรีย์ รายการสิ่งก่อสร้างที่ปลดเพดานจะถูกเขียนลง Latest.log ของ MelonLoader ตอนโหลดแผนที่ โหลดเซฟใหม่หลังเปลี่ยน ค่าเริ่มต้น: ปิด
+SovereignBoons/opt/RoyalCharterUnlockMonumentDecor/label=ปลดล็อกของตกแต่งอนุสาวรีย์
+SovereignBoons/opt/RoyalCharterUnlockMonumentDecor/tip=สร้างของตกแต่งฟุ่มเฟือยได้โดยไม่ต้องสร้างอนุสาวรีย์เสร็จก่อน เงื่อนไขอื่นเช่นเทคโนโลยี ยังต้องผ่าน รายการที่ปลดล็อกแสดงใน Latest.log ตอนโหลดแผนที่ ค่าเริ่มต้น: เปิด
+
+# ── TendedWilds ──
+TendedWilds/meta/name=Tended Wilds
+TendedWilds/meta/desc=ยกเครื่องกระท่อมเก็บของป่า: เพาะปลูกได้ตลอดปี ปลูกพืชป่า ลำดับความสำคัญ 1-9 ย้ายทรัพยากรของป่า
+TendedWilds/cat/Master=หลัก
+TendedWilds/opt/ModEnabled/label=เปิดใช้งานม็อด
+TendedWilds/opt/ModEnabled/tip=ปิดเพื่อกลับไปใช้กระท่อมเก็บของป่าแบบเดิมของเกม
+TendedWilds/opt/RelocationEnabled/label=เปิดใช้การย้ายที่ตั้ง
+TendedWilds/opt/RelocationEnabled/tip=สวิตช์หลักสำหรับย้ายทรัพยากรของป่า
+TendedWilds/cat/Relocate by Type=ย้ายตามชนิด
+TendedWilds/opt/RelocateHerbs/label=สมุนไพร
+TendedWilds/opt/RelocateHerbs/tip=อนุญาตให้ย้ายแปลงสมุนไพร
+TendedWilds/opt/RelocateMushrooms/label=เห็ด
+TendedWilds/opt/RelocateMushrooms/tip=อนุญาตให้ย้ายกอเห็ด
+TendedWilds/opt/RelocateGreens/label=ผักใบเขียว
+TendedWilds/opt/RelocateGreens/tip=อนุญาตให้ย้ายแปลงผักใบเขียว
+TendedWilds/opt/RelocateRoots/label=พืชหัว
+TendedWilds/opt/RelocateRoots/tip=อนุญาตให้ย้ายแหล่งพืชหัว
+TendedWilds/opt/RelocateNuts/label=เฮเซลนัท
+TendedWilds/opt/RelocateNuts/tip=อนุญาตให้ย้ายพุ่มเฮเซลนัท
+TendedWilds/opt/RelocateWillow/label=วิลโลว์
+TendedWilds/opt/RelocateWillow/tip=อนุญาตให้ย้ายพุ่มวิลโลว์
+TendedWilds/opt/RelocateBerries/label=พุ่มผลเบอร์รี
+TendedWilds/opt/RelocateBerries/tip=ฮอว์ธอร์น, ซูแมค
+TendedWilds/cat/Cost=ค่าใช้จ่าย
+TendedWilds/opt/GoldCostToRelocate/label=ค่าทองต่อครั้งที่ย้าย
+TendedWilds/opt/GoldCostToRelocate/tip=0 = ฟรี ใช้แค่แรงงาน
+TendedWilds/cat/Foraging=การเก็บของป่า
+TendedWilds/opt/ExemptForagingBuildings/label=ยกเว้นบ่อน้ำ/กระท่อมนายพรานไม่ให้โดนปรับผลผลิตป่า
+TendedWilds/opt/ExemptForagingBuildings/tip=บ่อน้ำและกระท่อมนายพรานจะไม่ลดผลผลิตทรัพยากรของป่าใกล้เคียง (กระท่อมเก็บของป่าเกมเดิมยกเว้นอยู่แล้ว)
+TendedWilds/cat/Greenhouse=โรงเรือนกระจก
+TendedWilds/opt/CultivateAnywhere/label=โรงเรือนกระจกปลูกได้ทุกอย่าง
+TendedWilds/opt/CultivateAnywhere/tip=เพาะปลูกทรัพยากรของป่าทุกชนิดได้ทุกแผนที่ แม้ชนิดที่ไม่ขึ้นเองตามธรรมชาติที่นั่น (เช่น รากสมุนไพรบนแผนที่อัลไพน์)
+
+# ── TheDockmastersDingyBoathouse ──
+TheDockmastersDingyBoathouse/meta/name=The Dockmaster's Dingy Boathouse
+TheDockmastersDingyBoathouse/meta/desc=เปิดใช้การตกปลาด้วยเรือของ Farthest Frontier อีกครั้ง — เรือเล็กและอาคารเก็บเรือของหัวหน้าท่าเรือ
+TheDockmastersDingyBoathouse/cat/Master=หลัก
+TheDockmastersDingyBoathouse/opt/ModEnabled/label=เปิดใช้งานม็อด
+TheDockmastersDingyBoathouse/opt/ModEnabled/tip=ปิดเพื่อกลับไปใช้พฤติกรรมเดิมของเกม
+TheDockmastersDingyBoathouse/cat/Boat=เรือ
+TheDockmastersDingyBoathouse/opt/BoatScale/label=ขนาดเรือเล็ก
+TheDockmastersDingyBoathouse/opt/BoatScale/tip=ขนาดที่แสดงของเรือ 1 = ขนาดโมเดลต้นฉบับ
+TheDockmastersDingyBoathouse/cat/Boathouse=อาคารเก็บเรือ
+TheDockmastersDingyBoathouse/opt/DockGridWidth/label=ความกว้างพื้นที่ฐาน (ช่อง)
+TheDockmastersDingyBoathouse/opt/DockGridWidth/tip=พื้นที่ฐานคลุมเฉพาะตัวอาคาร ส่วนสะพานท่าเรือยื่นเหนือน้ำ วางตำแหน่งใหม่หลังเปลี่ยนค่า
+TheDockmastersDingyBoathouse/opt/DockGridDepth/label=ความลึกพื้นที่ฐาน (ช่อง)
+TheDockmastersDingyBoathouse/opt/DockGridDepth/tip=จุดยึดอยู่ด้านฝั่งของโมเดล วางตำแหน่งใหม่หลังเปลี่ยนค่า
+TheDockmastersDingyBoathouse/opt/LanternFlicker/label=แสงตะเกียงกะพริบ
+TheDockmastersDingyBoathouse/opt/LanternFlicker/tip=เปลวไฟตะเกียงกะพริบแบบเปลวเทียน ปิด = แสงนิ่ง
+TheDockmastersDingyBoathouse/opt/PostDepth/label=ความลึกเสาในน้ำ
+TheDockmastersDingyBoathouse/opt/PostDepth/tip=โครงสร้างจมน้ำลึกแค่ไหน 0 = แนวน้ำตามที่ออกแบบ มีผลทันที
+TheDockmastersDingyBoathouse/cat/Hotkeys=ปุ่มลัด
+TheDockmastersDingyBoathouse/opt/Key_PlaceBoathouse/label=วางอาคารเก็บเรือ
+TheDockmastersDingyBoathouse/opt/Key_PlaceBoathouse/tip=ลงทะเบียน + เข้าโหมดวางตำแหน่งอาคารเก็บเรือ
+TheDockmastersDingyBoathouse/opt/Key_TestBoat/label=เรียกเรือเล็ก / แล่นเรือเล็ก
+TheDockmastersDingyBoathouse/opt/Key_TestBoat/tip=เล็งที่น้ำ: กดครั้งแรกวางเรือเล็กของคุณ กดครั้งถัดไปแล่นไปที่นั่น
+TheDockmastersDingyBoathouse/opt/Key_RemoveBoat/label=เก็บเรือเล็ก
+TheDockmastersDingyBoathouse/opt/Key_RemoveBoat/tip=เก็บเรือเล็กของคุณเพื่อนำไปใช้ที่อื่น
+TheDockmastersDingyBoathouse/opt/Key_BoatBigger/label=เรือเล็กใหญ่ขึ้น
+TheDockmastersDingyBoathouse/opt/Key_BoatBigger/tip=ปรับขนาดเรือเล็กขึ้น
+TheDockmastersDingyBoathouse/opt/Key_BoatSmaller/label=เรือเล็กเล็กลง
+TheDockmastersDingyBoathouse/opt/Key_BoatSmaller/tip=ปรับขนาดเรือเล็กลง
+TheDockmastersDingyBoathouse/opt/Key_Diagnostics/label=ส่งข้อมูลวินิจฉัย
+TheDockmastersDingyBoathouse/opt/Key_Diagnostics/tip=ส่งข้อมูลตรวจสิ่งก่อสร้างและพรีแฟบลงบันทึก
+
+# ── WardenOfTheWilds ──
+WardenOfTheWilds/meta/name=Warden of the Wilds
+WardenOfTheWilds/meta/desc=ยกเครื่องนายพราน: เส้นทางแยกชั้น T2, AI ถอยยิงยื้อระยะ, จูนประมง/โรงรมควัน, ตัวคูณเกิดสัตว์ใหญ่
+WardenOfTheWilds/cat/Master Toggles=สวิตช์หลัก
+WardenOfTheWilds/opt/HunterOverhaulEnabled/label=ยกเครื่องนายพราน
+WardenOfTheWilds/opt/HunterOverhaulEnabled/tip=เส้นทางแยกชั้น T2 และ AI ถอยยิงยื้อระยะ
+WardenOfTheWilds/opt/FishingOverhaulEnabled/label=ยกเครื่องประมง
+WardenOfTheWilds/opt/FishingOverhaulEnabled/tip=โหมด Angler/Creeler ท่าประมง บัฟเทคโนโลยีประมงยั่งยืน
+WardenOfTheWilds/opt/SmokehouseOverhaulEnabled/label=ยกเครื่องโรงรมควัน
+WardenOfTheWilds/opt/SmokehouseOverhaulEnabled/tip=จูนรัศมี/คนงาน/คลังของโรงรมควัน
+WardenOfTheWilds/opt/DiagnosticsEnabled/label=บันทึกวินิจฉัย
+WardenOfTheWilds/opt/DiagnosticsEnabled/tip=บันทึกแบบละเอียดเพื่อการพัฒนา — ปิดไว้ตอนเล่นปกติ
+WardenOfTheWilds/cat/Sub-systems=ระบบย่อย
+WardenOfTheWilds/opt/HunterCombatEnabled/label=AI ต่อสู้ของนายพราน
+WardenOfTheWilds/opt/HunterCombatEnabled/tip=ถอยยิงยื้อระยะ ถอยหนี หลีกเลี่ยงสัตว์นักล่าหลายตัว — ตัวแบกหลักยุคการต่อสู้
+WardenOfTheWilds/opt/HunterRallyEnabled/label=ปุ่มลัดรวมพลนายพราน
+WardenOfTheWilds/opt/HunterRallyEnabled/tip=ตรวจปุ่มทุกเฟรมสำหรับรวมพล/กลับบ้าน/เลือกทั้งหมด
+WardenOfTheWilds/opt/HunterUIEnabled/label=ฉีด UI นายพราน
+WardenOfTheWilds/opt/HunterUIEnabled/tip=ฉีดปุ่ม Big Game Hunter / Trap Master + สไลเดอร์
+WardenOfTheWilds/opt/FishingUIEnabled/label=ฉีด UI ประมง
+WardenOfTheWilds/opt/FishingUIEnabled/tip=UI โหมด Angler / Creeler
+WardenOfTheWilds/opt/TechTreePatchEnabled/label=แพตช์ผังเทคโนโลยี
+WardenOfTheWilds/opt/TechTreePatchEnabled/tip=แทนที่ค่าเทคโนโลยีประมงยั่งยืน
+WardenOfTheWilds/cat/Smokehouse=โรงรมควัน
+WardenOfTheWilds/opt/SmokehouseRadiusEnabled/label=รัศมีทำงานกำหนดเอง
+WardenOfTheWilds/opt/SmokehouseRadiusEnabled/tip=เมื่อเปิด โรงรมควันจะแสดงวง WorkArea ที่เห็นได้ (เห็นเมื่อเลือกสิ่งก่อสร้าง) ที่รัศมีที่ตั้ง ปิดเพื่อปิดภาพทั้งหมดแต่คงบัฟคลัง/คนงานไว้
+WardenOfTheWilds/opt/SmokehouseRadiusEnforce/label=บังคับรัศมี
+WardenOfTheWilds/opt/SmokehouseRadiusEnforce/tip=ปฏิเสธงานนอกรัศมีที่ตั้ง
+WardenOfTheWilds/opt/SmokehouseWorkRadius/label=รัศมีทำงาน
+WardenOfTheWilds/opt/SmokehouseWorkRadius/tip=รัศมีวงพื้นที่ทำงานของโรงรมควัน เดิมของเกมไม่มี WorkArea บนโรงรมควัน — ภาพเป็นคำแนะนำล้วน ๆ เพื่อวางกระท่อมนายพราน / กระท่อมประมงในระยะ 60u ≈ โซนเสบียงกำลังดี ต่ำลงสำหรับกลุ่มแน่น สูงขึ้นสำหรับผังกระจายกว้าง
+WardenOfTheWilds/opt/SmokehouseMaxWorkers/label=คนงานสูงสุด
+WardenOfTheWilds/opt/SmokehouseMaxWorkers/tip=จำนวนช่องคนงานบนโรงรมควันแต่ละแห่ง เดิมของเกม = 1 ค่า 2 = คนรมคนที่สองรมเนื้อ/ปลาคู่ขนาน ได้ผลผลิตสองเท่า ตั้ง 1 เพื่อคงเดิมของเกมเป๊ะ
+WardenOfTheWilds/opt/SmokehouseRawMeatStorageCap/label=เพดานคลังเนื้อดิบ
+WardenOfTheWilds/opt/SmokehouseRawMeatStorageCap/tip=ความจุเนื้อ/ปลาดิบขาเข้า (สต็อกบัฟเฟอร์ที่รอรม) เพดานเดิมของเกมเล็กและสะดุดการผลิตเมื่อนายพรานขนก้อนใหญ่มา 200 หน่วยให้บัฟเฟอร์กำลังดี ฟิลด์ถูกค้นหาอัตโนมัติตอนแนบ — ดูบันทึก
+WardenOfTheWilds/opt/SmokehouseSmokedMeatStorageCap/label=เพดานคลังเนื้อรมควัน
+WardenOfTheWilds/opt/SmokehouseSmokedMeatStorageCap/tip=ความจุเนื้อ/ปลารมควันขาออก (รอเกวียนมารับ) บัฟเฟอร์ขาออกใหญ่ขึ้น = เที่ยวเกวียนน้อยลงและไม่สะดุดเมื่อคลังเต็ม 200 หน่วย = บัฟเฟอร์ระดับรถเกวียนกำลังดี
+WardenOfTheWilds/cat/Hunter Cabin=กระท่อมนายพราน
+WardenOfTheWilds/opt/HunterCabinOutputStorageCap/label=เพดานบัฟเฟอร์ผลผลิต
+WardenOfTheWilds/opt/HunterCabinOutputStorageCap/tip=ความจุต่อไอเทมในคลังผลิตของกระท่อม สูงขึ้น = พื้นที่หายใจมากขึ้นก่อนสะดุด
+WardenOfTheWilds/cat/Hunting Lodge=ลอดจ์ล่าสัตว์
+WardenOfTheWilds/opt/HuntingLodgeRadiusMult/label=ตัวคูณรัศมี
+WardenOfTheWilds/opt/HuntingLodgeRadiusMult/tip=ตัวคูณรัศมีทำงานที่ใช้กับสิ่งก่อสร้างลอดจ์ล่าสัตว์ 1.35 = รัศมีใหญ่กว่าเดิมของเกม 35%
+WardenOfTheWilds/opt/HuntingLodgeMeatMult/label=ตัวคูณเนื้อ
+WardenOfTheWilds/opt/HuntingLodgeMeatMult/tip=ตัวคูณผลผลิตเนื้อเล็ก ๆ สำหรับนายพรานลอดจ์ล่าสัตว์ ประโยชน์หลักของลอดจ์ล่าสัตว์คือรัศมีและช่องคนงาน 2 คน (ปริมาณ) นี่เป็นโบนัสคุณภาพเล็กน้อยเสริม 1.15 = เนื้อต่อซากมากกว่าเดิม 15%
+WardenOfTheWilds/opt/HuntingLodgeSpeedMult/label=ตัวคูณความเร็วนอกถนน
+WardenOfTheWilds/opt/HuntingLodgeSpeedMult/tip=ตัวคูณความเร็วเคลื่อนที่ของนายพรานลอดจ์ล่าสัตว์ (BGH) ใช้ที่ T2 เป็นโบนัสพื้นฐานเฉพาะเส้นทาง — ซ้อนกับการอัปเกรดความเร็วนอกถนนในผังเทคโนโลยี (Trailblazing) 1.35 = เร็วกว่านายพรานเดิม 35% พอให้ BGH ถอยยิงยื้อหมาป่าและหมูป่าได้สม่ำเสมอ นายพราน T1 ที่ไม่มีบัฟนี้พึ่งที่หลบภัย + ระยะปะทะเริ่มต้นเพื่อรอด ถอยเร็วขึ้น = ระยะที่ครอบได้ต่อรอบโหลดมากกว่า = ยื้อระยะปลอดภัยขึ้น ต้องยืนยันชื่อฟิลด์ความเร็วจากข้อมูลการต่อสู้
+WardenOfTheWilds/opt/HuntingLodgeBigGameShootMult/label=ตัวคูณช่วงยิงสัตว์ใหญ่
+WardenOfTheWilds/opt/HuntingLodgeBigGameShootMult/tip=ต่ำลง = ยิงเร็วขึ้นใส่หมูป่า/หมาป่า/หมี
+WardenOfTheWilds/opt/HuntingLodgeKitingEnabled/label=AI ถอยยิงยื้อระยะ
+WardenOfTheWilds/opt/HuntingLodgeKitingEnabled/tip=นายพรานถอยระหว่างยิงใส่เหยื่ออันตราย
+WardenOfTheWilds/opt/HuntingLodgeButcherSpeedMult/label=ตัวคูณความเร็วชำแหละ
+WardenOfTheWilds/opt/HuntingLodgeButcherSpeedMult/tip=ต่อคนงาน — รวมกับคนงาน 2 คน
+WardenOfTheWilds/cat/Trapper Lodge=ลอดจ์ดักสัตว์
+WardenOfTheWilds/opt/TrapperLodgePeltMult/label=ตัวคูณหนังสัตว์
+WardenOfTheWilds/opt/TrapperLodgePeltMult/tip=ตัวคูณผลผลิตหนัง/ขนของลอดจ์ดักสัตว์ 1.6 = หนังมากกว่าเดิม 60%
+WardenOfTheWilds/opt/TrapperLodgeTrapCount/label=กับดักที่วางได้สูงสุด
+WardenOfTheWilds/opt/TrapperLodgeTrapCount/tip=จำนวนกับดักพร้อมกันสูงสุดที่ลอดจ์ดักสัตว์วางได้ เดิม T2 = 1 กับดัก (T1 ไม่มีดักสัตว์) ค่า 3 = สายกับดักทำงาน 3 สาย ตรงรอบ 26 วัน: ที่ตัวคูณหนัง ×1.6 ช่วงเวลาลดเหลือ ~16 วัน กับดักจำนวนนี้จึงทำให้นักดักยุ่งต่อเนื่องไม่ว่างงาน สูงขึ้นยืดระยะได้แต่คนดักหนึ่งคนดูแลได้จำกัด
+WardenOfTheWilds/opt/TrapMasterSpeedMult/label=ตัวคูณความเร็วรอบกับดัก
+WardenOfTheWilds/opt/TrapMasterSpeedMult/tip=1.25 = ช่วงกับดักเร็วขึ้น 25%
+WardenOfTheWilds/opt/TrapperWaterBonus/label=โบนัสติดน้ำ
+WardenOfTheWilds/opt/TrapperWaterBonus/tip=โบนัสผลผลิตหนังเมื่อลอดจ์ดักสัตว์อยู่ใกล้น้ำ นักดักวางสายตามแม่น้ำและลำธาร — พื้นที่ดักสัตว์ที่อุดมสุดในอดีต 1.25 = ผลผลิตหนังใกล้แหล่งน้ำมากกว่าเดิม 25%
+WardenOfTheWilds/opt/TrapperWaterBonusRadius/label=รัศมีโบนัสน้ำ
+WardenOfTheWilds/opt/TrapperWaterBonusRadius/tip=รัศมีหน่วยโลกภายในที่แหล่งน้ำกระตุ้นโบนัสใกล้แหล่งน้ำของลอดจ์ดักสัตว์
+WardenOfTheWilds/opt/TrapperWaterTileThreshold/label=เกณฑ์ช่องน้ำ
+WardenOfTheWilds/opt/TrapperWaterTileThreshold/tip=ช่องน้ำขั้นต่ำจากตัวอย่างเพื่อให้โบนัสทำงาน
+WardenOfTheWilds/opt/TrapMasterBearChance/label=โอกาสดักหมีได้
+WardenOfTheWilds/opt/TrapMasterBearChance/tip=โอกาสต่อครั้งที่กับดักเกิดจับหมีได้
+WardenOfTheWilds/opt/TrapperLodgeButcherSpeedMult/label=ตัวคูณความเร็วชำแหละ
+WardenOfTheWilds/opt/TrapperLodgeButcherSpeedMult/tip=กลไกเดียวกันสำหรับลอดจ์ดักสัตว์ ซากเล็กจากกับดักผ่านท่อชำแหละเดียวกัน — โบนัสทำงาน
+WardenOfTheWilds/cat/Big Game Yields=ผลผลิตสัตว์ใหญ่
+WardenOfTheWilds/opt/BearMegaYieldMult/label=ตัวคูณผลผลิตหมี
+WardenOfTheWilds/opt/BearMegaYieldMult/tip=ซ้อนทับโบนัสอื่นสำหรับซากหมี
+WardenOfTheWilds/opt/BGHBearBonusMeat/label=เนื้อโบนัสหมี (BGH)
+WardenOfTheWilds/opt/BGHBearBonusMeat/tip=เนื้อโบนัส (ItemMeat) ฝากตรงเข้ากระท่อมนายพรานของ BGH ผู้ฆ่าเมื่อหมีถูกฆ่า ซ้อนทับผลผลิตชำแหละซาก (ซากทั่วไปเดิมของเกม ≈ 30 เนื้อ) ค่าเริ่มต้น 220 + 30 ≈ 250 เนื้อ/หมี เฉพาะนายพรานลอดจ์ล่าสัตว์ (BGH) — เส้นทาง T1 และนักดักใช้ผลผลิตซากเดิมของเกมเท่านั้น
+WardenOfTheWilds/opt/BGHBearBonusPelt/label=หนังโบนัสหมี (BGH)
+WardenOfTheWilds/opt/BGHBearBonusPelt/tip=หนังโบนัส (ItemHide — เกมเรียกหนังว่า 'hides' ภายใน) ฝากเข้ากระท่อมนายพรานของ BGH ผู้ฆ่าเมื่อหมีถูกฆ่า ซ้อนทับผลผลิตชำแหละ (≈ 2 หนัง) ค่าเริ่มต้น 3 + 2 ≈ 5 หนัง/หมี เฉพาะ BGH
+WardenOfTheWilds/opt/BGHBearBonusTallow/label=ไขมันสัตว์โบนัสหมี (BGH)
+WardenOfTheWilds/opt/BGHBearBonusTallow/tip=ไขมันสัตว์โบนัส (ItemTallow) ฝากเข้ากระท่อมนายพรานของ BGH ผู้ฆ่าเมื่อหมีถูกฆ่า ซ้อนทับผลผลิตชำแหละ (≈ 3 ไขมันสัตว์) ค่าเริ่มต้น 5 + 3 ≈ 8 ไขมันสัตว์/หมี เฉพาะ BGH
+WardenOfTheWilds/cat/Spawn Multipliers=ตัวคูณการเกิด
+WardenOfTheWilds/opt/BearSpawnMultiplier/label=ประชากรหมี
+WardenOfTheWilds/opt/BearSpawnMultiplier/tip=ตัวคูณเพดานประชากรหมีต่อแผนที่ 1.5 = หมีมากกว่าเดิม 50% ให้นายพราน BGH มีเป้าหมายสัตว์ใหญ่ที่มีความหมาย 1.0 = เดิมของเกม ขยาย initialSpawnCount + maxAnimalCount บนกลุ่มหมี
+WardenOfTheWilds/opt/WolfSpawnMultiplier/label=ประชากรหมาป่า
+WardenOfTheWilds/opt/WolfSpawnMultiplier/tip=ตัวคูณเพดานประชากรหมาป่า 1.25 = หมาป่ามากกว่าเดิม 25% หมาป่าบ่อยขึ้นแปลว่านายพรานปะทะบ่อยขึ้น — ตั้งต่ำลงหากต้นเกมอันตรายเกิน
+WardenOfTheWilds/opt/BoarSpawnMultiplier/label=ประชากรหมูป่า
+WardenOfTheWilds/opt/BoarSpawnMultiplier/tip=ตัวคูณเพดานประชากรหมูป่า ค่าเริ่มต้นเดิมของเกมใจกว้างอยู่แล้ว; 1.0 คงสมดุล
+WardenOfTheWilds/opt/DeerSpawnMultiplier/label=ประชากรกวาง
+WardenOfTheWilds/opt/DeerSpawnMultiplier/tip=ตัวคูณเพดานประชากรกวาง มีผลกับผลผลิตเนื้อของนายพราน T1
+WardenOfTheWilds/cat/Hunter AI=AI นายพราน
+WardenOfTheWilds/opt/HunterLowHealthThreshold/label=HP ถอยหนี %
+WardenOfTheWilds/opt/HunterLowHealthThreshold/tip=ถอนตัวเมื่อต่ำกว่าสัดส่วนนี้ของ HP สูงสุด
+WardenOfTheWilds/opt/HunterMinArrows/label=ลูกธนูขั้นต่ำก่อนล่า
+WardenOfTheWilds/opt/HunterMinArrows/tip=นายพรานที่มีลูกธนูถืออยู่น้อยกว่านี้จะถูกขวางไม่ให้ล่า / เก็บซาก / ชำแหละ บังคับให้กลับไปเติมเสบียงก่อนทำงานต่อ ยังดันเกณฑ์โลจิสติกส์หาลูกธนูของเกมเดิม (เดิม = 2) ขึ้นด้วย กรรมกรจึงส่งลูกธนูทดแทนทันทีที่จำนวนถืออยู่ลดต่ำกว่านี้ 0 = ปิดประตูงาน (เกณฑ์โลจิสติกส์ยังถูกดันอยู่)
+WardenOfTheWilds/opt/HunterDangerRadius/label=รัศมีระวังอันตราย
+WardenOfTheWilds/opt/HunterDangerRadius/tip=หน่วยโลกภายในที่หมาป่า หมูป่า หรือหมีจะกระตุ้นการถอยเชิงรุก — แม้ก่อนโจมตี นายพรานไล่กวางใกล้รังหมาป่าจะถอยเมื่อนักล่าเข้ารัศมีนี้ ค่า 40 = ราว 2 เท่าระยะธนู ตั้ง 0 เพื่อปิดการถอยหนีตามระยะใกล้
+WardenOfTheWilds/opt/HunterShelterSearchRadius/label=รัศมีสแกนภัยรอบที่หลบ
+WardenOfTheWilds/opt/HunterShelterSearchRadius/tip=นายพรานรอในที่หลบจนกว่าภัยจะออกจากรัศมีนี้
+WardenOfTheWilds/opt/T1MeleeThreshold/label=เกณฑ์ HP ระยะประชิด T1
+WardenOfTheWilds/opt/T1MeleeThreshold/tip=นายพราน T1 เข้าประชิดเมื่อ HP เป้าหมายต่ำกว่านี้ %
+WardenOfTheWilds/opt/HunterPursuitLeashMult/label=ตัวคูณสายบังเหียนไล่ล่า
+WardenOfTheWilds/opt/HunterPursuitLeashMult/tip=หยุดไล่เมื่อเกิน (รัศมีกระท่อม × ค่านี้)
+WardenOfTheWilds/opt/HunterAmbushScanRadius/label=รัศมีสแกนซุ่มโจมตี
+WardenOfTheWilds/opt/HunterAmbushScanRadius/tip=ระยะรอบนายพรานที่กำลังปะทะซึ่งสแกนหาภัยซุ่มโจมตี หากสัตว์ดุร้ายเพิ่ม (นอกเป้าหมายปัจจุบัน) โผล่ในระยะนี้ระหว่างไล่ล่า นายพรานจะถอย ดักสถานการณ์ตายแบบ 'หมูป่าล่อเข้าฝูงหมาป่า'
+WardenOfTheWilds/opt/HunterAmbushThreshold/label=เกณฑ์ซุ่มโจมตี
+WardenOfTheWilds/opt/HunterAmbushThreshold/tip=จำนวนศัตรูใกล้นายพรานที่กระตุ้นการถอย
+WardenOfTheWilds/opt/BowReloadSeconds/label=เวลาบรรจุธนู (วินาที)
+WardenOfTheWilds/opt/BowReloadSeconds/tip=ช่วงบรรจุ/โจมตีของธนูนายพรานเป็นวินาที ใช้คำนวณระยะถอยยื้อที่เหมาะสม: ถอย = reloadTime × hunterSpeed ค่าเริ่มต้น 3.0 เป็นค่าประมาณ — อัปเดตเมื่อยืนยันจากข้อมูลหรือจับเวลาในเกม
+WardenOfTheWilds/opt/CrossbowReloadSeconds/label=เวลาบรรจุหน้าไม้ (วินาที)
+WardenOfTheWilds/opt/CrossbowReloadSeconds/tip=ช่วงบรรจุ/โจมตีของหน้าไม้นายพรานเป็นวินาที หน้าไม้ยิงช้ากว่าธนูแต่แรงกว่า — บรรจุนานแปลว่านายพรานควรถอยไกลขึ้นต่อรอบยิงเพื่อคงระยะปลอดภัย ค่าเริ่มต้น 4.5 เป็นค่าประมาณ — อัปเดตเมื่อยืนยันจากข้อมูล
+WardenOfTheWilds/cat/Hunting Blind=ที่ซ่อนล่าสัตว์
+WardenOfTheWilds/cat/Fishing — Angler=ประมง — Angler
+WardenOfTheWilds/opt/AnglerCatchMult/label=ตัวคูณผลจับ
+WardenOfTheWilds/opt/AnglerCatchMult/tip=ตัวคูณผลผลิตจับสำหรับคนงานโหมด Angler ใช้ต่อรอบตกปลาผ่าน GetNumFishCaught 1.5 = ปลาต่อครั้งมากกว่าเดิม 50%
+WardenOfTheWilds/opt/AnglerTimerReduction/label=ตัวคูณเวลาจับ
+WardenOfTheWilds/opt/AnglerTimerReduction/tip=ต่ำลง = จับเร็วขึ้น
+WardenOfTheWilds/opt/AnglerCapacityBonus/label=โบนัสความจุขน
+WardenOfTheWilds/opt/AnglerCapacityBonus/tip=ความจุขนปลาเพิ่มสำหรับคนงาน Angler เดิมของเกม = 25 โบนัส 15 = รวม 40 เที่ยวกลับน้อยลง = เวลาตกปลามากขึ้น
+WardenOfTheWilds/cat/Fishing — Creeler=ประมง — Creeler
+WardenOfTheWilds/opt/CreelerRodMult/label=ตัวคูณผลตกเบ็ด
+WardenOfTheWilds/opt/CreelerRodMult/tip=ตัวคูณผลตกเบ็ดสำหรับคนงาน Creeler คนงาน Creeler ใช้เวลาดูแลกับดัก ลดผลตกเบ็ด รายได้จริงมาจากระบบกับดักแบบรายวัน 0.5 = ตกเบ็ดลดลง 50%
+WardenOfTheWilds/opt/CrabTrapSpawnDays/label=ช่วงเกิดกับดัก (วัน)
+WardenOfTheWilds/opt/CrabTrapSpawnDays/tip=จำนวนวันระหว่างรอบผลิตกับดักของ Creeler แต่ละช่อง Creeler ผลิต CrabTrapFishPerSpawn ตัวปลาทุกจำนวนวันเท่านี้ ฝากเข้าคลังกระท่อมอัตโนมัติ (รวมเวลาเก็บของชาวประมงไว้แล้ว) โบนัสช่องน้ำหารค่านี้ต่อบนแผนที่น้ำเยอะ ค่าเริ่มต้น 8 วันเผื่อเวลาเก็บแล้ว ต่ำลง = รายได้เร็วขึ้น
+WardenOfTheWilds/opt/CrabTrapFishPerSpawn/label=ปลาต่อครั้งที่กับดักเกิด
+WardenOfTheWilds/opt/CrabTrapFishPerSpawn/tip=ปลาที่ผลิตต่อช่อง Creeler ต่อเหตุการณ์เกิด 2 ช่อง Creeler ที่ 4 ปลา / 5 วัน = ~584 ปลา/ปีแบบไม่ต้องทำอะไร จูนต่ำลงหากแรงเกิน
+WardenOfTheWilds/opt/CreelerTrapCount/label=จำนวนกับดักที่วาง
+WardenOfTheWilds/opt/CreelerTrapCount/tip=จำนวนกับดักครีลกายภาพที่กระท่อมประมงโหมด Creeler วางในน้ำภายในรัศมีประมง แนะนำ 4-6 แต่ละกับดักสะสมปลาแยกกันในรอบ 5 วันและถูกเก็บโดยชาวประมงของกระท่อม
+WardenOfTheWilds/opt/CreelerRadiusMult/label=ตัวคูณรัศมีประมง
+WardenOfTheWilds/opt/CreelerRadiusMult/tip=ตัวคูณรัศมีประมงเมื่อมีช่อง Creeler ทำงาน 2.0 = 60u (เดิมของเกม 30u) กับดัก Creeler กระจายไปน้ำกว้างขึ้น ช่องน้ำในระยะมากขึ้น = โบนัสน้ำดีขึ้น
+WardenOfTheWilds/opt/CreelerWaterTileThreshold/label=เกณฑ์ช่องน้ำ
+WardenOfTheWilds/opt/CreelerWaterTileThreshold/tip=ช่องน้ำขั้นต่ำภายในรัศมีขยายเพื่อเปิดโบนัสน้ำของ Creeler 15 บนตาราง 8u = ขอบทะเลสาบกลาง ๆ ทะเลสาบลึกใหญ่เกินง่าย ๆ — ถิ่นของ Creeler
+WardenOfTheWilds/opt/CreelerWaterTileBonus/label=ตัวคูณโบนัสน้ำ
+WardenOfTheWilds/opt/CreelerWaterTileBonus/tip=ตัวหารช่วงเกิดกับดักเมื่อโบนัสน้ำทำงาน 1.25 = รอบกับดักเร็วขึ้น 25% ที่ค่าเริ่มต้น: 5 วัน / 1.25 = ช่วง 4 วัน
+WardenOfTheWilds/cat/Fishing — Shared=ประมง — ใช้ร่วมกัน
+WardenOfTheWilds/opt/FishingDockOutputMult/label=ผลผลิตท่าประมง
+WardenOfTheWilds/opt/FishingDockOutputMult/tip=ตัวคูณผลผลิตปลาที่ท่าประมงระดับ 2 (สิ่งก่อสร้างแยก) 1.5 = ปลามากกว่าเดิม 50% ค่าเดิมสำหรับสิ่งก่อสร้าง FishingDock
+WardenOfTheWilds/opt/FishReplenishOverride/label=ประมงยั่งยืน %
+WardenOfTheWilds/opt/FishReplenishOverride/tip=อัตราทดแทนจากโหนดเทคโนโลยี (เดิมของเกม 0.30)
+WardenOfTheWilds/opt/FishingShackStorageCap/label=เพดานคลังกระท่อม
+WardenOfTheWilds/opt/FishingShackStorageCap/tip=ความจุคลังปลาต่อกระท่อม เดิมของเกม = 100 ตั้ง 200 ให้ตรงบรรทุกเกวียนเดิมของเกม (~200 ปลาที่น้ำหนัก 2)
+WardenOfTheWilds/cat/Hotkeys=ปุ่มลัด
+WardenOfTheWilds/opt/HunterRallyKey/label=รวมพลนายพราน
+WardenOfTheWilds/opt/HunterRallyKey/tip=ชื่อ KeyCode ของ Unity (G, H, R ฯลฯ)
+WardenOfTheWilds/opt/HunterReturnHomeKey/label=นายพรานกลับบ้าน
+WardenOfTheWilds/opt/HunterReturnHomeKey/tip=ส่งนายพรานทั้งหมดกลับกระท่อมประจำ ใช้ดึงออกจากไฟต์เมื่อโจรทวีความรุนแรง รูปแบบปุ่มเดียวกับปุ่มรวมพล
+WardenOfTheWilds/opt/HunterSelectAllKey/label=เลือกนายพรานทั้งหมด
+WardenOfTheWilds/opt/HunterSelectAllKey/tip=เลือกนายพรานทุกคนเข้าการเลือกหลายตัวของเกมเดิม จากนั้นคลิกขวาภูมิประเทศเพื่อย้ายปกติ (คลิกย้ายของเกมเดิมใช้กับพลเรือนเมื่อเลือกแล้ว) คงการเลือกที่ไม่ใช่นายพรานไว้หากต้องการผสม
+WardenOfTheWilds/cat/Pets DLC — Hunter Dog=DLC สัตว์เลี้ยง — สุนัขล่าสัตว์
+WardenOfTheWilds/opt/HunterDogTauntEnabled/label=สุนัขยั่วยุ (แทงค์นักล่า)
+WardenOfTheWilds/opt/HunterDogTauntEnabled/tip=สุนัขดึงนักล่าหนึ่งตัวออกจากนายพรานและรับแทน
+WardenOfTheWilds/opt/HunterDogTauntPulseSeconds/label=จังหวะยั่วยุ (วินาที)
+WardenOfTheWilds/opt/HunterDogTauntPulseSeconds/tip=วินาทีระหว่างการยั่วยุซ้ำขณะแทงค์อยู่
+WardenOfTheWilds/opt/HunterDogTauntFadeSeconds/label=จางหายหลังหนี (วินาที)
+WardenOfTheWilds/opt/HunterDogTauntFadeSeconds/tip=นักล่าไล่สุนัขที่หนีตามเวลานี้ แล้วปล่อย
+WardenOfTheWilds/opt/HunterDogTauntLeashRange/label=ระยะยั่วยุ
+WardenOfTheWilds/opt/HunterDogTauntLeashRange/tip=ระยะนายพราน<->สุนัขสูงสุดที่การยั่วยุทำงาน ใหญ่ขึ้นแปลว่าสุนัขที่ตามหลังยังตอบสนองเมื่อนายพรานปะทะแต่ไกล (สุนัขตามหลังเมื่อย้ายนายพรานเอง) ค่าเริ่มต้น 100u (~รัศมีทำงานนายพราน)
+WardenOfTheWilds/opt/DogFleeHealthPct/label=% HP สุนัขหนี
+WardenOfTheWilds/opt/DogFleeHealthPct/tip=สัดส่วน HP ที่สุนัขล่าจะหนี (เดิมของเกม 0.5)
+WardenOfTheWilds/opt/DogAutoFleeWithHunter/label=สุนัขหนีไปกับนายพราน
+WardenOfTheWilds/opt/DogAutoFleeWithHunter/tip=สุนัขถอนตัวและหนีเมื่อนายพรานถอย
+WardenOfTheWilds/opt/DogHealthMult/label=ตัวคูณ HP สุนัข (ทุกตัว)
+WardenOfTheWilds/opt/DogHealthMult/tip=ขยาย HP สูงสุดสำหรับสุนัขทุกตัว (สุนัขล่า + ยามคอกสุนัข) 1.0 = เดิมของเกม, 1.5 = +50% HP ใช้ตอนเกิดและตอนโหลดแผนที่
+WardenOfTheWilds/opt/DogArmorBonus/label=โบนัสเกราะสุนัข (ทุกตัว)
+WardenOfTheWilds/opt/DogArmorBonus/tip=เกราะตายตัวที่บวกให้เกราะฐานของสุนัขทุกตัว 0 = เดิมของเกม ช่วยให้สุนัขรอดนานขึ้นขณะแทงค์นักล่า
+WardenOfTheWilds/opt/DogSpeedMult/label=ตัวคูณความเร็วสุนัข (ทุกตัว)
+WardenOfTheWilds/opt/DogSpeedMult/tip=สุนัขเร็วขึ้นตามทันนายพรานที่ย้ายเองได้
+WardenOfTheWilds/cat/Pets DLC — Pet Graveyard=DLC สัตว์เลี้ยง — สุสานสัตว์เลี้ยง
+WardenOfTheWilds/opt/PetGraveyardEnabled/label=สวิตช์สุสานสัตว์เลี้ยง
+WardenOfTheWilds/opt/PetGraveyardEnabled/tip=เพิ่มสวิตช์ [คน]/[สัตว์เลี้ยง] ให้สุสาน ตั้งหนึ่งอันเป็นสัตว์เลี้ยงเพื่อเป็นสุสานสัตว์เลี้ยง
+WardenOfTheWilds/opt/GraveyardDefaultClosed/label=สุสานเริ่มแบบปิด
+WardenOfTheWilds/opt/GraveyardDefaultClosed/tip=สุสานใหม่ไม่ฝังใครจนกว่าคุณจะกำหนดเป็นคนหรือสัตว์เลี้ยง (จองสุสานสัตว์เลี้ยงสะอาดไว้)
+WardenOfTheWilds/cat/Other settings=การตั้งค่าอื่น ๆ
+WardenOfTheWilds/opt/HunterCabinDefenseEnabled/label=ยิงป้องกันจากกระท่อมนายพราน
+WardenOfTheWilds/opt/HunterCabinDefenseEnabled/tip=เมื่อเปิด นายพรานที่หลบในกระท่อมจะยิงสัตว์ดุร้าย (หมาป่า / หมูป่า / หมี) ในระยะสั้น แทนอยู่เฉยขณะกรรมกรเข้าประชิดภัยข้างนอก นายพรานก้าวออก ยิงธนูหนึ่งดอก แล้วกลับที่หลบ — ป้องกันแบบหอคอยเฝ้าระวัง ข้ามเมื่อบาดเจ็บ (ดู HunterCabinDefenseMinHp)
+WardenOfTheWilds/opt/HunterCabinDefenseRadius/label=รัศมีป้องกันกระท่อมนายพราน (หน่วยโลก)
+WardenOfTheWilds/opt/HunterCabinDefenseRadius/tip=ระยะปะทะสูงสุดสำหรับการยิงป้องกันจากกระท่อม ระยะธนูเดิมของเกมคือ ~40u ค่าเริ่มต้น 30u คงพฤติกรรมไว้ที่ 'ป้องกันบ้าน' ระยะสั้น แทนให้นายพรานในกระท่อมยิงข้ามรัศมีล่าเต็มวง จับคู่กับ HunterCabinDefenseMinDist สำหรับพื้นระยะใกล้
+WardenOfTheWilds/opt/HunterCabinDefenseMinDist/label=ระยะภัยคุกคามต่ำสุดป้องกันกระท่อมนายพราน
+WardenOfTheWilds/opt/HunterCabinDefenseMinDist/tip=อย่าส่งยิงป้องกันหากภัยใกล้กระท่อมกว่านี้ ก้าวออกที่ระยะประชิดทำให้นายพรานเข้าประชิดทันที — ปล่อยกำแพงรับแทนดีกว่า ค่าเริ่มต้น 20u: นายพรานปะทะภัยในช่วง 20-30u (ระยะธนูปลอดภัย) อยู่ในที่หลบสำหรับที่ใกล้กว่านี้
+WardenOfTheWilds/opt/HunterCabinDefenseMinHp/label=HP ต่ำสุดป้องกันกระท่อมนายพราน (0–1)
+WardenOfTheWilds/opt/HunterCabinDefenseMinHp/tip=นายพรานต้องมี HP เต็ม ≥ สัดส่วนนี้จึงยิงป้องกันจากกระท่อมได้ 0.5 = เลือดครึ่ง นายพรานบาดเจ็บอยู่ในที่หลบไม่ว่าภัยใกล้แค่ไหน ตั้ง 0 เพื่ออนุญาตนายพรานบาดเจ็บเข้าปะทะ
+WardenOfTheWilds/opt/PetsDlcFeaturesEnabled/label=DLC สัตว์เลี้ยง: เปิดฟีเจอร์ DLC ของ WotW
+WardenOfTheWilds/opt/PetsDlcFeaturesEnabled/tip=สวิตช์หลักสำหรับฟีเจอร์ WotW ทั้งหมดที่พึ่ง DLC สัตว์เลี้ยงของ Farthest Frontier (จับจิ้งจอก/มาร์มอต พฤติกรรมแทงค์นายพราน+สุนัข ฯลฯ) ปิดอัตโนมัติหากไม่มี DLC ตั้งเท็จเพื่อเล่นความซื่อสัตย์เนื้อหา DLC โดยไม่มีส่วนเสริม WotW
+WardenOfTheWilds/opt/TrapMasterFoxChance/label=โอกาสดักจิ้งจอก Trap Master
+WardenOfTheWilds/opt/TrapMasterFoxChance/tip=โอกาสต่อครั้งที่กับดักทำงานว่า Trap Master จับจิ้งจอกที่มาปล้นไก่หมู่บ้านได้ สำเร็จจะดรอปหนังโบนัส (ไม่มีซาก — เนื้อจิ้งจอกไม่ถูกกินในดีไซน์นี้) 0.10 = 10% ต้องมี DLC สัตว์เลี้ยง
+WardenOfTheWilds/opt/TrapMasterGroundhogChance/label=โอกาสดักมาร์มอต Trap Master
+WardenOfTheWilds/opt/TrapMasterGroundhogChance/tip=โอกาสต่อครั้งที่กับดักทำงานว่า Trap Master จับมาร์มอตที่มาปล้นแปลงพืชได้ สำเร็จจะดรอปซากเล็ก + หนังเล็กโบนัส 0.15 = 15% ต้องมี DLC สัตว์เลี้ยง
+WardenOfTheWilds/opt/TrapMasterFoxBonusHide/label=หนังโบนัสจิ้งจอก Trap Master
+WardenOfTheWilds/opt/TrapMasterFoxBonusHide/tip=หน่วยหนังที่ฝากต่อจับจิ้งจอกสำเร็จหนึ่งครั้ง จิ้งจอกมีหนังมีค่า — น้อยกว่าต่อครั้งแต่ผลผลิตช่างขนดีกว่า
+WardenOfTheWilds/opt/TrapMasterGroundhogBonusCarcass/label=ซากโบนัสมาร์มอต Trap Master
+WardenOfTheWilds/opt/TrapMasterGroundhogBonusCarcass/tip=หน่วยซากเล็กที่ฝากต่อจับมาร์มอตสำเร็จหนึ่งครั้ง ส่งไปโรงรมควันเหมือนซากสัตว์เล็กอื่น
+WardenOfTheWilds/opt/TrapMasterGroundhogBonusHide/label=หนังโบนัสมาร์มอต Trap Master
+WardenOfTheWilds/opt/TrapMasterGroundhogBonusHide/tip=หน่วยหนังที่ฝากต่อจับมาร์มอตสำเร็จหนึ่งครั้ง
+WardenOfTheWilds/opt/FoxSpawnDelayDays/label=DLC สัตว์เลี้ยง: หน่วงเวลาเกิดจิ้งจอก (วัน)
+WardenOfTheWilds/opt/FoxSpawnDelayDays/tip=จำนวนวันหลังสร้างคอกไก่คอกแรกก่อนจิ้งจอกเริ่มพยายามเกิด -1 = คงค่าเดิมของเกมไม่แตะต้อง สูงขึ้น = โจมตีครั้งแรกช้าลง ให้เวลาสร้างกับดักป้องกัน
+WardenOfTheWilds/opt/GroundhogSpawnDelayDays/label=DLC สัตว์เลี้ยง: หน่วงเวลาเกิดมาร์มอต (วัน)
+WardenOfTheWilds/opt/GroundhogSpawnDelayDays/tip=จำนวนวันหลังวางแปลงเพาะปลูกแปลงแรกก่อนมาร์มอตเริ่มพยายามเกิด -1 = คงค่าเดิมของเกมไม่แตะต้อง
+WardenOfTheWilds/opt/FoxSpawnMultiplier/label=DLC สัตว์เลี้ยง: ตัวคูณเกิดจิ้งจอก
+WardenOfTheWilds/opt/FoxSpawnMultiplier/tip=ตัวคูณจำนวนระลอกโจมตีจิ้งจอกต่อจำนวนไก่ ขยาย AnimationCurve ที่แปลง 'มีไก่กี่ตัว' เป็น 'เกิดกลุ่มจิ้งจอกได้กี่กลุ่ม' 1.0 = เดิมของเกม 2.0 = สองเท่า 0.5 = ครึ่งหนึ่ง มีประโยชน์จูนความยากหรือเล่นแบบเป็นมิตรต่อ BGH ที่อยากได้แอ็กชันป้องกันหมู่บ้านมากขึ้น
+WardenOfTheWilds/opt/GroundhogSpawnMultiplier/label=DLC สัตว์เลี้ยง: ตัวคูณเกิดมาร์มอต
+WardenOfTheWilds/opt/GroundhogSpawnMultiplier/tip=ตัวคูณจำนวนระลอกโจมตีมาร์มอตต่อจำนวนแปลงเพาะปลูก 1.0 = เดิมของเกม, 2.0 = สองเท่า, 0.5 = ครึ่งหนึ่ง
+WardenOfTheWilds/opt/WildFoxEnabled/label=DLC สัตว์เลี้ยง: ประชากรจิ้งจอกป่า (เร่ร่อน)
+WardenOfTheWilds/opt/WildFoxEnabled/tip=ปิดอยู่โดยค่าเริ่มต้น เมื่อเปิด (และมี DLC สัตว์เลี้ยง) WotW จะเกิดประชากรจิ้งจอกป่าเร่ร่อนที่เดินแผนที่เหมือนหมาป่า แทนโผล่เฉพาะเป็นโจรคอกไก่ นี่เป็นสัตว์ป่าเพิ่มเติมทับจิ้งจอกโจร DLC เดิมของเกม (ที่เกิดตามจำนวนไก่อยู่ดี) — เปิดอาจเพิ่มจำนวนจิ้งจอกที่เห็นชัดเจน สลับในแผงตั้งค่า Keep Clarity ใต้ Warden of the Wilds
+WardenOfTheWilds/opt/WildFoxMaxCount/label=DLC สัตว์เลี้ยง: จำนวนจิ้งจอกป่าสูงสุด
+WardenOfTheWilds/opt/WildFoxMaxCount/tip=ประชากรจิ้งจอกป่าเป้าหมายที่รักษาบนแผนที่ วงเติมจะเกิดจิ้งจอกที่ตายคืนถึงเพดานนี้ (จิ้งจอกโจรเดิมของเกมไม่นับ) 0 = ปิด; สูงขึ้น = นักล่าเล็กที่ล่าได้มากขึ้นสำหรับ BGH
+WardenOfTheWilds/opt/WildFoxRespawnIntervalSeconds/label=DLC สัตว์เลี้ยง: ช่วงเติมจิ้งจอกป่า (วินาที)
+WardenOfTheWilds/opt/WildFoxRespawnIntervalSeconds/tip=วินาทีเวลาจริงระหว่างการตรวจประชากรจิ้งจอกป่า ต่ำลง = เติมคืนหลังฆ่าเร็วขึ้น แต่รกบันทึกบ่อยขึ้น แนะนำ: 60–300
+WardenOfTheWilds/opt/CatRetreatDetectionMult/label=DLC สัตว์เลี้ยง: ตัวคูณระยะตรวจจับภัยของแมว
+WardenOfTheWilds/opt/CatRetreatDetectionMult/tip=ตัวคูณรัศมีตรวจจับศัตรูของแมว 2.0 = แมวเห็นหมาป่าและหมีจากไกลสองเท่า ให้เวลาถอยมากขึ้น สูงขึ้น = แมวปลอดภัยขึ้นแต่ถอยบ่อยขึ้น (อาจขัดการล่าหนู)
+WardenOfTheWilds/opt/CatEnemyScanIntervalSeconds/label=DLC สัตว์เลี้ยง: ช่วงสแกนภัยของแมว (วินาที)
+WardenOfTheWilds/opt/CatEnemyScanIntervalSeconds/tip=ถี่แค่ไหนที่แมวสแกนภัยใกล้เคียงใหม่ เดิมของเกมคือ 5 วินาที — หมาป่าพุ่งเข้ามากัดได้ก่อนสแกนครั้งถัดไป ค่า 1.0 = แมวรู้ตัวหมาป่าที่เข้ามาแทบทันที
+WardenOfTheWilds/opt/DogLeashKeyName/label=DLC สัตว์เลี้ยง: ปุ่มสลับสายจูงสุนัข
+WardenOfTheWilds/opt/DogLeashKeyName/tip=ขณะเลือกกระท่อมนายพราน กดปุ่มนี้เพื่อสลับสายจูง 'สุนัขอยู่ในพื้นที่ทำงาน' ของมัน ค่าเริ่มต้น L ใช้ชื่อ KeyCode ของ Unity
+WardenOfTheWilds/opt/DogRallyKeyName/label=DLC สัตว์เลี้ยง: ปุ่มลัดรวมพลสุนัข
+WardenOfTheWilds/opt/DogRallyKeyName/tip=เลือกสุนัขทุกตัวที่มอบหมายให้นายพรานบนแผนที่ กดปุ่มนี้แล้วคลิกขวาเพื่อย้ายทั้งฝูง ค่าเริ่มต้น Ctrl+D รูปแบบ: 'Ctrl+D', 'Alt+R' หรือปุ่มเดี่ยว 'D'
+WardenOfTheWilds/opt/HuntersTargetFoxes/label=DLC สัตว์เลี้ยง: นายพรานยิงจิ้งจอก
+WardenOfTheWilds/opt/HuntersTargetFoxes/tip=เพิ่มทีมจิ้งจอกเข้าหน้ากากสัตว์ล่าได้ของนายพราน นายพรานจึงยิงจิ้งจอกจริงระหว่าง HuntSubTask เหมือนยิงหมาป่า/หมี/หมูป่า ถ้าไม่มี นายพรานเดิมของเกมมองข้ามจิ้งจอก (จิ้งจอกอยู่ Team.Pests ซึ่งไม่อยู่ในหน้ากากเป้าหมายเดิมของเกม)
+WardenOfTheWilds/opt/PredatorAlertsEnabled/label=DLC สัตว์เลี้ยง: แจ้งเตือนนักล่าแยกตามสัตว์
+WardenOfTheWilds/opt/PredatorAlertsEnabled/tip=แทนที่การแจ้งเตือนแดงทั่วไป 'สัตว์นักล่าโจมตี!' ด้วยแบบแยกตามสัตว์: โชว์สไปรต์สัตว์ต้นเหตุจริงและสีอำพัน (ภัยต่ำ: เห็นจิ้งจอก / หมูป่าหนี) เทียบแดง (หมาป่า/หมี/หมูป่าโจมตี) เป็นภาพอย่างเดียว — ไม่เปลี่ยนพฤติกรรมการต่อสู้
+WardenOfTheWilds/opt/AutoNamePets/label=DLC สัตว์เลี้ยง: ตั้งชื่อสุนัขและแมวอัตโนมัติ
+WardenOfTheWilds/opt/AutoNamePets/tip=สุนัขและแมวใหม่ได้ชื่อสุ่มจากรายการที่คัดไว้ แทนชื่อทั่วไป 'สุนัข'/'แมว' สัตว์เดิมและที่ผู้เล่นตั้งชื่อเองคงชื่อไว้ เป็นภาพอย่างเดียว
+WardenOfTheWilds/opt/GroundhogKillBonusHide/label=DLC สัตว์เลี้ยง: หนังจากการฆ่ามาร์มอต
+WardenOfTheWilds/opt/GroundhogKillBonusHide/tip=หน่วยหนังที่เก็บอัตโนมัติเข้ากระท่อมนายพรานใกล้สุด (ภายใน 300u) เมื่อมาร์มอตถูกฆ่าในการต่อสู้ สัตว์เล็ก = รางวัลเล็ก: ค่าเริ่มต้น 1 หนัง ไม่มีซาก 0 = ปิดส่วนแบ่งมาร์มอตทั้งหมด
+WardenOfTheWilds/opt/HunterRequiresBowForWork/label=นายพรานต้องมีธนูก่อนทำงาน
+WardenOfTheWilds/opt/HunterRequiresBowForWork/tip=เมื่อเปิด นายพรานที่ไม่มีธนู/หน้าไม้จะถูกขวางไม่ให้ล่า / เก็บซาก / ชำแหละ จนกว่าโลจิสติกส์เดิมของเกมจะส่งทดแทนมา ป้องกันนายพรานไม่มีธนูถูกกินขณะเก็บซาก ปิด = พฤติกรรมเดิมของเกม (นายพรานไม่มีธนูจะไปทำงานและมีแนวโน้มตาย)
+
+# ── KeepClarity ──
+KeepClarity/meta/name=Keep Clarity
+KeepClarity/meta/desc=ปรับปรุงประสบการณ์ใช้งาน: ทูลทิปที่ละเอียดขึ้น โอเวอร์เลย์ทรัพยากรแบบปักหมุด ปุ่มลัดสิ่งก่อสร้าง แผงตั้งค่า
+KeepClarity/cat/Hotkeys — Reports & Panels=ปุ่มลัด — รายงานและแผง
+KeepClarity/opt/ReportsHotkey/label=สลับหน้าต่างรายงาน
+KeepClarity/opt/ReportsHotkey/tip=เปิด/ปิดหน้าต่างรายงาน 12 เดือน
+KeepClarity/opt/ToggleOverlayHotkey/label=สลับโอเวอร์เลย์
+KeepClarity/opt/ToggleOverlayHotkey/tip=แสดง/ซ่อนโอเวอร์เลย์ปักหมุด คิวเทคโนโลยี คิวการก่อสร้าง และโอเวอร์เลย์หน่วยทหาร
+KeepClarity/opt/SettingsPanelHotkey/label=เปิดแผงตั้งค่า
+KeepClarity/opt/SettingsPanelHotkey/tip=เปิดหน้าต่างนี้เลย
+KeepClarity/cat/Overlay Settings=ตั้งค่าโอเวอร์เลย์
+KeepClarity/opt/PinnedCollapsed/label=โอเวอร์เลย์ปักหมุดเริ่มแบบยุบอยู่
+KeepClarity/opt/PinnedCollapsed/tip=โอเวอร์เลย์ปักหมุดเปิดแบบยุบเหลือแถบเล็กก่อน
+KeepClarity/opt/EnableCompanyOverlay/label=โอเวอร์เลย์รายชื่อหน่วยทหาร
+KeepClarity/opt/EnableCompanyOverlay/tip=Shift+คลิกซ้ายที่ธงหน่วยทหาร (ล่างจอ) เพื่อเปิดแผงรายชื่อที่ลากย้ายได้ · Ctrl+คลิกซ้ายเพื่อเปิดค่ายทหารของหน่วยนั้น
+KeepClarity/opt/EnableInfoWindowDock/label=เลื่อนข้อมูลสิ่งก่อสร้างออกจากเมนูสร้าง (ทดลอง)
+KeepClarity/opt/EnableInfoWindowDock/tip=เมื่อเมนูสร้างเปิดอยู่ เลื่อนหน้าต่างข้อมูลสิ่งก่อสร้างไปทางซ้ายไม่ให้เมนูบัง ปิดเมนูแล้วกลับที่เดิม
+KeepClarity/opt/PinnedOverlayOpacity/label=ความทึบของโอเวอร์เลย์ปักหมุด
+KeepClarity/opt/PinnedOverlayOpacity/tip=พื้นหลังของโอเวอร์เลย์ทรัพยากรที่ปักหมุดทึบแค่ไหน ข้อความและปุ่มยังอ่านได้ชัดเจน มีผลทันที
+KeepClarity/opt/TechQueueOverlayOpacity/label=ความทึบของโอเวอร์เลย์คิวเทคโนโลยี
+KeepClarity/opt/TechQueueOverlayOpacity/tip=พื้นหลังของโอเวอร์เลย์คิวเทคโนโลยีทึบแค่ไหน ข้อความและปุ่มยังอ่านได้ชัดเจน มีผลทันที
+KeepClarity/opt/CompanyOverlayOpacity/label=ความทึบของโอเวอร์เลย์หน่วยทหาร
+KeepClarity/opt/CompanyOverlayOpacity/tip=พื้นหลังของโอเวอร์เลย์รายชื่อหน่วยทหารทึบแค่ไหน ส่วนหัวและข้อความยังทึบแน่นอ่านง่าย มีผลทันที
+KeepClarity/opt/PinnedOverlayScale/label=ขนาดโอเวอร์เลย์ปักหมุด
+KeepClarity/opt/PinnedOverlayScale/tip=ตัวคูณขนาดแผงทรัพยากรที่ปักหมุด แยกจากขนาด UI ของเกม มีผลทันที
+KeepClarity/opt/TechQueueOverlayScale/label=ขนาดโอเวอร์เลย์คิวเทคโนโลยี
+KeepClarity/opt/TechQueueOverlayScale/tip=ตัวคูณขนาดแผงคิวเทคโนโลยี แยกจากขนาด UI ของเกม มีผลทันที
+KeepClarity/opt/CompanyOverlayScale/label=ขนาดโอเวอร์เลย์หน่วยทหาร
+KeepClarity/opt/CompanyOverlayScale/tip=ตัวคูณขนาดแผงรายชื่อหน่วยทหาร แยกจากขนาด UI ของเกม มีผลทันที
+KeepClarity/opt/PinnedGrowDirection/label=ทิศทางการขยายของโอเวอร์เลย์ปักหมุด
+KeepClarity/opt/PinnedGrowDirection/tip=ทรัพยากรที่ปักหมุด: รายการขยายลงล่างจากส่วนหัว (ค่าเริ่มต้น) หรือขึ้นบน
+KeepClarity/opt/TechQueueGrowDirection/label=ทิศทางการขยายของคิวเทคโนโลยี
+KeepClarity/opt/TechQueueGrowDirection/tip=คิวเทคโนโลยี: รายการขยายลงล่างจากส่วนหัว (ค่าเริ่มต้น) หรือขึ้นบน
+KeepClarity/opt/CompanyGrowDirection/label=ทิศทางการขยายของหน่วยทหาร
+KeepClarity/opt/CompanyGrowDirection/tip=รายชื่อหน่วยทหาร: รายการขยายลงล่างจากส่วนหัว (ค่าเริ่มต้น) หรือขึ้นบน
+KeepClarity/cat/Build Priority=ลำดับความสำคัญในการก่อสร้าง
+KeepClarity/opt/EnableBuildPriority/label=ลำดับความสำคัญในการก่อสร้าง
+KeepClarity/opt/EnableBuildPriority/tip=เปลี่ยนลูกศรช่างก่อสร้างที่พื้นที่ก่อสร้างให้เป็นลำดับความสำคัญ 1-9 ช่างก่อสร้างจะไปพื้นที่สำคัญกว่าก่อน ทุกพื้นที่มีจำนวนช่างเต็มตามที่ตั้งไว้ได้
+KeepClarity/opt/BuildPriorityWeight/label=ความแรงของลำดับความสำคัญ
+KeepClarity/opt/BuildPriorityWeight/tip=ลำดับความสำคัญชนะระยะทางมากแค่ไหน 1000 = ลำดับความสำคัญตัดสินลำดับทั้งหมด มีผลทันที
+KeepClarity/opt/EnableBuildQueueOverlay/label=โอเวอร์เลย์คิวการก่อสร้าง
+KeepClarity/opt/EnableBuildQueueOverlay/tip=แผงบนจอที่ย้ายได้ แสดง 10 พื้นที่ก่อสร้างสูงสุดตามลำดับความสำคัญ จากมากไปน้อย
+KeepClarity/opt/BuildQueueShowSalvage/label=คิวการก่อสร้าง: รวมงานรื้อถอน
+KeepClarity/opt/BuildQueueShowSalvage/tip=แสดงสิ่งก่อสร้างที่กำลังรื้อถอนและค่ายร้างที่กำลังรื้อถอนด้วย ติดป้าย [SALV]
+KeepClarity/opt/BuildQueueShowExcavation/label=คิวการก่อสร้าง: รวมงานขุดค้น
+KeepClarity/opt/BuildQueueShowExcavation/tip=แสดงซากโบราณที่กำลังขุดค้นหาโบราณวัตถุด้วย ติดป้าย [EXC]
+KeepClarity/opt/BuildQueueOverlayScale/label=ขนาดคิวการก่อสร้าง
+KeepClarity/opt/BuildQueueOverlayScale/tip=ขนาดแผงคิวการก่อสร้าง มีผลทันที
+KeepClarity/opt/BuildQueueOverlayOpacity/label=ความทึบของคิวการก่อสร้าง
+KeepClarity/opt/BuildQueueOverlayOpacity/tip=ความทึบของแผงคิวการก่อสร้าง มีผลทันที
+KeepClarity/opt/BuildQueueGrowDirection/label=ทิศทางการขยายของคิวการก่อสร้าง
+KeepClarity/opt/BuildQueueGrowDirection/tip=รายการขยายลงล่างจากส่วนหัว (ค่าเริ่มต้น) หรือขึ้นบน (ส่วนหัวอยู่ล่าง)
+KeepClarity/cat/Snapping=การยึดติดตำแหน่ง
+KeepClarity/opt/SnapOverlaysEnabled/label=ยึดโอเวอร์เลย์ให้ตรงแนว
+KeepClarity/opt/SnapOverlaysEnabled/tip=เมื่อลากโอเวอร์เลย์ของ Keep Clarity ให้มันดูดยึดตรงแนวกับโอเวอร์เลย์อื่น แผนที่ย่อ และขอบจอ
+KeepClarity/opt/SnapThresholdPx/label=ระยะดูดยึด
+KeepClarity/opt/SnapThresholdPx/tip=ขอบต้องใกล้แค่ไหน (พิกเซล) จึงจะดูดยึด 0 = ปิดการดูดยึด มีผลทันที
+KeepClarity/cat/Building Variety=ความหลากหลายของสิ่งก่อสร้าง
+KeepClarity/opt/EnableBuildingVariety/label=เฉดสีสิ่งก่อสร้างหลากหลาย
+KeepClarity/opt/EnableBuildingVariety/tip=แต่ละสิ่งก่อสร้างได้เฉดสึกหรอเฉพาะตัวแบบแนบเนียน ไม่ให้สิ่งก่อสร้างแบบเดียวกันดูเหมือนก๊อปวางเรียงกัน กำหนดตายตัวต่อสิ่งก่อสร้าง (คงเดิมหลังโหลดเกมใหม่)
+KeepClarity/opt/BuildingVarietyIntensity/label=ระดับความหลากหลาย
+KeepClarity/opt/BuildingVarietyIntensity/tip=ช่วงความแตกต่างระหว่างสิ่งก่อสร้าง 0 = เหมือนกันหมด 1 = ต่างสุด (ยังดูกลมกลืน) มีผลทันที
+KeepClarity/cat/Crisp Mode=โหมดคมชัด
+KeepClarity/opt/EnableCrispMode/label=โหมดคมชัด
+KeepClarity/opt/EnableCrispMode/tip=เพิ่มความคมและสีสันแบบประมวลผลหลังภาพโดยตรง — ทางเลือกเบา ๆ ในตัวแทนโปรแกรมแต่งภาพ ReShade CAS ทำงานเฉพาะโลกในเกม ไม่แตะ HUD
+KeepClarity/opt/CrispSharpness/label=ความคมชัด
+KeepClarity/opt/CrispSharpness/tip=ความแรงของการเพิ่มความคมแบบปรับตามคอนทราสต์ 0 = อ่อน 1 = คมสุด มีผลทันที
+KeepClarity/opt/CrispVibrance/label=ความสดของสี
+KeepClarity/opt/CrispVibrance/tip=เพิ่มสีสัน/ความอิ่มสี เน้นพิกเซลที่สีจืดกว่า มีผลทันที
+KeepClarity/cat/Forage Calendar=ปฏิทินทรัพยากรของป่า
+KeepClarity/opt/EnableForageCalendar/label=แถบฤดูกาลทรัพยากรของป่า
+KeepClarity/opt/EnableForageCalendar/tip=แถบใต้แถบฤดูกาลบนแถบด้านบน แสดงว่าทรัพยากรของป่าแต่ละชนิดบนแผนที่อยู่ในฤดูเมื่อไร เลื่อนเมาส์เหนือแถบเพื่อแอบดู ปักหมุดด้วยปุ่มข้อมูลของเกมเอง มีผลทันที
+KeepClarity/opt/ForageCalendarAlwaysShow/label=แสดงแถบตลอดเวลา
+KeepClarity/opt/ForageCalendarAlwaysShow/tip=แสดงแถบฤดูกาลตลอดเวลาแทนเฉพาะตอนป๊อปอัปฤดูกาล มีผลทันที
+KeepClarity/opt/EnableInSeasonReadout/label=แสดงสถานะฤดูเก็บเกี่ยว
+KeepClarity/opt/EnableInSeasonReadout/tip=เพิ่มบรรทัด 'อยู่ในฤดู: ...' แบบสดในป๊อปอัปวันที่/อากาศ มีผลทันที
+KeepClarity/cat/Hotkeys — Building=ปุ่มลัด — สิ่งก่อสร้าง
+KeepClarity/opt/UpgradeHotkey/label=อัปเกรด
+KeepClarity/opt/UpgradeHotkey/tip=ปุ่มลัดสำหรับอัปเกรดสิ่งก่อสร้างที่เลือก
+KeepClarity/opt/RelocateHotkey/label=ย้ายที่ตั้ง
+KeepClarity/opt/RelocateHotkey/tip=ใช้เฉพาะทรัพยากรของป่า — ใช้ปุ่มเดียวกับย้ายสิ่งก่อสร้าง (ตั้งปุ่มใหม่ตรงนี้คือเปลี่ยนที่อื่นด้วย) ต้นไม้ แหล่งหิน และซากโบราณย้ายที่ไม่ได้
+KeepClarity/opt/ToggleEmployHotkey/label=สลับการผลิตของสิ่งก่อสร้าง
+KeepClarity/opt/ToggleEmployHotkey/tip=ปุ่มลัดเปิด/ปิดการผลิตของสิ่งก่อสร้างที่เลือก (สลับช่องจ้างงาน)
+KeepClarity/opt/DemolishHotkey/label=รื้อถอนสิ่งก่อสร้าง
+KeepClarity/opt/DemolishHotkey/tip=ค่าเริ่มต้น T Delete ยังใช้ได้เสมอแม้ตั้งปุ่มใหม่
+KeepClarity/opt/CycleBuildingLeftHotkey/label=เลื่อนไปสิ่งก่อสร้างชนิดเดียวกันทางซ้าย
+KeepClarity/opt/CycleBuildingLeftHotkey/tip=วนไปสิ่งก่อสร้างชนิดเดียวกันตัวก่อนหน้า (เหมือนปุ่ม < บนหน้าต่างข้อมูล)
+KeepClarity/opt/CycleBuildingRightHotkey/label=เลื่อนไปสิ่งก่อสร้างชนิดเดียวกันทางขวา
+KeepClarity/opt/CycleBuildingRightHotkey/tip=วนไปสิ่งก่อสร้างชนิดเดียวกันตัวถัดไป (เหมือนปุ่ม > บนหน้าต่างข้อมูล)
+KeepClarity/opt/MoveWorkAreaHotkey/label=ย้ายพื้นที่ทำงาน
+KeepClarity/opt/MoveWorkAreaHotkey/tip=สิ่งก่อสร้างที่มีพื้นที่ทำงาน (กระท่อมนายพราน ค่ายป่าไม้ นักสมุนไพร…) — เริ่มย้ายพื้นที่ทำงาน เหมือนปุ่มย้ายเป้าหมายบนแผง
+KeepClarity/cat/Hotkeys — Build Site=ปุ่มลัด — พื้นที่ก่อสร้าง
+KeepClarity/opt/DeleteBuildSiteHotkey/label=ลบพื้นที่ก่อสร้าง
+KeepClarity/opt/DeleteBuildSiteHotkey/tip=ค่าเริ่มต้น T Delete ยังใช้ได้เสมอแม้ตั้งปุ่มใหม่
+KeepClarity/opt/ConstructionEnabledHotkey/label=สลับการก่อสร้าง
+KeepClarity/opt/ConstructionEnabledHotkey/tip=ปุ่มลัดสลับช่องเปิดใช้งานการก่อสร้างที่พื้นที่ก่อสร้าง/รื้อถอน
+KeepClarity/opt/PrioritizeHotkey/label=ตั้งลำดับความสำคัญ
+KeepClarity/opt/PrioritizeHotkey/tip=ปุ่มลัดสลับช่องลำดับความสำคัญที่พื้นที่ก่อสร้าง/รื้อถอน
+KeepClarity/opt/DecrementBuildersHotkey/label=ลดช่างก่อสร้าง (-)
+KeepClarity/opt/DecrementBuildersHotkey/tip=ปุ่มลัดลดช่างก่อสร้างที่พื้นที่ก่อสร้าง/รื้อถอนลง
+KeepClarity/opt/IncrementBuildersHotkey/label=เพิ่มช่างก่อสร้าง (+)
+KeepClarity/opt/IncrementBuildersHotkey/tip=ปุ่มลัดเพิ่มช่างก่อสร้างที่พื้นที่ก่อสร้าง/รื้อถอนอีกคน
+KeepClarity/cat/Hotkeys — Forageables=ปุ่มลัด — ทรัพยากรของป่า
+KeepClarity/opt/ForageableHarvestHotkey/label=เก็บเกี่ยว
+KeepClarity/opt/ForageableHarvestHotkey/tip=กดปุ่มเก็บเกี่ยวของเกม ใช้กับทรัพยากรของป่า ต้นไม้ แหล่งหิน และซากโบราณที่ขุดแล้ว
+KeepClarity/opt/ForageableDeleteHotkey/label=ลบ
+KeepClarity/opt/ForageableDeleteHotkey/tip=กดปุ่มลบ/ล้างของเกม ใช้กับทรัพยากรของป่า ต้นไม้ แหล่งหิน และซากโบราณที่ขุดแล้ว
+KeepClarity/opt/ForageablePrioritizeHotkey/label=ตั้งลำดับความสำคัญ
+KeepClarity/opt/ForageablePrioritizeHotkey/tip=กดปุ่มสลับลำดับความสำคัญของเกม ใช้กับทรัพยากรของป่า ต้นไม้ แหล่งหิน ซากโบราณที่ขุดแล้ว และไม้ผล
+KeepClarity/opt/CullForWoodHotkey/label=โค่นไม้ผลเพื่อเอาไม้
+KeepClarity/opt/CullForWoodHotkey/tip=ใช้เฉพาะไม้ผล — ทำเครื่องหมายให้โค่นต้นเพื่อเอาไม้ (ปุ่ม 'โค่นเพื่อเอาไม้' ของเกม)
+KeepClarity/cat/Hotkeys — Crop Field=ปุ่มลัด — แปลงเพาะปลูก
+KeepClarity/opt/CropCopyHotkey/label=คัดลอกการตั้งค่า
+KeepClarity/opt/CropCopyHotkey/tip=คัดลอกการตั้งค่าของแปลงเพาะปลูกนี้ (ปุ่มของเกม)
+KeepClarity/opt/CropPasteHotkey/label=วางการตั้งค่า
+KeepClarity/opt/CropPasteHotkey/tip=วางการตั้งค่าแปลงเพาะปลูกที่คัดลอกไว้ (ปุ่มของเกม)
+KeepClarity/opt/CropExpandHotkey/label=ขยายแปลง
+KeepClarity/opt/CropExpandHotkey/tip=ขยายแปลงเพาะปลูก (ปุ่มของเกม)
+KeepClarity/opt/CropClearHotkey/label=ล้างพืชที่เลือก
+KeepClarity/opt/CropClearHotkey/tip=ล้างพืชผลที่เลือกในแปลง (ปุ่มของเกม)
+KeepClarity/opt/CropSalvageHotkey/label=รื้อถอน
+KeepClarity/opt/CropSalvageHotkey/tip=รื้อถอนแปลงเพาะปลูก (ปุ่มของเกม)
+KeepClarity/cat/Hotkeys — Confirmation Dialog=ปุ่มลัด — หน้าต่างยืนยัน
+KeepClarity/opt/ConfirmHotkey/label=ยืนยัน
+KeepClarity/opt/ConfirmHotkey/tip=ค่าเริ่มต้น Y Enter ก็ใช้ได้เสมอ
+KeepClarity/opt/CancelHotkey/label=ยกเลิก
+KeepClarity/opt/CancelHotkey/tip=ค่าเริ่มต้น N Esc ก็ใช้ได้เสมอ
+KeepClarity/cat/Notifications=การแจ้งเตือน
+KeepClarity/opt/TraderWarningDays/label=จำนวนวันเตือนก่อนพ่อค้าเร่ออกเดินทาง
+KeepClarity/opt/TraderWarningDays/tip=จำนวนวันก่อนพ่อค้าเร่ออกเดินทางที่จะแสดงการแจ้งเตือน 'พ่อค้าเร่ออกเดินทาง' (0 = ปิด)
+KeepClarity/opt/DismissibleResourceAlerts/label=การแจ้งเตือนทรัพยากรที่ปิดได้
+KeepClarity/opt/DismissibleResourceAlerts/tip=คลิกเครื่องหมาย '!' บนแถบด้านบนเพื่อปิดเสียงเตือนจนกว่าจะขึ้นเดือนใหม่
+KeepClarity/cat/Game and Map Settings=ตั้งค่าเกมและแผนที่
+KeepClarity/opt/KeepMapTypeOnReroll/label=คงประเภทแผนที่เมื่อสุ่มใหม่
+KeepClarity/opt/KeepMapTypeOnReroll/tip=ปุ่มทอดเต๋าสุ่มซีดใหม่ในประเภทชีวนิเวศที่เลือกไว้ แทนบังคับเป็น สุ่ม ปิดตัวเลือกนี้เพื่อคืนพฤติกรรมเดิมของเกม
+KeepClarity/opt/RememberCustomSettings/label=จำการตั้งค่าแบบกำหนดเอง
+KeepClarity/opt/RememberCustomSettings/tip=จดตัวเลือกในแผงตั้งค่าแบบกำหนดเองเมื่อกดยืนยัน และคืนค่าเมื่อเปิดครั้งถัดไป
+KeepClarity/opt/SyncMapTypeWithRiverPreset/label=ซิงค์ประเภทแผนที่กับ Rivers Restored
+KeepClarity/opt/SyncMapTypeWithRiverPreset/tip=ซิงค์สองทางระหว่างตัวเลือกภูมิประเทศของเกมกับ RiverPreset ของ RR ปิดเมื่อ RR ปิดอยู่หรือตั้งเป็น กำหนดเอง
+KeepClarity/opt/BridgeAnywhere/label=สะพานทุกที่ (ไม่ต้องมีน้ำ / ทุกความสูง)
+KeepClarity/opt/BridgeAnywhere/tip=ยกกฎ 'ต้องอยู่เหนือน้ำ' และ 'ยึดระดับน้ำ' ออก สร้างสะพานข้ามหุบเขาแห้งและแม่น้ำตลิ่งสูงได้โดยไม่ต้องปรับภูมิประเทศ สะพานอยู่สูงเท่าพื้นที่ช่องเริ่ม/สิ้นสุด
+KeepClarity/cat/Game Flow=การเล่นเกม
+KeepClarity/opt/DoubleClickLoad/label=ดับเบิลคลิกเพื่อโหลด
+KeepClarity/opt/DoubleClickLoad/tip=ดับเบิลคลิกไฟล์เซฟ (หน้าจอเริ่มหรือเมนูโหลดในเกม) เพื่อโหลดทันทีโดยไม่ต้องยืนยัน คลิกครั้งเดียวยังต้องยืนยันเหมือนเดิม
+KeepClarity/opt/DoubleClickLoadWindow/label=ความเร็วดับเบิลคลิก (วินาที)
+KeepClarity/opt/DoubleClickLoadWindow/tip=ช่วงเวลาสูงสุดระหว่างสองคลิก (และการกดค้างสั้น ๆ ก่อนคลิกครั้งเดียวจะโชว์ข้อความยืนยัน)
+KeepClarity/opt/PauseOnLoad/label=หยุดเกมเมื่อโหลด
+KeepClarity/opt/PauseOnLoad/tip=หยุดเกมอัตโนมัติเมื่อเซฟโหลดเสร็จ
+KeepClarity/opt/PauseOnLoadDelaySeconds/label=หน่วงเวลาหยุดเกมเมื่อโหลด (วินาที)
+KeepClarity/opt/PauseOnLoadDelaySeconds/tip=รอจำนวนวินาทีนี้ก่อนหยุดเกม — ให้ฉากมีเวลาวาดเฟรมแรกไม่ดำ เพิ่มค่านี้หากเล่นม็อดเยอะ
+KeepClarity/opt/SkipNewMapIntro/label=ข้ามวิดีโอเปิดเกม
+KeepClarity/opt/SkipNewMapIntro/tip=ข้ามวิดีโอแนะนำตอนเริ่มเกม ไปโหลดแผนที่เลย
+KeepClarity/opt/CustomPopulationCap/label=กำหนดเพดานประชากรเอง
+KeepClarity/opt/CustomPopulationCap/tip=ตั้งเพดานประชากรค่าใดก็ได้ ไม่จำกัดแค่ระดับบนสไลเดอร์เกม เป็นเพดานแข็ง: การเกิด ผู้มาอยู่ใหม่ตามฤดู และกลุ่มผู้อพยพจะหยุดที่ค่านี้ และสไลเดอร์เกมถูกล็อกขณะใช้งาน 0 = ใช้สไลเดอร์ของเกม มีผลทันที
+KeepClarity/opt/IgnoreUpgradePopulationRequirement/label=ไม่สนเงื่อนไขประชากรในการอัปเกรด
+KeepClarity/opt/IgnoreUpgradePopulationRequirement/tip=ข้ามประตูเงื่อนไขประชากรตอนอัปเกรดระดับที่ทำการเมือง เซฟประชากรน้อยยังเล่นต่อได้
+KeepClarity/cat/Other Settings=การตั้งค่าอื่น ๆ
+KeepClarity/opt/SettingsVerboseLog/label=บันทึกการตั้งค่าแบบละเอียด
+KeepClarity/opt/SettingsVerboseLog/tip=บันทึกทุกการตัดสินใจเกี่ยวกับการอ้างและการค้นพบการตั้งค่าลง MelonLoader/Latest.log ปิดอยู่โดยค่าเริ่มต้น เปิดเฉพาะตอนแก้ปัญหาแผงตั้งค่า
+KeepClarity/cat/Other settings=การตั้งค่าอื่น ๆ
+KeepClarity/opt/ShowPlannerButton/label=แสดงปุ่ม PLAN
+KeepClarity/opt/ShowPlannerButton/tip=แสดงไอคอน PLAN บนแถบด้านบน เปิด Farthest Frontier Planner ของ SageDragoon ในเบราว์เซอร์ ต้องรีสตาร์ทเกมจึงมีผล
+KeepClarity/opt/UseLegacyImguiPanel/label=ใช้แผง IMGUI แบบเดิม
+KeepClarity/opt/UseLegacyImguiPanel/tip=ตัวสำรองขั้นที่ 1 เมื่อปิด (ค่าเริ่มต้น) ปุ่ม F10 จะเปิดแผง UGUI แบบขัดเกลา เมื่อเปิด ปุ่ม F10 จะเปิดต้นแบบ IMGUI เดิม เปิดไว้หากแผง UGUI มีปัญหา
+KeepClarity/cat/Workers=แรงงาน
+KeepClarity/opt/EnableWorkerPicker/label=ตัวเลือกคนทำงาน
+KeepClarity/opt/EnableWorkerPicker/tip=คลิกขวาที่ช่องคนทำงานในหน้าต่างสิ่งก่อสร้างเพื่อเลือกผู้มาทำงาน: เติมช่องว่าง หรือแทนคนปัจจุบัน (คนเดิมจะกลายเป็นกรรมกร) รายการรวมชาวบ้านที่ทำงานนี้ในสิ่งก่อสร้างอื่นด้วย มีผลทันที
+KeepClarity/opt/EnablePickerMasteryColumn/label=คอลัมน์ความชำนาญในตัวเลือกคนทำงาน
+KeepClarity/opt/EnablePickerMasteryColumn/tip=เพิ่มคอลัมน์ความชำนาญในตัวเลือกชาวบ้าน: งาน 3 อันดับแรกของชาวบ้านแต่ละคนตามความชำนาญในสถานที่ทำงาน โดยไฮไลต์งานของสิ่งก่อสร้างนี้ ตัวเลือกเปิดแบบเรียงตามความชำนาญในงานสิ่งก่อสร้างนี้จากมากสุด คลิกหัวคอลัมน์เพื่อสลับลำดับ ต้องเปิด Workplace Mastery ใน Essential Provisions มีผลทันที
+KeepClarity/picker/mastery=ความชำนาญ
+KeepClarity/picker/replaceTitle=แทนที่ {0} ที่ {1}
+KeepClarity/opt/EnableSlotMastery/label=ความชำนาญในช่องคนทำงาน
+KeepClarity/opt/EnableSlotMastery/tip=แสดงความชำนาญในงานของคนทำงานบนช่องคนทำงานในหน้าต่างสิ่งก่อสร้าง เปรียบเทียบก่อนแทนที่ได้ ต้องเปิด Workplace Mastery ใน Essential Provisions มีผลทันที
+KeepClarity/opt/EnableMasteryStaffing/label=จ้างตามความชำนาญ
+KeepClarity/opt/EnableMasteryStaffing/tip=เมื่อเกมเติมช่องคนทำงานด้วยกรรมกร (ปุ่ม + คลิกช่องว่าง หน้าจอวิชาชีพ เกษตรกร) จะเลือกกรรมกรว่างที่มีความชำนาญในงานนั้นสูงสุด ตราบใดที่งานนั้นเป็นงานถนัดที่สุดของเขา เมื่อลดจำนวนคนทำงาน จะปล่อยคนประสบการณ์น้อยที่สุดออก สิ่งก่อสร้างที่ย้ายหรืออัปเกรดจะจ้างคนเดิมกลับก่อน ที่เหลือเกมเลือกตามปกติ ต้องเปิด Workplace Mastery ใน Essential Provisions มีผลทันที
+KeepClarity/slot/mastery=+{0}% ความชำนาญ
+KeepClarity/cat/Upgrades=การอัปเกรด
+KeepClarity/opt/HideUpgradeBadgesWithWidgets/label=ซ่อนตราอัปเกรดพร้อมวิดเจ็ตสิ่งก่อสร้าง
+KeepClarity/opt/HideUpgradeBadgesWithWidgets/tip=เมื่อปิดวิดเจ็ตสิ่งก่อสร้าง (ค่าเริ่มต้น F2) ตราอัปเกรดจะซ่อนตาม คำเตือนอย่างไฟยังแสดงเหมือนเดิม มีผลทันที
+KeepClarity/opt/EnableAutoUpgradePlus/label=อัปเกรดอัตโนมัติตามหมวด
+KeepClarity/opt/EnableAutoUpgradePlus/tip=เลือกชนิดสิ่งก่อสร้างที่จะอัปเกรดเอง: คลิกศรข้างแม่กุญแจอัปเกรดอัตโนมัติบนแถบด้านบน ตั้งรายสิ่งก่อสร้างด้วยปุ่มแม่กุญแจในหน้าต่างของมัน: ทำตามหมวด อัปเกรดเสมอ หรือไม่อัปเกรดเลย แม่กุญแจยังหยุดทุกอย่างไว้ และสิ่งก่อสร้างอัปเกรดได้เมื่อวัสดุในสต็อกครบ มีผลทันที
+KeepClarity/opt/AutoUpgradeHousing/label=อัปเกรดที่อยู่อาศัยอัตโนมัติ
+KeepClarity/opt/AutoUpgradeHousing/tip=เปิดอยู่โดยค่าเริ่มต้น เหมือนในเกม
+KeepClarity/opt/AutoUpgradeStorage/label=อัปเกรดคลังเก็บของอัตโนมัติ
+KeepClarity/opt/AutoUpgradeFood/label=อัปเกรดการผลิตอาหารอัตโนมัติ
+KeepClarity/opt/AutoUpgradeResources/label=อัปเกรดการผลิตทรัพยากรอัตโนมัติ
+KeepClarity/opt/AutoUpgradeDefenses/label=อัปเกรดแนวป้องกันอัตโนมัติ
+KeepClarity/opt/AutoUpgradeWallsRoads/label=อัปเกรดกำแพงและถนนอัตโนมัติ
+KeepClarity/opt/AutoUpgradeDecorations/label=อัปเกรดของตกแต่งอัตโนมัติ
+KeepClarity/opt/AutoUpgradeAmenities/label=อัปเกรดสิ่งอำนวยความสะดวกและบริการอัตโนมัติ
+KeepClarity/opt/AutoUpgradeMaxSimultaneous/label=จำนวนอัปเกรดพร้อมกัน
+KeepClarity/opt/AutoUpgradeMaxSimultaneous/tip=การอัปเกรดอัตโนมัติจะรอเมื่อมีสิ่งก่อสร้างอัปเกรดอยู่แล้วเท่าจำนวนนี้ ตั้งแต่เริ่มรวบรวมวัสดุจนเสร็จ การอัปเกรดที่คุณเริ่มเองก็นับรวม แต่ไม่เคยถูกบล็อก มีผลทันที
+KeepClarity/opt/EnableManageBuildSites/label=จัดการพื้นที่ก่อสร้าง
+KeepClarity/opt/EnableManageBuildSites/tip=ในเมนูจัดการสิ่งก่อสร้าง (X): หมวดต้นไม้ผลเลือกไม้ผลทั้งที่ปลูกแล้วและรอปลูก ส่วนรื้อถอนลบต้นที่ปลูกแล้วทิ้งและดรอปไม้ เหมือนกำแพงและรั้ว ปุ่มยกเลิกพื้นที่ก่อสร้างยกเลิกทุกพื้นที่ที่เลือกพร้อมกันหลังยืนยัน ไม่แตะสิ่งก่อสร้างเสร็จแล้วและพื้นที่ก่อสร้างถนน ปุ่มหยุดการก่อสร้างหยุดทุกพื้นที่ที่เลือก และกลับมาทำต่อเมื่อทุกอันหยุดอยู่แล้ว มีผลครั้งถัดไปที่เปิดเมนู
+KeepClarity/autoupgrade/title=อัปเกรดอัตโนมัติ
+KeepClarity/autoupgrade/atOnce=อัปเกรดพร้อมกันกี่แห่ง
+KeepClarity/autoupgrade/hint=แม่กุญแจหยุดการอัปเกรดอัตโนมัติทั้งหมด ตั้งรายสิ่งก่อสร้างด้วยปุ่มแม่กุญแจในหน้าต่างของมัน
+KeepClarity/autoupgrade/paused=หยุดอยู่: แม่กุญแจบนแถบด้านบนเปิดอยู่
+KeepClarity/autoupgrade/click=คลิกเพื่อเปลี่ยน: ทำตามหมวด อัปเกรดเสมอ หรือไม่อัปเกรดเลย
+KeepClarity/autoupgrade/always=สิ่งก่อสร้างนี้อัปเกรดเองเสมอ
+KeepClarity/autoupgrade/never=สิ่งก่อสร้างนี้ไม่อัปเกรดเองเลย
+KeepClarity/autoupgrade/townCenter=ที่ทำการเมืองอัปเกรดเองเฉพาะเมื่อตั้งไว้ที่นี่
+KeepClarity/autoupgrade/followsOn=ทำตาม {0}: อัปเกรดเอง
+KeepClarity/autoupgrade/followsOff=ทำตาม {0}: ไม่อัปเกรดเอง
+KeepClarity/manage/fruitTrees=ต้นไม้ผล
+KeepClarity/manage/cancelButton=ยกเลิกพื้นที่ก่อสร้าง
+KeepClarity/manage/haltButton=หยุดการก่อสร้าง
+KeepClarity/manage/resumeButton=ทำการก่อสร้างต่อ
+KeepClarity/manage/cancelTitle=ยกเลิกพื้นที่ก่อสร้าง
+KeepClarity/manage/cancelText=ยกเลิก {0} พื้นที่ก่อสร้างที่เลือก? สิ่งก่อสร้างที่เสร็จแล้วไม่ได้รับผลกระทบ
+KeepClarity/opt/FineCustomSliders/label=สไลเดอร์ตั้งค่าแบบกำหนดเองละเอียดกว่า
+KeepClarity/opt/FineCustomSliders/tip=เพิ่มระดับ 0.5×, 0.75× และ 2× ให้สไลเดอร์ทรัพยากรและสัตว์ป่าในแผงตั้งค่าแบบกำหนดเอง และให้ระดับเดียวกันกับสไลเดอร์แต้มความรู้ ตั้งแต่ 0.25× ถึง 3× ทุกสไลเดอร์แสดงตัวคูณแทนคำว่า น้อย ปกติ สูง ช้า หรือ เร็ว เมืองที่ใช้ระดับใหม่ต้องมี Keep Clarity อยู่ถึงจะคงค่าไว้ได้ ถ้าไม่มี เมืองนั้นจะเล่นที่ 1× มีผลครั้งถัดไปที่เปิดหน้าจอตั้งถิ่นฐานใหม่
+KeepClarity/opt/EditableCustomSettings/label=เปลี่ยนการตั้งค่าแบบกำหนดเองกลางเกม
+KeepClarity/opt/EditableCustomSettings/tip=ทำให้กล่องติ๊กในหน้าต่างระดับความยากบนแถบด้านบนคลิกได้ เปลี่ยนการตั้งค่าเกมแบบกำหนดเองระหว่างเล่นได้ ส่วนใหญ่มีผลทันที เลื่อนเมาส์เหนือกล่องเพื่อดูว่าอันไหนต้องบันทึกและโหลดใหม่ การเปลี่ยนแปลงบันทึกไปกับเมือง มีผลครั้งถัดไปที่โหลดเมือง
+KeepClarity/liveSettings/now=มีผลทันที
+KeepClarity/liveSettings/disease=มีผลทันที ชาวบ้านที่ป่วยอยู่แล้วจะป่วยต่อไปจนหาย
+KeepClarity/liveSettings/animals=รังสัตว์นักล่าใหม่หยุดหรือเริ่มทำงานทันที สัตว์ที่เดินเตร่เปลี่ยนหลังบันทึกและโหลดใหม่ และสัตว์บนแผนที่อยู่แล้วคงอยู่
+KeepClarity/liveSettings/raiders=การปล้นใช้การตั้งค่าใหม่ทันที ค่ายโจรบนแผนที่อยู่แล้วคงความแข็งแกร่งเดิมจนบันทึกและโหลดใหม่
+KeepClarity/liveSettings/spirituality=มีผลทันที โบราณสถานบนแผนที่คงอยู่เหมือนเดิม
+KeepClarity/liveSettings/freeBuildings=เปิดจะปลดล็อกทุกสิ่งก่อสร้างทันที ปิดจะนำค่าใช้จ่ายกลับมาทันที แต่สิ่งก่อสร้างยังปลดล็อกอยู่จนบันทึกและโหลดใหม่
+KeepClarity/cat/Building=สิ่งก่อสร้าง
+KeepClarity/opt/EnableRoadLengthCounter/label=ตัวนับความยาวถนน
+KeepClarity/opt/EnableRoadLengthCounter/tip=ขณะลากถนน แสดงว่าใช้กี่ช่องตารางข้างเคอร์เซอร์ มีผลทันที
+KeepClarity/opt/EnableBlueprints/label=แบบผังอาคาร
+KeepClarity/opt/EnableBlueprints/tip=จับกลุ่มสิ่งก่อสร้างที่วางไว้แล้วปั๊มวางผังที่อื่นเป็นคำสั่งก่อสร้าง เปิดด้วยปุ่มลัดคลังแบบผังอาคาร
+KeepClarity/opt/BlueprintCaptureHotkey/label=แบบผังอาคาร: จับผัง
+KeepClarity/opt/BlueprintCaptureHotkey/tip=เตรียมจับผัง: คลิกมุมหนึ่ง ลาก แล้วคลิกอีกครั้งเพื่อคัดลอกสิ่งก่อสร้างข้างใน ปุ่มหรือชุดปุ่ม เช่น Shift+C
+KeepClarity/opt/BlueprintStampHotkey/label=แบบผังอาคาร: ปั๊มวางผัง
+KeepClarity/opt/BlueprintStampHotkey/tip=เตรียมปั๊มวางด้วยแบบผังอาคารที่เลือก คลิกเพื่อวาง ปุ่มหรือชุดปุ่ม เช่น Shift+V
+KeepClarity/opt/BlueprintPanelHotkey/label=แบบผังอาคาร: แผงคลัง
+KeepClarity/opt/BlueprintPanelHotkey/tip=เปิดคลังแบบผังอาคาร: ตั้งชื่อและบันทึกที่จับไว้ เลือกอันที่จะปั๊มวาง ปุ่มหรือชุดปุ่ม เช่น Shift+B
+KeepClarity/opt/BlueprintRotateHotkey/label=แบบผังอาคาร: หมุน
+KeepClarity/opt/BlueprintRotateHotkey/tip=หมุนแบบผังอาคาร 90 องศาระหว่างปั๊มวาง ค่าเริ่มต้น Tab
+KeepClarity/road/length=ความยาว
+KeepClarity/road/tiles=ช่อง
+KeepClarity/topbar/laborers=กรรมกร
+KeepClarity/topbar/builders=ช่างก่อสร้าง
+KeepClarity/topbar/countRec={0} (แนะนำ: {1})
+KeepClarity/topbar/redBelow=สีแดง = ต่ำกว่าแนะนำ
+KeepClarity/topbar/production=การผลิต (เฉลี่ย)
+KeepClarity/topbar/perMonth=~{0}/เดือน
+KeepClarity/topbar/noProducers=ไม่มีผู้ผลิตทำงานอยู่
+KeepClarity/topbar/producers=ผู้ผลิต:
+KeepClarity/planner/click=คลิกเพื่อเปิดในเบราว์เซอร์
+KeepClarity/planner/by=โดย {0}
+KeepClarity/techtip/knowledgePoints=แต้มความรู้
+KeepClarity/techtip/howToQueue=เลื่อนเมาส์เหนือเทคโนโลยีในผังเทคโนโลยีแล้วกด Q เพื่อเข้าคิว
+KeepClarity/techtip/queueHeader=คิววิจัยอัตโนมัติ:
+KeepClarity/techqueue/prereq=(ต้องวิจัยก่อน)
+KeepClarity/techqueue/locked=(ล็อกอยู่)
+KeepClarity/techqueue/title=คิวเทคโนโลยี
+KeepClarity/techqueue/tab=เทคโนโลยี
+KeepClarity/techqueue/empty=คิวว่าง
+KeepClarity/techqueue/emptyHint=เปิดผังเทคโนโลยี เลื่อนเมาส์เหนือเทคโนโลยี แล้วกด Q
+KeepClarity/trader/title=พ่อค้าเร่ออกเดินทาง
+KeepClarity/trader/leavesOne={0} ออกเดินทางใน 1 วัน
+KeepClarity/trader/leavesMany={0} ออกเดินทางใน {1} วัน
+KeepClarity/villager/livestock=--- ปศุสัตว์ ---
+KeepClarity/villager/workforce=--- แรงงาน ---
+KeepClarity/villager/employed=มีงานทำ
+KeepClarity/villager/freeLaborers=กรรมกรว่างงาน
+KeepClarity/work/jobMastery=ความชำนาญในงาน
+KeepClarity/work/outputBonus=โบนัสผลผลิต
+KeepClarity/disease/death=การรักษา: เสียชีวิต
+KeepClarity/disease/goneTooSoon=#ไปไวเกินไป
+KeepClarity/disease/selfResolving=หายเอง
+KeepClarity/disease/odds=โอกาสหาย {0}% ({1}% ต่อการตรวจแต่ละครั้ง)
+KeepClarity/disease/treatment=การรักษา: {0}
+KeepClarity/disease/ifTreated=โอกาสหายเมื่อรักษา: {0}%
+KeepClarity/disease/action/Diet=กินผลไม้และผัก
+KeepClarity/disease/action/Water=จัดน้ำสะอาดให้
+KeepClarity/disease/action/Thirst=ให้เข้าถึงน้ำได้
+KeepClarity/disease/action/Warmth=ทำให้ที่พักอบอุ่น
+KeepClarity/disease/action/Soap=จัดสบู่ให้
+KeepClarity/disease/action/Healer=บ้านหมอ
+KeepClarity/disease/action/Hospital=โรงพยาบาล + ยา
+KeepClarity/disease/action/Other=ต้องรักษา
+KeepClarity/manufacturing/workRequired=งานที่ต้องใช้: {0} วิ
+KeepClarity/buildqueue/title=คิวการก่อสร้าง
+KeepClarity/buildqueue/tab=สร้าง
+KeepClarity/buildqueue/empty=ไม่มีพื้นที่ก่อสร้างที่กำลังทำอยู่
+KeepClarity/buildqueue/more=+{0} เพิ่มเติม…
+KeepClarity/buildqueue/tagSalvage=SALV
+KeepClarity/buildqueue/tagExcavation=EXC
+KeepClarity/buildqueue/abandonedCamp=ค่ายร้าง
+KeepClarity/buildqueue/relicRuins=ซากโบราณวัตถุ
+KeepClarity/buildqueue/buildSite=พื้นที่ก่อสร้าง
+KeepClarity/pinned/title=ปักหมุดไว้
+KeepClarity/pinned/tab=ปักหมุด
+KeepClarity/pinned/configTitle=ปักหมุดทรัพยากร
+KeepClarity/pinned/all=ทั้งหมด
+KeepClarity/pinned/none=ไม่เลือกเลย
+KeepClarity/pinned/cat/Food=อาหารและของใช้สิ้นเปลือง
+KeepClarity/pinned/cat/RawMaterial=วัตถุดิบ
+KeepClarity/pinned/cat/Produced=ของผลิตเอง
+KeepClarity/pinned/cat/Usable=ของใช้ได้
+KeepClarity/pinned/cat/Livestock=ปศุสัตว์
+KeepClarity/pinned/cat/Other=อื่น ๆ
+KeepClarity/forage/inSeason=อยู่ในฤดู: {0}
+KeepClarity/forage/none=ไม่มี
+KeepClarity/panel/title=Keep Clarity — ตั้งค่าม็อด
+KeepClarity/panel/search=ค้นหา…
+KeepClarity/panel/onlyChanged=แสดงเฉพาะที่เปลี่ยนแล้ว
+KeepClarity/panel/settingsCount={0} การตั้งค่า
+KeepClarity/panel/settingsChanged={0} การตั้งค่า (เปลี่ยนแล้ว {1})
+KeepClarity/panel/selectMod=เลือกม็อดทางซ้ายเพื่อตั้งค่า
+KeepClarity/panel/restartChanged=เปลี่ยนแล้ว — รีสตาร์ทเกมเพื่อให้มีผล
+KeepClarity/panel/reloadChanged=ยังไม่ทำงานทันที — โหลดเซฟใหม่ (หรือวางสิ่งก่อสร้างใหม่) เพื่อให้มีผล
+KeepClarity/panel/on=เปิด
+KeepClarity/panel/off=ปิด
+KeepClarity/panel/pressKey=กดปุ่ม…
+KeepClarity/panel/unsavedTitle=มีการเปลี่ยนแปลงที่ยังไม่บันทึก
+KeepClarity/panel/unsavedBody1=การตั้งค่าเปลี่ยนไปแต่ยังไม่ได้บันทึก
+KeepClarity/panel/unsavedBody2=ปิดหน้าต่างทั้งที่ยังไม่บันทึก?
+KeepClarity/panel/cancel=ยกเลิก
+KeepClarity/panel/closeAnyway=ปิดอยู่ดี
+KeepClarity/panel/close=ปิด
+KeepClarity/panel/save=บันทึก
+KeepClarity/panel/reload=โหลดใหม่
+KeepClarity/panel/restartBanner=มีการเปลี่ยนแปลงที่ต้องรีสตาร์ท Farthest Frontier จึงจะมีผล
+KeepClarity/blueprints/title=แบบผังอาคาร
+KeepClarity/blueprints/copy=คัดลอก
+KeepClarity/blueprints/copying=กำลังคัดลอก…
+KeepClarity/blueprints/paste=วาง
+KeepClarity/blueprints/pasting=กำลังวาง…
+KeepClarity/blueprints/namePlaceholder=ชื่อแบบผังอาคาร…
+KeepClarity/blueprints/save=บันทึก
+KeepClarity/blueprints/captureHint=คลิกมุมหนึ่งบนแผนที่ แล้วคลิกอีกครั้ง
+KeepClarity/blueprints/captureCancelled=ยกเลิกการจับผังแล้ว
+KeepClarity/blueprints/stampHint=เล็งบนแผนที่ {0} หมุน คลิกเพื่อวาง
+KeepClarity/blueprints/stampCancelled=ยกเลิกการปั๊มวางแล้ว
+KeepClarity/blueprints/openFolder=เปิดโฟลเดอร์
+KeepClarity/blueprints/refresh=รีเฟรช
+KeepClarity/blueprints/refreshed=รีเฟรชแล้ว
+KeepClarity/blueprints/nothingCaptured=ยังไม่ได้จับอะไร — กดคัดลอก แล้วลากกรอบบนแผนที่
+KeepClarity/blueprints/captured=จับผังแล้ว: {0}
+KeepClarity/blueprints/readyToStamp=พร้อมปั๊มวาง: {0}
+KeepClarity/blueprints/selectToStamp=เลือกแบบผังอาคารเพื่อปั๊มวาง
+KeepClarity/blueprints/emptyList1=ยังไม่มีแบบผังอาคาร
+KeepClarity/blueprints/emptyList2=จับผัง ตั้งชื่อ แล้วกดบันทึก
+KeepClarity/blueprints/select=เลือก
+KeepClarity/blueprints/selected=เลือกแล้ว
+KeepClarity/blueprints/selectedMsg=เลือก '{0}' แล้ว
+KeepClarity/blueprints/sure=แน่ใจนะ?
+KeepClarity/blueprints/deleted=ลบ '{0}' แล้ว
+KeepClarity/blueprints/nothingToSave=ยังไม่มีผังที่จับไว้ให้บันทึก
+KeepClarity/blueprints/needName=ตั้งชื่อแบบผังอาคารก่อน
+KeepClarity/blueprints/overwrote=ทับ '{0}' แล้ว
+KeepClarity/blueprints/saved=บันทึก '{0}' แล้ว
+KeepClarity/blueprints/saveFailed=บันทึกไม่สำเร็จ — ดู log ของเกม
+KeepClarity/blueprints/summary={0} สิ่งก่อสร้าง · {1}×{2}
+KeepClarity/opt/EnableLootWindowFit/label=ปรับหน้าต่างของปล้นให้พอดี
+KeepClarity/opt/EnableLootWindowFit/tip=หลังปล้นครั้งใหญ่ หน้าต่างชัยชนะอาจมีไอเทมเยอะจนล้นจอและกดปุ่มตกลงไม่ได้ ตัวเลือกนี้รวมไอเทมซ้ำเป็นไอคอนเดียวพร้อมจำนวนรวม และย่อหน้าต่างลงหากยังสูงเกินจอ
+KeepClarity/opt/EnableTabFields/label=สลับช่องข้อความด้วย Tab
+KeepClarity/opt/EnableTabFields/tip=ขณะพิมพ์ในช่องข้อความ กด Tab เพื่อไปช่องถัดไปในหน้าต่างเดียวกัน และ Shift+Tab เพื่อย้อนช่องก่อนหน้า เช่น สลับระหว่างโควตาขั้นต่ำและโควตาสูงสุดในหน้าต่างไอเทม ค่าที่ปล่อยไว้จะถูกนำไปใช้ และช่องถัดไปถูกเลือกไว้ให้พิมพ์ทับได้เลย
+KeepClarity/opt/EnableWorkAreaSize/label=ขนาดพื้นที่ทำงาน
+KeepClarity/opt/EnableWorkAreaSize/tip=ค่ายป่าไม้และค่ายงานแต่ละแห่งมีขนาดพื้นที่ทำงานของตัวเองได้ กดปุ่มลด/เพิ่มขนาด (- และ = โดยค่าเริ่มต้น) ขณะย้ายพื้นที่ทำงานหรือเลือกสิ่งก่อสร้างไว้ รัศมีเล็กสุดคือ 15 และใหญ่สุดเท่าขนาดปกติของสิ่งก่อสร้าง รวมส่วนที่เพิ่มจากม็อดอื่นด้วย ยกเลิกการย้ายจะคืนขนาดเดิม ขนาดบันทึกแยกตามเมือง
+KeepClarity/opt/WorkAreaShrinkHotkey/label=ลดพื้นที่ทำงาน
+KeepClarity/opt/WorkAreaShrinkHotkey/tip=ค่ายป่าไม้และค่ายงาน: ทำให้พื้นที่ทำงานเล็กลงขณะย้ายหรือเลือกสิ่งก่อสร้างไว้ ต้องเปิดขนาดพื้นที่ทำงานก่อน
+KeepClarity/opt/WorkAreaGrowHotkey/label=เพิ่มพื้นที่ทำงาน
+KeepClarity/opt/WorkAreaGrowHotkey/tip=ค่ายป่าไม้และค่ายงาน: ทำให้พื้นที่ทำงานใหญ่ขึ้นจนถึงขนาดเต็ม ต้องเปิดขนาดพื้นที่ทำงานก่อน
+KeepClarity/opt/LanguageOverride/label=ภาษาของแผงม็อด
+KeepClarity/opt/LanguageOverride/tip=ภาษาสำหรับข้อความตั้งค่าม็อด 'อัตโนมัติ' จะตามภาษาของ Farthest Frontier ตั้งเองได้หากแผงแสดงภาษาผิด
+
+# ── LiveStockMarket ──
+LiveStockMarket/meta/name=Live-Stock Market
+LiveStockMarket/meta/desc=โรงเลี้ยงแกะและหมู ขนแกะ การตัดขน เสื้อขนสัตว์ หมูหาทรัฟเฟิล เทียนไขสัตว์ และฝูงที่ใหญ่ขึ้น สลับโรงแพะเป็นแกะหรือหมู: แกะถูกตัดขนเป็นขนแกะให้ช่างทำรองเท้า โรงฟอกหนัง และช่างทอทำรองเท้ากันหนาว เสื้อคลุมกันหนาว และเสื้อขนสัตว์ หมูหาหาเห็ดในพื้นที่เลี้ยงป่าและเชือดได้เนื้อกับไขมันสัตว์เพิ่ม สิ่งก่อสร้างเลี้ยงสัตว์ทุกแห่งจุได้ถึงสองเท่าของฝูงเดิมของเกม
+LiveStockMarket/cat/Master=หลัก
+LiveStockMarket/opt/ModEnabled/label=เปิดใช้งานม็อด
+LiveStockMarket/opt/ModEnabled/tip=ปิดเพื่อกลับไปใช้พฤติกรรมเดิมของเกม
+LiveStockMarket/cat/Garments=เครื่องนุ่งห่ม
+LiveStockMarket/opt/GarmentWarmthMultiplier/label=ตัวคูณความอบอุ่น
+LiveStockMarket/opt/GarmentWarmthMultiplier/tip=เครื่องนุ่งห่มนับเป็นไอเทมเดิมที่มันแทนที่ด้วยประสิทธิภาพระดับนี้ 1.25 = ดีกว่า 25% มีผลทันที
+LiveStockMarket/opt/GarmentWoolCost/label=ขนแกะต่อเครื่องนุ่งห่ม
+LiveStockMarket/opt/GarmentWoolCost/tip=ขนแกะในแต่ละสูตรเครื่องนุ่งห่ม มีผลทันที
+LiveStockMarket/opt/GarmentInputMultiplier/label=ตัวคูณวัตถุดิบ
+LiveStockMarket/opt/GarmentInputMultiplier/tip=ตัวคูณหนังหรือแฟลกซ์ของสูตรเดิม 2 = สองเท่า มีผลทันที
+LiveStockMarket/opt/GarmentPriceMultiplier/label=ตัวคูณราคา
+LiveStockMarket/opt/GarmentPriceMultiplier/tip=ราคาเครื่องนุ่งห่ม = ราคาไอเทมที่แทน × ค่านี้
+LiveStockMarket/cat/Shearing=การตัดขน
+LiveStockMarket/opt/ShearSeasonStartDay/label=เริ่มฤดู (วันของปี)
+LiveStockMarket/opt/ShearSeasonStartDay/tip=วันแรกที่โรงแกะตัดขนได้ การรีดนมแพะเริ่มที่ 78
+LiveStockMarket/opt/ShearSeasonEndDay/label=จบฤดู (วันของปี)
+LiveStockMarket/opt/ShearSeasonEndDay/tip=วันสุดท้ายที่โรงแกะตัดขนได้
+LiveStockMarket/opt/ShearCooldownDays/label=พักตัดขน (วัน)
+LiveStockMarket/opt/ShearCooldownDays/tip=จำนวนวันก่อนแกะที่ตัดขนแล้วจะตัดซ้ำได้ 300 = ปีละครั้ง
+LiveStockMarket/opt/WoolPerSheep/label=ขนแกะต่อตัว
+LiveStockMarket/opt/WoolPerSheep/tip=ผลผลิตขนทั้งตัวที่โตเต็มที่ต่อการตัดหนึ่งครั้ง
+LiveStockMarket/opt/WoolGrowthDays/label=ขนยาวเต็ม (วัน)
+LiveStockMarket/opt/WoolGrowthDays/tip=จำนวนวันในโหมดแกะเพื่อให้ขนเต็มตัว ต่ำกว่านั้นได้ตามสัดส่วน การเติบโตเริ่มใหม่วันหลังจบฤดูและทบข้ามการสลับเป็นแพะ
+LiveStockMarket/opt/WoolSecondsPerUnit/label=วินาทีคนเลี้ยงต่อหน่วยขนแกะ
+LiveStockMarket/opt/WoolSecondsPerUnit/tip=เวลาคนเลี้ยงต่อขนแกะหนึ่งหน่วย นมใช้ 10
+LiveStockMarket/opt/SheepBarnWoolCapacity/label=ความจุขนโรงแกะ
+LiveStockMarket/opt/SheepBarnWoolCapacity/tip=ขนแกะที่โรงแกะถือได้ก่อนคนขนจะขนออก นมใช้ 300
+LiveStockMarket/cat/Visuals=ภาพลักษณ์
+LiveStockMarket/opt/SheepVisuals/label=โมเดลแกะ
+LiveStockMarket/opt/SheepVisuals/tip=สัตว์ในโรงแกะใช้โมเดล ชื่อ และไอคอนแกะ ปิด = แพะคงรูปลักษณ์เดิม มีผลทันที
+LiveStockMarket/opt/SheepUseGameShader/label=ใช้เชเดอร์เกมกับแกะ
+LiveStockMarket/opt/SheepUseGameShader/tip=เปิด: วัสดุของแพะเองกับพื้นผิวแกะ ปิด: วัสดุเปล่าของบันเดิล หากเชเดอร์เกมแสดงแกะผิด มีผลทันที
+LiveStockMarket/opt/PigVisuals/label=โมเดลหมู
+LiveStockMarket/opt/PigVisuals/tip=สัตว์ในโรงหมูใช้เรือนร่างหมูแบบเคลื่อนไหว ชื่อ และไอคอน มีผลทันที
+LiveStockMarket/opt/PigScale/label=ขนาดหมู
+LiveStockMarket/opt/PigScale/tip=สเกลเรือนร่างหมู; 1 = ยาวราว 1 m มีผลทันที
+LiveStockMarket/cat/Pigs=หมู
+LiveStockMarket/opt/PigMeatMultiplier/label=ตัวคูณเนื้อ
+LiveStockMarket/opt/PigMeatMultiplier/tip=เนื้อจากหมูที่เชือดเทียบกับแพะ มีผลทันที
+LiveStockMarket/opt/PigTallowMultiplier/label=ตัวคูณไขมันสัตว์
+LiveStockMarket/opt/PigTallowMultiplier/tip=ไขมันสัตว์จากหมูที่เชือดเทียบกับแพะ มีผลทันที
+LiveStockMarket/opt/PigHideMultiplier/label=ตัวคูณหนังสัตว์
+LiveStockMarket/opt/PigHideMultiplier/tip=หนังสัตว์จากหมูที่เชือดเทียบกับแพะ มีผลทันที
+LiveStockMarket/opt/PigBreedingMultiplier/label=ตัวคูณการผสมพันธุ์
+LiveStockMarket/opt/PigBreedingMultiplier/tip=โอกาสผสมพันธุ์และการเกิดขั้นต่ำเทียบกับแพะ มีผลทันที
+LiveStockMarket/opt/PigWasteMultiplier/label=ตัวคูณของเสีย
+LiveStockMarket/opt/PigWasteMultiplier/tip=ของเสีย (มูลสัตว์) เทียบกับแพะ: 1.5 = ทุก 20 วันแทน 30 วัน มีผลทันที
+LiveStockMarket/opt/PigMushroomsPerPigPerDay/label=เห็ดต่อหมูต่อวัน
+LiveStockMarket/opt/PigMushroomsPerPigPerDay/tip=หมูทรัฟเฟิล: ต่อหมูโตเต็มวัยต่อวันในพื้นที่เลี้ยงป่าเต็มที่ ฤดูใบไม้ผลิถึงฤดูใบไม้ร่วง มีผลทันที
+LiveStockMarket/opt/PigMushroomTreesForFullYield/label=จำนวนต้นไม้เพื่อให้ได้ผลเต็ม
+LiveStockMarket/opt/PigMushroomTreesForFullYield/tip=จำนวนต้นไม้ในพื้นที่เลี้ยงเพื่อให้ได้อัตราเห็ดเต็ม มีผลทันที
+LiveStockMarket/opt/PigMushroomCapacity/label=ความจุเห็ด
+LiveStockMarket/opt/PigMushroomCapacity/tip=เห็ดที่โรงหมูถือได้ก่อนคนขนจะขนออก มีผลทันที
+LiveStockMarket/cat/Sounds=เสียง
+LiveStockMarket/opt/PigSounds/label=เสียงหมู
+LiveStockMarket/opt/PigSounds/tip=เสียงฮึดฮัด วงหายใจเงียบ และเสียงร้องตอนเชือดจากหมู มีผลทันที
+LiveStockMarket/opt/PigGruntVolume/label=ระดับเสียงฮึดฮัด
+LiveStockMarket/opt/PigGruntVolume/tip=เสียงฮึดฮัดและเสียงร้อง ทับสไลเดอร์เสียงของเกม มีผลทันที
+LiveStockMarket/opt/PigBreathingVolume/label=ระดับเสียงหายใจ
+LiveStockMarket/opt/PigBreathingVolume/tip=วงหายใจบนหมูทุกตัว; 0 = ปิด มีผลทันที
+LiveStockMarket/opt/PigGruntIntervalMin/label=ช่วงฮึดฮัดขั้นต่ำ (วินาที)
+LiveStockMarket/opt/PigGruntIntervalMin/tip=เวลารอสั้นสุดระหว่างเสียงฮึดฮัดข้ามหมูทั้งหมด มีผลทันที
+LiveStockMarket/opt/PigGruntIntervalMax/label=ช่วงฮึดฮัดสูงสุด (วินาที)
+LiveStockMarket/opt/PigGruntIntervalMax/tip=เวลารอยาวสุดระหว่างเสียงฮึดฮัดข้ามหมูทั้งหมด มีผลทันที
+LiveStockMarket/opt/PigSoundRange/label=ระยะเสียง (m)
+LiveStockMarket/opt/PigSoundRange/tip=จุดที่เสียงฮึดฮัดจางหาย เสียงหายใจไปได้ 40% ของระยะนั้น เสียงร้องไปได้ 150% มีผลทันที
+LiveStockMarket/opt/PigClickSound/label=เสียงคลิกหมู
+LiveStockMarket/opt/PigClickSound/tip=หมูที่ถูกคลิก และโรงหมูที่ถูกคลิก จะฮึดฮัดแทนเสียงแพะ มีผลทันที
+LiveStockMarket/opt/PigClickGrunt/label=เสียงฮึดฮัดตอนคลิก
+LiveStockMarket/opt/PigClickGrunt/tip=0 = เสียงฮึดฮัดคลิกที่ทำไว้ให้มัน, 1 ถึง 17 = เสียงฮึดฮัดแวดล้อมเสียงหนึ่ง, -1 = สุ่มทุกครั้ง เลื่อนสไลเดอร์จะได้ยินเสียงนั้น มีผลทันที
+LiveStockMarket/cat/Capacity=ความจุ
+LiveStockMarket/opt/CapacityCowBarn/label=โรงวัว
+LiveStockMarket/opt/CapacityCowBarn/tip=ขนาดฝูงสูงสุดเทียบกับเดิมของเกม สิ่งก่อสร้างที่ตั้งไว้สูงสุดจะตามค่านี้ ลดต่ำกว่าฝูงจะส่งส่วนเกินไปโรงเชือด มีผลทันที
+LiveStockMarket/opt/CapacityGoatBarn/label=โรงแพะ
+LiveStockMarket/opt/CapacityGoatBarn/tip=ขนาดฝูงสูงสุดเทียบกับเดิมของเกม ใช้กับแพะ แกะ และหมูเหมือนกัน สิ่งก่อสร้างที่ตั้งไว้สูงสุดจะตามค่านี้ ลดต่ำกว่าฝูงจะส่งส่วนเกินไปโรงเชือด มีผลทันที
+LiveStockMarket/opt/CapacityChickenCoop/label=คอกไก่
+LiveStockMarket/opt/CapacityChickenCoop/tip=ขนาดฝูงสูงสุดเทียบกับเดิมของเกม สิ่งก่อสร้างที่ตั้งไว้สูงสุดจะตามค่านี้ ลดต่ำกว่าฝูงจะส่งส่วนเกินไปโรงเชือด มีผลทันที
+LiveStockMarket/opt/CapacityStable/label=คอกม้า
+LiveStockMarket/opt/CapacityStable/tip=จำนวนม้าสูงสุดเทียบกับเดิมของเกม สิ่งก่อสร้างที่ตั้งไว้สูงสุดจะตามค่านี้ ลดต่ำกว่าฝูงจะส่งส่วนเกินไปโรงเชือด มีผลทันที
+LiveStockMarket/opt/CapacityDogKennel/label=คอกสุนัข
+LiveStockMarket/opt/CapacityDogKennel/tip=จำนวนสุนัขสูงสุดเทียบกับเดิมของเกม สิ่งก่อสร้างที่ตั้งไว้สูงสุดจะตามค่านี้ ลดต่ำกว่าฝูงจะส่งส่วนเกินไปโรงเชือด มีผลทันที
+LiveStockMarket/opt/CapacityCatKennel/label=คอกแมว
+LiveStockMarket/opt/CapacityCatKennel/tip=จำนวนแมวสูงสุดเทียบกับเดิมของเกม สิ่งก่อสร้างที่ตั้งไว้สูงสุดจะตามค่านี้ ลดต่ำกว่าฝูงจะส่งส่วนเกินไปโรงเชือด มีผลทันที
+LiveStockMarket/cat/Recipes=สูตรผลิต
+LiveStockMarket/opt/TallowCandleEnabled/label=เทียนไขสัตว์
+LiveStockMarket/opt/TallowCandleEnabled/tip=สูตรร้านเทียนอันที่สอง: ไขสัตว์แทนขี้ผึ้ง
+LiveStockMarket/opt/TallowCandleTallowMultiplier/label=ไขสัตว์ต่อขี้ผึ้ง
+LiveStockMarket/opt/TallowCandleTallowMultiplier/tip=ไขสัตว์ในสูตรนั้นเทียบกับจำนวนขี้ผึ้งเดิมของเกม มีผลทันที
